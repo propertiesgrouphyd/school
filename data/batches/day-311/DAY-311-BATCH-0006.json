@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following expressions correctly represents the Nernst equation for a half‑cell reaction at 25 °C?",
+      "options": {
+        "A": "E = E° – (0.0592 / n) log Q",
+        "B": "E = E° + (0.0592 / n) log Q",
+        "C": "E = E° – (2.303 RT / nF) log Q",
+        "D": "E = E° – (RT / nF) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (0.0592 / n) log Q",
+      "explanation": "At 25 °C (298 K) the Nernst equation simplifies to E = E° – (0.0592 / n) log Q. Option A matches this form. Option B has the wrong sign, C uses an incorrect constant, and D uses natural log without converting to base‑10, which is not the standard 25 °C form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the half‑reaction Zn²⁺ + 2e⁻ → Zn, the standard reduction potential E° is –0.76 V. If the concentration of Zn²⁺ is 0.01 M at 25 °C, what is the electrode potential?",
+      "options": {
+        "A": "–0.70 V",
+        "B": "–0.76 V",
+        "C": "–0.82 V",
+        "D": "–0.88 V"
+      },
+      "correct_option": "C",
+      "answer": "–0.82 V",
+      "explanation": "Using E = E° – (0.0592/2) log (1/[Zn²⁺]), Q = 1/0.01 = 100, log Q = 2. Thus E = –0.76 – (0.0592/2)·2 = –0.76 – 0.0592 = –0.8192 V ≈ –0.82 V. Options A, B and D are inconsistent with the calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Which statement correctly describes how the cell potential changes when the reaction quotient Q differs from 1?",
+      "options": {
+        "A": "The cell potential becomes equal to the standard potential regardless of Q.",
+        "B": "Ecell = E°cell – (0.0592 / n) log Q, so the potential deviates from E°cell depending on Q.",
+        "C": "The cell potential is independent of Q and depends only on temperature.",
+        "D": "Ecell = E°cell + (0.0592 / n) log Q, so the potential always increases when Q > 1."
+      },
+      "correct_option": "B",
+      "answer": "Ecell = E°cell – (0.0592 / n) log Q, so the potential deviates from E°cell depending on Q.",
+      "explanation": "The Nernst equation for the whole cell is Ecell = E°cell – (0.0592 / n) log Q. Therefore the potential shifts from the standard value according to the magnitude of Q. Options A, C and D misstate the relationship.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "For a galvanic cell with n = 2, the reaction quotient Q is 10. How does its actual cell potential compare with the standard cell potential?",
+      "options": {
+        "A": "It is higher than the standard potential.",
+        "B": "It is lower than the standard potential.",
+        "C": "It is equal to the standard potential.",
+        "D": "It cannot be determined without temperature information."
+      },
+      "correct_option": "B",
+      "answer": "It is lower than the standard potential.",
+      "explanation": "Since Q > 1, log Q is positive. The Nernst term (0.0592/n) log Q is subtracted from E°cell, making Ecell smaller than E°cell. Hence the actual potential is lower. Options A and C are opposite, and D is unnecessary because temperature is given (25 °C).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "At 310 K, the half‑reaction Fe³⁺ + e⁻ → Fe²⁺ has E° = +0.77 V. If [Fe³⁺] = 0.10 M and [Fe²⁺] = 0.01 M, what is the electrode potential? (Use R = 8.314 J mol⁻¹ K⁻¹, F = 96485 C mol⁻¹)",
+      "options": {
+        "A": "+0.71 V",
+        "B": "+0.77 V",
+        "C": "+0.80 V",
+        "D": "+0.83 V"
+      },
+      "correct_option": "D",
+      "answer": "+0.83 V",
+      "explanation": "Q = [Fe²⁺]/[Fe³⁺] = 0.01/0.10 = 0.1. ln Q = –2.3026. RT/F at 310 K = (8.314×310)/96485 = 0.0267 V. E = E° – (RT/F) ln Q = 0.77 – 0.0267(–2.3026) = 0.77 + 0.0615 ≈ 0.8315 V ≈ 0.83 V. Option D matches; others are off.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "A student is asked to write the Nernst equation for a cell at 298 K. Which of the following is the correct form?",
+      "options": {
+        "A": "E = E° + (0.0592 / n) log Q",
+        "B": "E = E° – (RT / nF) ln Q",
+        "C": "E = E° – (0.0592 / n) log Q",
+        "D": "E = E° – (2.303 RT / nF) log Q"
+      },
+      "correct_option": "C",
+      "answer": "E = E° – (0.0592 / n) log Q",
+      "explanation": "At 298 K the Nernst equation simplifies to E = E° – (0.0592 / n) log Q. Option C is exactly this expression. Option A has the wrong sign, B uses natural log without the 2.303 conversion, and D repeats the natural‑log constant incorrectly for base‑10 log.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "A student calculates the electrode potential for Cu²⁺ + 2e⁻ → Cu using Q = [Cu²⁺] instead of Q = 1/[Cu²⁺]. What is the likely consequence of this mistake?",
+      "options": {
+        "A": "The calculated potential will be exactly correct.",
+        "B": "The calculated potential will be more positive than the true value.",
+        "C": "The calculated potential will be more negative than the true value.",
+        "D": "The mistake has no effect on the calculated potential."
+      },
+      "correct_option": "B",
+      "answer": "The calculated potential will be more positive than the true value.",
+      "explanation": "For the reduction Cu²⁺ + 2e⁻ → Cu, Q = 1/[Cu²⁺]. Using Q = [Cu²⁺] inverts the logarithmic term, changing its sign and making the subtraction term negative, which adds to E°, yielding a potential that is too positive. Hence option B is correct; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Consider the cell: Zn(s) | Zn²⁺ (0.001 M) || Cu²⁺ (0.10 M) | Cu(s). Standard potentials are E°(Zn²⁺/Zn) = –0.76 V and E°(Cu²⁺/Cu) = +0.34 V. What is the cell potential at 25 °C?",
+      "options": {
+        "A": "1.16 V",
+        "B": "0.58 V",
+        "C": "0.34 V",
+        "D": "–0.58 V"
+      },
+      "correct_option": "A",
+      "answer": "1.16 V",
+      "explanation": "First compute each half‑cell potential using E = E° – (0.0592/n) log Q (n = 2). For Zn: Q = 1/[Zn²⁺] = 1000, log Q = 3, EZn = –0.76 – (0.0592/2)·3 = –0.8488 V. For Cu: Q = 1/[Cu²⁺] = 10, log Q = 1, ECu = 0.34 – (0.0592/2)·1 = 0.3104 V. Cell potential = E(cathode) – E(anode) = 0.3104 – (–0.8488) = 1.1592 V ≈ 1.16 V. Option A matches; the others are inconsistent with the calculation.",
+      "difficulty": "medium"
+    }
+  ]
+}

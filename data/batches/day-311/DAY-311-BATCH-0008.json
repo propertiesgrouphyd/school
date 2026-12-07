@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the half‑reaction Zn^{2+} + 2e^{-} → Zn, the standard electrode potential E° = –0.76 V. At 298 K the concentration of Zn^{2+} is 0.01 M. What is the electrode potential?",
+      "options": {
+        "A": "-0.70 V",
+        "B": "-0.82 V",
+        "C": "-0.76 V",
+        "D": "-0.64 V"
+      },
+      "correct_option": "A",
+      "answer": "-0.70 V",
+      "explanation": "Using the Nernst equation for a one‑half‑cell: E = E° – (0.0592/n) log[Zn^{2+}]. Here n = 2, so E = –0.76 – (0.0592/2)·log(0.01) = –0.76 – 0.0296·(–2) = –0.76 + 0.0592 = –0.7008 V ≈ –0.70 V. Option B uses the wrong sign, C ignores the concentration effect, and D uses an incorrect factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Consider the cell Zn|Zn^{2+}(0.01 M)||Cu^{2+}(0.10 M)|Cu. The standard cell potential E°_{cell} is 1.10 V. What is the cell potential at 298 K?",
+      "options": {
+        "A": "1.13 V",
+        "B": "1.07 V",
+        "C": "1.10 V",
+        "D": "0.97 V"
+      },
+      "correct_option": "A",
+      "answer": "1.13 V",
+      "explanation": "For the overall reaction Zn + Cu^{2+} → Zn^{2+} + Cu, n = 2 and Q = [Zn^{2+}]/[Cu^{2+}] = 0.01/0.10 = 0.1. Using E = E° – (0.0592/n) log Q gives E = 1.10 – (0.0592/2)·log(0.1) = 1.10 – 0.0296·(–1) = 1.10 + 0.0296 = 1.1296 V ≈ 1.13 V. Options B and D underestimate the effect of Q, while C ignores it.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "Two galvanic cells have the same standard potential E°_{cell} = 0.50 V and involve the transfer of n = 2 electrons. Cell A has reaction quotient Q = 10, while Cell B has Q = 0.01. Which statement correctly compares their actual cell potentials at 298 K?",
+      "options": {
+        "A": "Cell A has a higher potential than Cell B",
+        "B": "Cell B has a higher potential than Cell A",
+        "C": "Both cells have the same potential",
+        "D": "The potentials cannot be compared without temperature information"
+      },
+      "correct_option": "B",
+      "answer": "Cell B has a higher potential than Cell A",
+      "explanation": "E = E° – (0.0592/n) log Q. For Cell A: E = 0.50 – 0.0296·log(10) = 0.50 – 0.0296·1 = 0.4704 V. For Cell B: E = 0.50 – 0.0296·log(0.01) = 0.50 – 0.0296·(–2) = 0.50 + 0.0592 = 0.5592 V. Hence Cell B, with the smaller Q, has the larger potential. Options A and C are opposite, and D is irrelevant because temperature is given (298 K).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "At 310 K, the standard potential for the Fe^{3+}/Fe^{2+} couple is 0.77 V (n = 1). If [Fe^{3+}] = 0.20 M and [Fe^{2+}] = 0.05 M, what is the electrode potential?",
+      "options": {
+        "A": "0.81 V",
+        "B": "0.73 V",
+        "C": "0.77 V",
+        "D": "0.69 V"
+      },
+      "correct_option": "A",
+      "answer": "0.81 V",
+      "explanation": "First compute (RT/F) at 310 K: (8.314 J mol^{-1} K^{-1} × 310 K) / 96485 C mol^{-1} ≈ 0.0267 V. The reaction quotient Q = [Fe^{2+}]/[Fe^{3+}] = 0.05/0.20 = 0.25. Using E = E° – (RT/nF) ln Q gives E = 0.77 – 0.0267·ln(0.25). Since ln(0.25) = –1.3863, E = 0.77 + 0.0267·1.3863 ≈ 0.77 + 0.0370 = 0.807 V ≈ 0.81 V. Options B, C, D either ignore the concentration term or use the wrong sign.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following expressions correctly represents the Nernst equation for an electrode at temperature T?",
+      "options": {
+        "A": "E = E° – (RT/nF) ln Q",
+        "B": "E = E° + (RT/nF) ln Q",
+        "C": "E = E° – (nF/RT) ln Q",
+        "D": "E = E° + (nF/RT) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (RT/nF) ln Q",
+      "explanation": "The Nernst equation relates the electrode potential to the reaction quotient: E = E° – (RT/nF) ln Q, where R is the gas constant, T the absolute temperature, n the number of electrons transferred, and F Faraday's constant. Options B, C, and D have incorrect signs or inverted fractions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "The half‑reaction Ag^{+} + e^{-} → Ag has E° = 0.80 V. If the concentration of Ag^{+} is 1.0 × 10^{-3} M at 298 K, what is the electrode potential?",
+      "options": {
+        "A": "0.98 V",
+        "B": "0.62 V",
+        "C": "0.80 V",
+        "D": "0.71 V"
+      },
+      "correct_option": "A",
+      "answer": "0.98 V",
+      "explanation": "For n = 1, E = E° – (0.0592) log[Ag^{+}]. Here log(1.0 × 10^{-3}) = –3. Thus E = 0.80 – 0.0592·(–3) = 0.80 + 0.1776 = 0.9776 V ≈ 0.98 V. Option B uses the wrong sign, C ignores concentration, D uses an incorrect factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Which statement correctly defines the cell potential under non‑standard conditions?",
+      "options": {
+        "A": "E_{cell} = E°_{cell} – (0.0592/n) log Q",
+        "B": "E_{cell} = E°_{cell} + (0.0592/n) log Q",
+        "C": "E_{cell} = E°_{cell} – (n/0.0592) log Q",
+        "D": "E_{cell} = E°_{cell} (independent of Q)"
+      },
+      "correct_option": "A",
+      "answer": "E_{cell} = E°_{cell} – (0.0592/n) log Q",
+      "explanation": "Under non‑standard conditions the Nernst equation modifies the standard cell potential by subtracting the term (0.0592/n) log Q (at 298 K). Option B has the wrong sign, C misplaces the constants, and D incorrectly states independence from Q.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "A galvanic cell has E°_{cell} = 1.10 V and transfers n = 2 electrons. At 298 K the reaction quotient is Q = 0.001. What is the cell potential?",
+      "options": {
+        "A": "1.19 V",
+        "B": "1.10 V",
+        "C": "1.02 V",
+        "D": "0.99 V"
+      },
+      "correct_option": "A",
+      "answer": "1.19 V",
+      "explanation": "E = E° – (0.0592/n) log Q = 1.10 – (0.0592/2)·log(0.001). Since log(0.001) = –3, the term becomes –0.0296·(–3) = +0.0888 V. Therefore E = 1.10 + 0.0888 = 1.1888 V ≈ 1.19 V. Options B, C, D ignore or mis‑apply the Q term.",
+      "difficulty": "easy"
+    }
+  ]
+}

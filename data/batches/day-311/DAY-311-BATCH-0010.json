@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Which of the following equations correctly gives the cell potential (Ecell) under non‑standard conditions at 25 °C?",
+      "options": {
+        "A": "Ecell = E°cell – (0.0592 V / n) log Q",
+        "B": "Ecell = E°cell + (0.0592 V / n) log Q",
+        "C": "Ecell = E°cell – (0.0257 V / n) ln Q",
+        "D": "Ecell = E°cell – (0.0592 V) log [product]/[reactant]"
+      },
+      "correct_option": "A",
+      "answer": "Ecell = E°cell – (0.0592 V / n) log Q",
+      "explanation": "The Nernst equation at 25 °C is E = E° – (0.0592 V / n) log Q. Option A matches this form. Option B has the wrong sign, Option C uses ln but the constant is for log10, and Option D omits the division by n.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "For a redox reaction at 25 °C, the reaction quotient Q is 0.01. How does the cell potential compare with the standard potential E°?",
+      "options": {
+        "A": "Ecell > E°",
+        "B": "Ecell = E°",
+        "C": "Ecell < E°",
+        "D": "Cannot be determined without the number of electrons transferred"
+      },
+      "correct_option": "A",
+      "answer": "Ecell > E°",
+      "explanation": "When Q < 1, log Q is negative, so the term –(0.0592/n) log Q becomes positive, making Ecell larger than E°. Therefore option A is correct. Options B and C ignore the effect of Q, and D is unnecessary because the sign of the term is known regardless of n.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "A galvanic cell has n = 2 electrons transferred, standard potential E° = 1.10 V and reaction quotient Q = 0.01 at 25 °C. What is the cell potential Ecell?",
+      "options": {
+        "A": "1.06 V",
+        "B": "1.10 V",
+        "C": "1.16 V",
+        "D": "1.20 V"
+      },
+      "correct_option": "C",
+      "answer": "1.16 V",
+      "explanation": "Using E = E° – (0.0592/n) log Q: E = 1.10 – (0.0592/2) log 0.01 = 1.10 – 0.0296 (‑2) = 1.10 + 0.0592 = 1.1592 V ≈ 1.16 V. Option C matches this value. The other options result from incorrect arithmetic or ignoring the Q term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following is the correct statement of the Nernst equation for a half‑cell reaction at temperature T (in Kelvin)?",
+      "options": {
+        "A": "E = E° – (RT / nF) ln Q",
+        "B": "E = E° + (RT / nF) ln Q",
+        "C": "E = E° – (nF / RT) ln Q",
+        "D": "E = E° – (RT / F) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (RT / nF) ln Q",
+      "explanation": "The general Nernst equation is E = E° – (RT/nF) ln Q. Option A expresses this correctly. Option B has the wrong sign, C inverts the fraction, and D omits the division by n.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "A student calculates the electrode potential of a Cu²⁺/Cu half‑cell using the concentration of Cu²⁺ (0.10 M) directly in the Nernst equation, ignoring activity coefficients. Which statement about the result is correct?",
+      "options": {
+        "A": "The calculated potential will be slightly more positive than the true value.",
+        "B": "The calculated potential will be slightly more negative than the true value.",
+        "C": "The calculated potential will be exactly the same as the true value.",
+        "D": "The calculation is invalid because the Nernst equation cannot be used for Cu²⁺/Cu."
+      },
+      "correct_option": "A",
+      "answer": "The calculated potential will be slightly more positive than the true value.",
+      "explanation": "Real activities are less than concentrations (activity coefficient < 1). Using the larger concentration makes log Q less negative, reducing the magnitude of the subtractive term and giving a slightly higher (more positive) E. Hence option A is correct. B is opposite, C ignores activity effects, D is false because the Nernst equation is applicable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "A cell consists of a Zn|Zn²⁺ (0.010 M) || Cu²⁺ (0.10 M)|Cu electrode at 25 °C. The standard potential E°cell is +1.10 V. Which step must be performed to find the actual cell potential?",
+      "options": {
+        "A": "Calculate the reaction quotient Q = [Zn²⁺]/[Cu²⁺] and substitute into the Nernst equation.",
+        "B": "Add the concentrations of Zn²⁺ and Cu²⁺ and divide by two.",
+        "C": "Multiply E°cell by the ratio of the concentrations.",
+        "D": "Use the Nernst equation with temperature correction only."
+      },
+      "correct_option": "A",
+      "answer": "Calculate the reaction quotient Q = [Zn²⁺]/[Cu²⁺] and substitute into the Nernst equation.",
+      "explanation": "To obtain the non‑standard cell potential, the Nernst equation requires the reaction quotient Q, which for the cell Zn + Cu²⁺ → Zn²⁺ + Cu is Q = [Zn²⁺]/[Cu²⁺]. Option A describes this exact procedure. Options B, C, and D are not related to the Nernst calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "Two galvanic cells at 25 °C have the same standard potential E° = 0.80 V. Cell A has reaction quotient Q = 0.001, while Cell B has Q = 100. Which statement correctly compares their actual potentials?",
+      "options": {
+        "A": "Ecell A > E° > Ecell B",
+        "B": "Ecell A = Ecell B",
+        "C": "Ecell A < E° < Ecell B",
+        "D": "Both cells have potentials equal to E° because temperature is the same."
+      },
+      "correct_option": "A",
+      "answer": "Ecell A > E° > Ecell B",
+      "explanation": "For Q < 1 (Cell A), log Q is negative, making the Nernst correction positive, so Ecell A > E°. For Q > 1 (Cell B), log Q is positive, making the correction negative, so Ecell B < E°. Hence option A is correct. B and C ignore the direction of the effect, and D is false because Q influences the potential.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "At 298 K, a cell reaction involves transfer of n = 2 electrons. The standard potential E° = 0.50 V and the reaction quotient Q = 10⁻³. Using the Nernst equation (E = E° – (RT/nF) ln Q), calculate the cell potential. (R = 8.314 J mol⁻¹ K⁻¹, F = 96485 C mol⁻¹)",
+      "options": {
+        "A": "0.59 V",
+        "B": "0.55 V",
+        "C": "0.50 V",
+        "D": "0.45 V"
+      },
+      "correct_option": "A",
+      "answer": "0.59 V",
+      "explanation": "First compute RT/F = (8.314 × 298)/96485 = 0.025693 V. Then (RT/nF) = 0.025693/2 = 0.0128465 V. ln Q = ln(10⁻³) = –6.9078. The Nernst term = 0.0128465 × (‑6.9078) = –0.0888 V. Therefore E = 0.50 V – (‑0.0888 V) = 0.5888 V ≈ 0.59 V. Option A matches this result; the other options arise from arithmetic errors or ignoring the ln Q term.",
+      "difficulty": "hard"
+    }
+  ]
+}

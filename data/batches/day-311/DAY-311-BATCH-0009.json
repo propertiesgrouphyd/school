@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "For the half‑reaction Cu^{2+}+2e^{-}\\rightarrow Cu(s), the standard reduction potential E^{\\circ}=0.34\\,V. Calculate the electrode potential at 25°C when the concentration of Cu^{2+} is 0.010 M.",
+      "options": {
+        "A": "0.28 V",
+        "B": "0.34 V",
+        "C": "0.40 V",
+        "D": "0.30 V"
+      },
+      "correct_option": "A",
+      "answer": "0.28 V",
+      "explanation": "Using the Nernst equation E = E^{\\circ} - (0.0592/n)\\log Q, where Q = 1/[Cu^{2+}] for the reduction. n=2, Q=1/0.010=100. Thus E = 0.34 - (0.0592/2)\\log 100 = 0.34 - 0.0296\\times2 = 0.34 - 0.0592 = 0.2808 V ≈ 0.28 V. Options B, C and D do not account for the concentration effect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "A student wants to write the Nernst equation for a redox reaction at 298 K where the reaction quotient Q is 5. Which of the following correctly expresses the equation?",
+      "options": {
+        "A": "E = E^{\\circ} + (0.0592)\\log Q",
+        "B": "E = E^{\\circ} - (0.0592/n)\\log Q",
+        "C": "E = E^{\\circ} - (0.0257)\\ln Q",
+        "D": "E = E^{\\circ} + (0.0257/n)\\ln Q"
+      },
+      "correct_option": "B",
+      "answer": "E = E^{\\circ} - (0.0592/n)\\log Q",
+      "explanation": "At 25 °C (298 K) the Nernst equation is E = E^{\\circ} - (0.0592/n)\\log Q. Option B matches this form. Options A and D have the wrong sign, and option C uses the natural‑log constant without the appropriate factor for base‑10 logarithm.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "Which statement is correct for calculating the electrode potential of a half‑cell using the Nernst equation?",
+      "options": {
+        "A": "E = E^{\\circ} + (0.0592/n)\\log\\frac{[Red]}{[Ox}]",
+        "B": "E = E^{\\circ} - (0.0592/n)\\log Q",
+        "C": "E = E^{\\circ} - (0.0592)\\log Q (ignoring n)",
+        "D": "E = E^{\\circ} + (0.0592/n)\\log Q"
+      },
+      "correct_option": "B",
+      "answer": "E = E^{\\circ} - (0.0592/n)\\log Q",
+      "explanation": "The Nernst equation subtracts the term (0.0592/n)\\log Q from the standard potential. Option B states this correctly. Option A uses a plus sign, C omits the n‑value, and D also uses a plus sign, all of which are common misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Consider the cell: Zn|Zn^{2+}(0.10 M)||Cu^{2+}(0.010 M)|Cu. Standard potentials are E^{\\circ}(Zn^{2+}/Zn) = -0.76 V and E^{\\circ}(Cu^{2+}/Cu) = 0.34 V. What is the cell potential at 25 °C?",
+      "options": {
+        "A": "1.07 V",
+        "B": "1.10 V",
+        "C": "0.99 V",
+        "D": "1.13 V"
+      },
+      "correct_option": "A",
+      "answer": "1.07 V",
+      "explanation": "E^{\\circ}_{cell}=E^{\\circ}_{cathode}-E^{\\circ}_{anode}=0.34-(-0.76)=1.10 V. The overall reaction is Zn + Cu^{2+} → Zn^{2+} + Cu, so Q = [Zn^{2+}]/[Cu^{2+}] = 0.10/0.010 = 10. Using the Nernst equation: E = 1.10 - (0.0592/2)\\log 10 = 1.10 - 0.0296 = 1.0704 V ≈ 1.07 V. Options B, C, D do not incorporate the concentration effect correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "How does the cell potential change when the reaction quotient Q increases, assuming temperature and n remain constant?",
+      "options": {
+        "A": "The cell potential increases linearly with log Q",
+        "B": "The cell potential decreases as log Q increases",
+        "C": "The cell potential is independent of Q",
+        "D": "The cell potential increases exponentially with Q"
+      },
+      "correct_option": "B",
+      "answer": "The cell potential decreases as log Q increases",
+      "explanation": "From the Nernst equation E = E^{\\circ} - (0.0592/n)\\log Q, the term subtracted grows with log Q, so E decreases as Q increases. Option B captures this relationship. Options A and D describe the opposite effect, and C ignores the dependence on Q.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "The standard potential for the Fe^{3+}+e^{-}\\rightarrow Fe^{2+} couple is 0.77 V at 25 °C. Calculate the electrode potential at 35 °C (308 K) when [Fe^{3+}] = 0.5 M and [Fe^{2+}] = 0.05 M.",
+      "options": {
+        "A": "0.83 V",
+        "B": "0.77 V",
+        "C": "0.71 V",
+        "D": "0.90 V"
+      },
+      "correct_option": "A",
+      "answer": "0.83 V",
+      "explanation": "At 308 K, RT/F = (8.314×308)/96485 = 0.0265 V. For n=1, E = E^{\\circ} - (RT/F)\\ln Q, where Q = [Fe^{2+}]/[Fe^{3+}] = 0.05/0.5 = 0.1. ln 0.1 = -2.3026. Thus E = 0.77 - 0.0265(-2.3026) = 0.77 + 0.0609 ≈ 0.831 V ≈ 0.83 V. The other options ignore temperature correction or use wrong signs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following expressions correctly represents the Nernst equation at 25 °C?",
+      "options": {
+        "A": "E = E^{\\circ} - (0.0592/n)\\log Q",
+        "B": "E = E^{\\circ} + (0.0592)\\log Q",
+        "C": "E = E^{\\circ} - (0.0257/n)\\ln Q",
+        "D": "E = E^{\\circ} + (0.0257)\\ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E^{\\circ} - (0.0592/n)\\log Q",
+      "explanation": "At 298 K the Nernst equation is E = E^{\\circ} - (0.0592/n)\\log Q (base‑10 logarithm). Option A matches this form. Options B and D have the wrong sign, and option C uses the natural‑log constant without the appropriate conversion factor for base‑10 logs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the reduction half‑reaction Ag^{+}+e^{-}\\rightarrow Ag(s), the standard potential is 0.80 V. If the concentration of Ag^{+} is 0.001 M, how does the electrode potential compare to the standard potential?",
+      "options": {
+        "A": "It is lower than the standard potential",
+        "B": "It is higher than the standard potential",
+        "C": "It is equal to the standard potential",
+        "D": "It cannot be determined without temperature information"
+      },
+      "correct_option": "A",
+      "answer": "It is lower than the standard potential",
+      "explanation": "A lower concentration of the oxidised species (Ag^{+}) reduces the reaction quotient Q = [Ag^{+}] (for the reduction). In the Nernst equation E = E^{\\circ} - (0.0592/n)\\log Q, a smaller Q (<1) makes log Q negative, so the subtraction becomes addition, actually increasing E? Wait: For reduction, Q = 1/[Ag^{+}]? Actually for Ag^{+}+e^{-}\\rightarrow Ag, Q = 1/[Ag^{+}] because products are solid Ag (activity 1). Thus lower [Ag^{+}] makes Q larger, log Q positive, decreasing E. Hence the electrode potential is lower than E^{\\circ}. Option A is correct. Options B and C are incorrect, and D is unnecessary because temperature is standard (25 °C) unless otherwise stated.",
+      "difficulty": "easy"
+    }
+  ]
+}
