@@ -1,0 +1,78 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-311-97",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the half‑reaction Cu²⁺ + 2e⁻ → Cu(s), the standard reduction potential E° = +0.34 V. If the concentration of Cu²⁺ is 0.01 M at 25 °C, what is the electrode potential? (Many students mistakenly think that lowering the ion concentration always raises the potential.)",
+      "options": {
+        "A": "0.40 V",
+        "B": "0.34 V",
+        "C": "0.28 V",
+        "D": "0.20 V"
+      },
+      "correct_option": "C",
+      "answer": "0.28 V",
+      "explanation": "The Nernst equation for a two‑electron reduction is E = E° + (0.0592/2)·log[Cu²⁺]. Substituting the values: E = 0.34 + 0.0296·log(0.01) = 0.34 + 0.0296·(‑2) = 0.34 – 0.0592 = 0.2808 V ≈ 0.28 V. Lowering the Cu²⁺ concentration reduces the logarithmic term, thus decreasing the electrode potential, contrary to the common misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-311-98",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "A galvanic cell is constructed as Zn(s) | Zn²⁺ (0.10 M) || Cu²⁺ (0.010 M) | Cu(s) at 25 °C. The standard reduction potentials are E°(Zn²⁺/Zn) = –0.76 V and E°(Cu²⁺/Cu) = +0.34 V. What is the cell potential under these non‑standard conditions?",
+      "options": {
+        "A": "1.10 V",
+        "B": "1.07 V",
+        "C": "0.95 V",
+        "D": "0.85 V"
+      },
+      "correct_option": "B",
+      "answer": "1.07 V",
+      "explanation": "First calculate the standard cell potential: E°cell = E°cathode – E°anode = 0.34 – (‑0.76) = 1.10 V. The reaction quotient Q = [Zn²⁺]/[Cu²⁺] = 0.10/0.010 = 10. Using the Nernst equation for the overall cell (n = 2): E = E°cell – (0.0592/2)·log Q = 1.10 – 0.0296·log 10 = 1.10 – 0.0296·1 = 1.0704 V ≈ 1.07 V. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-311-99",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "Consider the same Zn|Zn²⁺ || Cu²⁺|Cu cell as in the previous problem (E°cell = 1.10 V at 25 °C). Which of the following statements correctly compares the cell potentials when (i) Q = 0.001 and (ii) Q = 1000?",
+      "options": {
+        "A": "The cell potential is higher for Q = 0.001 than for Q = 1000.",
+        "B": "The cell potential is lower for Q = 0.001 than for Q = 1000.",
+        "C": "Both conditions give the same cell potential because E°cell is unchanged.",
+        "D": "The cell potential is zero for both Q values because the reaction is at equilibrium."
+      },
+      "correct_option": "A",
+      "answer": "The cell potential is higher for Q = 0.001 than for Q = 1000.",
+      "explanation": "The Nernst equation: E = E°cell – (0.0592/n)·log Q (n = 2). A smaller Q (<1) makes log Q negative, so the subtractive term becomes negative, increasing E above E°. Conversely, a large Q (>1) makes log Q positive, decreasing E below E°. Therefore, when Q = 0.001, log Q = –3, giving E = 1.10 – (0.0296)(‑3) = 1.10 + 0.0888 = 1.1888 V, which is higher than the potential for Q = 1000 (log Q = 3, E = 1.10 – 0.0888 = 1.0112 V). Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-311-100",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "The Fe³⁺/Fe²⁺ couple has a standard reduction potential E° = +0.77 V. At 25 °C, a solution contains [Fe³⁺] = 0.50 M and [Fe²⁺] = 0.020 M. What is the electrode potential for this half‑cell?",
+      "options": {
+        "A": "0.77 V",
+        "B": "0.85 V",
+        "C": "0.95 V",
+        "D": "1.02 V"
+      },
+      "correct_option": "B",
+      "answer": "0.85 V",
+      "explanation": "Use the Nernst equation for a one‑electron transfer (n = 1): E = E° + (0.0592/1)·log([Fe³⁺]/[Fe²⁺]). The ratio [Fe³⁺]/[Fe²⁺] = 0.50/0.020 = 25. log 25 ≈ 1.3979. Thus, E = 0.77 + 0.0592·1.3979 ≈ 0.77 + 0.0827 = 0.8527 V ≈ 0.85 V. Option B matches this calculation.",
+      "difficulty": "hard"
+    }
+  ]
+}
