@@ -1,0 +1,78 @@
+{
+  "day": 313,
+  "batch_id": "DAY-313-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01339",
+      "learning_point": "Use zero-order equation",
+      "question": "Consider the zero‑order reaction A → products with the integrated rate law [A] = [A]₀ – kt. Which of the following statements is a common misconception about this equation?",
+      "options": {
+        "A": "The rate constant k for a zero‑order reaction has units of time⁻¹.",
+        "B": "A plot of [A] versus time is a straight line with a negative slope.",
+        "C": "The half‑life of a zero‑order reaction decreases as the initial concentration decreases.",
+        "D": "The rate of reaction remains constant as long as reactant A is present."
+      },
+      "correct_option": "A",
+      "answer": "The rate constant k for a zero‑order reaction has units of time⁻¹.",
+      "explanation": "For a zero‑order reaction the rate law is rate = k, so k must have units of concentration·time⁻¹ (e.g., mol·L⁻¹·s⁻¹). Stating that k has units of time⁻¹ is a misconception. Options B, C and D correctly describe zero‑order behavior: the concentration decreases linearly (B), the half‑life t½ = [A]₀/2k indeed depends on the initial concentration (C), and the rate stays constant while reactant remains (D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01339",
+      "learning_point": "Derive first-order equation",
+      "question": "Starting from the differential rate law for a first‑order reaction, –d[A]/dt = k[A], which of the following expressions correctly represents the integrated rate equation derived from it?",
+      "options": {
+        "A": "ln([A]₀/[A]) = kt",
+        "B": "1/[A] = 1/[A]₀ + kt",
+        "C": "[A] = [A]₀ – kt",
+        "D": "[A] = [A]₀ e^{-kt}"
+      },
+      "correct_option": "A",
+      "answer": "ln([A]₀/[A]) = kt",
+      "explanation": "Integrating –d[A]/[A] = k dt gives –ln[A] = –kt + C. Using the boundary condition at t = 0, [A] = [A]₀, we find C = ln[A]₀. Rearranging yields ln([A]₀/[A]) = kt, which is the standard integrated first‑order equation. Option D is also a correct form (exponential), but the question asks for the expression that directly follows from the integration step shown, which is the logarithmic form in option A. Options B and C correspond to second‑order and zero‑order integrated laws respectively, so they are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01339",
+      "learning_point": "Use first-order equation",
+      "question": "For a reaction that follows first‑order kinetics, which of the following graphical representations will give a straight line?",
+      "options": {
+        "A": "[A] versus time",
+        "B": "ln[A] versus time",
+        "C": "1/[A] versus time",
+        "D": "[A]² versus time"
+      },
+      "correct_option": "B",
+      "answer": "ln[A] versus time",
+      "explanation": "The integrated first‑order rate law is ln[A] = ln[A]₀ – kt, which is a linear equation of the form y = mx + c with y = ln[A] and x = t. Therefore a plot of ln[A] against time yields a straight line with slope –k. Plotting [A] (A), 1/[A] (C), or [A]² (D) versus time does not produce a straight line for a first‑order reaction; they correspond to zero‑order, second‑order, and higher‑order analyses respectively.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01339",
+      "learning_point": "Interpret concentration-time plots",
+      "question": "In a concentration‑time experiment, the concentration of reactant A falls from 0.80 M to 0.40 M in 10 s and then from 0.40 M to 0.20 M in the next 10 s. Assuming the reaction follows the appropriate integrated rate law, what is the order of the reaction?",
+      "options": {
+        "A": "Zero‑order",
+        "B": "First‑order",
+        "C": "Second‑order",
+        "D": "Third‑order"
+      },
+      "correct_option": "B",
+      "answer": "First‑order",
+      "explanation": "The concentration halves in equal time intervals (0.80 → 0.40 in 10 s, then 0.40 → 0.20 in the next 10 s). A constant half‑life is characteristic of a first‑order reaction, where the integrated form ln([A]₀/[A]) = kt gives the same time for each halving. In a zero‑order reaction the concentration would decrease by a constant amount each second, not by a constant fraction; in second‑order the time for each halving would increase. Hence the observed data indicate first‑order kinetics.",
+      "difficulty": "hard"
+    }
+  ]
+}
