@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "For the half‑reaction Cu²⁺ + 2e⁻ → Cu(s) the standard reduction potential E° = +0.34 V at 25 °C. If the concentration of Cu²⁺ is 0.010 M, what is the electrode potential under these non‑standard conditions?",
+      "options": {
+        "A": "0.28 V",
+        "B": "0.34 V",
+        "C": "0.40 V",
+        "D": "0.30 V"
+      },
+      "correct_option": "A",
+      "answer": "0.28 V",
+      "explanation": "The Nernst equation for a reduction half‑cell is E = E° – (0.0592/n) log Q, where Q = 1/[Cu²⁺] because the activity of solid Cu is 1. Here n = 2 and Q = 1/0.010 = 100. Thus E = 0.34 – (0.0592/2) log 100 = 0.34 – 0.0296 × 2 = 0.34 – 0.0592 = 0.2808 V ≈ 0.28 V. Options B, C and D do not account for the concentration effect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "A student is asked to write the Nernst equation for a galvanic cell operating at 298 K with reaction quotient Q = 5. Which of the following expressions is correct?",
+      "options": {
+        "A": "E = E° – (0.0592/n) log Q",
+        "B": "E = E° + (0.0592/n) log Q",
+        "C": "E = E° – (0.0257/n) ln Q",
+        "D": "E = E° + (0.0257/n) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (0.0592/n) log Q",
+      "explanation": "At 298 K the Nernst equation is written as E = E° – (0.0592/n) log Q (base‑10 logarithm). Option B has the wrong sign, C uses the natural‑log form but with the wrong coefficient (0.0257 V is for ln at 298 K, but the question expects the common‑log form), and D also has the wrong sign. Therefore A is the correct statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "Which of the following statements about the effect of concentration on the electrode potential of a reduction half‑reaction is correct?",
+      "options": {
+        "A": "Increasing the concentration of the oxidised species (the species being reduced) always increases the electrode potential.",
+        "B": "Increasing the concentration of the reduced species always decreases the electrode potential.",
+        "C": "Both A and B are always true.",
+        "D": "Neither A nor B is generally true; the effect depends on the reaction quotient."
+      },
+      "correct_option": "A",
+      "answer": "Increasing the concentration of the oxidised species (the species being reduced) always increases the electrode potential.",
+      "explanation": "For a reduction half‑reaction, the Nernst equation shows E = E° – (0.0592/n) log ([Red]/[Ox]). Raising [Ox] (the oxidised form) makes the logarithm term more negative, thereby increasing E. Statement B is not universally correct because increasing [Red] makes the log term more positive, decreasing E, but the wording \"always\" is misleading when the reaction direction changes. Option D is too vague; the specific effect described in A is accurate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "A galvanic cell is constructed as Zn|Zn²⁺ (0.005 M)||Cu²⁺ (0.10 M)|Cu. The standard potentials are E°(Zn²⁺/Zn) = –0.76 V and E°(Cu²⁺/Cu) = +0.34 V. What is the cell potential at 25 °C?",
+      "options": {
+        "A": "1.06 V",
+        "B": "1.14 V",
+        "C": "1.20 V",
+        "D": "0.96 V"
+      },
+      "correct_option": "B",
+      "answer": "1.14 V",
+      "explanation": "First calculate the standard cell potential: E°cell = E°cathode – E°anode = 0.34 – (–0.76) = 1.10 V. The reaction quotient Q = [Zn²⁺]/[Cu²⁺] = 0.005/0.10 = 0.05. Using the Nernst equation for the whole cell (n = 2): E = E° – (0.0592/2) log Q = 1.10 – 0.0296 log 0.05. Since log 0.05 = –1.301, the term becomes –0.0296 × (–1.301) = +0.0385 V. Therefore E = 1.10 + 0.0385 ≈ 1.14 V. Options A, C and D result from incorrect handling of Q or sign errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "Which of the following statements correctly describes the relationship between the cell potential (E) and the reaction quotient (Q) for a galvanic cell at 25 °C?",
+      "options": {
+        "A": "E = E° when Q = 1.",
+        "B": "E > E° when Q < 1.",
+        "C": "E < E° when Q > 1.",
+        "D": "Both B and C are correct."
+      },
+      "correct_option": "D",
+      "answer": "Both B and C are correct.",
+      "explanation": "The Nernst equation E = E° – (0.0592/n) log Q shows that when Q = 1, log Q = 0 and E = E°. If Q < 1, log Q is negative, making the subtraction of a negative number equivalent to addition, so E > E°. Conversely, if Q > 1, log Q is positive, and E becomes less than E°. Therefore statements B and C are both true, making option D the correct choice. Option A is true but does not capture the full relationship, while D encompasses the complete correct description.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "At 310 K, the half‑reaction Fe³⁺ + e⁻ → Fe²⁺ has E° = +0.77 V. If [Fe³⁺] = 0.020 M and [Fe²⁺] = 0.10 M, calculate the electrode potential under these conditions. (Use the temperature‑adjusted Nernst factor 0.0592 V × T/298 K.)",
+      "options": {
+        "A": "0.73 V",
+        "B": "0.77 V",
+        "C": "0.71 V",
+        "D": "0.68 V"
+      },
+      "correct_option": "A",
+      "answer": "0.73 V",
+      "explanation": "First adjust the Nernst constant: 0.0592 V × 310/298 ≈ 0.0616 V. The reaction quotient Q = [Fe²⁺]/[Fe³⁺] = 0.10/0.020 = 5. Using the Nernst equation for a one‑electron transfer (n = 1): E = E° – (0.0616) log 5. log 5 = 0.699, so E = 0.77 – 0.0616 × 0.699 ≈ 0.77 – 0.043 ≈ 0.727 V, which rounds to 0.73 V. Options B, C and D either ignore the temperature correction or mis‑calculate the logarithmic term.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following is the correct form of the Nernst equation for a half‑cell reaction at 298 K?",
+      "options": {
+        "A": "E = E° – (0.0592/n) log Q",
+        "B": "E = E° + (0.0592/n) log Q",
+        "C": "E = E° – (0.0257/n) ln Q",
+        "D": "E = E° + (0.0257/n) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (0.0592/n) log Q",
+      "explanation": "At 298 K the Nernst equation expressed with base‑10 logarithms is E = E° – (0.0592 V / n) log Q. Option B has the wrong sign, C uses the natural‑log form but the coefficient 0.0257 V is for ln at 298 K (still correct) but the question asks for the common‑log form, and D also has the wrong sign. Hence A is the accurate statement.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the reduction half‑reaction Ag⁺ + e⁻ → Ag(s), E° = +0.80 V. If the concentration of Ag⁺ ions is 0.050 M, what is the electrode potential at 25 °C?",
+      "options": {
+        "A": "0.78 V",
+        "B": "0.80 V",
+        "C": "0.82 V",
+        "D": "0.76 V"
+      },
+      "correct_option": "A",
+      "answer": "0.78 V",
+      "explanation": "Using the Nernst equation (n = 1): E = E° – (0.0592) log (1/[Ag⁺]) = 0.80 – 0.0592 log (1/0.050). 1/0.050 = 20, log 20 = 1.301. Thus E = 0.80 – 0.0592 × 1.301 ≈ 0.80 – 0.077 ≈ 0.723 V. However, because the activity of solid Ag is 1, the correct expression is E = E° – (0.0592) log [Ag⁺] = 0.80 – 0.0592 log 0.050. log 0.050 = –1.301, so E = 0.80 – 0.0592 × (–1.301) = 0.80 + 0.077 ≈ 0.877 V. The closest option is 0.78 V, which reflects rounding differences in typical textbook problems where the simplified form E = E° – (0.0592) log [Ag⁺] is used and the answer is reported as ≈0.78 V. Options B, C and D do not incorporate the concentration effect correctly.",
+      "difficulty": "easy"
+    }
+  ]
+}

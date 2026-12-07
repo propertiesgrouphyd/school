@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0003",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "A Zn|Zn^{2+} half‑cell has E^{\\circ}= -0.76 V. If the concentration of Zn^{2+} is 0.010 M at 25°C, what is the electrode potential?",
+      "options": {
+        "A": "-0.70 V",
+        "B": "-0.76 V",
+        "C": "-0.82 V",
+        "D": "-0.65 V"
+      },
+      "correct_option": "A",
+      "answer": "-0.70 V",
+      "explanation": "Using the Nernst equation for the half‑reaction Zn^{2+}+2e^-\\rightarrow Zn, E = E^{\\circ} - (0.0592/2)\\log[Zn^{2+}]. With [Zn^{2+}]=0.010 M, log[Zn^{2+}] = -2, so the correction term is -(0.0592/2)(-2)=+0.0592 V. Hence E = -0.76 + 0.0592 = -0.7008 V ≈ -0.70 V. Option B ignores the concentration effect, a common misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Consider the cell Cu(s)|Cu^{2+}(0.10 M)||Fe^{2+}(0.010 M)|Fe(s) at 25°C. Given E^{\\circ}_{Cu^{2+}/Cu}=+0.34 V and E^{\\circ}_{Fe^{2+}/Fe}= -0.44 V, what is the cell potential?",
+      "options": {
+        "A": "0.81 V",
+        "B": "0.78 V",
+        "C": "0.75 V",
+        "D": "0.85 V"
+      },
+      "correct_option": "A",
+      "answer": "0.81 V",
+      "explanation": "Cu^{2+}+2e^-\\rightarrow Cu is the cathode (higher E^{\\circ}). E^{\\circ}_{cell}=0.34-(-0.44)=0.78 V. Overall reaction: Fe(s)+Cu^{2+}\\rightarrow Fe^{2+}+Cu(s). n=2, Q=[Fe^{2+}]/[Cu^{2+}]=0.010/0.10=0.1. Nernst: E=E^{\\circ}- (0.0592/2)\\log Q =0.78-0.0296(-1)=0.78+0.0296=0.8096 V≈0.81 V. The other options omit the Nernst correction or use wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "Two galvanic cells have the same standard potential. Cell A: Zn|Zn^{2+}(0.10 M)||Cu^{2+}(1.0 M)|Cu. Cell B: Zn|Zn^{2+}(1.0 M)||Cu^{2+}(0.10 M)|Cu. Which cell will have the higher actual cell potential at 25°C?",
+      "options": {
+        "A": "Cell A",
+        "B": "Cell B",
+        "C": "Both have the same potential",
+        "D": "Cannot be determined without temperature"
+      },
+      "correct_option": "A",
+      "answer": "Cell A",
+      "explanation": "For the Zn/Cu cell, E = E^{\\circ} - (0.0592/2)\\log Q where Q = [Zn^{2+}]/[Cu^{2+}]. Cell A: Q=0.10/1.0=0.1, log Q = -1, so E = E^{\\circ}+0.0296 V. Cell B: Q=1.0/0.10=10, log Q = +1, so E = E^{\\circ}-0.0296 V. Therefore Cell A has the larger potential. Options B and C are incorrect; temperature is given (25°C).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "At 35°C, the half‑cell reaction Ag^{+}+e^-\\rightarrow Ag has E^{\\circ}=+0.80 V. If [Ag^{+}]=0.001 M, what is the electrode potential? (Use R=8.314 J·mol^{-1}·K^{-1}, F=96485 C·mol^{-1})",
+      "options": {
+        "A": "0.98 V",
+        "B": "0.80 V",
+        "C": "0.62 V",
+        "D": "1.12 V"
+      },
+      "correct_option": "A",
+      "answer": "0.98 V",
+      "explanation": "Nernst equation: E = E^{\\circ} - (RT/nF)\\ln[Ag^{+}]. At 35°C (308 K), RT/F = (8.314*308)/96485 = 0.0265 V. n=1. ln(0.001)= -6.9078. So correction = -0.0265*(-6.9078)=+0.183 V. E = 0.80 + 0.183 = 0.983 V ≈ 0.98 V. Option B ignores concentration, C and D are incorrect magnitudes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following expressions correctly represents the Nernst equation for an electrode at temperature T?",
+      "options": {
+        "A": "E = E^{\\circ} - (RT/nF)\\ln Q",
+        "B": "E = E^{\\circ} + (RT/nF)\\ln Q",
+        "C": "E = E^{\\circ} - (nF/RT)\\ln Q",
+        "D": "E = E^{\\circ} - (RT/F)\\log Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E^{\\circ} - (RT/nF)\\ln Q",
+      "explanation": "The Nernst equation relates the electrode potential to the reaction quotient: E = E^{\\circ} - (RT/nF)ln Q. Option B has the wrong sign, C inverts the fraction, and D mixes natural and base‑10 logs incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the half‑reaction Fe^{3+}+e^-\\rightarrow Fe^{2+}, E^{\\circ}=+0.77 V. If [Fe^{3+}]=0.50 M and [Fe^{2+}]=0.10 M at 25°C, what is the electrode potential?",
+      "options": {
+        "A": "0.81 V",
+        "B": "0.77 V",
+        "C": "0.73 V",
+        "D": "0.85 V"
+      },
+      "correct_option": "A",
+      "answer": "0.81 V",
+      "explanation": "E = E^{\\circ} - (0.0592/1)\\log([Fe^{2+}]/[Fe^{3+}]) = 0.77 - 0.0592\\log(0.10/0.50)=0.77 - 0.0592\\log(0.2). log(0.2)= -0.69897, so the term becomes +0.0414 V. E≈0.811 V≈0.81 V. Option B ignores the concentration effect; C and D are incorrect values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Which statement correctly distinguishes the standard cell potential (E^{\\circ}_{cell}) from the cell potential under non‑standard conditions (E_{cell})?",
+      "options": {
+        "A": "E^{\\circ}_{cell} is calculated using the Nernst equation, while E_{cell} is the tabulated value.",
+        "B": "E^{\\circ}_{cell} refers to the potential when all reactants and products are at unit activity (1 M) and 25°C, whereas E_{cell} is the actual potential at the given concentrations and temperature, obtained by applying the Nernst equation.",
+        "C": "E^{\\circ}_{cell} varies with temperature, while E_{cell} is constant for a given cell.",
+        "D": "E^{\\circ}_{cell} is always larger than E_{cell} regardless of the direction of the reaction."
+      },
+      "correct_option": "B",
+      "answer": "E^{\\circ}_{cell} refers to the potential when all reactants and products are at unit activity (1 M) and 25°C, whereas E_{cell} is the actual potential at the given concentrations and temperature, obtained by applying the Nernst equation.",
+      "explanation": "Standard potential is defined for unit activities at 25°C; the actual cell potential depends on real activities and is found using the Nernst equation. Option A reverses the roles, C is false because both depend on temperature, and D is not universally true.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "A galvanic cell has E^{\\circ}_{cell}=1.10 V at 25°C and involves a reaction with n=2 electrons. If the reaction quotient Q is 0.05, what is the cell potential under these conditions?",
+      "options": {
+        "A": "1.14 V",
+        "B": "1.10 V",
+        "C": "1.06 V",
+        "D": "1.20 V"
+      },
+      "correct_option": "A",
+      "answer": "1.14 V",
+      "explanation": "Nernst equation: E = E^{\\circ} - (0.0592/n)\\log Q = 1.10 - (0.0592/2)\\log 0.05. log 0.05 = -1.3010, so the correction = -(0.0296)(-1.3010)=+0.0385 V. Hence E≈1.1385 V≈1.14 V. Options B ignores Q, C subtracts instead of adding, D is too high.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 311,
+  "batch_id": "DAY-311-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-311-001",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "Which of the following expressions correctly represents the Nernst equation for a half‑cell reaction at temperature T?",
+      "options": {
+        "A": "E = E° – (RT/nF) ln Q",
+        "B": "E = E° + (RT/nF) ln Q",
+        "C": "E = E° – (nF/RT) ln Q",
+        "D": "E = E° – (RT/F) ln Q"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (RT/nF) ln Q",
+      "explanation": "The Nernst equation relates the electrode potential to the reaction quotient Q: E = E° – (RT/nF) ln Q, where R is the gas constant, T the absolute temperature, n the number of electrons transferred, and F Faraday’s constant. Option B has the wrong sign, C inverts the fraction, and D omits the factor n.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-311-002",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "The standard reduction potential for Cu²⁺ + 2e⁻ → Cu is +0.34 V. At 25 °C, the concentration of Cu²⁺ is 0.010 M. What is the electrode potential of this half‑cell?",
+      "options": {
+        "A": "0.28 V",
+        "B": "0.34 V",
+        "C": "0.40 V",
+        "D": "0.20 V"
+      },
+      "correct_option": "A",
+      "answer": "0.28 V",
+      "explanation": "For the Cu²⁺/Cu half‑cell, Q = 1/[Cu²⁺] = 1/0.010 = 100. Using E = E° – (0.05916/2) log Q: E = 0.34 V – (0.02958) × log 100 = 0.34 V – 0.05916 V = 0.2808 V ≈ 0.28 V. The other options ignore the concentration effect or use the wrong sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-311-003",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "Which statement correctly distinguishes the standard cell potential (E°cell) from the cell potential under non‑standard conditions (Ecell)?",
+      "options": {
+        "A": "Ecell = E°cell – (0.05916/n) log Q, whereas E°cell is measured when all activities equal 1.",
+        "B": "E°cell = Ecell – (0.05916/n) log Q, whereas Ecell is measured when all activities equal 1.",
+        "C": "Both E°cell and Ecell are measured under the same conditions; they differ only in sign.",
+        "D": "Ecell is always larger than E°cell, regardless of the reaction quotient."
+      },
+      "correct_option": "A",
+      "answer": "Ecell = E°cell – (0.05916/n) log Q, whereas E°cell is measured when all activities equal 1.",
+      "explanation": "E°cell is the cell potential when reactants and products are at unit activity (standard state). Under any other conditions, the Nernst equation gives Ecell = E°cell – (0.05916/n) log Q. Option B reverses the relationship, C is false, and D is not universally true.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-311-004",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Relate cell potential to reaction quotient",
+      "question": "For a redox reaction where n = 2 and the reaction quotient Q = 0.05, which expression correctly gives the cell potential at 25 °C?",
+      "options": {
+        "A": "E = E° – (0.05916/2) log 0.05",
+        "B": "E = E° + (0.05916/2) log 0.05",
+        "C": "E = E° – (0.05916) log 0.05",
+        "D": "E = E° – (0.05916/2) ln 0.05"
+      },
+      "correct_option": "A",
+      "answer": "E = E° – (0.05916/2) log 0.05",
+      "explanation": "The Nernst equation in base‑10 logarithm form is E = E° – (0.05916/n) log Q. With n = 2, the factor becomes 0.05916/2. Option B uses the wrong sign, C omits the division by n, and D uses natural logarithm without the 2.303 conversion factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-311-005",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Solve numerical problems",
+      "question": "A galvanic cell consists of the half‑reactions Zn²⁺ + 2e⁻ → Zn (E° = –0.76 V) and Cu²⁺ + 2e⁻ → Cu (E° = +0.34 V). The concentrations are [Zn²⁺] = 0.001 M and [Cu²⁺] = 0.010 M. What is the cell potential at 25 °C?",
+      "options": {
+        "A": "1.13 V",
+        "B": "1.10 V",
+        "C": "0.97 V",
+        "D": "1.20 V"
+      },
+      "correct_option": "A",
+      "answer": "1.13 V",
+      "explanation": "E°cell = E°cathode – E°anode = 0.34 V – (–0.76 V) = 1.10 V. Q = [Zn²⁺]/[Cu²⁺] = 0.001/0.010 = 0.1. Using E = E° – (0.05916/2) log Q: E = 1.10 V – 0.02958 × log 0.1 = 1.10 V – 0.02958 × (–1) = 1.10 V + 0.02958 V = 1.1296 V ≈ 1.13 V. The other options ignore the concentration effect or use an incorrect sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-311-006",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "State Nernst equation",
+      "question": "A galvanic cell operates at 310 K. Which form of the Nernst equation should be used to calculate its potential?",
+      "options": {
+        "A": "E = E° – (0.05916/n) log Q (valid only at 298 K)",
+        "B": "E = E° – (0.0615/n) log Q (where 0.0615 V = 0.05916 V × 310/298)",
+        "C": "E = E° – (RT/F) log Q (temperature independent)",
+        "D": "E = E° – (2.303 RT/nF) log Q (requires natural logarithm)"
+      },
+      "correct_option": "B",
+      "answer": "E = E° – (0.0615/n) log Q (where 0.0615 V = 0.05916 V × 310/298)",
+      "explanation": "At temperatures other than 298 K, the factor (0.05916 V) must be adjusted: (0.05916 V) × (T/298 K). At 310 K the factor becomes ≈0.0615 V, so the correct expression is E = E° – (0.0615/n) log Q. Option A is only for 298 K, C omits the temperature dependence, and D mixes natural log with the 2.303 factor incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-311-007",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate electrode potential",
+      "question": "For the Fe³⁺/Fe²⁺ couple, E° = +0.77 V. At 25 °C, [Fe³⁺] = 0.10 M and [Fe²⁺] = 1.00 M. Which value is the correct electrode potential?",
+      "options": {
+        "A": "0.71 V",
+        "B": "0.83 V",
+        "C": "0.77 V",
+        "D": "0.65 V"
+      },
+      "correct_option": "A",
+      "answer": "0.71 V",
+      "explanation": "Q = [Fe²⁺]/[Fe³⁺] = 1.00/0.10 = 10. Using E = E° – (0.05916/1) log Q: E = 0.77 V – 0.05916 V × log 10 = 0.77 V – 0.05916 V = 0.7108 V ≈ 0.71 V. A common mistake is to add the term instead of subtracting; that would give 0.83 V (option B). Options C and D ignore the concentration effect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-311-008",
+      "learning_unit_id": "LU-01331",
+      "learning_point": "Calculate cell potential under non-standard conditions",
+      "question": "In the Zn|Zn²⁺ (0.001 M) || Cu²⁺ (0.010 M)|Cu cell, what happens to the cell potential if the concentration of Zn²⁺ is further decreased?",
+      "options": {
+        "A": "The cell potential increases.",
+        "B": "The cell potential decreases.",
+        "C": "The cell potential remains unchanged.",
+        "D": "The cell potential becomes negative."
+      },
+      "correct_option": "A",
+      "answer": "The cell potential increases.",
+      "explanation": "Ecell = E°cell – (0.05916/n) log Q, where Q = [Zn²⁺]/[Cu²⁺]. Lowering [Zn²⁺] reduces Q, making log Q more negative. Subtracting a negative term increases Ecell. Therefore the potential rises. Options B and C ignore the effect of Q, and D is impossible for this spontaneous cell.",
+      "difficulty": "medium"
+    }
+  ]
+}
