@@ -1,0 +1,78 @@
+{
+  "day": 310,
+  "batch_id": "DAY-310-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-310-97",
+      "learning_unit_id": "LU-01328",
+      "learning_point": "Calculate degree of association",
+      "question": "A solute in water shows a boiling point elevation of 0.24°C when 1 mol of solute is dissolved in 1 kg of water. The observed van't Hoff factor i is 0.8. Assuming the solute dimerizes (association into dimers), calculate its degree of association α.",
+      "options": {
+        "A": "0.20",
+        "B": "0.40",
+        "C": "0.60",
+        "D": "0.80"
+      },
+      "correct_option": "B",
+      "answer": "0.40",
+      "explanation": "For dimerization the van't Hoff factor is i = 1 - α/2. Rearranging gives α = 2(1 - i). Substituting i = 0.8 gives α = 2(1 - 0.8) = 0.4, i.e., 40 % of the solute molecules associate to form dimers. Options A, C and D correspond to incorrect manipulations of the formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-310-98",
+      "learning_unit_id": "LU-01328",
+      "learning_point": "Calculate degree of dissociation",
+      "question": "Aluminum chloride (AlCl₃) dissociates in water to give three ions per formula unit. If a 0.5 molal solution shows a measured van't Hoff factor i = 2.1, what is the degree of dissociation α of AlCl₃ in this solution?",
+      "options": {
+        "A": "0.35",
+        "B": "0.45",
+        "C": "0.55",
+        "D": "0.65"
+      },
+      "correct_option": "C",
+      "answer": "0.55",
+      "explanation": "For dissociation into n = 3 ions, i = 1 + α(n‑1). Solving for α gives α = (i‑1)/(n‑1) = (2.1‑1)/2 = 0.55. Option C is correct; the other choices arise from using wrong denominators or forgetting to subtract 1 from i.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-310-99",
+      "learning_unit_id": "LU-01328",
+      "learning_point": "Correct molar-mass calculations",
+      "question": "Two solutes, X and Y, each 1 g are dissolved in 1 kg of water. Both solutions exhibit a freezing point depression of 1.86 °C (Kf = 1.86 °C·kg/mol). Solute X is a non‑electrolyte (i = 1). Solute Y completely dissociates into two ions (i = 2). Which statement about the molar masses calculated by using the formula M = (Kf·kg of solvent)/ΔTf (i.e., assuming i = 1) is correct?",
+      "options": {
+        "A": "Both calculated molar masses are correct.",
+        "B": "Only the calculated molar mass of X is correct.",
+        "C": "Only the calculated molar mass of Y is correct.",
+        "D": "Neither calculated molar mass is correct."
+      },
+      "correct_option": "B",
+      "answer": "Only the calculated molar mass of X is correct.",
+      "explanation": "For X, i = 1, so the calculation M = (1.86·1000)/1.86 = 1000 g mol⁻¹ is accurate. For Y, the true i = 2, so the same calculation overestimates the molar mass by a factor of 2 (it would give 2000 g mol⁻¹ instead of the true 1000 g mol⁻¹). Hence only X’s molar mass is correct, making option B the right choice.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-310-100",
+      "learning_unit_id": "LU-01328",
+      "learning_point": "Solve association and dissociation problems",
+      "question": "A 0.2 mol solution of an unknown solute in 1 kg of water raises the boiling point by 0.1536 °C. The ebullioscopic constant of water is Kb = 0.512 °C·kg/mol. The solute partially dissociates into two ions. Determine (i) the degree of dissociation α and (ii) the true molar mass of the solute. (Choose the correct pair.)",
+      "options": {
+        "A": "α = 0.30 ; M = 3000 g mol⁻¹",
+        "B": "α = 0.50 ; M = 2222 g mol⁻¹",
+        "C": "α = 0.70 ; M = 1500 g mol⁻¹",
+        "D": "α = 0.90 ; M = 1000 g mol⁻¹"
+      },
+      "correct_option": "B",
+      "answer": "α = 0.50 ; M = 2222 g mol⁻¹",
+      "explanation": "First find the van’t Hoff factor: i = ΔTb/(Kb·m) = 0.1536/(0.512 × 0.2) = 1.5. For dissociation into two ions, i = 1 + α, so α = i‑1 = 0.5. The apparent molar mass assuming i = 1 is M_app = Kb·kg solvent/ΔTb = 0.512 × 1000 / 0.1536 ≈ 3333 g mol⁻¹. The true molar mass is M = M_app / i = 3333 / 1.5 ≈ 2222 g mol⁻¹. Option B matches both values; the other options arise from incorrect i or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}
