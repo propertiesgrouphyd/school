@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Understand domain and range",
+      "question": "In a relation R from set A to set B, which of the following statements correctly defines the domain and the range of R?",
+      "options": {
+        "A": "Domain = set of all first elements of the ordered pairs in R; Range = set of all second elements of the ordered pairs in R.",
+        "B": "Domain = set of all second elements of the ordered pairs in R; Range = set of all first elements of the ordered pairs in R.",
+        "C": "Domain = set of elements that appear in both positions of the ordered pairs; Range = the empty set.",
+        "D": "Domain = the whole set A; Range = the whole set B."
+      },
+      "correct_option": "A",
+      "answer": "Domain = set of all first elements of the ordered pairs in R; Range = set of all second elements of the ordered pairs in R.",
+      "explanation": "By definition, the domain of a relation consists of all elements that appear as the first component of the ordered pairs, while the range consists of all elements that appear as the second component. Option A states this precisely. Options B, C, and D misstate the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify reflexive relations",
+      "question": "Let S = {1, 2, 3} and R = {(1,1), (2,2), (3,3), (1,2)}. Which statement about R is true?",
+      "options": {
+        "A": "R is a reflexive relation on S.",
+        "B": "R is not reflexive because (2,2) is missing.",
+        "C": "R is not reflexive because (3,3) is missing.",
+        "D": "R is reflexive only for the element 1."
+      },
+      "correct_option": "A",
+      "answer": "R is a reflexive relation on S.",
+      "explanation": "A relation on a set is reflexive if every element of the set appears in a pair with itself. In R, the pairs (1,1), (2,2) and (3,3) are all present, so R is reflexive. Options B and C incorrectly claim missing self‑pairs, and D is irrelevant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify symmetric relations",
+      "question": "Consider the relation R on the set {a, b, c} given by R = {(a,b), (b,a), (b,c)}. Which of the following correctly describes the symmetry of R?",
+      "options": {
+        "A": "R is symmetric.",
+        "B": "R is not symmetric because the pair (c,b) is missing.",
+        "C": "R is antisymmetric.",
+        "D": "R is both symmetric and antisymmetric."
+      },
+      "correct_option": "B",
+      "answer": "R is not symmetric because the pair (c,b) is missing.",
+      "explanation": "A relation is symmetric if whenever (x,y) is in the relation, (y,x) is also in it. Here (b,c) is present but (c,b) is not, so R fails the symmetry condition. Option B points out the exact missing pair. Options A, C, and D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Let T be a relation on the set {1,2,3} defined by T = {(1,2), (2,3), (1,3)}. Which statement is true about the transitivity of T?",
+      "options": {
+        "A": "T is transitive.",
+        "B": "T is not transitive because (1,2) and (2,3) are in T but (1,3) is missing.",
+        "C": "T is symmetric but not transitive.",
+        "D": "T is reflexive."
+      },
+      "correct_option": "A",
+      "answer": "T is transitive.",
+      "explanation": "A relation is transitive if whenever (x,y) and (y,z) are in the relation, (x,z) is also in it. In T, the pairs (1,2) and (2,3) are present and the required pair (1,3) is indeed present, satisfying transitivity. Hence option A is correct. Options B, C, and D either misstate the condition or describe unrelated properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify equivalence relations",
+      "question": "On the set {0,1}, the relation R = {(0,0), (1,1), (0,1)} is given. Which property prevents R from being an equivalence relation?",
+      "options": {
+        "A": "R fails to be reflexive.",
+        "B": "R fails to be symmetric.",
+        "C": "R fails to be transitive.",
+        "D": "R fails to be antisymmetric."
+      },
+      "correct_option": "B",
+      "answer": "R fails to be symmetric.",
+      "explanation": "An equivalence relation must be reflexive, symmetric, and transitive. R contains (0,1) but does not contain the converse pair (1,0), so it is not symmetric. Reflexivity holds because (0,0) and (1,1) are present, and transitivity holds vacuously. Therefore the missing symmetry is the reason R is not an equivalence relation. Option B is correct; the other options describe properties that R actually satisfies.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Define relation",
+      "question": "Which of the following statements best defines a relation between two sets A and B?",
+      "options": {
+        "A": "A function that assigns each element of A to exactly one element of B.",
+        "B": "A subset of the Cartesian product A × B.",
+        "C": "A one‑to‑one correspondence between A and B.",
+        "D": "A mapping that assigns each element of A a unique element of B."
+      },
+      "correct_option": "B",
+      "answer": "A subset of the Cartesian product A × B.",
+      "explanation": "By definition, a relation from A to B is any set of ordered pairs where the first component comes from A and the second from B; that is, a subset of A×B. Options A and D describe functions, which are special kinds of relations, and option C describes a bijection, a further special case. Hence option B is the precise definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "Which of the following sets of ordered pairs correctly represents the relation \"x is less than y\" on the set S = {1, 2, 3}?",
+      "options": {
+        "A": "{(1,2), (1,3), (2,3)}",
+        "B": "{(2,1), (3,1), (3,2)}",
+        "C": "{(1,1), (2,2), (3,3)}",
+        "D": "{(1,2), (2,1), (3,2)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,2), (1,3), (2,3)}",
+      "explanation": "The relation \"x is less than y\" includes all ordered pairs where the first element is smaller than the second. For S = {1,2,3}, the valid pairs are (1,2), (1,3) and (2,3), which is exactly option A. Option B lists pairs where the first element is greater, option C lists equal elements, and option D mixes incomparable pairs, so they are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Understand domain and range",
+      "question": "For the relation R = {(x, y) | y = x², x ∈ {‑2, ‑1, 0, 1, 2}} between sets A and B, what are the domain and range of R?",
+      "options": {
+        "A": "Domain = {‑2, ‑1, 0, 1, 2}; Range = {0, 1, 4}",
+        "B": "Domain = {0, 1, 4}; Range = {‑2, ‑1, 0, 1, 2}",
+        "C": "Domain = {‑2, ‑1, 0, 1, 2}; Range = {‑4, ‑1, 0, 1, 4}",
+        "D": "Domain = {‑2, ‑1, 0, 1, 2}; Range = {‑2, ‑1, 0, 1, 2}"
+      },
+      "correct_option": "A",
+      "answer": "Domain = {‑2, ‑1, 0, 1, 2}; Range = {0, 1, 4}",
+      "explanation": "The domain consists of all x‑values that appear in the ordered pairs, which are the given set {‑2, ‑1, 0, 1, 2}. Computing y = x² gives y‑values {4, 1, 0, 1, 4}; the distinct values form the range {0, 1, 4}. Option A states this correctly. Options B, C, and D either swap domain and range or list incorrect y‑values.",
+      "difficulty": "hard"
+    }
+  ]
+}

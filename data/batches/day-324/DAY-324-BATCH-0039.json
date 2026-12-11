@@ -1,0 +1,78 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-324-97",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Consider the following four relations on the set S = {1,2,3,4}. Which relation is transitive?",
+      "options": {
+        "A": "{(1,2), (2,3), (1,3)}",
+        "B": "{(1,2), (2,3)}",
+        "C": "{(1,2), (2,1)}",
+        "D": "{(1,3), (3,2)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,2), (2,3), (1,3)}",
+      "explanation": "A relation R is transitive if whenever (a,b)∈R and (b,c)∈R, then (a,c)∈R. In option A, (1,2) and (2,3) are present and the required pair (1,3) is also present, so the relation is transitive. Options B, C and D each miss at least one required pair, violating transitivity. Hence A is the only transitive relation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-324-98",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify equivalence relations",
+      "question": "Which of the following relations on the set {a, b, c} is an equivalence relation?",
+      "options": {
+        "A": "{(a,a), (b,b), (c,c)}",
+        "B": "{(a,b), (b,a)}",
+        "C": "{(a,a), (b,b), (a,b)}",
+        "D": "{(a,a), (b,b), (c,c), (a,b), (b,c)}"
+      },
+      "correct_option": "A",
+      "answer": "{(a,a), (b,b), (c,c)}",
+      "explanation": "An equivalence relation must be reflexive, symmetric, and transitive. Option A contains all three self‑pairs, making it reflexive; symmetry holds vacuously because each pair is of the form (x,x); transitivity also holds. Option B lacks reflexivity, C lacks symmetry, and D lacks transitivity (missing (a,c) while (a,b) and (b,c) are present). Therefore only A satisfies all three properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-324-99",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Define relation",
+      "question": "Which statement correctly defines a relation between two sets A and B?",
+      "options": {
+        "A": "A relation is a subset of the Cartesian product A × B.",
+        "B": "A relation is a rule that assigns each element of A exactly one element of B.",
+        "C": "A relation is a mapping that is one‑to‑one and onto.",
+        "D": "A relation is a sequence of ordered triples."
+      },
+      "correct_option": "A",
+      "answer": "A relation is a subset of the Cartesian product A × B.",
+      "explanation": "By definition, a relation from A to B is any set of ordered pairs (a,b) where a∈A and b∈B; that is, a subset of A×B. Option B describes a function (specifically a mapping), option C adds extra properties of bijectivity, and option D is unrelated. Hence A is the precise definition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-324-100",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "Let A = {1, 2, 3}. Define the relation R on A by \"a is related to b if a ≤ b\". Which set of ordered pairs correctly represents R?",
+      "options": {
+        "A": "{(1,1), (1,2), (1,3), (2,2), (2,3), (3,3)}",
+        "B": "{(1,1), (2,2), (3,3)}",
+        "C": "{(1,2), (2,3)}",
+        "D": "{(1,3), (2,1), (3,2)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,1), (1,2), (1,3), (2,2), (2,3), (3,3)}",
+      "explanation": "The relation a ≤ b includes every pair where the first element is less than or equal to the second. For A = {1,2,3} the valid pairs are: (1,1), (1,2), (1,3), (2,2), (2,3), and (3,3). Option A lists exactly these pairs. Options B, C, and D omit required pairs or contain pairs that violate a ≤ b, so they are incorrect.",
+      "difficulty": "hard"
+    }
+  ]
+}
