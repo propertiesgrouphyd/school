@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Which of the following statements correctly describes the transitive property of a relation R on a set A?",
+      "options": {
+        "A": "If (a,b)∈R and (b,c)∈R, then (a,c)∈R.",
+        "B": "If (a,b)∈R then (b,a)∈R.",
+        "C": "For every a∈A, (a,a)∈R.",
+        "D": "If (a,b)∈R and (c,d)∈R, then (a,d)∈R."
+      },
+      "correct_option": "A",
+      "answer": "If (a,b)∈R and (b,c)∈R, then (a,c)∈R.",
+      "explanation": "A relation R is transitive when the presence of (a,b) and (b,c) in R forces (a,c) to be in R as well. Option A states exactly this condition. Option B describes symmetry, C describes reflexivity, and D is unrelated to transitivity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify equivalence relations",
+      "question": "Consider the set S = {1,2,3}. Which of the following relations on S is an equivalence relation?",
+      "options": {
+        "A": "{(1,1),(2,2),(3,3)}",
+        "B": "{(1,2),(2,1),(2,3),(3,2)}",
+        "C": "{(1,1),(2,2),(3,3),(1,2),(2,1)}",
+        "D": "{(1,2),(2,3)}"
+      },
+      "correct_option": "C",
+      "answer": "{(1,1),(2,2),(3,3),(1,2),(2,1)}",
+      "explanation": "An equivalence relation must be reflexive, symmetric, and transitive. Option C contains all reflexive pairs, is symmetric because (1,2) and (2,1) are both present, and is transitive (the only non‑trivial composition (1,2)+(2,1) gives (1,1), which is already present). Options A lacks symmetry, B lacks reflexivity, and D lacks all three properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Define relation",
+      "question": "Which of the following best defines a relation between two sets A and B?",
+      "options": {
+        "A": "A rule that assigns each element of A to exactly one element of B.",
+        "B": "A subset of the Cartesian product A × B.",
+        "C": "A function from A to B.",
+        "D": "A one-to-one correspondence between A and B."
+      },
+      "correct_option": "B",
+      "answer": "A subset of the Cartesian product A × B.",
+      "explanation": "By definition, a relation from A to B is any set of ordered pairs taken from A×B, i.e., a subset of the Cartesian product. Option A describes a function (specifically a total function), C is a special type of relation (function), and D describes a bijection, which is also a specific relation but not the general definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "Let A = {1,2,3} and B = {x,y}. The relation R consists of all ordered pairs (a,b) such that a is odd and b = x. Which of the following sets correctly represents R?",
+      "options": {
+        "A": "{(1,x),(3,x)}",
+        "B": "{(2,x),(3,x)}",
+        "C": "{(1,y),(3,y)}",
+        "D": "{(1,x),(2,x),(3,x)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,x),(3,x)}",
+      "explanation": "Only the odd elements of A (1 and 3) are paired with x. Hence the ordered pairs are (1,x) and (3,x). Option B includes an even element, C uses y instead of x, and D adds an extra pair (2,x) which violates the condition that a must be odd.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Understand domain and range",
+      "question": "Given the relation R = {(1,2), (1,3), (2,3), (4,2)} on the set of integers, what are the domain and range of R respectively?",
+      "options": {
+        "A": "Domain = {1,2,4}; Range = {2,3}",
+        "B": "Domain = {2,3,4}; Range = {1,2,3}",
+        "C": "Domain = {1,2,4}; Range = {1,2,3}",
+        "D": "Domain = {1,4}; Range = {2,3}"
+      },
+      "correct_option": "A",
+      "answer": "Domain = {1,2,4}; Range = {2,3}",
+      "explanation": "The domain consists of all first components of the ordered pairs: 1, 2, and 4. The range consists of all second components: 2 and 3. Option A lists these correctly. The other options either miss elements or include elements that never appear in the respective positions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify reflexive relations",
+      "question": "In a class, every student is considered to be a friend of themselves. The relation 'is a friend of' on the set of students is given. Which property does this relation definitely satisfy?",
+      "options": {
+        "A": "Reflexive",
+        "B": "Symmetric",
+        "C": "Transitive",
+        "D": "None of these"
+      },
+      "correct_option": "A",
+      "answer": "Reflexive",
+      "explanation": "A relation is reflexive if every element is related to itself. Since each student is a friend of themselves, the relation is reflexive. Symmetry and transitivity may or may not hold, but they are not guaranteed by the given information.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify symmetric relations",
+      "question": "Which of the following statements about symmetric relations is FALSE?",
+      "options": {
+        "A": "If (a,b) is in the relation, then (b,a) must also be in the relation.",
+        "B": "A symmetric relation is always reflexive.",
+        "C": "A relation can be symmetric without being transitive.",
+        "D": "The empty relation on any set is symmetric."
+      },
+      "correct_option": "B",
+      "answer": "A symmetric relation is always reflexive.",
+      "explanation": "Symmetry only requires that (a,b) ⇒ (b,a); it does not require (a,a) to be present. Hence a symmetric relation need not be reflexive, making statement B false. Statements A, C, and D are true: A is the definition, C is possible (e.g., {(1,2),(2,1)}), and the empty relation vacuously satisfies symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Let R be a relation on the set {1,2,3,4} defined by R = {(1,2),(2,3),(1,3)}. Is R transitive?",
+      "options": {
+        "A": "Yes, because whenever (a,b) and (b,c) are in R, (a,c) is also in R.",
+        "B": "No, because (2,3) and (3,?) missing.",
+        "C": "Yes, because the relation contains all possible ordered pairs.",
+        "D": "No, because (1,2) and (2,3) are in R but (1,3) is not in R."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because whenever (a,b) and (b,c) are in R, (a,c) is also in R.",
+      "explanation": "The only chain of two pairs in R is (1,2) followed by (2,3), and the pair (1,3) is indeed present, satisfying transitivity. Options B and D incorrectly claim (1,3) is missing, and C is false because R does not contain all possible ordered pairs.",
+      "difficulty": "medium"
+    }
+  ]
+}

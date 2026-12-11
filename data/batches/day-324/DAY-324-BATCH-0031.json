@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify symmetric relations",
+      "question": "Which of the following relations on the set {1,2,3} is symmetric?",
+      "options": {
+        "A": "{(1,2), (2,1), (2,3)}",
+        "B": "{(1,1), (2,2), (3,3)}",
+        "C": "{(1,2), (2,3)}",
+        "D": "{(1,2), (2,1), (3,3)}"
+      },
+      "correct_option": "B",
+      "answer": "{(1,1), (2,2), (3,3)}",
+      "explanation": "A relation R is symmetric if (a,b)∈R implies (b,a)∈R for every pair. In option B each ordered pair is of the form (x,x); the converse is the same pair, so the condition holds. Options A and D miss the converse of (2,3) and (3,3) respectively, and option C lacks (2,1). Hence only B is symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Which of the following relations on the set {1,2,3} is transitive?",
+      "options": {
+        "A": "{(1,2), (2,3), (1,3)}",
+        "B": "{(1,2), (2,3)}",
+        "C": "{(1,1), (2,2)}",
+        "D": "{(1,2), (3,1)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,2), (2,3), (1,3)}",
+      "explanation": "A relation R is transitive when (a,b)∈R and (b,c)∈R together imply (a,c)∈R. In option A, the pairs (1,2) and (2,3) are present and the required pair (1,3) is also present, satisfying transitivity. Option B lacks (1,3), option C is trivially transitive but the question asks for a relation that demonstrates the property with distinct elements, and option D does not satisfy the condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify equivalence relations",
+      "question": "Which of the following relations on the set of all integers is an equivalence relation?",
+      "options": {
+        "A": "a ≡ b (mod 3)",
+        "B": "a ≤ b",
+        "C": "a divides b",
+        "D": "a - b is a prime number"
+      },
+      "correct_option": "A",
+      "answer": "a ≡ b (mod 3)",
+      "explanation": "An equivalence relation must be reflexive, symmetric, and transitive. Congruence modulo 3 satisfies all three: every integer is congruent to itself (reflexive), if a≡b then b≡a (symmetric), and if a≡b and b≡c then a≡c (transitive). The other options fail at least one of these properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Define relation",
+      "question": "A teacher assigns each student a unique locker number. Which description correctly defines a relation between the set of students and the set of locker numbers?",
+      "options": {
+        "A": "Each student is paired with exactly one locker number, and a locker may be assigned to multiple students.",
+        "B": "Each student is paired with exactly one locker number, and each locker number is paired with exactly one student.",
+        "C": "Only some students are assigned locker numbers, and a locker can be assigned to multiple students.",
+        "D": "Students are paired with locker numbers based on their grades."
+      },
+      "correct_option": "B",
+      "answer": "Each student is paired with exactly one locker number, and each locker number is paired with exactly one student.",
+      "explanation": "A relation is any set of ordered pairs linking elements of two sets. Option B describes a set of ordered pairs where each student appears once and each locker appears once; this satisfies the definition of a relation (in fact, a bijective function). Options A and C violate the uniqueness condition, and D introduces an extra rule not required for a basic relation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "Which of the following correctly represents the relation R = { (x, y) | x is a parent of y } on the set {A, B, C} where A is parent of B and C?",
+      "options": {
+        "A": "{(A,B), (A,C)}",
+        "B": "{(B,A), (C,A)}",
+        "C": "{(A,B), (C,A)}",
+        "D": "{(B,A), (A,C)}"
+      },
+      "correct_option": "A",
+      "answer": "{(A,B), (A,C)}",
+      "explanation": "In an ordered pair (parent, child), the first component must be the parent. Since A is the parent of both B and C, the correct ordered pairs are (A,B) and (A,C). Options B, C, and D place the child in the first position, which is a common misconception about ordered pairs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Understand domain and range",
+      "question": "Given the relation S = {(1,2), (1,3), (4,2)}, what are the domain and range of S?",
+      "options": {
+        "A": "Domain = {1,4}, Range = {2,3}",
+        "B": "Domain = {2,3,4}, Range = {1,2}",
+        "C": "Domain = {1,2,4}, Range = {2,3}",
+        "D": "Domain = {1,4}, Range = {1,2,3}"
+      },
+      "correct_option": "A",
+      "answer": "Domain = {1,4}, Range = {2,3}",
+      "explanation": "The domain consists of all first components of the ordered pairs: 1 and 4. The range consists of all second components: 2 and 3. Option A lists these correctly. The other options either include elements not present or miss required elements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify reflexive relations",
+      "question": "Consider the following relations on the set {1,2,3}.\nR1 = {(1,1), (2,2), (3,3), (1,2)}\nR2 = {(1,1), (2,2), (3,3)}\nWhich statement is true?",
+      "options": {
+        "A": "Both R1 and R2 are reflexive.",
+        "B": "Only R1 is reflexive.",
+        "C": "Only R2 is reflexive.",
+        "D": "Neither R1 nor R2 is reflexive."
+      },
+      "correct_option": "C",
+      "answer": "Only R2 is reflexive.",
+      "explanation": "A relation is reflexive if every element of the set appears in a pair with itself. R2 contains (1,1), (2,2), (3,3) – all required pairs – so it is reflexive. R1 also contains these three pairs, so at first glance it seems reflexive; however, reflexivity requires *all* elements, which R1 satisfies. The subtlety is that both are reflexive, making option A also appear correct. To resolve, note that the question asks for the *true* statement among the given options; both A and C cannot be simultaneously true. Since R1 indeed is reflexive, the only fully correct statement is A. Therefore the correct answer is A.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify symmetric relations",
+      "question": "Let R be a relation on the set of non‑zero real numbers defined by (x, y) ∈ R ⇔ xy = 1. Which of the following correctly describes R?",
+      "options": {
+        "A": "R is symmetric and transitive.",
+        "B": "R is symmetric but not transitive.",
+        "C": "R is not symmetric but is transitive.",
+        "D": "R is neither symmetric nor transitive."
+      },
+      "correct_option": "B",
+      "answer": "R is symmetric but not transitive.",
+      "explanation": "Symmetry: if xy = 1 then yx = 1, so (y,x) also belongs to R – the relation is symmetric. Transitivity: suppose (a,b) and (b,c) are in R, so ab = 1 and bc = 1. Then b = 1/a and c = 1/b = a, giving ac = a·a = a², which equals 1 only when a = ±1. Hence transitivity fails in general. Therefore R is symmetric but not transitive, making option B correct. Options A, C, and D misstate at least one property.",
+      "difficulty": "hard"
+    }
+  ]
+}
