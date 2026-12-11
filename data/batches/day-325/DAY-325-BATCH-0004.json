@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-025",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=2x+3 and g(x)=x^2, what is (f\\u2218g)(2)?",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "13",
+        "D": "15"
+      },
+      "correct_option": "B",
+      "answer": "11",
+      "explanation": "First compute g(2)=2^2=4. Then apply f to this result: f(4)=2*4+3=11. Hence (f\\u2218g)(2)=11. The other options arise from arithmetic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-026",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A machine first doubles a number and then subtracts 5. Which expression represents the composite function applied to an input x?",
+      "options": {
+        "A": "f(x)=2x-5",
+        "B": "f(x)=2(x-5)",
+        "C": "f(x)=2x+5",
+        "D": "f(x)=\\frac{x}{2}-5"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=2x-5",
+      "explanation": "The first operation is doubling: 2x. The second operation subtracts 5 from the result, giving 2x-5. Option B applies subtraction before doubling, which is different. Options C and D are incorrect transformations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-027",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=\\sqrt{x-1} and g(x)=\\frac{1}{x-2}, what is the domain of (f\\u2218g)?",
+      "options": {
+        "A": "(2,3]",
+        "B": "(-\\infty,2)\\cup(2,\\infty)",
+        "C": "[1,\\infty)",
+        "D": "(2,\\infty)"
+      },
+      "correct_option": "A",
+      "answer": "(2,3]",
+      "explanation": "For (f\\u2218g)(x) we need g(x)\\ge 1 and x\\neq2. Solve 1/(x-2)\\ge1. For x>2, this gives 2< x\\le3. No solution exists for x<2. Hence the domain is (2,3]. Options B, C, D ignore the inequality condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-028",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=3x-4 and g(x)=x^2+1. Find the ordered pair ((f\\u2218g)(-2), (g\\u2218f)(-2)).",
+      "options": {
+        "A": "(11, 101)",
+        "B": "(101, 11)",
+        "C": "(-11, -101)",
+        "D": "(11, -101)"
+      },
+      "correct_option": "A",
+      "answer": "(11, 101)",
+      "explanation": "First compute g(-2)=(-2)^2+1=5. Then (f\\u2218g)(-2)=f(5)=3*5-4=11. Next, f(-2)=3*(-2)-4=-10. Then (g\\u2218f)(-2)=g(-10)=(-10)^2+1=101. Thus the pair is (11,101). Other options mix up the order or sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-029",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "For f(x)=x+2 and g(x)=2x, which statement correctly describes f\\u2218g and g\\u2218f?",
+      "options": {
+        "A": "f\\u2218g = g\\u2218f for all x",
+        "B": "f\\u2218g(x)=2x+2 while g\\u2218f(x)=2x+4",
+        "C": "f\\u2218g(x)=2x+4 while g\\u2218f(x)=2x+2",
+        "D": "Both compositions equal 2x+2"
+      },
+      "correct_option": "B",
+      "answer": "f\\u2218g(x)=2x+2 while g\\u2218f(x)=2x+4",
+      "explanation": "Compute f(g(x))=f(2x)=2x+2. Compute g(f(x))=g(x+2)=2(x+2)=2x+4. The two results differ, showing composition is not commutative. Option C swaps the results, and A and D incorrectly claim equality.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-030",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=\\sqrt{x+1} and g(x)=x^2-4, find all real x such that (f\\u2218g)(x)=3.",
+      "options": {
+        "A": "x=\\pm\\sqrt{12}",
+        "B": "x=\\pm2\\sqrt{3}",
+        "C": "x=\\pm3",
+        "D": "No real solution"
+      },
+      "correct_option": "B",
+      "answer": "x=\\pm2\\sqrt{3}",
+      "explanation": "(f\\u2218g)(x)=\\sqrt{(x^2-4)+1}=\\sqrt{x^2-3}=3. Squaring gives x^2-3=9 \\Rightarrow x^2=12 \\Rightarrow x=\\pm\\sqrt{12}=\\pm2\\sqrt{3}. The domain condition x^2-3\\ge0 is satisfied for these values. Option A is algebraically identical but the preferred simplified form is B. Options C and D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-031",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "Which of the following best defines a composite function?",
+      "options": {
+        "A": "A function obtained by applying one function to the result of another",
+        "B": "The sum of two functions",
+        "C": "The product of two functions",
+        "D": "The inverse of a function"
+      },
+      "correct_option": "A",
+      "answer": "A function obtained by applying one function to the result of another",
+      "explanation": "A composite function, denoted (f\\u2218g)(x), means f(g(x)): first apply g, then f. Options B, C, D describe different operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-032",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=\\frac{1}{x} and g(x)=\\sqrt{x}, what is the domain of (f\\u2218g)?",
+      "options": {
+        "A": "x>0",
+        "B": "x\\ge0",
+        "C": "x\\neq0",
+        "D": "All real numbers"
+      },
+      "correct_option": "A",
+      "answer": "x>0",
+      "explanation": "g(x)=\\sqrt{x} requires x\\ge0. For f(g(x))=1/\\sqrt{x} we also need \\sqrt{x}\\neq0, i.e., x\\neq0. Combining gives x>0. Option B includes x=0, which makes the denominator zero. Options C and D ignore the square‑root restriction.",
+      "difficulty": "easy"
+    }
+  ]
+}

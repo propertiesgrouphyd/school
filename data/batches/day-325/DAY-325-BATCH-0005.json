@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=2x+3 and g(x)=x^2. What is (f\\circ g)(x)?",
+      "options": {
+        "A": "2x+3^2",
+        "B": "2x^2+3",
+        "C": "(2x+3)^2",
+        "D": "x^2+2x+3"
+      },
+      "correct_option": "B",
+      "answer": "2x^2+3",
+      "explanation": "The composite (f\\circ g)(x) means f(g(x)). First compute g(x)=x^2, then substitute into f: f(g(x)) = 2·(x^2)+3 = 2x^2+3. Option B matches this result. The other options either misplace the exponent or expand incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "If f(x)=x+1 and g(x)=2x, which statement about (f\\circ g)(2) and (g\\circ f)(2) is true?",
+      "options": {
+        "A": "(f\\circ g)(2) = (g\\circ f)(2)",
+        "B": "(f\\circ g)(2) > (g\\circ f)(2)",
+        "C": "(f\\circ g)(2) < (g\\circ f)(2)",
+        "D": "Both values are undefined"
+      },
+      "correct_option": "C",
+      "answer": "(f\\circ g)(2) < (g\\circ f)(2)",
+      "explanation": "First compute (f\\circ g)(2): g(2)=4, then f(4)=5. Next compute (g\\circ f)(2): f(2)=3, then g(3)=6. Since 5 < 6, option C is correct. This shows that composition is generally non‑commutative; the order matters.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "Given f(x)=x-2 and g(x)=3x, find the value of x that satisfies (f\\circ g)(x)=9.",
+      "options": {
+        "A": "3",
+        "B": "11/3",
+        "C": "5",
+        "D": "7/3"
+      },
+      "correct_option": "B",
+      "answer": "11/3",
+      "explanation": "Compute (f\\circ g)(x)=f(g(x))=f(3x)=3x-2. Set 3x-2=9 ⇒ 3x=11 ⇒ x=11/3. Option B gives the correct value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "In a factory, the cost of producing x units is C(x)=5x+20. Profit P is related to cost by P(C)=200−C. Which expression gives profit directly as a function of the number of units produced?",
+      "options": {
+        "A": "P(x)=200−(5x+20)",
+        "B": "P(x)=5x+180",
+        "C": "P(x)=200−5x",
+        "D": "P(x)=5(200−x)+20"
+      },
+      "correct_option": "A",
+      "answer": "P(x)=200−(5x+20)",
+      "explanation": "The composite profit function is P\\circ C: P(C(x)) = 200 - C(x) = 200 - (5x+20). Option A correctly represents this composite function. The other options arise from algebraic mistakes such as distributing the minus sign incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=√(x−1) and g(x)=1/(x−2). What is the domain of the composite function (f\\circ g)(x)?",
+      "options": {
+        "A": "(2, 3]",
+        "B": "(-∞, 2)",
+        "C": "(2, ∞)",
+        "D": "No real x satisfies the domain"
+      },
+      "correct_option": "A",
+      "answer": "(2, 3]",
+      "explanation": "For (f\\circ g)(x) we need g(x) to be defined and ≥1 (so that the square root is real). g(x)=1/(x−2) is defined for x≠2. The inequality 1/(x−2) ≥ 1 holds only when 2 < x ≤ 3. Hence the domain is the interval (2, 3]. Option A captures this correctly; the other options ignore the combined restrictions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=x^2 and g(x)=x+1. What are (f\\circ g)(x) and (g\\circ f)(x) respectively?",
+      "options": {
+        "A": "(x+1)^2 and x^2+1",
+        "B": "x^2+1 and (x+1)^2",
+        "C": "(x+1)^2 and (x^2)+1",
+        "D": "x^2+1 and (x+1)^2"
+      },
+      "correct_option": "A",
+      "answer": "(x+1)^2 and x^2+1",
+      "explanation": "First, (f\\circ g)(x)=f(g(x))=f(x+1)=(x+1)^2. Second, (g\\circ f)(x)=g(f(x))=g(x^2)=x^2+1. Option A lists both results correctly. The other options swap the order or repeat the same expression, showing common confusion about the order of composition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "For f(x)=2x+3 and g(x)=x^2, which statement about (f\\circ g)(x) and (g\\circ f)(x) is true?",
+      "options": {
+        "A": "They are equal for all real x.",
+        "B": "They are equal only at x=0.",
+        "C": "They are never equal for any real x.",
+        "D": "They are equal for exactly two real values of x."
+      },
+      "correct_option": "D",
+      "answer": "They are equal for exactly two real values of x.",
+      "explanation": "Compute (f\\circ g)(x)=2x^2+3 and (g\\circ f)(x)=(2x+3)^2=4x^2+12x+9. Setting them equal gives 2x^2+3=4x^2+12x+9 ⇒ 2x^2+12x+6=0 ⇒ x^2+6x+3=0, which has discriminant 24>0, yielding two distinct real roots. Hence the functions coincide at exactly two real numbers, making option D correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=x+2 and g(x)=3x-1, what is the value of (g\\circ f)(4)?",
+      "options": {
+        "A": "13",
+        "B": "15",
+        "C": "17",
+        "D": "19"
+      },
+      "correct_option": "C",
+      "answer": "17",
+      "explanation": "First find f(4)=4+2=6. Then apply g: g(6)=3·6-1=18-1=17. Therefore (g\\circ f)(4)=17, which corresponds to option C. This tests the ability to evaluate composite functions quickly, a skill often required in competitive exams.",
+      "difficulty": "hard"
+    }
+  ]
+}

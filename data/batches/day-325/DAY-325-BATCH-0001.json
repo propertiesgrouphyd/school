@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-1",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "Which of the following best defines the composite function (f ∘ g)(x)?",
+      "options": {
+        "A": "f(g(x))",
+        "B": "g(f(x))",
+        "C": "f(x) + g(x)",
+        "D": "f(x) \\times g(x)"
+      },
+      "correct_option": "A",
+      "answer": "f(g(x))",
+      "explanation": "The composite function (f ∘ g)(x) means that the function g is applied first and its output is then used as the input for f, giving f(g(x)). Option B reverses the order, while C and D describe addition and multiplication, not composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-2",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=√(x‑1) and g(x)=x²+2, what is the domain of the composite function (f ∘ g)(x)?",
+      "options": {
+        "A": "All real numbers",
+        "B": "x ≥ ‑1",
+        "C": "x ≥ 1",
+        "D": "No real values"
+      },
+      "correct_option": "A",
+      "answer": "All real numbers",
+      "explanation": "For (f ∘ g)(x) we need g(x) to lie in the domain of f, i.e., g(x) ≥ 1. Since g(x)=x²+2 is always ≥2 for any real x, the condition is always satisfied. Hence the domain is the whole set of real numbers. Options B and C impose unnecessary restrictions, and D is false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-3",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "For f(x)=2x+3 and g(x)=x², which pair correctly represents (f ∘ g)(x) and (g ∘ f)(x)?",
+      "options": {
+        "A": "(f∘g)(x)=2x²+3, (g∘f)(x)=(2x+3)²",
+        "B": "(f∘g)(x)=2x+3, (g∘f)(x)=x²+3",
+        "C": "(f∘g)(x)=2x²+3, (g∘f)(x)=x²+6x+9",
+        "D": "(f∘g)(x)=2x+3, (g∘f)(x)=(2x+3)²"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=2x²+3, (g∘f)(x)=(2x+3)²",
+      "explanation": "Applying g first: f(g(x)) = 2·(x²)+3 = 2x²+3. Applying f first: g(f(x)) = (2x+3)². Option A matches both results. Option C expands (2x+3)² incorrectly, while B and D give wrong expressions for one or both compositions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-4",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "If f(x)=x+1 and g(x)=2x, which statement about their composition is true?",
+      "options": {
+        "A": "(f∘g)(x) = (g∘f)(x)",
+        "B": "(f∘g)(x) \\neq (g∘f)(x)",
+        "C": "Both compositions equal 2x+1",
+        "D": "Both compositions equal x+2"
+      },
+      "correct_option": "B",
+      "answer": "(f∘g)(x) \\neq (g∘f)(x)",
+      "explanation": "Compute (f∘g)(x)=f(2x)=2x+1, while (g∘f)(x)=g(x+1)=2(x+1)=2x+2. Since the results differ, the compositions are not equal, illustrating non‑commutativity. Options A, C, and D are therefore incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-5",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "Let f(x)=3x‑4 and g(x)=x². What is the value of (f ∘ g)(2)?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_option": "A",
+      "answer": "8",
+      "explanation": "First compute g(2)=2²=4. Then apply f: f(4)=3·4‑4=12‑4=8. Hence (f∘g)(2)=8. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-6",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A processing unit first adds 5 kg to a product’s weight (g(x)=x+5) and then doubles the result (f(x)=2x). If the initial weight is 10 kg, what is the final weight after both operations?",
+      "options": {
+        "A": "20 kg",
+        "B": "25 kg",
+        "C": "30 kg",
+        "D": "35 kg"
+      },
+      "correct_option": "C",
+      "answer": "30 kg",
+      "explanation": "The composite function is (f∘g)(x)=f(g(x))=2(x+5). Substituting x=10 gives 2(10+5)=2·15=30 kg. Options A, B, and D correspond to applying only one operation or mis‑calculating the order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-7",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=1/(x‑2) and g(x)=√x, what is the domain of the composite function (f ∘ g)(x)?",
+      "options": {
+        "A": "x ≥ 0",
+        "B": "x > 0",
+        "C": "x ≥ 0, x ≠ 4",
+        "D": "All real numbers"
+      },
+      "correct_option": "C",
+      "answer": "x ≥ 0, x ≠ 4",
+      "explanation": "g(x)=√x requires x ≥ 0. For f(g(x)) we need g(x) ≠ 2, i.e., √x ≠ 2 → x ≠ 4. Therefore the domain is all non‑negative real numbers except 4. Option A forgets the restriction x ≠ 4, B is too restrictive, and D ignores domain constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-8",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "If f(x)=x²‑1 and g(x)=x+3, which of the following correctly lists (f ∘ g)(x) and (g ∘ f)(x)?",
+      "options": {
+        "A": "(f∘g)(x)= (x+3)²‑1, (g∘f)(x)= x²+2x+8",
+        "B": "(f∘g)(x)= x²+5x+8, (g∘f)(x)= (x²‑1)+3",
+        "C": "(f∘g)(x)= x²+5x+8, (g∘f)(x)= (x+3)²‑1",
+        "D": "(f∘g)(x)= (x+3)²‑1, (g∘f)(x)= (x²‑1)+3"
+      },
+      "correct_option": "D",
+      "answer": "(f∘g)(x)= (x+3)²‑1, (g∘f)(x)= (x²‑1)+3",
+      "explanation": "Compute (f∘g)(x)=f(g(x))= (x+3)²‑1 = x²+6x+8. Compute (g∘f)(x)=g(f(x))= (x²‑1)+3 = x²+2. Option D expresses both correctly (the unsimplified forms). Options A and C give an incorrect expression for (g∘f), while B gives a wrong expression for (f∘g).",
+      "difficulty": "medium"
+    }
+  ]
+}
