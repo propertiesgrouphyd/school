@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Which of the following pairs of functions are inverses of each other?",
+      "options": {
+        "A": "f(x)=2x+3 and g(x)= (x-3)/2",
+        "B": "f(x)=x^2 and g(x)=x^2",
+        "C": "f(x)=e^x and g(x)=1/x",
+        "D": "f(x)=1/(x+1) and g(x)=(1-x)/x"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=2x+3 and g(x)= (x-3)/2",
+      "explanation": "Two functions are inverses if their compositions give the identity: f(g(x)) = x and g(f(x)) = x. For option A, g(f(x)) = ((2x+3)-3)/2 = x and f(g(x)) = 2*((x-3)/2)+3 = x, so they are inverses. The other options fail the composition test, hence are not inverses.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "The graph of a one‑to‑one function f passes through the point (‑3, 4). Which point must necessarily lie on the graph of its inverse f⁻¹?",
+      "options": {
+        "A": "(4, ‑3)",
+        "B": "(‑3, 4)",
+        "C": "(‑4, 3)",
+        "D": "(3, ‑4)"
+      },
+      "correct_option": "A",
+      "answer": "(4, ‑3)",
+      "explanation": "The graph of an inverse function is the reflection of the original graph about the line y = x. Reflecting (‑3, 4) across this line swaps the coordinates, giving (4, ‑3). Hence this point must belong to f⁻¹. The other options are not the reflected coordinates.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand inverse relation",
+      "question": "What is meant by the *inverse relation* of a function f?",
+      "options": {
+        "A": "The set of ordered pairs obtained by swapping the components of each ordered pair of f",
+        "B": "A new function that gives the negative of each output of f",
+        "C": "The composition f ∘ f that yields the identity function",
+        "D": "A relation that maps each output of f back to the same input without swapping"
+      },
+      "correct_option": "A",
+      "answer": "The set of ordered pairs obtained by swapping the components of each ordered pair of f",
+      "explanation": "The inverse relation f⁻¹ is defined as { (y, x) | (x, y) ∈ f }. It simply interchanges the first and second elements of each ordered pair. Options B, C, and D describe different concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Determine whether an inverse function exists",
+      "question": "Consider the function f : ℝ → ℝ defined by f(x) = x². Does f have an inverse function on ℝ?",
+      "options": {
+        "A": "Yes, because every real number has a unique square root",
+        "B": "No, because f is not one‑to‑one on ℝ",
+        "C": "Yes, but only for non‑negative inputs",
+        "D": "No, because the range of f is not ℝ"
+      },
+      "correct_option": "B",
+      "answer": "No, because f is not one‑to‑one on ℝ",
+      "explanation": "A function has an inverse only if it is one‑to‑one (injective). The function x² gives the same output for x and –x (e.g., f(2)=f(‑2)=4), so it fails the injectivity test on ℝ. Hence it does not possess an inverse function on the whole real line. Option C would be correct if the domain were restricted to [0,∞).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "Find the inverse function of f(x) = (3x − 5)/2.",
+      "options": {
+        "A": "f⁻¹(x) = (2x + 5)/3",
+        "B": "f⁻¹(x) = (2x − 5)/3",
+        "C": "f⁻¹(x) = (5 − 2x)/3",
+        "D": "f⁻¹(x) = (5 + 2x)/3"
+      },
+      "correct_option": "A",
+      "answer": "f⁻¹(x) = (2x + 5)/3",
+      "explanation": "Set y = (3x − 5)/2. Solve for x: 2y = 3x − 5 ⇒ 3x = 2y + 5 ⇒ x = (2y + 5)/3. Re‑label y as x to obtain f⁻¹(x) = (2x + 5)/3. Options B, C, D arise from sign errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Let f(x) = (x − 4)/3 and g(x) = 3x + 4. Verify whether f and g are inverse functions of each other.",
+      "options": {
+        "A": "Yes, because f(g(x)) = x and g(f(x)) = x for all x",
+        "B": "No, because f is not one‑to‑one",
+        "C": "No, because the composition does not give the identity function",
+        "D": "Cannot be determined without a graph"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because f(g(x)) = x and g(f(x)) = x for all x",
+      "explanation": "Compute f(g(x)) = ((3x+4) − 4)/3 = 3x/3 = x. Compute g(f(x)) = 3*((x − 4)/3) + 4 = (x − 4) + 4 = x. Both compositions return the original variable, confirming that f and g are inverses. The other options ignore this verification.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "The graph of y = f(x) is a straight line passing through (0, 2) and (3, 5). Which point must lie on the graph of f⁻¹?",
+      "options": {
+        "A": "(2, 0)",
+        "B": "(5, 3)",
+        "C": "(3, 5)",
+        "D": "(0, 2)"
+      },
+      "correct_option": "A",
+      "answer": "(2, 0)",
+      "explanation": "The line through (0,2) and (3,5) has slope (5‑2)/(3‑0)=1, so its equation is y = x + 2. The inverse function is obtained by swapping x and y, giving the same line y = x + 2. Swapping the coordinates of any point on f yields a point on f⁻¹. Swapping (0,2) gives (2,0), which therefore lies on the inverse graph. Options C and D are points on the original graph, not the inverse.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand inverse relation",
+      "question": "A function f maps student IDs to locker numbers as follows: f = { (101, A1), (102, A2), (103, A3) }. What is the inverse relation f⁻¹?",
+      "options": {
+        "A": "{ (A1, 101), (A2, 102), (A3, 103) }",
+        "B": "{ (101, A1), (102, A2), (103, A3) }",
+        "C": "{ (A1, A2), (A2, A3), (A3, A1) }",
+        "D": "The inverse does not exist because the relation is not a function"
+      },
+      "correct_option": "A",
+      "answer": "{ (A1, 101), (A2, 102), (A3, 103) }",
+      "explanation": "The inverse relation swaps each ordered pair: (101, A1) becomes (A1, 101), etc. Since each ID maps to a unique locker, the inverse is also a function. Option B repeats the original relation, C mixes unrelated pairs, and D is incorrect because the original mapping is one‑to‑one.",
+      "difficulty": "medium"
+    }
+  ]
+}

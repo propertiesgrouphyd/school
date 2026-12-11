@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Let f(x)=2x+1 and g(x)=x^2. Which statement correctly describes the relationship between f∘g and g∘f?",
+      "options": {
+        "A": "f∘g = g∘f for all real x",
+        "B": "f∘g ≠ g∘f for any real x",
+        "C": "f∘g = g∘f only at x = 0 and x = -2",
+        "D": "f∘g = g∘f only at x = 1"
+      },
+      "correct_option": "C",
+      "answer": "f∘g = g∘f only at x = 0 and x = -2",
+      "explanation": "For the given functions, (f∘g)(x)=2x^2+1 and (g∘f)(x)=(2x+1)^2=4x^2+4x+1. Setting them equal gives 2x^2+1=4x^2+4x+1 ⇒ 2x^2+4x=0 ⇒ 2x(x+2)=0, so x=0 or x=-2. Hence they are equal only at those two points, demonstrating non‑commutativity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=√(x+1) and g(x)=x^2-2, what is the value of (f∘g)(3)?",
+      "options": {
+        "A": "2√2",
+        "B": "√7",
+        "C": "5",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "2√2",
+      "explanation": "First compute g(3)=3^2-2=7. Then f(g(3))=f(7)=√(7+1)=√8=2√2. The other options do not follow from the composition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "The composite function (f∘g)(x) is defined as:",
+      "options": {
+        "A": "f(x)·g(x)",
+        "B": "f(g(x))",
+        "C": "g(f(x))",
+        "D": "f(x)+g(x)"
+      },
+      "correct_option": "B",
+      "answer": "f(g(x))",
+      "explanation": "By definition, (f∘g)(x) means we first apply g to x and then apply f to the result, i.e., f(g(x)). The other options describe multiplication, the reverse order, or addition, not composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=1/(x-2) and g(x)=√x, what is the domain of the composite function (f∘g)(x)?",
+      "options": {
+        "A": "[0,4) ∪ (4,∞)",
+        "B": "(2,∞)",
+        "C": "[0,∞)",
+        "D": "(−∞,2) ∪ (2,∞)"
+      },
+      "correct_option": "A",
+      "answer": "[0,4) ∪ (4,∞)",
+      "explanation": "g(x)=√x requires x≥0. For f(g(x)) we need g(x)≠2, i.e., √x≠2 ⇒ x≠4. Combining, the domain is all x≥0 except x=4, which is written as [0,4) ∪ (4,∞).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "For f(x)=3x−4 and g(x)=x^2, which pair correctly represents (f∘g)(x) and (g∘f)(x)?",
+      "options": {
+        "A": "(f∘g)(x)=3x^2−4, (g∘f)(x)=9x^2−24x+16",
+        "B": "(f∘g)(x)=9x^2−24x+16, (g∘f)(x)=3x^2−4",
+        "C": "(f∘g)(x)=3x^2+4, (g∘f)(x)=9x^2+24x+16",
+        "D": "(f∘g)(x)=x^2−4, (g∘f)(x)=3x−4"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=3x^2−4, (g∘f)(x)=9x^2−24x+16",
+      "explanation": "Compute (f∘g)(x)=f(g(x))=f(x^2)=3x^2−4. Compute (g∘f)(x)=g(f(x))=g(3x−4)=(3x−4)^2=9x^2−24x+16. Option A matches these results; the others are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Let f(x)=x+3 and g(x)=2x. What are the values of f(g(2)) and g(f(2)) respectively?",
+      "options": {
+        "A": "Both equal 7",
+        "B": "Both equal 10",
+        "C": "f(g(2))=7 and g(f(2))=10",
+        "D": "f(g(2))=10 and g(f(2))=7"
+      },
+      "correct_option": "C",
+      "answer": "f(g(2))=7 and g(f(2))=10",
+      "explanation": "First, g(2)=2·2=4, then f(g(2))=f(4)=4+3=7. Next, f(2)=2+3=5, then g(f(2))=g(5)=2·5=10. The two compositions give different results, illustrating non‑commutativity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If (f∘g)(x)=x+5 where f(x)=2x+1 and g(x)=x−2, what is the value of x?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "8",
+        "D": "10"
+      },
+      "correct_option": "C",
+      "answer": "8",
+      "explanation": "Compute (f∘g)(x)=f(g(x))=2(x−2)+1=2x−4+1=2x−3. Set 2x−3 = x+5 ⇒ x = 8. Only option C satisfies the equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A product’s price is first reduced by 10% (discount) and then increased by 5% sales tax. If D(x)=0.9x represents the discount and T(x)=1.05x represents the tax, which expression gives the final price after both operations?",
+      "options": {
+        "A": "0.945x",
+        "B": "0.95x",
+        "C": "1.05x",
+        "D": "0.9x"
+      },
+      "correct_option": "A",
+      "answer": "0.945x",
+      "explanation": "The composite function is (T∘D)(x)=T(D(x))=1.05·(0.9x)=0.945x. This multiplies the original price by 0.945, reflecting a net 5.5% reduction. The other options either omit one operation or use incorrect percentages.",
+      "difficulty": "medium"
+    }
+  ]
+}

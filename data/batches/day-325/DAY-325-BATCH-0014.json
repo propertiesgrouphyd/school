@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-325-01",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand inverse relation",
+      "question": "Which of the following best describes the inverse relation of a function f?",
+      "options": {
+        "A": "The set of ordered pairs (y, x) such that (x, y) belongs to f.",
+        "B": "The set of ordered pairs (x, y) such that (x, y) belongs to f.",
+        "C": "The set of ordered pairs (x, –y) such that (x, y) belongs to f.",
+        "D": "The set of ordered pairs (y, y) for all y in the codomain."
+      },
+      "correct_option": "A",
+      "answer": "The set of ordered pairs (y, x) such that (x, y) belongs to f.",
+      "explanation": "The inverse relation of f consists of all pairs obtained by swapping the components of each ordered pair in f. Hence (y, x) is in the inverse relation whenever (x, y) is in f. The other options either leave the order unchanged or alter the values incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-325-02",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Determine whether an inverse function exists",
+      "question": "The function f : ℝ → ℝ is defined by f(x) = 2x + 3. Does f have an inverse function?",
+      "options": {
+        "A": "Yes, because f is one‑to‑one on ℝ.",
+        "B": "No, because f is not one‑to‑one on ℝ.",
+        "C": "Yes, because f is onto ℝ.",
+        "D": "No, because f is not onto ℝ."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because f is one‑to‑one on ℝ.",
+      "explanation": "A linear function with non‑zero slope (here slope = 2) passes the horizontal line test, so it is one‑to‑one. A one‑to‑one function always possesses an inverse. Onto‑ness is not required for the existence of an inverse function; injectivity is the key condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-325-03",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "If f(x) = (3x – 5)/2, which expression represents f⁻¹(x)?",
+      "options": {
+        "A": "(2x + 5)/3",
+        "B": "(2x – 5)/3",
+        "C": "(3x + 5)/2",
+        "D": "(3x – 5)/2"
+      },
+      "correct_option": "A",
+      "answer": "(2x + 5)/3",
+      "explanation": "To find the inverse, set y = (3x – 5)/2, swap x and y and solve for y: x = (3y – 5)/2 ⇒ 2x = 3y – 5 ⇒ 3y = 2x + 5 ⇒ y = (2x + 5)/3. Hence f⁻¹(x) = (2x + 5)/3. The other options arise from incorrect algebraic manipulation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-325-04",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Let f(x) = x³ and g(x) = ∛x (the real cube root). Which statement is true about f and g?",
+      "options": {
+        "A": "Both f(g(x)) = x and g(f(x)) = x, so f and g are inverses of each other.",
+        "B": "Only f(g(x)) = x holds; g(f(x)) ≠ x.",
+        "C": "Only g(f(x)) = x holds; f(g(x)) ≠ x.",
+        "D": "Neither composition equals x; they are not inverses."
+      },
+      "correct_option": "A",
+      "answer": "Both f(g(x)) = x and g(f(x)) = x, so f and g are inverses of each other.",
+      "explanation": "Applying g to x gives the cube root, and then f cubes it: f(g(x)) = (∛x)³ = x. Conversely, applying f first gives x³, and then g takes the cube root: g(f(x)) = ∛(x³) = x. Both compositions return the original input, confirming that f and g are inverse functions. The other options incorrectly claim a failure of one of the compositions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-325-05",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "Which of the following correctly describes the geometric relationship between the graph of a function f and the graph of its inverse f⁻¹?",
+      "options": {
+        "A": "The graph of f⁻¹ is the reflection of the graph of f across the line y = x.",
+        "B": "The graph of f⁻¹ is obtained by translating the graph of f by the vector (1, 1).",
+        "C": "The graph of f⁻¹ coincides exactly with the graph of f.",
+        "D": "The graph of f⁻¹ is a 90° rotation of the graph of f about the origin."
+      },
+      "correct_option": "A",
+      "answer": "The graph of f⁻¹ is the reflection of the graph of f across the line y = x.",
+      "explanation": "Swapping the coordinates (x, y) ↔ (y, x) corresponds to reflecting points about the line y = x. Therefore the graph of the inverse function is the mirror image of the original graph across that line. Translation, coincidence, or rotation are not generally true for inverse graphs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-325-06",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand inverse relation",
+      "question": "In a secure system each username is mapped to a unique password. Which statement about the inverse relation of this mapping is correct?",
+      "options": {
+        "A": "The inverse relation maps each password back to its username and forms a function only if every password is unique.",
+        "B": "The inverse relation always forms a function, regardless of whether passwords repeat.",
+        "C": "The inverse relation maps usernames to passwords again, so it is identical to the original relation.",
+        "D": "No inverse relation can be defined for such a mapping."
+      },
+      "correct_option": "A",
+      "answer": "The inverse relation maps each password back to its username and forms a function only if every password is unique.",
+      "explanation": "The original relation is a function from usernames to passwords. Its inverse swaps the ordered pairs, giving (password, username). This inverse will be a function only when each password corresponds to exactly one username, i.e., passwords are unique. If two usernames share a password, the inverse would assign the same password to two usernames, violating the definition of a function. Options B, C, and D ignore this uniqueness requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-325-07",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Determine whether an inverse function exists",
+      "question": "Statement: \"Even if a function fails the horizontal line test, it still has an inverse function.\" Which option correctly identifies the flaw in this statement?",
+      "options": {
+        "A": "The statement is false because failing the horizontal line test means the function is not one‑to‑one, so an inverse function does not exist.",
+        "B": "The statement is true; a function can have an inverse even if it is not one‑to‑one.",
+        "C": "The function can have a multi‑valued inverse, which is acceptable in elementary mathematics.",
+        "D": "The horizontal line test is irrelevant to the existence of an inverse."
+      },
+      "correct_option": "A",
+      "answer": "The statement is false because failing the horizontal line test means the function is not one‑to‑one, so an inverse function does not exist.",
+      "explanation": "For a function to possess an inverse that is also a function, it must be one‑to‑one (injective). The horizontal line test checks exactly this property. If a horizontal line cuts the graph at more than one point, the function is not one‑to‑one, and therefore no inverse function (in the strict sense) exists. Options B, C, and D misinterpret the requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-325-08",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "Given f(x) = (4 – x)/(2x + 1), which of the following expressions is f⁻¹(x)?",
+      "options": {
+        "A": "(4 – x)/(2x + 1)",
+        "B": "(x – 4)/(2x – 1)",
+        "C": "(4 + x)/(2x – 1)",
+        "D": "(4 – x)/(2x – 1)"
+      },
+      "correct_option": "A",
+      "answer": "(4 – x)/(2x + 1)",
+      "explanation": "Set y = (4 – x)/(2x + 1). Swapping x and y gives x = (4 – y)/(2y + 1). Solving for y: x(2y + 1) = 4 – y ⇒ 2xy + x = 4 – y ⇒ 2xy + y = 4 – x ⇒ y(2x + 1) = 4 – x ⇒ y = (4 – x)/(2x + 1). Hence f⁻¹(x) has the same algebraic form as f(x). Option A matches this result; the other options arise from algebraic errors.",
+      "difficulty": "medium"
+    }
+  ]
+}

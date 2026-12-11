@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "If f and g are two functions, how is the composite function (f∘g)(x) defined?",
+      "options": {
+        "A": "(f∘g)(x) = f(g(x))",
+        "B": "(f∘g)(x) = g(f(x))",
+        "C": "(f∘g)(x) = f(x) + g(x)",
+        "D": "(f∘g)(x) = f(x) \\times g(x)"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x) = f(g(x))",
+      "explanation": "The composite function (f∘g) means that we first apply g to x and then apply f to the result, i.e., (f∘g)(x)=f(g(x)). Option B reverses the order, while C and D describe addition and multiplication, not composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=√(x-1) and g(x)=x^2+2. What is the domain of the composite function (f∘g)(x)?",
+      "options": {
+        "A": "All real numbers (ℝ)",
+        "B": "x \\ge -1",
+        "C": "x \\le 1",
+        "D": "x > 0"
+      },
+      "correct_option": "A",
+      "answer": "All real numbers (ℝ)",
+      "explanation": "For (f∘g)(x) we need g(x) to lie in the domain of f, i.e., g(x) \\ge 1. Since g(x)=x^2+2 \\ge 2 for every real x, the condition is always satisfied. Hence the domain is the whole set of real numbers. The other options impose unnecessary restrictions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Given f(x)=2x+3 and g(x)=x^2, which pair correctly represents (f∘g)(x) and (g∘f)(x)?",
+      "options": {
+        "A": "(f∘g)(x)=2x^2+3, (g∘f)(x)=(2x+3)^2",
+        "B": "(f∘g)(x)=2x+3, (g∘f)(x)=x^2+2x+3",
+        "C": "(f∘g)(x)=2x^2+3, (g∘f)(x)=x^2+6x+9",
+        "D": "(f∘g)(x)=2x^2+3, (g∘f)(x)=4x^2+12x+6"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=2x^2+3, (g∘f)(x)=(2x+3)^2",
+      "explanation": "First compute (f∘g)(x)=f(g(x))=2·(x^2)+3=2x^2+3. Next, (g∘f)(x)=g(f(x))=(2x+3)^2. Option A gives both expressions correctly. Options B, C, and D contain algebraic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Let f(x)=x+1 and g(x)=2x. Which statement best illustrates that function composition is generally non‑commutative?",
+      "options": {
+        "A": "(f∘g)(x)=2x+1, (g∘f)(x)=2x+2 (they are different)",
+        "B": "(f∘g)(x)=2x+1, (g∘f)(x)=2x+1 (they are the same)",
+        "C": "(f∘g)(x)=x+2, (g∘f)(x)=x+2 (they are the same)",
+        "D": "(f∘g)(x)=2x, (g∘f)(x)=2x (they are the same)"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=2x+1, (g∘f)(x)=2x+2 (they are different)",
+      "explanation": "Computing (f∘g)(x)=f(g(x))=f(2x)=2x+1, while (g∘f)(x)=g(f(x))=g(x+1)=2(x+1)=2x+2. The two results differ, showing that composition need not commute. Options B‑D incorrectly claim equality.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=3x-4 and g(x)=x^2, find all real x satisfying (f∘g)(x)=5.",
+      "options": {
+        "A": "x = √3",
+        "B": "x = -√3",
+        "C": "x = √3 or x = -√3",
+        "D": "No real solution"
+      },
+      "correct_option": "C",
+      "answer": "x = √3 or x = -√3",
+      "explanation": "(f∘g)(x)=f(g(x))=3x^2-4. Setting this equal to 5 gives 3x^2-4=5 ⇒ 3x^2=9 ⇒ x^2=3 ⇒ x=±√3. Hence both √3 and -√3 satisfy the equation. Options A and B give only one root, D is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A machine A changes an input x to 2x+1. The output then passes through machine B, which squares the received number. What is the overall transformation performed on x?",
+      "options": {
+        "A": "(B∘A)(x) = (2x+1)^2",
+        "B": "(A∘B)(x) = 2x^2 + 1",
+        "C": "(B∘A)(x) = 2x^2 + 1",
+        "D": "(A∘B)(x) = x^2 + 1"
+      },
+      "correct_option": "A",
+      "answer": "(B∘A)(x) = (2x+1)^2",
+      "explanation": "First machine A applies f(x)=2x+1. Machine B then applies g(y)=y^2 to the result. The combined effect is g(f(x)) = (2x+1)^2, which is (B∘A)(x). Options B, C, and D describe different orders or incorrect algebraic forms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "For f(x)=1/(x-2) and g(x)=√x, a student claims that the domain of (g∘f)(x) is the intersection of the domains of f and g. What is the correct domain of (g∘f)(x)?",
+      "options": {
+        "A": "x > 2",
+        "B": "x < 2",
+        "C": "All real numbers except x = 2",
+        "D": "x \\ge 2"
+      },
+      "correct_option": "A",
+      "answer": "x > 2",
+      "explanation": "(g∘f)(x)=g(f(x))=√[1/(x-2)]. For the square root to be defined, we need 1/(x-2) \\ge 0, which occurs when x-2 > 0, i.e., x > 2. Also x ≠ 2 because of the denominator. Hence the domain is (2, \\infty). Option A states this correctly; the other options either include values where the radicand is negative or miss the strict inequality.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Given f(x)=x-2 and g(x)=x^2+1, which of the following statements is true?",
+      "options": {
+        "A": "(f∘g)(x)=x^2-1 and (g∘f)(x)= (x-2)^2+1",
+        "B": "(f∘g)(x)=x^2+1-2",
+        "C": "(g∘f)(x)= (x-2)^2+1",
+        "D": "(f∘g)(x) and (g∘f)(x) are equal for all x"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=x^2-1 and (g∘f)(x)= (x-2)^2+1",
+      "explanation": "Compute (f∘g)(x)=f(g(x))= (x^2+1)-2 = x^2-1. Compute (g∘f)(x)=g(f(x))= (x-2)^2+1 = x^2-4x+5. Option A correctly lists both expressions. Option B gives only the first expression (though algebraically correct, it omits the second). Option C gives only the second expression. Option D is false because the two compositions are different.",
+      "difficulty": "medium"
+    }
+  ]
+}

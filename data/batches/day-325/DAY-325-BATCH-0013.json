@@ -1,0 +1,78 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-325-97",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=√(x-1) and g(x)=x^2-4. What is the domain of the composite function (f∘g)(x)?",
+      "options": {
+        "A": "(-∞, -√5] ∪ [√5, ∞)",
+        "B": "(-∞, -2] ∪ [2, ∞)",
+        "C": "All real numbers",
+        "D": "[1, ∞)"
+      },
+      "correct_option": "A",
+      "answer": "(-∞, -√5] ∪ [√5, ∞)",
+      "explanation": "For (f∘g)(x) we need g(x) to lie in the domain of f, i.e., g(x) ≥ 1. Since g(x)=x^2-4, the condition x^2-4 ≥ 1 gives x^2 ≥ 5, so |x| ≥ √5. Hence the domain is (-∞, -√5] ∪ [√5, ∞). Option B uses the condition for √(x) ≥ 0, which is irrelevant here. Option C ignores the restriction, and Option D is the domain of f alone, not of the composite.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-325-98",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Given f(x)=2x+3 and g(x)=x^2, which of the following correctly gives (f∘g)(x) and (g∘f)(x)?",
+      "options": {
+        "A": "(f∘g)(x)=2x^2+3 ; (g∘f)(x)=(2x+3)^2",
+        "B": "(f∘g)(x)=2x+3 ; (g∘f)(x)=x^2+3",
+        "C": "(f∘g)(x)=2x^2+3 ; (g∘f)(x)=2x+3",
+        "D": "(f∘g)(x)=2x+3 ; (g∘f)(x)=(x^2)+3"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=2x^2+3 ; (g∘f)(x)=(2x+3)^2",
+      "explanation": "First compute f(g(x)): substitute g(x)=x^2 into f, giving f(g(x))=2·x^2+3 = 2x^2+3. Next compute g(f(x)): substitute f(x)=2x+3 into g, giving g(f(x))=(2x+3)^2. Option A matches both results. The other options either mix up the order or give incorrect expressions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-325-99",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Let f(x)=x+2 and g(x)=x^2. Which statement correctly describes the relationship between f∘g and g∘f?",
+      "options": {
+        "A": "f∘g and g∘f are identical functions for all real x.",
+        "B": "f∘g(x)=x^2+2 and g∘f(x)=(x+2)^2, which are not equal for all x.",
+        "C": "f∘g and g∘f are equal only at x=0.",
+        "D": "Both compositions are equal only when x=1."
+      },
+      "correct_option": "B",
+      "answer": "f∘g(x)=x^2+2 and g∘f(x)=(x+2)^2, which are not equal for all x.",
+      "explanation": "Compute f∘g: f(g(x)) = (x^2)+2 = x^2+2. Compute g∘f: g(f(x)) = (x+2)^2 = x^2+4x+4. Since x^2+2 ≠ x^2+4x+4 for most x, the two compositions are generally different, illustrating non‑commutativity. Option A is false because the expressions differ. Option C is incorrect; they are equal at x= -1 and x=0, not only at 0. Option D is also false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-325-100",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=3x-1 and g(x)=√(x+4) (with domain x≥-4), find all real x satisfying (f∘g)(x)=5.",
+      "options": {
+        "A": "x = 0",
+        "B": "x = 2",
+        "C": "x = -4",
+        "D": "No real solution"
+      },
+      "correct_option": "A",
+      "answer": "x = 0",
+      "explanation": "First write (f∘g)(x)=f(g(x))=3·√(x+4)-1. Set this equal to 5: 3√(x+4)-1=5 ⇒ 3√(x+4)=6 ⇒ √(x+4)=2 ⇒ x+4=4 ⇒ x=0. The domain condition x≥-4 is satisfied, so x=0 is the only solution. Options B and C give incorrect values, and D is false because a solution exists.",
+      "difficulty": "hard"
+    }
+  ]
+}
