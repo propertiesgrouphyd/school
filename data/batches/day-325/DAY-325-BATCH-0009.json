@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=2x+3 and g(x)=x^2, what is the value of (f\\circ g)(2)?",
+      "options": {
+        "A": "7",
+        "B": "11",
+        "C": "14",
+        "D": "19"
+      },
+      "correct_option": "B",
+      "answer": "11",
+      "explanation": "First compute g(2)=2^2=4. Then apply f to this result: f(4)=2·4+3=11. Hence (f\\circ g)(2)=11. The other options arise from incorrect arithmetic or reversing the order of composition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "In a scenario, f maps a person to their age in years and g maps an age to the number of complete decades. Which statement correctly describes the composite function (g\\circ f)?",
+      "options": {
+        "A": "It applies f after g.",
+        "B": "It applies g after f.",
+        "C": "It adds the results of f and g.",
+        "D": "It multiplies the results of f and g."
+      },
+      "correct_option": "B",
+      "answer": "It applies g after f.",
+      "explanation": "The composite (g\\circ f)(x) means first apply f to x, then apply g to the result, i.e., g(f(x)). Option B captures this order. Options A, C, D describe different operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=\\sqrt{x-1} and g(x)=\\frac{1}{x-2}, what is the domain of the composite function (f\\circ g)(x)?",
+      "options": {
+        "A": "x>2",
+        "B": "2< x \\le 3",
+        "C": "x\\neq 2",
+        "D": "All real numbers except 2"
+      },
+      "correct_option": "B",
+      "answer": "2< x \\le 3",
+      "explanation": "For (f\\circ g) we need g(x)\\ge 1 because the radicand x-1 must be non‑negative. Solving \\frac{1}{x-2}\\ge 1 gives 2< x \\le 3. x=2 is excluded (division by zero). Hence the domain is (2,3]. The other options ignore the radicand condition or are too broad.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=3x-4 and g(x)=x^2+1. Find the ordered pair ( (f\\circ g)(-1), (g\\circ f)(-1) ).",
+      "options": {
+        "A": "(2, 50)",
+        "B": "(-2, 50)",
+        "C": "(2, -50)",
+        "D": "(-2, -50)"
+      },
+      "correct_option": "A",
+      "answer": "(2, 50)",
+      "explanation": "g(-1)=(-1)^2+1=2, then f(2)=3·2-4=2, so (f\\circ g)(-1)=2. f(-1)=3·(-1)-4=-7, then g(-7)=(-7)^2+1=50, so (g\\circ f)(-1)=50. Hence the pair is (2,50). The other options mix up signs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Which pair of functions most clearly demonstrates that function composition is generally non‑commutative, i.e., (f\\circ g)(x) \\neq (g\\circ f)(x) for most x?",
+      "options": {
+        "A": "f(x)=x+2, \\; g(x)=x^2",
+        "B": "f(x)=2x, \\; g(x)=4x",
+        "C": "f(x)=x^3, \\; g(x)=x^3",
+        "D": "f(x)=0, \\; g(x)=x"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=x+2, \\; g(x)=x^2",
+      "explanation": "For A, (f\\circ g)(x)=x^2+2 while (g\\circ f)(x)=(x+2)^2=x^2+4x+4, which are different for most x. Options B, C, and D give compositions that are identical (both yield 8x, x^3, and 0 respectively), so they do not illustrate non‑commutativity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=\\frac{x-1}{x+2} and g(x)=\\frac{2x+3}{x-1}, what is (f\\circ g)(3)?",
+      "options": {
+        "A": "\\frac{7}{13}",
+        "B": "\\frac{13}{7}",
+        "C": "\\frac{5}{9}",
+        "D": "\\frac{9}{5}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{7}{13}",
+      "explanation": "First compute g(3)=\\frac{2·3+3}{3-1}=\\frac{9}{2}. Then f\\bigl(\\frac{9}{2}\\bigr)=\\frac{\\frac{9}{2}-1}{\\frac{9}{2}+2}=\\frac{\\frac{7}{2}}{\\frac{13}{2}}=\\frac{7}{13}. Hence the correct answer is 7/13. The other fractions result from algebraic errors such as reversing numerator and denominator.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "The composite function (g\\circ f)(x) is defined as:",
+      "options": {
+        "A": "f(g(x))",
+        "B": "g(f(x))",
+        "C": "f(x)+g(x)",
+        "D": "f(x)\\times g(x)"
+      },
+      "correct_option": "B",
+      "answer": "g(f(x))",
+      "explanation": "By definition, (g\\circ f)(x) means apply f first, then apply g to the result, giving g(f(x)). Option A reverses the order, while C and D describe addition and multiplication, not composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=\\sqrt{x} and g(x)=x-3. What is the domain of the composite function (f\\circ g)(x)?",
+      "options": {
+        "A": "x\\ge 0",
+        "B": "x\\ge 3",
+        "C": "All real numbers",
+        "D": "x\\le 3"
+      },
+      "correct_option": "B",
+      "answer": "x\\ge 3",
+      "explanation": "For (f\\circ g)(x) we need the argument of f, which is g(x)=x-3, to be non‑negative: x-3\\ge 0 \\Rightarrow x\\ge 3. Hence the domain is [3,\\infty). Options A, C, D do not satisfy this condition.",
+      "difficulty": "easy"
+    }
+  ]
+}

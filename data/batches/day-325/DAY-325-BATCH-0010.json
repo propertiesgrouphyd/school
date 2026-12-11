@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=2x+1 and g(x)=x^2. What is (f\\circ g)(x)?",
+      "options": {
+        "A": "2x+1",
+        "B": "2x^2+1",
+        "C": "x^2+1",
+        "D": "2x+x^2"
+      },
+      "correct_option": "B",
+      "answer": "2x^2+1",
+      "explanation": "First apply g to x: g(x)=x^2. Then apply f to that result: f(g(x))=2·(x^2)+1=2x^2+1. Hence option B is correct. The other options either omit the squaring or apply the operations in the wrong order.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Given f(x)=x+3 and g(x)=2x, which statement is true about their composition?",
+      "options": {
+        "A": "f\\circ g = g\\circ f",
+        "B": "f\\circ g \\neq g\\circ f",
+        "C": "Both equal x+6",
+        "D": "Both equal 2x+3"
+      },
+      "correct_option": "B",
+      "answer": "f\\circ g \\neq g\\circ f",
+      "explanation": "Compute f(g(x))=f(2x)=2x+3. Compute g(f(x))=g(x+3)=2(x+3)=2x+6. Since 2x+3 \\neq 2x+6, the compositions are different, so option B is correct. Options A, C, D incorrectly claim equality.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=3x-4 and g(x)=x^2+1, find (g\\circ f)(2).",
+      "options": {
+        "A": "5",
+        "B": "9",
+        "C": "13",
+        "D": "25"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "First compute f(2)=3·2-4=2. Then g(2)=2^2+1=5. Hence (g\\circ f)(2)=5, which is option A. The other numbers arise from incorrect intermediate calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A machine first doubles a number and then adds 5. If the input is x, which expression represents the composite function h(x) describing the whole process?",
+      "options": {
+        "A": "h(x)=2x+5",
+        "B": "h(x)=2(x+5)",
+        "C": "h(x)=5x+2",
+        "D": "h(x)=x^2+5"
+      },
+      "correct_option": "A",
+      "answer": "h(x)=2x+5",
+      "explanation": "Doubling is f(x)=2x. Adding 5 after that is g(y)=y+5. The composite g\\circ f gives g(f(x))=2x+5, which matches option A. Options B, C, D represent different orders or operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=\\sqrt{x-1} (domain x\\ge 1) and g(x)=\\frac{1}{x-2} (domain x\\neq 2). What is the domain of (f\\circ g)(x)?",
+      "options": {
+        "A": "(2,3]",
+        "B": "[1,\\infty)",
+        "C": "(-\\infty,2)\\cup(2,\\infty)",
+        "D": "(2,\\infty)"
+      },
+      "correct_option": "A",
+      "answer": "(2,3]",
+      "explanation": "For (f\\circ g)(x) we need g(x)\\ge 1 and x\\neq2. Solve 1/(x-2)\\ge1. This holds for 2<x\\le3. Hence the domain is (2,3], option A. Options B, C, D ignore the combined restriction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Let f(x)=x^2 and g(x)=x+1. Which statement correctly describes (f\\circ g)(x) and (g\\circ f)(x)?",
+      "options": {
+        "A": "(f\\circ g)(x)=(g\\circ f)(x) for all x",
+        "B": "(f\\circ g)(x)=(x+1)^2 and (g\\circ f)(x)=x^2+1",
+        "C": "(f\\circ g)(x)=x^2+1 and (g\\circ f)(x)=x^2+1",
+        "D": "(f\\circ g)(x)=x^2+1 and (g\\circ f)(x)=(x+1)^2"
+      },
+      "correct_option": "B",
+      "answer": "(f\\circ g)(x)=(x+1)^2 and (g\\circ f)(x)=x^2+1",
+      "explanation": "Compute (f\\circ g)(x)=f(g(x))= (x+1)^2. Compute (g\\circ f)(x)=g(f(x))= x^2+1. Thus option B correctly states both expressions. Options A, C, D are incorrect because the two compositions are not identical.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "For f(x)=x^2 and g(x)=x+3, which of the following is true about (f\\circ g)(x) and (g\\circ f)(x)?",
+      "options": {
+        "A": "They are equal for all real x",
+        "B": "They are equal only for x = -1",
+        "C": "They are never equal",
+        "D": "They are equal only for x = 0"
+      },
+      "correct_option": "B",
+      "answer": "They are equal only for x = -1",
+      "explanation": "(f\\circ g)(x)=(x+3)^2=x^2+6x+9. (g\\circ f)(x)=x^2+3. Setting them equal gives 6x+9=3 \\Rightarrow x=-1. Hence they coincide only at x=-1, which is option B. The other options misstate the equality condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "Let f(x)=\\frac{2x-5}{x+1} and g(x)=\\frac{x+3}{x-2}. Find (f\\circ g)(3).",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "First compute g(3)=(3+3)/(3-2)=6/1=6. Then f(6)=(2·6-5)/(6+1)=(12-5)/7=7/7=1. Therefore (f\\circ g)(3)=1, which is option A. The other options result from arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

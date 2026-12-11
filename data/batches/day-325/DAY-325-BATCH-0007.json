@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "Let f(x)=2x+3 and g(x)=x^2. Which statement about the compositions f∘g and g∘f is correct?",
+      "options": {
+        "A": "f∘g(x)=g∘f(x) for every real x",
+        "B": "f∘g(x)=g∘f(x) only when x=1",
+        "C": "f∘g(x) is different from g∘f(x) for all real x",
+        "D": "f∘g and g∘f are inverse functions of each other"
+      },
+      "correct_option": "C",
+      "answer": "f∘g(x) is different from g∘f(x) for all real x",
+      "explanation": "Composition is generally not commutative. Here f∘g(x)=f(x^2)=2x^2+3, while g∘f(x)=g(2x+3)=(2x+3)^2=4x^2+12x+9. The two expressions are not equal for any x, so option C is correct. Options A, B and D are false because the two compositions are not identical, they coincide only at isolated points (none here), and they are not inverses.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "If f(x)=√(x+1) and g(x)=x^2-4, what is (f∘g)(2)?",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "C",
+      "answer": "1",
+      "explanation": "First evaluate g at x=2: g(2)=2^2-4=0. Then apply f: f(0)=√(0+1)=√1=1. Hence (f∘g)(2)=1, which corresponds to option C. The other options arise from arithmetic mistakes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "The composite function (f∘g)(x) is defined as:",
+      "options": {
+        "A": "f(x)+g(x)",
+        "B": "f(g(x))",
+        "C": "g(f(x))",
+        "D": "f(x)·g(x)"
+      },
+      "correct_option": "B",
+      "answer": "f(g(x))",
+      "explanation": "By definition, (f∘g)(x) means we first apply g to x and then apply f to the result, i.e., f(g(x)). Options A and D describe addition and multiplication of functions, while option C describes the reverse order g∘f.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Given f(x)=√(x-2) and g(x)=1/(x-3), what is the domain of the composite function (f∘g)(x)?",
+      "options": {
+        "A": "x>3",
+        "B": "3 < x \\le 3.5",
+        "C": "x \\neq 3",
+        "D": "All real numbers"
+      },
+      "correct_option": "B",
+      "answer": "3 < x \\le 3.5",
+      "explanation": "For (f∘g)(x) we need g(x) defined (x≠3) and the argument of the square root non‑negative: g(x)-2 \\ge 0. g(x)=1/(x-3). Solving 1/(x-3) \\ge 2 gives (7-2x)/(x-3) \\ge 0, which holds for 3 < x \\le 3.5. Hence the domain is (3, 3.5]. Option B captures this interval.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "For f(x)=x+2 and g(x)=3x, which pair of expressions correctly gives (f∘g)(x) and (g∘f)(x) respectively?",
+      "options": {
+        "A": "f∘g = 3x+2 ,  g∘f = x+6",
+        "B": "f∘g = 3x+2 ,  g∘f = 3(x+2)",
+        "C": "f∘g = 3(x+2) ,  g∘f = 3x+2",
+        "D": "Both are equal to 3x+2"
+      },
+      "correct_option": "B",
+      "answer": "f∘g = 3x+2 ,  g∘f = 3(x+2)",
+      "explanation": "Compute f(g(x)) = f(3x) = 3x+2, so f∘g = 3x+2. Compute g(f(x)) = g(x+2) = 3(x+2) = 3x+6. Option B lists these correctly. Option A gives an incorrect expression for g∘f, option C swaps the results, and option D incorrectly claims equality.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "A machine first adds 5 to a number (function f) and then squares the result (function g). To obtain a final output of 49 from an input of 2, which order of applying the functions should be used?",
+      "options": {
+        "A": "Apply f first, then g",
+        "B": "Apply g first, then f",
+        "C": "Both orders give the same result",
+        "D": "Neither order yields 49"
+      },
+      "correct_option": "A",
+      "answer": "Apply f first, then g",
+      "explanation": "If we apply f then g: f(2)=2+5=7, g(7)=7^2=49, which matches the required output. If we reverse the order: g(2)=2^2=4, f(4)=4+5=9, not 49. Hence only the order f→g works, illustrating that composition is not commutative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "Let f(x)=2x-1 and g(x)=x^2+3. What is the value of (g∘f)(-2)?",
+      "options": {
+        "A": "7",
+        "B": "28",
+        "C": "-5",
+        "D": "13"
+      },
+      "correct_option": "B",
+      "answer": "28",
+      "explanation": "First compute f(-2)=2(-2)-1=-5. Then evaluate g at this result: g(-5)=(-5)^2+3=25+3=28. Therefore (g∘f)(-2)=28, which corresponds to option B.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "In a bakery, the price per cake is P = 5 + 2n (n = number of cakes). Delivery charge D is 0.1P if P ≤ 50, otherwise D = 5. The total cost C = P + D. Which expression correctly represents the composite function C(n)?",
+      "options": {
+        "A": "C(n)=5+2n+0.1(5+2n) for all n",
+        "B": "C(n)=5+2n+5 for all n",
+        "C": "C(n)=5+2n+0.1(5+2n) when 5+2n ≤ 50, else 5+2n+5",
+        "D": "C(n)=0.1(5+2n)+5"
+      },
+      "correct_option": "C",
+      "answer": "C(n)=5+2n+0.1(5+2n) when 5+2n ≤ 50, else 5+2n+5",
+      "explanation": "The composite function must reflect the piecewise definition of D. When the price P=5+2n does not exceed 50, D=0.1P, so C= P + 0.1P = 1.1P = 5+2n+0.1(5+2n). When P>50, D=5, so C= P + 5 = 5+2n+5. Option C captures both cases correctly. Options A and B ignore the condition, and D omits the base price.",
+      "difficulty": "medium"
+    }
+  ]
+}

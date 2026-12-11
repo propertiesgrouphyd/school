@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "Which of the following best defines the composite function (f∘g)(x)?",
+      "options": {
+        "A": "The product of f(x) and g(x)",
+        "B": "The sum of f(x) and g(x)",
+        "C": "The function obtained by applying g first and then f, i.e., f(g(x))",
+        "D": "The function obtained by applying f first and then g, i.e., g(f(x))"
+      },
+      "correct_option": "C",
+      "answer": "The function obtained by applying g first and then f, i.e., f(g(x))",
+      "explanation": "A composite function (f∘g)(x) means we first apply g to x and then apply f to the result, giving f(g(x)). It is not a product or sum of the two functions, and the order matters; applying f first would give g(f(x)), which is a different composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "If f(x)=√x and g(x)=x-3, what is the domain of the composite function (f∘g)(x)?",
+      "options": {
+        "A": "(-∞, ∞)",
+        "B": "[3, ∞)",
+        "C": "(−∞, 3]",
+        "D": "(3, ∞)"
+      },
+      "correct_option": "B",
+      "answer": "[3, ∞)",
+      "explanation": "For (f∘g)(x)=f(g(x))=√(x-3) to be real, the radicand must be non‑negative: x‑3 ≥ 0 ⇒ x ≥ 3. g(x) itself is defined for all real x, so the domain of the composite is the set of x satisfying the inner condition, namely [3, ∞).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Given f(x)=2x+1 and g(x)=x², which pair correctly represents (f∘g)(x) and (g∘f)(x) respectively?",
+      "options": {
+        "A": "(f∘g)(x)=2x²+1, (g∘f)(x)=(2x+1)²",
+        "B": "(f∘g)(x)=2x+1, (g∘f)(x)=x²+1",
+        "C": "(f∘g)(x)=2x+1, (g∘f)(x)=(2x+1)²",
+        "D": "(f∘g)(x)=2x²+1, (g∘f)(x)=x²+1"
+      },
+      "correct_option": "A",
+      "answer": "(f∘g)(x)=2x²+1, (g∘f)(x)=(2x+1)²",
+      "explanation": "First compute (f∘g)(x)=f(g(x))=f(x²)=2·x²+1. Next compute (g∘f)(x)=g(f(x))=g(2x+1)=(2x+1)². The two expressions are different, illustrating that order matters in composition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Understand non-commutativity of composition",
+      "question": "If f(x)=x+2 and g(x)=2x, which statement correctly describes the relationship between f∘g and g∘f?",
+      "options": {
+        "A": "f∘g = g∘f for all x",
+        "B": "f∘g(x)=2x+2, while g∘f(x)=2x+4, so they are different",
+        "C": "Both compositions equal 2x+2",
+        "D": "Both compositions are undefined"
+      },
+      "correct_option": "B",
+      "answer": "f∘g(x)=2x+2, while g∘f(x)=2x+4, so they are different",
+      "explanation": "Compute f(g(x)) = f(2x) = 2x + 2. Compute g(f(x)) = g(x+2) = 2(x+2) = 2x + 4. Since the results differ, composition is generally non‑commutative; the order of applying functions matters.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Solve composition problems",
+      "question": "Let f(x)=3x−4 and g(x)=x². What is the value of (f∘g)(2)?",
+      "options": {
+        "A": "4",
+        "B": "8",
+        "C": "12",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "answer": "8",
+      "explanation": "First find g(2)=2²=4. Then apply f: f(4)=3·4−4=12−4=8. Hence (f∘g)(2)=8.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Define composite function",
+      "question": "A factory applies two successive processes to a raw material. Process A increases the quantity by 10% (f(x)=1.10x). Process B then adds a fixed 5 units (g(x)=x+5). Which expression gives the overall change, i.e., (g∘f)(x)?",
+      "options": {
+        "A": "1.10x + 5",
+        "B": "1.10(x+5)",
+        "C": "1.10x - 5",
+        "D": "(x+5)·1.10"
+      },
+      "correct_option": "A",
+      "answer": "1.10x + 5",
+      "explanation": "First apply f: quantity becomes 1.10x. Then apply g: add 5, giving (g∘f)(x)=1.10x + 5. Option D is algebraically the same as A but written differently; the standard form requested is 1.10x + 5.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Determine domain of composite functions",
+      "question": "Let f(x)=√x and g(x)=1/(x−2). A student claims that the domain of (f∘g)(x) is the intersection of the domains of f and g, i.e., all real x except x=2. Is this claim correct?",
+      "options": {
+        "A": "Yes, because both functions are defined for all x except x=2.",
+        "B": "No, because (f∘g)(x)=√(1/(x−2)) requires x>2.",
+        "C": "No, because (f∘g)(x) is defined for x<2 as well.",
+        "D": "Yes, because the intersection of domains is sufficient."
+      },
+      "correct_option": "B",
+      "answer": "No, because (f∘g)(x)=√(1/(x−2)) requires x>2.",
+      "explanation": "g(x)=1/(x−2) is defined for all x≠2. However, for f(g(x))=√(1/(x−2)) to be real, the radicand must be non‑negative: 1/(x−2) ≥ 0 ⇒ x−2 > 0 ⇒ x>2. Thus the domain of the composite is (2, ∞), not merely the intersection of the individual domains.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01390",
+      "learning_point": "Calculate fog and gof",
+      "question": "Given f(x)=1/(x−1) and g(x)=x+3, which expression correctly represents (f∘g)(x)?",
+      "options": {
+        "A": "1/(x+2)",
+        "B": "1/(x−2)",
+        "C": "(x+3)−1",
+        "D": "1/(x+3−1)²"
+      },
+      "correct_option": "A",
+      "answer": "1/(x+2)",
+      "explanation": "First compute g(x)=x+3. Then substitute into f: f(g(x)) = 1/[(x+3)−1] = 1/(x+2). Options B, C, and D either change the sign or add an unnecessary square, so they are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}
