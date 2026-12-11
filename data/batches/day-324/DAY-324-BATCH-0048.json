@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Understand domain, codomain and range",
+      "question": "Consider the function f : {‑2, 0, 1, 3} → ℝ defined by f(x) = x². Which of the following correctly lists the domain, codomain and range of f?",
+      "options": {
+        "A": "Domain = {‑2, 0, 1, 3}, Codomain = ℝ, Range = {0, 1, 4, 9}",
+        "B": "Domain = ℝ, Codomain = {‑2, 0, 1, 3}, Range = {0, 1, 4, 9}",
+        "C": "Domain = {‑2, 0, 1, 3}, Codomain = ℝ, Range = ℝ",
+        "D": "Domain = {‑2, 0, 1, 3}, Codomain = {0, 1, 4, 9}, Range = ℝ"
+      },
+      "correct_option": "A",
+      "answer": "Domain = {‑2, 0, 1, 3}, Codomain = ℝ, Range = {0, 1, 4, 9}",
+      "explanation": "The domain is the set of all inputs given in the definition, i.e., {‑2,0,1,3}. The codomain is the set of all possible outputs, which is ℝ as stated. Evaluating f(x)=x² for each domain element gives 4, 0, 1, 9, so the range (actual outputs) is {0,1,4,9}. Option A matches all three correctly; the other options mix up domain, codomain or range.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify one-one functions",
+      "question": "A vending machine maps each coin inserted to a type of drink as follows: 1 rupee → Cola, 2 rupee → Cola, 5 rupee → Sprite. Is this mapping a one‑one (injective) function?",
+      "options": {
+        "A": "Yes, because each coin value has a unique drink.",
+        "B": "No, because two different coin values map to the same drink.",
+        "C": "It is not a function at all.",
+        "D": "Cannot be determined without more information."
+      },
+      "correct_option": "B",
+      "answer": "No, because two different coin values map to the same drink.",
+      "explanation": "A one‑one (injective) function requires that distinct elements of the domain map to distinct elements of the codomain. Here, both 1 rupee and 2 rupee map to Cola, violating injectivity. Hence the mapping is not one‑one. It is still a function because each coin value has exactly one drink, but it fails the one‑one condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify many-one functions",
+      "question": "Which statement about many‑one functions is correct?",
+      "options": {
+        "A": "A many‑one function is not a function because some elements of the domain have no image.",
+        "B": "In a many‑one function, two or more distinct elements of the domain may have the same image in the codomain.",
+        "C": "A many‑one function must be onto.",
+        "D": "A many‑one function is always one‑one."
+      },
+      "correct_option": "B",
+      "answer": "In a many‑one function, two or more distinct elements of the domain may have the same image in the codomain.",
+      "explanation": "A many‑one (non‑injective) function allows different domain elements to share the same codomain element, while still assigning exactly one image to each domain element. Option B captures this definition. Options A, C, and D are false: many‑one functions are still functions, need not be onto, and are not one‑one.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify into functions",
+      "question": "Let g : {1,2,3,4} → {a,b,c,d,e} be defined by g(1)=a, g(2)=b, g(3)=c, g(4)=d. Which description best fits g?",
+      "options": {
+        "A": "One‑one onto",
+        "B": "One‑one into",
+        "C": "Many‑one onto",
+        "D": "Many‑one into"
+      },
+      "correct_option": "B",
+      "answer": "One‑one into",
+      "explanation": "g maps each of the four distinct domain elements to four distinct codomain elements, so it is one‑one (injective). However, the codomain contains the element e which is never used, so the mapping is not onto (surjective). Hence g is a one‑one into function. Options A and C claim onto, which is false; option D claims many‑one, which is also false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify onto functions",
+      "question": "Consider the functions f : ℤ → ℤ defined by f(x)=2x and h : ℤ → ℤ defined by h(x)=x+1. Which statement is true?",
+      "options": {
+        "A": "Both f and h are onto.",
+        "B": "Only f is onto.",
+        "C": "Only h is onto.",
+        "D": "Neither f nor h is onto."
+      },
+      "correct_option": "C",
+      "answer": "Only h is onto.",
+      "explanation": "A function is onto (surjective) if every element of the codomain has a pre‑image. For f(x)=2x, only even integers are produced, so odd integers have no pre‑image; f is not onto. For h(x)=x+1, for any integer y, choosing x = y‑1 gives h(x)=y, so every integer is hit; h is onto. Therefore only h is onto, making option C correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Determine whether a mapping is a function",
+      "question": "In the relation R between set A = {1,2,3} and set B = {a,b,c} the ordered pairs are (1,a), (2,b), (2,c). Which of the following statements correctly explains why R is not a function from A to B?",
+      "options": {
+        "A": "Yes, because each element of A maps to exactly one element of B.",
+        "B": "No, because element 2 of A maps to more than one element of B.",
+        "C": "No, because element 3 of A has no image in B.",
+        "D": "Both B and C are reasons why R is not a function."
+      },
+      "correct_option": "D",
+      "answer": "Both B and C are reasons why R is not a function.",
+      "explanation": "For a relation to be a function, every element of the domain must have exactly one image. Here, element 2 has two images (b and c), violating the uniqueness condition, and element 3 has no image, violating the existence condition. Both violations make R not a function, so option D is the comprehensive correct answer.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Define function",
+      "question": "Which of the following best defines a function from a set X to a set Y?",
+      "options": {
+        "A": "A rule that assigns to each element of X exactly one element of Y.",
+        "B": "A rule that assigns to each element of Y exactly one element of X.",
+        "C": "A relation that may assign multiple elements of Y to a single element of X.",
+        "D": "A set of ordered pairs with no restrictions."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each element of X exactly one element of Y.",
+      "explanation": "By definition, a function f : X → Y assigns to every element x in the domain X a single, well‑defined element f(x) in the codomain Y. Option A captures this definition precisely. Options B, C, and D describe different concepts (inverse mapping, many‑to‑one relations, unrestricted relations) and are not definitions of a function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Understand domain, codomain and range",
+      "question": "For the function f : ℝ → ℝ defined by f(x) = √(x + 4), which option correctly states its domain, codomain, and range?",
+      "options": {
+        "A": "Domain = ℝ, Codomain = ℝ, Range = ℝ",
+        "B": "Domain = [‑4, ∞), Codomain = ℝ, Range = [0, ∞)",
+        "C": "Domain = ℝ, Codomain = [0, ∞), Range = ℝ",
+        "D": "Domain = [0, ∞), Codomain = [‑4, ∞), Range = [‑4, ∞)"
+      },
+      "correct_option": "B",
+      "answer": "Domain = [‑4, ∞), Codomain = ℝ, Range = [0, ∞)",
+      "explanation": "The expression √(x+4) is defined only when x+4 ≥ 0, so the domain is x ≥ ‑4, i.e., [‑4, ∞). The codomain is given as ℝ by the function definition. The square‑root yields non‑negative results, so the range is [0, ∞). Option B matches all three correctly; the other options misstate at least one component.",
+      "difficulty": "easy"
+    }
+  ]
+}

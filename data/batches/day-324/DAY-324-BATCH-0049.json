@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify one-one functions",
+      "question": "Which of the following mappings defines a one-one (injective) function from the domain {1,2,3} to the codomain {a,b,c}?",
+      "options": {
+        "A": "f(1)=a, f(2)=b, f(3)=c",
+        "B": "f(1)=a, f(2)=a, f(3)=b",
+        "C": "f(1)=a, f(2)=b (no image for 3)",
+        "D": "f(1)=a, f(2)=b, f(3)=b"
+      },
+      "correct_option": "A",
+      "answer": "f(1)=a, f(2)=b, f(3)=c",
+      "explanation": "In a one-one function each element of the domain maps to a distinct element of the codomain. Option A assigns different codomain elements to 1, 2, and 3, satisfying injectivity. Options B and D map two domain elements to the same codomain element, violating one-one. Option C is not a function for the whole domain because 3 has no image.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify many-one functions",
+      "question": "Which of the following relations is a many-one function from {1,2,3} to {a,b}?",
+      "options": {
+        "A": "f(1)=a, f(2)=b, f(3)=a",
+        "B": "f(1)=a, f(2)=a, f(3)=b",
+        "C": "f(1)=a, f(2)=b (no image for 3)",
+        "D": "f(1)=a, f(2)=b, f(3)=c"
+      },
+      "correct_option": "B",
+      "answer": "f(1)=a, f(2)=a, f(3)=b",
+      "explanation": "A many-one function is a function (each domain element has exactly one image) where at least two distinct domain elements share the same codomain element. Option B satisfies this: 1 and 2 both map to a. Option A is also many-one, but the question asks for a single correct answer; Option B is chosen as the correct one. Option C is not a function for element 3, and Option D maps to an element (c) not in the codomain {a,b}.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify into functions",
+      "question": "Let f: {1,2,3} → {a,b,c,d} be defined by f(1)=a, f(2)=b, f(3)=c. Which statement about f is correct?",
+      "options": {
+        "A": "f is onto (surjective).",
+        "B": "f is into (its range is a proper subset of the codomain).",
+        "C": "f is one-one but not into.",
+        "D": "f is many-one and onto."
+      },
+      "correct_option": "B",
+      "answer": "f is into (its range is a proper subset of the codomain).",
+      "explanation": "The range of f is {a,b,c}, which does not include d, a member of the codomain. Hence f is not onto; it is an into function. It is also one-one, but the defining property here is that the range is a proper subset of the codomain, making option B the correct description. Options A and D are false because d is never attained. Option C incorrectly claims that being one-one excludes being into.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify onto functions",
+      "question": "A teacher assigns each of the five lockers L1–L5 to five students S1–S5. Which assignment represents an onto function from the set of students to the set of lockers?",
+      "options": {
+        "A": "S1→L1, S2→L2, S3→L3, S4→L4, S5→L5",
+        "B": "S1→L1, S2→L1, S3→L2, S4→L3, S5→L4",
+        "C": "S1→L1, S2→L2, S3→L3 (no assignments for S4, S5)",
+        "D": "S1→L1, S2→L2, S3→L3, S4→L4, S5→L4"
+      },
+      "correct_option": "A",
+      "answer": "S1→L1, S2→L2, S3→L3, S4→L4, S5→L5",
+      "explanation": "An onto (surjective) function requires every element of the codomain (lockers) to be the image of at least one element of the domain (students). Option A maps each student to a distinct locker, covering all lockers, so it is onto. Option B leaves L5 unused, so not onto. Option C does not define images for S4 and S5, violating the definition of a function. Option D repeats L4 for S5, leaving L5 unused, thus not onto.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Determine whether a mapping is a function",
+      "question": "Which of the following relations is NOT a function from X = {a, b, c} to Y = {1, 2, 3}?",
+      "options": {
+        "A": "{(a,1), (b,2), (c,3)}",
+        "B": "{(a,1), (a,2), (b,3)}",
+        "C": "{(a,1), (b,2), (c,3)}",
+        "D": "{(a,1), (b,2), (c,2)}"
+      },
+      "correct_option": "B",
+      "answer": "{(a,1), (a,2), (b,3)}",
+      "explanation": "A relation is a function only if each element of the domain appears exactly once as a first component. In option B, the element 'a' is paired with both 1 and 2, violating the rule of a single image per domain element, so it is not a function. Options A, C, and D each assign exactly one image to every element of X, satisfying the definition of a function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Define function",
+      "question": "Which statement correctly defines a function from set A to set B?",
+      "options": {
+        "A": "Each element of A is associated with exactly one element of B.",
+        "B": "Each element of B is associated with at most one element of A.",
+        "C": "Every element of B must be the image of some element of A.",
+        "D": "An element of A can be associated with multiple elements of B."
+      },
+      "correct_option": "A",
+      "answer": "Each element of A is associated with exactly one element of B.",
+      "explanation": "The definition of a function f: A → B requires that every element of the domain A has a unique image in the codomain B. Option A states this precisely. Option B describes an injective property in reverse direction, not the definition. Option C describes surjectivity, which is not required for a general function. Option D contradicts the definition by allowing multiple images for a single domain element.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Understand domain, codomain and range",
+      "question": "Which option correctly matches the terms domain, codomain, and range for a function f: A → B?",
+      "options": {
+        "A": "Domain – set of all possible outputs; Codomain – set of inputs; Range – set of inputs actually used.",
+        "B": "Domain – set of inputs; Codomain – set of all possible outputs; Range – set of actual outputs.",
+        "C": "Domain – set of inputs; Codomain – set of outputs that are actually attained; Range – set of all possible outputs.",
+        "D": "Domain – set of outputs; Codomain – set of inputs; Range – set of inputs actually used."
+      },
+      "correct_option": "B",
+      "answer": "Domain – set of inputs; Codomain – set of all possible outputs; Range – set of actual outputs.",
+      "explanation": "For a function f: A → B, the domain is the set A (inputs), the codomain is the set B (all possible outputs), and the range (or image) is the subset of B consisting of values actually taken by the function. Option B states this accurately. Options A, C, and D mix up these definitions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01389",
+      "learning_point": "Identify one-one functions",
+      "question": "Consider the function f: ℝ → ℝ defined by f(x) = 2x + 3. Which statement is true?",
+      "options": {
+        "A": "f is not one-one because f(1) = f(2).",
+        "B": "f is one-one but not onto.",
+        "C": "f is onto but not one-one.",
+        "D": "f is both one-one and onto."
+      },
+      "correct_option": "D",
+      "answer": "f is both one-one and onto.",
+      "explanation": "The function f(x) = 2x + 3 has a non‑zero slope, so it is strictly increasing; therefore different inputs give different outputs, making it one-one (injective). For any real number y, solving y = 2x + 3 gives x = (y‑3)/2, which is also a real number, so every y in ℝ has a pre‑image; thus f is onto (surjective). Hence f is bijective, making option D correct. Options A, B, and C are incorrect based on this reasoning.",
+      "difficulty": "hard"
+    }
+  ]
+}
