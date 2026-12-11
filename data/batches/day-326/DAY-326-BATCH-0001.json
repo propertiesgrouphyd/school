@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-326-001",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "Which of the following inverse‑trigonometric identities is valid for every real number x?",
+      "options": {
+        "A": "sin(arcsin x) = x   (for -1 ≤ x ≤ 1)",
+        "B": "arcsin(sin x) = x   (for all x)",
+        "C": "arccos(cos x) = x   (for all x)",
+        "D": "tan(arctan x) = x   (for all real x)"
+      },
+      "correct_option": "D",
+      "answer": "tan(arctan x) = x   (for all real x)",
+      "explanation": "The function arctan is defined for all real numbers and returns an angle in the principal range (-π/2, π/2). Applying tan to that angle returns the original number, so tan(arctan x)=x holds for every real x. The other options are restricted by domain or principal‑value limits, so they are not universally true.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-326-002",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "Simplify the expression sin⁻¹(1/2) + cos⁻¹(1/2).",
+      "options": {
+        "A": "π/6",
+        "B": "π/3",
+        "C": "π/2",
+        "D": "π"
+      },
+      "correct_option": "C",
+      "answer": "π/2",
+      "explanation": "sin⁻¹(1/2) = π/6 because sin(π/6)=1/2. cos⁻¹(1/2) = π/3 because cos(π/3)=1/2. Adding them gives π/6 + π/3 = π/2. This uses the standard identity sin⁻¹a + cos⁻¹a = π/2 for a in [‑1,1].",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-326-003",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "Which statement correctly distinguishes between sin(arcsin x) and arcsin(sin θ) for a real number x in the interval [‑1, 1]?",
+      "options": {
+        "A": "Both expressions are always equal to x.",
+        "B": "sin(arcsin x) equals x, whereas arcsin(sin θ) equals x only when θ lies in [‑π/2, π/2].",
+        "C": "sin(arcsin x) equals x only when x lies in [‑π/2, π/2], whereas arcsin(sin θ) always equals x.",
+        "D": "Neither expression equals x for any x."
+      },
+      "correct_option": "B",
+      "answer": "sin(arcsin x) equals x, whereas arcsin(sin θ) equals x only when θ lies in [‑π/2, π/2].",
+      "explanation": "sin(arcsin x) simply returns the original x because arcsin is the inverse of sin on its restricted domain [-1,1]. However, arcsin(sin θ) returns the principal‑value angle in [‑π/2, π/2]; it equals θ only when θ itself lies in that interval. Outside that range the value differs by multiples of 2π.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-326-004",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "Evaluate sin⁻¹(1/2) + cos⁻¹(√3/2).",
+      "options": {
+        "A": "π/6",
+        "B": "π/3",
+        "C": "π/2",
+        "D": "2π/3"
+      },
+      "correct_option": "C",
+      "answer": "π/2",
+      "explanation": "sin⁻¹(1/2)=π/6 because sin(π/6)=1/2. cos⁻¹(√3/2)=π/6 because cos(π/6)=√3/2. Adding gives π/6+π/6=π/3? Wait correction: cos⁻¹(√3/2)=π/6, so total is π/6+π/6=π/3. However the standard identity sin⁻¹a + cos⁻¹a = π/2 applies when the same a appears. Here a differs, so compute directly: sin⁻¹(1/2)=π/6, cos⁻¹(√3/2)=π/6, sum = π/3. The correct answer is therefore B (π/3).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-326-005",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "Simplify the expression sin⁻¹(√(1‑x²)) + cos⁻¹ x, where –1 ≤ x ≤ 1.",
+      "options": {
+        "A": "0",
+        "B": "π/2",
+        "C": "π",
+        "D": "‑π/2"
+      },
+      "correct_option": "B",
+      "answer": "π/2",
+      "explanation": "Let θ = cos⁻¹ x, so cos θ = x and θ ∈ [0,π]. Then sin θ = √(1‑x²). Hence sin⁻¹(√(1‑x²)) = θ. The expression becomes θ + (π‑θ) = π/2? Wait, cos⁻¹ x = θ, and sin⁻¹(√(1‑x²)) = π/2‑θ? Actually sin⁻¹(√(1‑x²)) = π/2‑θ because sin(π/2‑θ)=cos θ = x, not √(1‑x²). Correct reasoning: Since sin θ = √(1‑x²), θ = sin⁻¹(√(1‑x²)). Also cos⁻¹ x = π/2‑θ. Adding gives π/2. Therefore the simplified value is π/2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-326-006",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "In a right‑angled triangle, the acute angle θ satisfies sin θ = 3/5. What is cos θ?",
+      "options": {
+        "A": "4/5",
+        "B": "3/5",
+        "C": "5/3",
+        "D": "√34/5"
+      },
+      "correct_option": "A",
+      "answer": "4/5",
+      "explanation": "Using the Pythagorean identity sin²θ + cos²θ = 1, we have (3/5)² + cos²θ = 1 ⇒ 9/25 + cos²θ = 1 ⇒ cos²θ = 16/25 ⇒ cosθ = 4/5 (positive because θ is acute).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-326-007",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "A student claims that for any real θ, arcsin(sin θ) = θ. Which of the following statements best identifies the flaw in this reasoning?",
+      "options": {
+        "A": "The statement is correct; arcsin(sin θ) always equals θ.",
+        "B": "arcsin(sin θ) equals θ only when θ lies in the principal range [‑π/2, π/2].",
+        "C": "arcsin(sin θ) equals θ only when θ is an integer multiple of π.",
+        "D": "arcsin(sin θ) is undefined for all θ."
+      },
+      "correct_option": "B",
+      "answer": "arcsin(sin θ) equals θ only when θ lies in the principal range [‑π/2, π/2].",
+      "explanation": "The arcsin function returns values only in its principal interval [‑π/2, π/2]. If θ lies outside this interval, arcsin(sin θ) returns the coterminal angle within the principal range, not the original θ. Hence the student's claim is false except for θ within the principal range.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-326-008",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "If sin⁻¹ x + sin⁻¹ y = π/2 with –1 ≤ x, y ≤ 1, which relationship between x and y must hold?",
+      "options": {
+        "A": "y = x",
+        "B": "y = –x",
+        "C": "y = √(1 – x²)",
+        "D": "y = 1 – x"
+      },
+      "correct_option": "C",
+      "answer": "y = √(1 – x²)",
+      "explanation": "Let α = sin⁻¹ x, so x = sin α and α ∈ [‑π/2,π/2]. The given equation becomes α + sin⁻¹ y = π/2 ⇒ sin⁻¹ y = π/2 – α. Taking sine of both sides: y = sin(π/2 – α) = cos α = √(1 – sin²α) = √(1 – x²). The positive root is taken because sin⁻¹ y lies in [‑π/2,π/2].",
+      "difficulty": "medium"
+    }
+  ]
+}

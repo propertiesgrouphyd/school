@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "Evaluate sin⁻¹(1/2) + cos⁻¹(√3/2).",
+      "options": {
+        "A": "π/6",
+        "B": "π/3",
+        "C": "π/2",
+        "D": "2π/3"
+      },
+      "correct_option": "B",
+      "answer": "π/3",
+      "explanation": "sin⁻¹(1/2) = π/6 because sin(π/6)=1/2. cos⁻¹(√3/2) = π/6 because cos(π/6)=√3/2. Adding gives π/6+π/6 = π/3. The other options correspond to incorrect sums.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "Simplify the expression tan⁻¹(1) + 2·sin⁻¹(1/2).",
+      "options": {
+        "A": "π/2",
+        "B": "5π/12",
+        "C": "7π/12",
+        "D": "3π/4"
+      },
+      "correct_option": "C",
+      "answer": "7π/12",
+      "explanation": "tan⁻¹(1)=π/4. sin⁻¹(1/2)=π/6, so 2·sin⁻¹(1/2)=π/3. Adding gives π/4+π/3 = (3π+4π)/12 = 7π/12. Options A, B, and D are results of incorrect arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "What is the value of sin⁻¹(sin 3π/2)?",
+      "options": {
+        "A": "-π/2",
+        "B": "3π/2",
+        "C": "π/2",
+        "D": "-3π/2"
+      },
+      "correct_option": "A",
+      "answer": "-π/2",
+      "explanation": "sin 3π/2 = –1. The principal value of sin⁻¹(–1) is –π/2 (range of arcsin is [–π/2, π/2]). Many think the answer is 3π/2, but that lies outside the principal range.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "If α = sin⁻¹(3/5) and β = cos⁻¹(4/5), what is α + β equal to?",
+      "options": {
+        "A": "π/2",
+        "B": "sin⁻¹(3/5)",
+        "C": "2·sin⁻¹(3/5)",
+        "D": "π"
+      },
+      "correct_option": "C",
+      "answer": "2·sin⁻¹(3/5)",
+      "explanation": "sin α = 3/5 ⇒ cos α = 4/5 (α acute). cos β = 4/5 ⇒ sin β = 3/5 and β is also acute, so β = sin⁻¹(3/5) = α. Hence α + β = 2α = 2·sin⁻¹(3/5). Option A would be true for arcsin x + arccos x, not for the given pair.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "Which statement about tan⁻¹(1) + tan⁻¹(2) is correct?",
+      "options": {
+        "A": "tan⁻¹(1) + tan⁻¹(2) = π/2",
+        "B": "tan⁻¹(1) + tan⁻¹(2) < π/2",
+        "C": "tan⁻¹(1) + tan⁻¹(2) > π/2",
+        "D": "tan⁻¹(1) + tan⁻¹(2) = π"
+      },
+      "correct_option": "C",
+      "answer": "tan⁻¹(1) + tan⁻¹(2) > π/2",
+      "explanation": "tan⁻¹(1)=π/4≈0.7854 and tan⁻¹(2)≈1.1071. Their sum ≈1.8925, which is greater than π/2≈1.5708. Hence option C is true; the other options misstate the relationship.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "For x > 0, simplify sin⁻¹(2x/(1+x²)) + cos⁻¹((1−x²)/(1+x²)).",
+      "options": {
+        "A": "0",
+        "B": "π/2",
+        "C": "π",
+        "D": "2π"
+      },
+      "correct_option": "C",
+      "answer": "π",
+      "explanation": "Let x = tan θ (θ∈(0,π/2)). Then 2x/(1+x²)=sin 2θ and (1−x²)/(1+x²)=cos 2θ. Hence sin⁻¹(sin 2θ)=2θ (principal value) and cos⁻¹(cos 2θ)=2θ. Their sum =4θ. Since tan θ = x, 2θ = tan⁻¹ x, and for any x>0, 4θ = 2·(2θ) = 2·π/2 = π. Direct substitution with x=1 confirms the result. Therefore the expression equals π.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "Evaluate tan⁻¹(tan π/3).",
+      "options": {
+        "A": "π/6",
+        "B": "π/3",
+        "C": "π/2",
+        "D": "2π/3"
+      },
+      "correct_option": "B",
+      "answer": "π/3",
+      "explanation": "tan π/3 = √3. The principal value range of tan⁻¹ is (–π/2, π/2). Since √3 corresponds to an angle of π/3 within this range, tan⁻¹(√3) = π/3. The other options are angles that either give different tangents or lie outside the principal range.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "Which of the following identities holds for every real number x in the domain of the functions?",
+      "options": {
+        "A": "sin⁻¹x + cos⁻¹x = π/2",
+        "B": "sin⁻¹x + tan⁻¹x = π/2",
+        "C": "cos⁻¹x + tan⁻¹x = π/2",
+        "D": "sin⁻¹x + cos⁻¹x = π"
+      },
+      "correct_option": "A",
+      "answer": "sin⁻¹x + cos⁻¹x = π/2",
+      "explanation": "For x∈[−1,1], arcsin x and arccos x are defined and satisfy arcsin x + arccos x = π/2. The other combinations are not universally true; for example, sin⁻¹x + tan⁻¹x varies with x, and sin⁻¹x + cos⁻¹x = π only when x = 0, not for all x.",
+      "difficulty": "easy"
+    }
+  ]
+}

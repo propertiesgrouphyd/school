@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-326-9",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "For x in the interval (0, \\pi/2), which of the following equalities correctly represents the principal value of the inverse sine function?",
+      "options": {
+        "A": "\\sin^{-1}(\\sin x)=x",
+        "B": "\\sin^{-1}(\\sin x)=\\pi - x",
+        "C": "\\sin^{-1}(\\sin x)=-x",
+        "D": "\\sin^{-1}(\\sin x)=x - \\pi"
+      },
+      "correct_option": "A",
+      "answer": "\\sin^{-1}(\\sin x)=x",
+      "explanation": "The principal value of \\arcsin is defined on [-\\pi/2,\\pi/2]. For any x in (0,\\pi/2) this interval contains x, so \\arcsin(\\sin x)=x. The other expressions give values outside the principal range and are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-326-10",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "Simplify the expression \\sin^{-1}\\left(\\frac{2\\tan(\\pi/12)}{1+\\tan^{2}(\\pi/12)}\\right).",
+      "options": {
+        "A": "\\frac{\\pi}{12}",
+        "B": "\\frac{\\pi}{6}",
+        "C": "\\frac{\\pi}{4}",
+        "D": "\\frac{\\pi}{3}"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{\\pi}{6}",
+      "explanation": "The fraction equals \\sin 2\\theta where \\theta=\\pi/12, because \\sin 2\\theta = \\frac{2\\tan\\theta}{1+\\tan^{2}\\theta}. Hence the expression becomes \\arcsin(\\sin 2\\theta)=\\arcsin(\\sin \\pi/6). Since \\pi/6 lies in the principal range [-\\pi/2,\\pi/2], the value is \\pi/6.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-326-11",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "Evaluate \\sin\\bigl(\\sin^{-1}(\\tfrac{1}{2})+\\cos^{-1}(\\tfrac{3}{5})\\bigr).",
+      "options": {
+        "A": "\\frac{3}{10}+\\frac{2\\sqrt{3}}{5}",
+        "B": "\\frac{3}{10}-\\frac{2\\sqrt{3}}{5}",
+        "C": "\\frac{\\sqrt{3}}{2}",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{3}{10}+\\frac{2\\sqrt{3}}{5}",
+      "explanation": "\\sin^{-1}(1/2)=\\pi/6. Let \\alpha=\\cos^{-1}(3/5); then \\cos\\alpha=3/5 and \\sin\\alpha=4/5. Using \\sin(A+B)=\\sin A\\cos B+\\cos A\\sin B gives \\sin(\\pi/6+\\alpha)= (1/2)(3/5)+(\\sqrt{3}/2)(4/5)=3/10+2\\sqrt{3}/5.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-326-12",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "If \\sin^{-1}x+\\cos^{-1}x=\\frac{\\pi}{2}, what is the set of possible values of x?",
+      "options": {
+        "A": "x=0",
+        "B": "x=1",
+        "C": "-1\\le x\\le 1",
+        "D": "No real x satisfies the equation"
+      },
+      "correct_option": "C",
+      "answer": "-1\\le x\\le 1",
+      "explanation": "The identity \\arcsin x+\\arccos x=\\pi/2 holds for every x that lies in the domain of both inverse functions, i.e., for all x with -1\\le x\\le 1. Hence the whole interval is the solution set.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-326-13",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "Which statement is true regarding the functions \\sin^{-1}(\\sin \\theta) and \\sin(\\sin^{-1}\\theta)?",
+      "options": {
+        "A": "Both are equal to \\theta for all real \\theta.",
+        "B": "\\sin(\\sin^{-1}\\theta)=\\theta for \\theta\\in[-1,1]; \\sin^{-1}(\\sin \\theta)=\\theta only when \\theta\\in[-\\pi/2,\\pi/2].",
+        "C": "\\sin^{-1}(\\sin \\theta)=\\theta for all \\theta; \\sin(\\sin^{-1}\\theta)=\\theta only when \\theta\\in[-1,1].",
+        "D": "Neither equality holds for any \\theta."
+      },
+      "correct_option": "B",
+      "answer": "\\sin(\\sin^{-1}\\theta)=\\theta for \\theta\\in[-1,1]; \\sin^{-1}(\\sin \\theta)=\\theta only when \\theta\\in[-\\pi/2,\\pi/2].",
+      "explanation": "The outer sine in \\sin(\\arcsin \\theta) simply returns \\theta, but only for \\theta within the domain [-1,1]. The composition \\arcsin(\\sin \\theta) returns the principal value of \\theta, which coincides with \\theta only when \\theta lies in the principal interval [-\\pi/2,\\pi/2]; otherwise it differs by multiples of \\pi.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-326-14",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "Simplify \\tan^{-1}\\left(\\frac{1-\\tan\\theta}{1+\\tan\\theta}\\right) for \\theta=\\frac{\\pi}{6}.",
+      "options": {
+        "A": "\\frac{\\pi}{12}",
+        "B": "\\frac{\\pi}{4}",
+        "C": "\\frac{\\pi}{3}",
+        "D": "\\frac{\\pi}{2}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{\\pi}{12}",
+      "explanation": "Using the identity \\tan(\\frac{\\pi}{4}-\\theta)=\\frac{1-\\tan\\theta}{1+\\tan\\theta}, the arctangent of the fraction equals \\frac{\\pi}{4}-\\theta. Substituting \\theta=\\pi/6 gives \\frac{\\pi}{4}-\\frac{\\pi}{6}=\\frac{\\pi}{12}, which lies in the principal range of arctan.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-326-15",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "Find the value of \\cos^{-1}\\bigl(\\sin(\\frac{\\pi}{3})\\bigr).",
+      "options": {
+        "A": "\\frac{\\pi}{6}",
+        "B": "\\frac{\\pi}{3}",
+        "C": "\\frac{\\pi}{2}",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{\\pi}{6}",
+      "explanation": "\\sin(\\pi/3)=\\sqrt{3}/2. The principal value of \\arccos is in [0,\\pi]; since \\cos(\\pi/6)=\\sqrt{3}/2, we have \\arccos(\\sqrt{3}/2)=\\pi/6.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-326-16",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "A variable \\theta\\in[0,\\frac{\\pi}{2}] satisfies \\sin^{-1}(\\cos\\theta)=\\frac{\\pi}{6}. What is \\theta?",
+      "options": {
+        "A": "\\frac{\\pi}{6}",
+        "B": "\\frac{\\pi}{4}",
+        "C": "\\frac{\\pi}{3}",
+        "D": "\\frac{\\pi}{2}"
+      },
+      "correct_option": "C",
+      "answer": "\\frac{\\pi}{3}",
+      "explanation": "\\arcsin(\\cos\\theta)=\\pi/6 implies \\sin(\\pi/6)=\\cos\\theta, i.e., 1/2=\\cos\\theta. Hence \\theta=\\arccos(1/2)=\\pi/3, which lies within the given interval.",
+      "difficulty": "medium"
+    }
+  ]
+}
