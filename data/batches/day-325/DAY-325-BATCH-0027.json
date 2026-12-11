@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01392-MCQ-001",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following best defines a binary operation on a set S?",
+      "options": {
+        "A": "A rule that assigns to each ordered pair of elements of S a unique element of S.",
+        "B": "A rule that assigns to each element of S a unique element of S.",
+        "C": "A rule that assigns to each unordered pair of elements of S a unique element of S.",
+        "D": "A rule that assigns to each element of S a pair of elements of S."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each ordered pair of elements of S a unique element of S.",
+      "explanation": "A binary operation takes two inputs (an ordered pair) from the set and returns a single output that also belongs to the same set. Option A captures this definition. Options B, C, and D describe different kinds of mappings that are not binary operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01392-MCQ-002",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {0,1,2}. Define * on S by a * b = (a + b) mod 3. Which statement about closure is true?",
+      "options": {
+        "A": "The operation * is not closed on S.",
+        "B": "The operation * is closed on S.",
+        "C": "Closure depends on the choice of a and b.",
+        "D": "Closure cannot be determined without more information."
+      },
+      "correct_option": "B",
+      "answer": "The operation * is closed on S.",
+      "explanation": "For any a, b in S, (a + b) mod 3 yields 0, 1, or 2, which are all elements of S. Hence the result always stays within S, satisfying closure. Options A, C, and D are incorrect because closure is guaranteed for this definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01392-MCQ-003",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following statements correctly describes a commutative binary operation on a set S?",
+      "options": {
+        "A": "For all a, b in S, a * b = b * a.",
+        "B": "For all a, b, c in S, (a * b) * c = a * (b * c).",
+        "C": "There exists an element e in S such that a * e = a for all a in S.",
+        "D": "For each a in S there exists b such that a * b = e."
+      },
+      "correct_option": "A",
+      "answer": "For all a, b in S, a * b = b * a.",
+      "explanation": "Commutativity means the order of the two operands does not affect the result, which is exactly statement A. Statement B describes associativity, C describes an identity element, and D describes the existence of inverses.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01392-MCQ-004",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "On the set of integers, define a * b = a + b - 1. Is this operation associative?",
+      "options": {
+        "A": "Yes, because (a * b) * c = a * (b * c) for all a, b, c.",
+        "B": "No, because associativity fails for some values of a, b, c.",
+        "C": "It is associative only when a, b, c are all zero.",
+        "D": "Associativity cannot be tested without knowing the identity element."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because (a * b) * c = a * (b * c) for all a, b, c.",
+      "explanation": "Compute (a * b) * c = (a + b - 1) + c - 1 = a + b + c - 2. Similarly, a * (b * c) = a + (b + c - 1) - 1 = a + b + c - 2. Both expressions are identical for any integers a, b, c, confirming associativity. Options B, C, and D are therefore incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01392-MCQ-005",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "For the set S = {0,1,2,3} with operation a * b = (a + b) mod 4, which element acts as the identity?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "An identity element e satisfies a * e = a for every a in S. Using the given operation, a * 0 = (a + 0) mod 4 = a, and similarly 0 * a = a. Hence 0 is the identity. The other numbers change the result, so they are not identities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01392-MCQ-006",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set Z₅ = {0,1,2,3,4} with addition modulo 5 as the binary operation, what is the inverse of the element 3?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "An inverse of an element a satisfies a + a⁻¹ ≡ 0 (mod 5), where 0 is the identity for addition modulo 5. 3 + 2 = 5 ≡ 0 (mod 5), so the inverse of 3 is 2. Options B, C, and D do not satisfy the required condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01392-MCQ-007",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements about binary operations on a set S is FALSE?",
+      "options": {
+        "A": "All binary operations are commutative.",
+        "B": "A binary operation need not be commutative; it only requires closure.",
+        "C": "Commutativity follows automatically from the definition of a binary operation.",
+        "D": "A binary operation can be non‑commutative, such as subtraction on real numbers."
+      },
+      "correct_option": "A",
+      "answer": "All binary operations are commutative.",
+      "explanation": "The definition of a binary operation only demands that the operation be defined for every ordered pair and that the result lie in the same set (closure). Commutativity is an additional property, not mandatory. Hence statement A is false. Statements B, C, and D correctly describe the relationship between binary operations and commutativity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01392-MCQ-008",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {1,2,3} and define a * b = a - b. Which statement about closure of * on S is correct?",
+      "options": {
+        "A": "The operation is closed on S because subtraction of any two elements yields an element in S.",
+        "B": "The operation is not closed on S because subtraction can produce values not in S.",
+        "C": "Closure holds only when a ≥ b.",
+        "D": "Closure holds only for a = b."
+      },
+      "correct_option": "B",
+      "answer": "The operation is not closed on S because subtraction can produce values not in S.",
+      "explanation": "Subtracting two elements of S can give results like 1 - 3 = -2, which is not in S. Therefore the set is not closed under this operation. Option A is incorrect because it assumes all results stay in S. Options C and D are partial conditions that still produce values outside S (e.g., 2 - 3 = -1), so they do not guarantee closure.",
+      "difficulty": "medium"
+    }
+  ]
+}

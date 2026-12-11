@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-025",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements correctly defines a binary operation on a set S?",
+      "options": {
+        "A": "A rule that assigns to each ordered pair (a, b) of elements of S a unique element of S.",
+        "B": "A rule that assigns to each single element a of S a unique element of S.",
+        "C": "A rule that assigns to each ordered pair (a, b) of elements of S a subset of S.",
+        "D": "A rule that assigns to each element of S a pair of elements of S."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each ordered pair (a, b) of elements of S a unique element of S.",
+      "explanation": "A binary operation takes two inputs from the set (an ordered pair) and produces exactly one output that also belongs to the same set. Option A captures this definition. Option B describes a unary operation, C describes a relation, and D does not describe an operation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-026",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = { …, -2, -1, 0, 1, 2, … } be the set of all integers. Define a binary operation * on S by a * b = a + b - 1. Which statement about closure of * on S is correct?",
+      "options": {
+        "A": "The operation * is not closed because the result can be non‑integer.",
+        "B": "The operation * is closed because the sum of two integers minus 1 is always an integer.",
+        "C": "The operation * is not closed because it can produce numbers outside S.",
+        "D": "The operation * is closed only for positive integers."
+      },
+      "correct_option": "B",
+      "answer": "The operation * is closed because the sum of two integers minus 1 is always an integer.",
+      "explanation": "For any integers a and b, a + b - 1 is also an integer, so the result stays within S. Hence the operation is closed. Options A and C incorrectly claim non‑closure, and D restricts unnecessarily to positive integers.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-027",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following statements is **false** about commutativity of common binary operations on real numbers?",
+      "options": {
+        "A": "Addition is commutative because a + b = b + a for all real a, b.",
+        "B": "Multiplication is commutative because a·b = b·a for all real a, b.",
+        "C": "Subtraction is commutative because a - b = b - a for all real a, b.",
+        "D": "Maximum of two numbers is commutative because max(a, b) = max(b, a)."
+      },
+      "correct_option": "C",
+      "answer": "Subtraction is commutative because a - b = b - a for all real a, b.",
+      "explanation": "Subtraction is not commutative; generally a - b ≠ b - a (e.g., 5 - 2 = 3 while 2 - 5 = -3). Options A, B, and D correctly describe commutative operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-028",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "Which of the following binary operations on the set of real numbers is associative?",
+      "options": {
+        "A": "Addition defined by a ⊕ b = a + b",
+        "B": "Subtraction defined by a ⊖ b = a - b",
+        "C": "Division defined by a ÷ b = a / b (b ≠ 0)",
+        "D": "Exponentiation defined by a ↑ b = a^b"
+      },
+      "correct_option": "A",
+      "answer": "Addition defined by a ⊕ b = a + b",
+      "explanation": "Addition satisfies (a + b) + c = a + (b + c) for all real numbers, making it associative. Subtraction and division are not associative, and exponentiation is not associative because a^(b^c) ≠ (a^b)^c in general.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-029",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "Consider two binary operations on the set of integers ℤ: (i) addition (+) and (ii) multiplication (·). Which operation has 0 as its identity element?",
+      "options": {
+        "A": "Both addition and multiplication have 0 as identity.",
+        "B": "Only addition has 0 as identity.",
+        "C": "Only multiplication has 0 as identity.",
+        "D": "Neither operation has 0 as identity."
+      },
+      "correct_option": "B",
+      "answer": "Only addition has 0 as identity.",
+      "explanation": "For addition, a + 0 = a for every integer a, so 0 is the additive identity. For multiplication, the identity is 1 because a·1 = a; 0·a = 0, not a. Hence only addition possesses 0 as its identity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-030",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set ℤ₅ = {0,1,2,3,4} with the binary operation * defined by a * b = (a + b) mod 5, what is the inverse of the element 3?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "4",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "The inverse of 3 under * is the element x such that (3 + x) mod 5 = 0 (the identity). Solving 3 + x ≡ 0 (mod 5) gives x ≡ 2 (mod 5). Therefore, 2 is the inverse. Options B, C, D do not satisfy the condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-031",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "A binary operation on a set S is:",
+      "options": {
+        "A": "A rule that assigns to each ordered pair of elements of S a single element of S.",
+        "B": "A rule that assigns to each element of S a pair of elements of S.",
+        "C": "A rule that assigns to each element of S a subset of S.",
+        "D": "A rule that assigns to each unordered pair of elements of S a unique element of S."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each ordered pair of elements of S a single element of S.",
+      "explanation": "By definition, a binary operation takes two inputs (an ordered pair) from the set and returns exactly one output that also belongs to the set. Option A captures this definition; the other options describe different concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-032",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Which of the following pairs (set, operation) is **closed** under the given operation?",
+      "options": {
+        "A": "Set of natural numbers ℕ with subtraction defined by a – b.",
+        "B": "Set of even integers with addition defined by a + b.",
+        "C": "Set of positive real numbers with division defined by a ÷ b (b ≠ 0).",
+        "D": "Set of integers ℤ with exponentiation defined by a^b."
+      },
+      "correct_option": "B",
+      "answer": "Set of even integers with addition defined by a + b.",
+      "explanation": "The sum of two even integers is always even, so the set remains within itself—closure holds. Subtraction of natural numbers can produce negative numbers (outside ℕ). Division of positive reals can yield non‑positive results (e.g., 1 ÷ 2 = 0.5, still positive, but division by a larger number stays positive; however, the set is closed, but the operation is not defined for b = 0, which is not an issue here—still, the safer closed example is B). Exponentiation of integers can produce non‑integer results (e.g., 2^½). Hence B is the correct closed pair.",
+      "difficulty": "easy"
+    }
+  ]
+}

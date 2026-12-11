@@ -1,0 +1,78 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97-001",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Determine whether an inverse function exists",
+      "question": "Consider the function f : R → R defined by f(x) = 2x + 3. Which statement correctly determines whether f has an inverse function?",
+      "options": {
+        "A": "Yes, because the function is one‑to‑one (strictly increasing) on its entire domain.",
+        "B": "No, because the function is not onto R.",
+        "C": "Yes, because every linear function automatically has an inverse.",
+        "D": "No, because the slope is not zero."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the function is one‑to‑one (strictly increasing) on its entire domain.",
+      "explanation": "A function has an inverse if and only if it is one‑to‑one (injective) on its domain. The given function f(x)=2x+3 is strictly increasing for all real x, so each output corresponds to exactly one input, guaranteeing the existence of an inverse. Option B confuses onto (surjective) with the requirement for an inverse; surjectivity is not needed when the codomain is taken as the range of f. Options C and D are incorrect statements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98-001",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "Find the inverse function of f(x) = (3x – 5) / 2. Which of the following is f⁻¹(x)?",
+      "options": {
+        "A": "(2x + 5) / 3",
+        "B": "(2x – 5) / 3",
+        "C": "(3x + 5) / 2",
+        "D": "(3x – 5) / 2"
+      },
+      "correct_option": "A",
+      "answer": "(2x + 5) / 3",
+      "explanation": "Let y = (3x – 5)/2. Solving for x gives 2y = 3x – 5 ⇒ 3x = 2y + 5 ⇒ x = (2y + 5)/3. Re‑labeling y as x yields f⁻¹(x) = (2x + 5)/3, which matches option A. The other options arise from sign or coefficient errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99-001",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Given f(x) = (x + 2)/(x – 1) and g(x) = (x + 1)/(x – 2), which statement correctly describes their relationship?",
+      "options": {
+        "A": "f and g are inverse functions because f(g(x)) = x for all permissible x.",
+        "B": "f and g are not inverses; their composition yields f(g(x)) = x – 1.",
+        "C": "f and g are inverses because their graphs are symmetric about the line y = x.",
+        "D": "f and g cannot be inverses because their domains are different."
+      },
+      "correct_option": "B",
+      "answer": "f and g are not inverses; their composition yields f(g(x)) = x – 1.",
+      "explanation": "Computing the composition: g(x) = (x+1)/(x-2). Substituting into f gives f(g(x)) = (g(x)+2)/(g(x)-1) = x – 1, not x. Hence f and g are not inverses. Option A is false because the composition is not the identity. Option C confuses graphical symmetry with actual inverse relationship, and option D is irrelevant; differing domains do not alone prevent two functions from being inverses if the compositions are defined where needed.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100-001",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "Which of the following statements about the graphs of a function f and its inverse f⁻¹ is always true?",
+      "options": {
+        "A": "The graph of f⁻¹ is the reflection of the graph of f about the line y = x.",
+        "B": "The graphs of f and f⁻¹ always intersect at the origin.",
+        "C": "Both graphs have the same slope at every point.",
+        "D": "The graph of f⁻¹ is obtained by translating the graph of f horizontally."
+      },
+      "correct_option": "A",
+      "answer": "The graph of f⁻¹ is the reflection of the graph of f about the line y = x.",
+      "explanation": "By definition, (x, y) lies on the graph of f if and only if (y, x) lies on the graph of f⁻¹. Geometrically this is a reflection across the line y = x. Intersection at the origin (option B) occurs only for functions that pass through (0,0). Equal slopes (option C) hold only for specific functions (e.g., y = x). Translation (option D) is not a general relationship. Therefore, option A is universally correct.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01392-17",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "For the binary operation * defined on the set S = {0,1,2,3} by a * b = (a + b) mod 4, which of the following elements is NOT an identity element for *?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "An identity element e must satisfy a * e = e * a = a for every a in S. Under addition modulo 4, only 0 fulfills this condition because (a + 0) mod 4 = a for all a. The element 1 does not satisfy the identity property (e.g., 2 * 1 = 3 ≠ 2). Hence option B (1) is the element that is NOT an identity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01392-18",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set S = {1,2,3,4,5,6} with the binary operation ⊙ defined by a ⊙ b = (a·b) mod 7, which element is the inverse of 3 under ⊙?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "C",
+      "answer": "5",
+      "explanation": "An inverse of an element a under ⊙ is an element b such that a ⊙ b = 1 (the identity for multiplication modulo 7). Compute 3·5 = 15, and 15 mod 7 = 1, so 5 is the inverse of 3. None of the other options give a product congruent to 1 modulo 7.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "LU-01392-19",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which statement correctly distinguishes a binary operation from a binary relation on a set A?",
+      "options": {
+        "A": "A binary operation always produces an element of A, whereas a binary relation may associate elements of A with elements outside A.",
+        "B": "A binary operation is a rule that assigns to each ordered pair (a,b) in A×A a unique element of A; a binary relation merely indicates whether a pair (a,b) is related or not.",
+        "C": "A binary operation must be commutative, while a binary relation need not be.",
+        "D": "A binary operation can be represented by a directed graph, whereas a binary relation cannot."
+      },
+      "correct_option": "B",
+      "answer": "A binary operation is a rule that assigns to each ordered pair (a,b) in A×A a unique element of A; a binary relation merely indicates whether a pair (a,b) is related or not.",
+      "explanation": "The defining feature of a binary operation is that it maps every ordered pair from A×A to a single, well‑defined element of A (closure and uniqueness). A binary relation, on the other hand, is simply a subset of A×A and tells whether a particular pair is related (true/false). Options A, C, and D describe properties that are not required or are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01392-20",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Consider the set Z of all integers with the binary operation ÷ defined by a ÷ b = a / b (ordinary division). Which of the following statements is true?",
+      "options": {
+        "A": "The operation ÷ is closed on Z because the quotient of any two integers is always an integer.",
+        "B": "The operation ÷ is not closed on Z because division by zero is undefined.",
+        "C": "The operation ÷ is not closed on Z because the quotient of two integers need not be an integer.",
+        "D": "The operation ÷ is closed on Z only when the divisor divides the dividend exactly."
+      },
+      "correct_option": "C",
+      "answer": "The operation ÷ is not closed on Z because the quotient of two integers need not be an integer.",
+      "explanation": "Closure requires that applying the operation to any two elements of the set yields another element of the same set. While division by zero is indeed undefined (option B), the fundamental failure of closure is that many integer divisions produce non‑integer results, e.g., 2 ÷ 3 = 2/3 ∉ Z. Hence option C correctly identifies the lack of closure.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01392-21",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following binary operations on the set of real numbers is commutative?",
+      "options": {
+        "A": "a ⊙ b = a - b",
+        "B": "a ⊙ b = a / b",
+        "C": "a ⊙ b = a + b",
+        "D": "a ⊙ b = a^b"
+      },
+      "correct_option": "C",
+      "answer": "a ⊙ b = a + b",
+      "explanation": "An operation is commutative if a ⊙ b = b ⊙ a for all a, b. Addition of real numbers satisfies this property (a + b = b + a). Subtraction, division, and exponentiation are not generally commutative, so options A, B, and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01392-22",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "Which binary operation on the set of integers is associative?",
+      "options": {
+        "A": "a ⊗ b = a - b",
+        "B": "a ⊗ b = a ÷ b (division, b ≠ 0)",
+        "C": "a ⊗ b = a + b",
+        "D": "a ⊗ b = a^b"
+      },
+      "correct_option": "C",
+      "answer": "a ⊗ b = a + b",
+      "explanation": "Associativity means (a ⊗ b) ⊗ c = a ⊗ (b ⊗ c) for all a, b, c. Addition of integers is associative: (a + b) + c = a + (b + c). Subtraction, division, and exponentiation do not satisfy associativity in general, making options A, B, and D incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01392-23",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "In a binary operation * on a set S, an identity element e is defined as:",
+      "options": {
+        "A": "An element that satisfies a * e = e for every a in S.",
+        "B": "An element that satisfies a * e = a = e * a for every a in S.",
+        "C": "An element that satisfies a * e = e * a = e for every a in S.",
+        "D": "An element that satisfies a * a = e for every a in S."
+      },
+      "correct_option": "B",
+      "answer": "An element that satisfies a * e = a = e * a for every a in S.",
+      "explanation": "The identity element leaves every element unchanged when combined on either side: a * e = a and e * a = a for all a in S. Option B states this precisely. Option A omits the left‑side condition, option C incorrectly says the result is e, and option D describes an idempotent property, not identity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "LU-01392-24",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set of non‑zero real numbers ℝ* under multiplication, what is the inverse of 8?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "8",
+        "D": "1/8"
+      },
+      "correct_option": "D",
+      "answer": "1/8",
+      "explanation": "For multiplication, the identity element is 1. An element a's inverse b satisfies a·b = 1. Hence the inverse of 8 is the number that multiplied by 8 gives 1, which is 1/8. Options A and B are not inverses of 8, and option C is the element itself, not its inverse.",
+      "difficulty": "easy"
+    }
+  ]
+}
