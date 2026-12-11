@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Consider the following statements about a binary operation * on a set S. Which statement correctly defines a binary operation?",
+      "options": {
+        "A": "* takes any two elements of S and returns an element that may or may not belong to S.",
+        "B": "* takes a single element of S and returns another element of S.",
+        "C": "* takes any two elements of S and returns a unique element of S.",
+        "D": "* takes any two elements of S and returns a set of elements of S."
+      },
+      "correct_option": "C",
+      "answer": "* takes any two elements of S and returns a unique element of S.",
+      "explanation": "A binary operation on a set S must assign to every ordered pair (a, b) of elements of S a single element of S. Option C captures both the requirement of using two elements and the result being uniquely an element of the same set. Options A, B, and D violate closure, arity, or uniqueness.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {0,1,2,3} and define the operation ⊙ on S by a ⊙ b = (a + 2b) mod 4. Is ⊙ a closed binary operation on S?",
+      "options": {
+        "A": "Yes, because the result always lies in S.",
+        "B": "No, because the result can be 5 which is not in S.",
+        "C": "Yes, because the operation is associative.",
+        "D": "No, because the operation is not commutative."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the result always lies in S.",
+      "explanation": "For any a, b in S, (a + 2b) mod 4 yields a remainder 0,1,2, or 3, which are exactly the elements of S. Hence the operation is closed. Options B, C, and D address unrelated properties.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following statements best describes a commutative binary operation on a set S?",
+      "options": {
+        "A": "For all a, b in S, a * b = b * a.",
+        "B": "For all a, b, c in S, (a * b) * c = a * (b * c).",
+        "C": "There exists e in S such that a * e = a for every a in S.",
+        "D": "For each a in S there exists b in S such that a * b = e."
+      },
+      "correct_option": "A",
+      "answer": "For all a, b in S, a * b = b * a.",
+      "explanation": "Commutativity means the order of the two operands does not affect the result, which is precisely expressed in option A. Options B, C, and D describe associativity, identity, and inverses respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "An associative binary operation * on a set S satisfies which condition?",
+      "options": {
+        "A": "a * b = b * a for all a, b in S.",
+        "B": "(a * b) * c = a * (b * c) for all a, b, c in S.",
+        "C": "There exists an element e such that a * e = a for every a in S.",
+        "D": "For each a there exists b with a * b = e."
+      },
+      "correct_option": "B",
+      "answer": "(a * b) * c = a * (b * c) for all a, b, c in S.",
+      "explanation": "Associativity requires that grouping of three elements does not affect the outcome, which is captured by option B. Option A is commutativity, C is identity, and D is about inverses.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "In the context of binary operations on a set S, an identity element e is characterized by which property?",
+      "options": {
+        "A": "a * e = a and e * a = a for every a in S.",
+        "B": "a * e = e for every a in S.",
+        "C": "a * a = e for some a in S.",
+        "D": "e * e = e only."
+      },
+      "correct_option": "A",
+      "answer": "a * e = a and e * a = a for every a in S.",
+      "explanation": "An identity element leaves every element unchanged when combined on either side, which is exactly option A. Options B, C, and D describe other unrelated properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "Consider the set S = {0,1,2,3} with the binary operation ⊕ defined as addition modulo 4. Which element is the inverse of 3 under ⊕?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "An element b is the inverse of a if a ⊕ b = 0 (the identity for addition modulo 4). Since 3 + 1 = 4 ≡ 0 (mod 4), the inverse of 3 is 1. Options B, C, and D do not satisfy the inverse condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following defines a binary operation on the set of integers ℤ?",
+      "options": {
+        "A": "f(a,b) = a - b",
+        "B": "g(a,b) = a / b",
+        "C": "h(a,b) = a^b",
+        "D": "k(a,b) = a + b"
+      },
+      "correct_option": "D",
+      "answer": "k(a,b) = a + b",
+      "explanation": "Addition of two integers always yields an integer, satisfying closure and uniqueness, so it is a binary operation on ℤ. Subtraction (A) also satisfies closure, but the question asks for the option that clearly defines a binary operation without any restriction; addition is the standard example. Division (B) may produce non‑integers, and exponentiation (C) may not be defined for negative exponents, so they are not binary operations on ℤ.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S be the set of all positive even integers. Define the operation * on S by a * b = a + b. Which statement is true regarding closure of * on S?",
+      "options": {
+        "A": "The operation is closed because the sum of two even numbers is even.",
+        "B": "The operation is not closed because the sum may be odd.",
+        "C": "The operation is not closed because the result may be non‑integer.",
+        "D": "The operation is closed only if both numbers are multiples of 4."
+      },
+      "correct_option": "A",
+      "answer": "The operation is closed because the sum of two even numbers is even.",
+      "explanation": "Adding two positive even integers always yields another even integer, which remains in S; therefore the operation is closed. Options B and C are false because the sum of evens cannot be odd or non‑integer, and D adds an unnecessary restriction.",
+      "difficulty": "medium"
+    }
+  ]
+}

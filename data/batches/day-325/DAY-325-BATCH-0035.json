@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "Consider the set S = {0,1,2,3} with the binary operation * defined by a * b = (a + b) mod 4. Which element of S serves as the identity for this operation?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "For an identity element e we need a * e = a and e * a = a for every a in S. Using the definition, a * 0 = (a+0) mod 4 = a and 0 * a = (0+a) mod 4 = a, so 0 satisfies both conditions. No other element leaves every a unchanged, therefore 0 is the identity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set S = {0,1,2,3,4,5} define the operation ∘ by a ∘ b = (a + b) mod 6. What is the inverse of the element 4 with respect to this operation?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "The identity for addition modulo 6 is 0 because a ∘ 0 = a. An element x is the inverse of 4 if 4 ∘ x = 0. Solving (4 + x) mod 6 = 0 gives x = 2. Hence 2 is the inverse of 4.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements about a binary operation on a set is FALSE?",
+      "options": {
+        "A": "It combines two elements of the set to produce another element of the same set.",
+        "B": "It must be associative.",
+        "C": "It must be closed on the set.",
+        "D": "It need not be commutative."
+      },
+      "correct_option": "B",
+      "answer": "It must be associative.",
+      "explanation": "A binary operation only requires closure: for any a, b in the set, a * b must also belong to the set. Associativity and commutativity are additional properties that may or may not hold. Therefore the claim that associativity is mandatory is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {0,1,2} and define a ⊙ b = a - b. Is the operation ⊙ closed on S?",
+      "options": {
+        "A": "Yes, because subtraction of any two elements stays within S.",
+        "B": "No, because subtraction can produce negative numbers not in S.",
+        "C": "Yes, because the result is always non‑negative.",
+        "D": "No, because the operation is not defined for all ordered pairs."
+      },
+      "correct_option": "B",
+      "answer": "No, because subtraction can produce negative numbers not in S.",
+      "explanation": "Closure requires that a ⊙ b belong to S for every a, b in S. For a = 0 and b = 2, 0 - 2 = -2, which is not an element of {0,1,2}. Hence the operation is not closed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "On the set of integers, consider the operations ⊕ defined by a ⊕ b = a + b and ⊗ defined by a ⊗ b = a - b. Which statement correctly describes their commutativity?",
+      "options": {
+        "A": "Both ⊕ and ⊗ are commutative.",
+        "B": "Neither ⊕ nor ⊗ is commutative.",
+        "C": "Only ⊕ is commutative.",
+        "D": "Only ⊗ is commutative."
+      },
+      "correct_option": "C",
+      "answer": "Only ⊕ is commutative.",
+      "explanation": "Addition is commutative because a + b = b + a for all integers. Subtraction is not commutative since a - b generally ≠ b - a (e.g., 5 - 2 = 3 while 2 - 5 = -3). Hence only ⊕ is commutative.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "Define a binary operation ★ on the set of real numbers by a ★ b = a + b + 1. Which of the following is true about the associativity of ★?",
+      "options": {
+        "A": "★ is not associative because the constant 1 disrupts the grouping.",
+        "B": "★ is associative because (a ★ b) ★ c = a ★ (b ★ c) for all real a, b, c.",
+        "C": "★ is not associative because the operation is not closed on ℝ.",
+        "D": "★ is associative only when a, b, c are integers."
+      },
+      "correct_option": "B",
+      "answer": "★ is associative because (a ★ b) ★ c = a ★ (b ★ c) for all real a, b, c.",
+      "explanation": "Compute (a ★ b) ★ c = (a + b + 1) + c + 1 = a + b + c + 2. Similarly, a ★ (b ★ c) = a + (b + c + 1) + 1 = a + b + c + 2. Both expressions are equal for any real numbers, so ★ is associative.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "For a binary operation * on a set S, an element e ∈ S is called an identity element if:",
+      "options": {
+        "A": "e * a = a for every a in S",
+        "B": "a * e = a for every a in S",
+        "C": "Both A and B",
+        "D": "Neither A nor B"
+      },
+      "correct_option": "C",
+      "answer": "Both A and B",
+      "explanation": "An identity must leave every element unchanged when combined on either side: e * a = a and a * e = a for all a in S. Both conditions are required, so option C is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the group (ℤ₅, +) where addition is performed modulo 5, what is the inverse of the element 3?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "The identity for addition modulo 5 is 0. An element x is the inverse of 3 if 3 + x ≡ 0 (mod 5). Solving gives x = 2 because 3 + 2 = 5 ≡ 0. Hence the inverse of 3 is 2.",
+      "difficulty": "easy"
+    }
+  ]
+}

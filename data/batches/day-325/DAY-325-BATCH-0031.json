@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following statements correctly defines a commutative binary operation on a set S?",
+      "options": {
+        "A": "For all a, b in S, a * b = b * a.",
+        "B": "For all a, b, c in S, (a * b) * c = a * (b * c).",
+        "C": "There exists an element e in S such that a * e = a for every a in S.",
+        "D": "For each a in S there exists b in S such that a * b = e."
+      },
+      "correct_option": "A",
+      "answer": "For all a, b in S, a * b = b * a.",
+      "explanation": "A commutative binary operation satisfies a * b = b * a for every ordered pair (a, b) in the set. Option B describes associativity, C describes an identity element, and D describes the existence of inverses. Hence, option A is the correct definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "For a binary operation * on a set S, which of the following expressions represents the associative property?",
+      "options": {
+        "A": "a * (b * c) = (a * b) * c",
+        "B": "a * b = b * a",
+        "C": "a * e = a for some e in S",
+        "D": "a * a^{-1} = e for each a in S"
+      },
+      "correct_option": "A",
+      "answer": "a * (b * c) = (a * b) * c",
+      "explanation": "The associative property states that the way in which three elements are grouped does not affect the result: a * (b * c) must equal (a * b) * c. Option B is commutativity, C is the identity property, and D describes inverses. Therefore, option A correctly captures associativity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "Consider the set S = {0,1,2,3} with the binary operation ⊕ defined by a ⊕ b = (a + b) mod 4. Which element of S serves as the identity for ⊕?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "An identity element e satisfies a ⊕ e = a for every a in S. Since (a + 0) mod 4 = a for all a, 0 is the identity. None of the other numbers leave every element unchanged under the operation, so the correct answer is 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set of non‑zero real numbers ℝ\\{0} with the binary operation of multiplication, what is the inverse of the element 5?",
+      "options": {
+        "A": "1/5",
+        "B": "-5",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "1/5",
+      "explanation": "For multiplication, the inverse of an element a is the number a^{-1} such that a·a^{-1}=1. The number that multiplied by 5 gives 1 is 1/5. Options B, C, and D do not satisfy the required condition, so the correct answer is 1/5.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements is NOT a correct description of a binary operation on a set S?",
+      "options": {
+        "A": "It assigns to each ordered pair (a,b) in S×S a unique element of S.",
+        "B": "It may assign more than one element of S to a given ordered pair.",
+        "C": "The result of the operation must belong to S.",
+        "D": "The operation is defined for every ordered pair of elements of S."
+      },
+      "correct_option": "B",
+      "answer": "It may assign more than one element of S to a given ordered pair.",
+      "explanation": "A binary operation must be well‑defined: each ordered pair (a,b) must produce exactly one element of the set. Option B violates this uniqueness requirement, making it an incorrect description. The other options correctly state the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let * be defined on the set of natural numbers ℕ by a * b = a - b. Does * satisfy the closure property on ℕ?",
+      "options": {
+        "A": "Yes, because the result is always a natural number.",
+        "B": "No, because subtraction can produce negative numbers not in ℕ.",
+        "C": "Yes, because subtraction is defined for all natural numbers.",
+        "D": "No, because the operation is not defined for a < b."
+      },
+      "correct_option": "B",
+      "answer": "No, because subtraction can produce negative numbers not in ℕ.",
+      "explanation": "Closure requires that the result of the operation stay within the set. Subtracting a larger number from a smaller one yields a negative integer, which is not a natural number. Hence the operation is not closed on ℕ. Option D mentions undefinedness, but subtraction is defined; the issue is the result leaving the set.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Consider two binary operations on the set of integers ℤ: (i) a ⊕ b = a + b, (ii) a ⊖ b = a - b. Which statement correctly compares their commutativity?",
+      "options": {
+        "A": "Both ⊕ and ⊖ are commutative.",
+        "B": "⊕ is commutative but ⊖ is not.",
+        "C": "⊖ is commutative but ⊕ is not.",
+        "D": "Neither ⊕ nor ⊖ is commutative."
+      },
+      "correct_option": "B",
+      "answer": "⊕ is commutative but ⊖ is not.",
+      "explanation": "Addition on integers satisfies a + b = b + a, so ⊕ is commutative. Subtraction does not satisfy a - b = b - a in general (e.g., 5 - 2 ≠ 2 - 5), so ⊖ is not commutative. Therefore option B correctly describes the comparison.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "Let * be a binary operation on ℝ defined by a * b = a + b + ab. Which of the following statements is true regarding the associativity of *?",
+      "options": {
+        "A": "* is associative for all real numbers.",
+        "B": "* is associative only when at least one of a, b, c equals 0.",
+        "C": "* is not associative in general.",
+        "D": "* is associative only for positive real numbers."
+      },
+      "correct_option": "A",
+      "answer": "* is associative for all real numbers.",
+      "explanation": "Compute (a * b) * c = a + b + ab + c + (a + b + ab)c = a + b + c + ab + ac + bc + abc. Similarly, a * (b * c) = a + (b + c + bc) + a(b + c + bc) = a + b + c + ab + ac + bc + abc. Both expressions are identical for any real a, b, c, proving associativity holds universally. Hence option A is correct; the other options impose unnecessary restrictions.",
+      "difficulty": "hard"
+    }
+  ]
+}

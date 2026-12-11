@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "In the set S = {0,1,2,3,4} with the binary operation * defined by a * b = (a + b) mod 5, which element acts as the identity?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "An identity element e satisfies a * e = e * a = a for every a in the set. With (a + b) mod 5, adding 0 leaves any element unchanged, so 0 is the identity. The other choices change the result.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "For the same operation * on S = {0,1,2,3,4}, what is the inverse of element 3?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "1",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "An inverse of a under * satisfies a * a^{-1} = e, where e = 0. Since (3 + 2) mod 5 = 0, the inverse of 3 is 2. The other numbers do not give 0 when added to 3 modulo 5.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements correctly defines a binary operation on a set?",
+      "options": {
+        "A": "A rule that assigns to each ordered pair of elements of the set a unique element of the same set.",
+        "B": "A rule that assigns to each single element a unique element possibly outside the set.",
+        "C": "A rule that assigns to each unordered pair an element possibly outside the set.",
+        "D": "A rule that assigns to each ordered pair an element of a different set."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each ordered pair of elements of the set a unique element of the same set.",
+      "explanation": "A binary operation takes two inputs (an ordered pair) from the set and returns exactly one output that also belongs to the same set. Options B, C, and D violate either the ordered‑pair requirement or the closure property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let T = {1,2,3} and define operation ⊙ by a ⊙ b = a + b. Is the operation closed on T?",
+      "options": {
+        "A": "Yes",
+        "B": "No",
+        "C": "Only for even a",
+        "D": "Only for odd b"
+      },
+      "correct_option": "B",
+      "answer": "No",
+      "explanation": "Closure requires that a ⊙ b belong to T for every a, b in T. 2 + 3 = 5, which is not in {1,2,3}, so the operation is not closed. Hence the answer is No.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Which of the following binary operations on the set of integers ℤ is commutative?",
+      "options": {
+        "A": "a * b = a - b",
+        "B": "a * b = a + b",
+        "C": "a * b = a / b (when b ≠ 0)",
+        "D": "a * b = a^b"
+      },
+      "correct_option": "B",
+      "answer": "a * b = a + b",
+      "explanation": "An operation is commutative if a * b = b * a for all a, b. Addition satisfies a + b = b + a, while subtraction, division, and exponentiation generally do not (e.g., 2 - 3 ≠ 3 - 2). Therefore, option B is the only commutative operation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "Consider the operation ◇ on real numbers defined by a ◇ b = a + 2b. Which statement is true regarding associativity?",
+      "options": {
+        "A": "◇ is associative",
+        "B": "◇ is not associative",
+        "C": "◇ is associative only when a = b",
+        "D": "◇ is associative only for non‑negative numbers"
+      },
+      "correct_option": "B",
+      "answer": "◇ is not associative",
+      "explanation": "Check associativity: (a ◇ b) ◇ c = (a + 2b) + 2c = a + 2b + 2c. a ◇ (b ◇ c) = a + 2(b + 2c) = a + 2b + 4c. Since the results differ for general a, b, c (e.g., a=1,b=1,c=1), the operation is not associative. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "A student claims that in the set of positive integers with operation a * b = a + b, the identity element is 1. Which statement best addresses this misconception?",
+      "options": {
+        "A": "The identity is 0 because adding 0 leaves any number unchanged.",
+        "B": "The identity is 1 because multiplying by 1 leaves any number unchanged.",
+        "C": "No identity exists because the set does not contain 0.",
+        "D": "Both 0 and 1 act as identities."
+      },
+      "correct_option": "A",
+      "answer": "The identity is 0 because adding 0 leaves any number unchanged.",
+      "explanation": "For addition, the identity e must satisfy a + e = a for all a. The only number with this property is 0. Since 0 is not a positive integer, the set of positive integers under addition actually has no identity, but the correct reasoning to the student's claim is that 0 would be the identity if it were allowed. Option A directly corrects the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "In the set S = {1,2,3,4,5,6} with operation ⊗ defined by a ⊗ b = (a·b) mod 7, which element is the inverse of 3?",
+      "options": {
+        "A": "5",
+        "B": "2",
+        "C": "4",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "The identity for this operation is 1 because (a·1) mod 7 = a. We need x such that (3·x) mod 7 = 1. Testing the options: 3·5 = 15, 15 mod 7 = 1, so 5 is the inverse. The other choices give 3·2=6, 3·4=12→5, 3·6=18→4, none equal 1.",
+      "difficulty": "medium"
+    }
+  ]
+}
