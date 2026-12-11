@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "Which of the following statements correctly defines the inverse of a function f?",
+      "options": {
+        "A": "The inverse function f⁻¹ swaps the roles of domain and range so that f⁻¹(f(x)) = x for every x in the domain of f.",
+        "B": "The inverse function is obtained by squaring the original function.",
+        "C": "The inverse function is the derivative of f.",
+        "D": "The inverse function is the same as the reciprocal 1/f(x)."
+      },
+      "correct_option": "A",
+      "answer": "The inverse function f⁻¹ swaps the roles of domain and range so that f⁻¹(f(x)) = x for every x in the domain of f.",
+      "explanation": "Option A states the defining property of an inverse function: composing f with its inverse in either order returns the original input. Options B, C and D describe unrelated operations (squaring, differentiation, reciprocal) and are not definitions of an inverse function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Given f(x)=2x+3 and g(x)=(x-3)/2, which statement is true?",
+      "options": {
+        "A": "g is the inverse of f because f(g(x))=x and g(f(x))=x for all x.",
+        "B": "g is not the inverse of f because their composition does not equal x.",
+        "C": "g is the inverse of f only for x>0.",
+        "D": "g is the reciprocal of f."
+      },
+      "correct_option": "A",
+      "answer": "g is the inverse of f because f(g(x))=x and g(f(x))=x for all x.",
+      "explanation": "Substituting g into f: f(g(x))=2[(x-3)/2]+3 = x-3+3 = x. Substituting f into g: g(f(x)) = (2x+3-3)/2 = 2x/2 = x. Both compositions give x, confirming g is the inverse. The other options are incorrect for the reasons stated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "The graphs of a function f and its inverse f⁻¹ are always symmetric with respect to which line?",
+      "options": {
+        "A": "y = x",
+        "B": "y = -x",
+        "C": "y = 0",
+        "D": "x = 0"
+      },
+      "correct_option": "A",
+      "answer": "y = x",
+      "explanation": "Reflecting a point (a,b) across the line y = x yields (b,a). Since the inverse swaps the input and output, the two graphs are mirror images about y = x. The other lines do not produce this swapping relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand inverse relation",
+      "question": "In a school, each student is assigned a unique locker number. The relation S→L maps each student to his/her locker. Which statement correctly describes the inverse relation L→S?",
+      "options": {
+        "A": "It maps each locker to the student who uses it, establishing a one‑to‑one correspondence.",
+        "B": "It maps each locker to all students who could possibly use it.",
+        "C": "It maps each student to multiple lockers.",
+        "D": "It does not exist because the original relation is not a function."
+      },
+      "correct_option": "A",
+      "answer": "It maps each locker to the student who uses it, establishing a one‑to‑one correspondence.",
+      "explanation": "Since each locker is assigned to exactly one student, the inverse relation assigns that unique student back to the locker, forming a proper inverse relation. Options B and C misrepresent the one‑to‑one nature, and D is false because the original mapping is indeed a function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Determine whether an inverse function exists",
+      "question": "Consider f(x)=x² defined for all real x. Which statement is correct regarding the existence of an inverse function?",
+      "options": {
+        "A": "An inverse function exists for all real numbers.",
+        "B": "No inverse function exists because f is not one‑to‑one on ℝ.",
+        "C": "An inverse exists only if we restrict the domain to x≥0.",
+        "D": "The inverse is given by f⁻¹(x)=√x for all x."
+      },
+      "correct_option": "B",
+      "answer": "No inverse function exists because f is not one‑to‑one on ℝ.",
+      "explanation": "A function must be one‑to‑one to have an inverse on its entire domain. f(x)=x² fails the horizontal line test on ℝ, so no global inverse exists. Option C describes a possible restriction, but the question asks about the unrestricted case. Options A and D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Find inverse functions",
+      "question": "If f(x)=\\frac{3x-5}{2}, what is f⁻¹(x)?",
+      "options": {
+        "A": "\\frac{2x+5}{3}",
+        "B": "\\frac{3x+5}{2}",
+        "C": "\\frac{2x-5}{3}",
+        "D": "\\frac{3x-5}{2}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{2x+5}{3}",
+      "explanation": "Set y = (3x-5)/2. Solve for x: 2y = 3x-5 ⇒ 3x = 2y+5 ⇒ x = (2y+5)/3. Replacing y with x gives f⁻¹(x) = (2x+5)/3, which is option A. The other options arise from algebraic mistakes such as not isolating x correctly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Verify inverse relationships",
+      "question": "Which of the following pairs of functions are inverses of each other?",
+      "options": {
+        "A": "f(x)=2x+1 and g(x)=\\frac{x-1}{2}",
+        "B": "f(x)=x^{2} and g(x)=x^{2}",
+        "C": "f(x)=\\frac{1}{x} and g(x)=-\\frac{1}{x}",
+        "D": "f(x)=e^{x} and g(x)=x^{2}"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=2x+1 and g(x)=\\frac{x-1}{2}",
+      "explanation": "For option A, composing f(g(x)) = 2[(x-1)/2]+1 = x-1+1 = x and g(f(x)) = (2x+1-1)/2 = x, confirming they are inverses. Options B, C, and D do not satisfy the composition identity: B gives the same function, C gives a negative sign, and D pairs exponential with a quadratic, which are not inverses.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01391",
+      "learning_point": "Understand graph relationship between function and inverse",
+      "question": "The graph of a function f passes through the point (2,5). Which point must necessarily lie on the graph of its inverse f⁻¹?",
+      "options": {
+        "A": "(5,2)",
+        "B": "(2,-5)",
+        "C": "(-5,2)",
+        "D": "(5,-2)"
+      },
+      "correct_option": "A",
+      "answer": "(5,2)",
+      "explanation": "If (a,b) lies on f, then by definition of the inverse, (b,a) lies on f⁻¹ because the roles of input and output are swapped. Hence (5,2) must be on the inverse graph. The other points do not reflect this swapping relationship.",
+      "difficulty": "hard"
+    }
+  ]
+}
