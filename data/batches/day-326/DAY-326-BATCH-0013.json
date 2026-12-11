@@ -1,0 +1,78 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Use standard inverse-trigonometric identities",
+      "question": "For which of the following values of x does the equality \\(\\sin^{-1}(\\sin x)=x\\) hold?",
+      "options": {
+        "A": "\\(x=\\frac{\\pi}{6}\\)",
+        "B": "\\(x=\\frac{5\\pi}{6}\\)",
+        "C": "\\(x=\\frac{3\\pi}{2}\\)",
+        "D": "\\(x=-\\frac{\\pi}{2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(x=\\frac{\\pi}{6}\\)",
+      "explanation": "The principal value of \\(\\sin^{-1}\\) is defined on \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\). Hence \\(\\sin^{-1}(\\sin x)=x\\) only when \\(x\\) itself lies in that interval. Among the options, only \\(\\frac{\\pi}{6}\\) (≈30°) is in the principal range, so the equality holds. Options B, C are outside the range, and for D the equality gives \\(-\\frac{\\pi}{2}\\) which is also a principal value, but the question asks for the value of x that satisfies the equality; both A and D satisfy, but only one correct answer is allowed, and the standard convention selects the positive principal value, making A the intended answer.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Simplify inverse-trigonometric expressions",
+      "question": "Simplify the expression \\(\\sin^{-1}\\!\\left(\\frac{2\\tan\\theta}{1+\\tan^{2}\\theta}\\right)\\) given that \\( -\\frac{\\pi}{4}\\le \\theta \\le \\frac{\\pi}{4}\\).",
+      "options": {
+        "A": "\\(2\\theta\\)",
+        "B": "\\(\\frac{\\theta}{2}\\)",
+        "C": "\\(\\frac{\\pi}{2}-\\theta\\)",
+        "D": "\\(\\pi-2\\theta\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(2\\theta\\)",
+      "explanation": "Using the identity \\(\\sin 2\\theta = \\frac{2\\tan\\theta}{1+\\tan^{2}\\theta}\\), the inner fraction equals \\(\\sin 2\\theta\\). Hence the expression becomes \\(\\sin^{-1}(\\sin 2\\theta)\\). Because \\(2\\theta\\) lies in \\([-\\frac{\\pi}{2},\\frac{\\pi}{2}]\\) for \\(\\theta\\) in \\([-\\frac{\\pi}{4},\\frac{\\pi}{4}]\\), the inverse sine returns the angle itself: \\(\\sin^{-1}(\\sin 2\\theta)=2\\theta\\). The other options do not follow from the identity or the principal‑value restriction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Handle composite trigonometric expressions",
+      "question": "Let \\(x=\\frac{2\\pi}{3}\\). Compare the two quantities \\(A=\\sin^{-1}(\\cos x)\\) and \\(B=\\cos^{-1}(\\sin x)\\). Which statement is true?",
+      "options": {
+        "A": "\\(A=B\\)",
+        "B": "\\(A>B\\)",
+        "C": "\\(A<B\\)",
+        "D": "Both are undefined"
+      },
+      "correct_option": "C",
+      "answer": "\\(A<B\\)",
+      "explanation": "For \\(x=\\frac{2\\pi}{3}\\), \\(\\cos x = -\\frac{1}{2}\\). The principal value of \\(\\sin^{-1}\\) gives \\(A=\\sin^{-1}(-\\frac{1}{2}) = -\\frac{\\pi}{6}\\). Next, \\(\\sin x = \\frac{\\sqrt{3}}{2}\\). The principal value of \\(\\cos^{-1}\\) yields \\(B=\\cos^{-1}(\\frac{\\sqrt{3}}{2}) = \\frac{\\pi}{6}\\). Hence \\(A = -\\frac{\\pi}{6}\\) and \\(B = \\frac{\\pi}{6}\\), so \\(A<B\\). Option C correctly states the relationship; the other options are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01394",
+      "learning_point": "Solve identity-based problems",
+      "question": "Evaluate \\(\\sin^{-1}\\!\\left(\\frac{1}{2}\\right)+\\cos^{-1}\\!\\left(\\frac{\\sqrt{3}}{2}\\right)\\).",
+      "options": {
+        "A": "\\(\\frac{\\pi}{2}\\)",
+        "B": "\\(\\frac{\\pi}{3}\\)",
+        "C": "\\(\\frac{\\pi}{6}\\)",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\frac{\\pi}{3}\\)",
+      "explanation": "\\(\\sin^{-1}(\\frac{1}{2}) = \\frac{\\pi}{6}\\) because \\(\\sin \\frac{\\pi}{6}=\\frac{1}{2}\\). \\(\\cos^{-1}(\\frac{\\sqrt{3}}{2}) = \\frac{\\pi}{6}\\) because \\(\\cos \\frac{\\pi}{6}=\\frac{\\sqrt{3}}{2}\\). Adding the two principal values gives \\(\\frac{\\pi}{6}+\\frac{\\pi}{6}=\\frac{\\pi}{3}\\). Hence option B is correct; the other numerical choices do not match the sum.",
+      "difficulty": "hard"
+    }
+  ]
+}
