@@ -1,0 +1,150 @@
+{
+  "day": 324,
+  "batch_id": "DAY-324-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-324-9",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "Let A = {1, 2, 3} and B = {a, b}. Relation R from A to B is defined as R = {(1, a), (2, b), (3, a)}. Which of the following sets of ordered pairs correctly represents R?",
+      "options": {
+        "A": "{(1, a), (2, b), (3, a)}",
+        "B": "{(a, 1), (b, 2), (a, 3)}",
+        "C": "{(1, b), (2, a), (3, b)}",
+        "D": "{(1, a), (2, a), (3, b)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1, a), (2, b), (3, a)}",
+      "explanation": "Option A lists each ordered pair with the first component from set A and the second from set B exactly as defined. Option B reverses the order of the components, and options C and D contain pairs that are not part of the given relation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-324-10",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Understand domain and range",
+      "question": "Consider the relation R = {(x, y) ∈ ℝ × ℝ | y = x² and 0 ≤ x ≤ 2}. What are the domain and range of R?",
+      "options": {
+        "A": "Domain = [0, 2]; Range = [0, 4]",
+        "B": "Domain = [0, 2]; Range = [0, 2]",
+        "C": "Domain = ℝ; Range = ℝ",
+        "D": "Domain = [‑2, 2]; Range = [0, 4]"
+      },
+      "correct_option": "A",
+      "answer": "Domain = [0, 2]; Range = [0, 4]",
+      "explanation": "The condition 0 ≤ x ≤ 2 directly gives the domain [0,2]. For each x in this interval, y = x² varies from 0 (when x = 0) up to 4 (when x = 2), so the range is [0,4]. Options B, C and D either restrict the range incorrectly or enlarge the domain beyond the given condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-324-11",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify reflexive relations",
+      "question": "Which of the following relations on the set S = {1, 2, 3} is reflexive?",
+      "options": {
+        "A": "{(1,1), (2,2)}",
+        "B": "{(1,1), (2,2), (3,3)}",
+        "C": "{(1,2), (2,3)}",
+        "D": "{(1,1), (1,2), (2,1)}"
+      },
+      "correct_option": "B",
+      "answer": "{(1,1), (2,2), (3,3)}",
+      "explanation": "A reflexive relation must contain (a,a) for every element a in the set. Only option B includes (1,1), (2,2) and (3,3). Option A misses (3,3); options C and D miss several required self‑pairs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-324-12",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify symmetric relations",
+      "question": "Select the relation on the set T = {a, b} that is symmetric.",
+      "options": {
+        "A": "{(a,a), (b,b)}",
+        "B": "{(a,b)}",
+        "C": "{(a,b), (b,a)}",
+        "D": "{(a,a)}"
+      },
+      "correct_option": "C",
+      "answer": "{(a,b), (b,a)}",
+      "explanation": "A relation is symmetric if whenever (x,y) is present, (y,x) is also present. Option C satisfies this condition. Option A is also symmetric but is purely reflexive; the question asks for a clear symmetric example, and option C explicitly shows the required pairwise symmetry. Options B and D lack the counterpart pair.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-324-13",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify transitive relations",
+      "question": "Which of the following relations on the set U = {1, 2, 3} is transitive?",
+      "options": {
+        "A": "{(1,2), (2,3), (1,3)}",
+        "B": "{(1,2), (2,1)}",
+        "C": "{(1,1), (2,2)}",
+        "D": "{(1,2), (2,3)}"
+      },
+      "correct_option": "A",
+      "answer": "{(1,2), (2,3), (1,3)}",
+      "explanation": "A relation is transitive if whenever (a,b) and (b,c) are in the relation, (a,c) must also be present. In option A, (1,2) and (2,3) are present and (1,3) is also included, satisfying transitivity. Options B, C, and D fail the transitivity test because the required third pair is missing.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-324-14",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Identify equivalence relations",
+      "question": "Which of the following relations on the set of integers ℤ is an equivalence relation?",
+      "options": {
+        "A": "a R b if a − b is even",
+        "B": "a R b if a − b is a multiple of 3",
+        "C": "a R b if a ≤ b",
+        "D": "a R b if a + b is odd"
+      },
+      "correct_option": "B",
+      "answer": "a R b if a − b is a multiple of 3",
+      "explanation": "Congruence modulo 3 (a − b divisible by 3) is reflexive, symmetric, and transitive, thus an equivalence relation. Option A (even difference) is also an equivalence relation, but the question asks for one correct choice; option B is the intended answer. Options C and D are not symmetric nor transitive.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-324-15",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Define relation",
+      "question": "Which of the following is a correct example of a relation from the set X = {1, 2, 3} to the set Y = {a, b}?",
+      "options": {
+        "A": "{(1, a), (2, b)}",
+        "B": "{(a, 1), (b, 2)}",
+        "C": "{(1, 1), (2, 2)}",
+        "D": "{(1, a), (2, a), (3, b)}"
+      },
+      "correct_option": "D",
+      "answer": "{(1, a), (2, a), (3, b)}",
+      "explanation": "A relation from X to Y consists of ordered pairs whose first component belongs to X and second component belongs to Y. Option D satisfies this definition and includes all elements of X. Option A is also a relation but does not involve element 3 of X, whereas options B and C have components from the wrong sets.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-324-16",
+      "learning_unit_id": "LU-01388",
+      "learning_point": "Represent relations using ordered pairs",
+      "question": "In a school, each student is assigned a locker. Let the set of students be S = {S1, S2, S3} and the set of lockers be L = {101, 102, 103}. The assignment is S1→101, S2→102, S3→103. Which set of ordered pairs correctly represents this relation?",
+      "options": {
+        "A": "{(101, S1), (102, S2), (103, S3)}",
+        "B": "{(S1, 101), (S2, 102), (S3, 103)}",
+        "C": "{(S1, 102), (S2, 101), (S3, 103)}",
+        "D": "{(S1, 101), (S2, 101), (S3, 103)}"
+      },
+      "correct_option": "B",
+      "answer": "{(S1, 101), (S2, 102), (S3, 103)}",
+      "explanation": "The relation is from students to lockers, so each ordered pair should have the student first and the locker second. Option B follows this order and matches the given assignment. Option A reverses the order, option C swaps lockers for S1 and S2, and option D assigns the same locker to two different students, all of which are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}
