@@ -1,0 +1,78 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements correctly defines a binary operation on a set S?",
+      "options": {
+        "A": "A rule that assigns to each ordered pair (a,b) of elements of S a unique element of S.",
+        "B": "A rule that assigns to each element a of S a unique element of S.",
+        "C": "A rule that assigns to each unordered pair {a,b} of elements of S a unique element of S.",
+        "D": "A rule that assigns to each ordered pair (a,b) of elements of S an element possibly outside S."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to each ordered pair (a,b) of elements of S a unique element of S.",
+      "explanation": "A binary operation on a set S must take two elements (an ordered pair) from S and return exactly one element that also belongs to S. Option A captures this definition. Option B describes a unary operation, C ignores order, and D violates the closure requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {0,1,2,3} and define a binary operation * on S by a * b = (a + b) mod 4. Which statement about the closure of * on S is correct?",
+      "options": {
+        "A": "The operation is not closed because 3*3 = 6 which is not in S.",
+        "B": "The operation is closed because the result of (a+b) mod 4 always belongs to S.",
+        "C": "The operation is closed only for even elements of S.",
+        "D": "The operation is not closed because the operation can produce negative numbers."
+      },
+      "correct_option": "B",
+      "answer": "The operation is closed because the result of (a+b) mod 4 always belongs to S.",
+      "explanation": "For any a,b in S, (a+b) mod 4 yields a remainder 0,1,2, or 3, which are precisely the elements of S. Hence the operation never produces a value outside S, satisfying closure. Options A, C, and D are incorrect for the reasons stated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "Consider the following binary operations on the set of real numbers ℝ:\n\nI. a ⊕ b = a - b\nII. a ⊗ b = a + b\n\nWhich statement is true regarding commutativity?",
+      "options": {
+        "A": "Both ⊕ and ⊗ are commutative.",
+        "B": "Only ⊕ is commutative.",
+        "C": "Only ⊗ is commutative.",
+        "D": "Neither ⊕ nor ⊗ is commutative."
+      },
+      "correct_option": "C",
+      "answer": "Only ⊗ is commutative.",
+      "explanation": "For ⊗, a + b = b + a for all real a,b, so it is commutative. For ⊕, a - b ≠ b - a in general (e.g., 5-2 ≠ 2-5), so ⊕ is not commutative. Hence only the addition operation ⊗ is commutative. Options A, B, and D are therefore false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "On the set of positive integers, define a binary operation ◇ by a ◇ b = a + 2b. Determine whether ◇ is associative.",
+      "options": {
+        "A": "Yes, because (a ◇ b) ◇ c = a ◇ (b ◇ c) for all a,b,c.",
+        "B": "No, because (a ◇ b) ◇ c = a + 2b + 2c while a ◇ (b ◇ c) = a + 2(b + 2c) which are not equal in general.",
+        "C": "Yes, because addition is associative and the operation is a linear combination.",
+        "D": "No, because the operation is not closed on positive integers."
+      },
+      "correct_option": "B",
+      "answer": "No, because (a ◇ b) ◇ c = a + 2b + 2c while a ◇ (b ◇ c) = a + 2(b + 2c) which are not equal in general.",
+      "explanation": "Compute (a ◇ b) ◇ c = (a + 2b) + 2c = a + 2b + 2c. Compute a ◇ (b ◇ c) = a + 2(b + 2c) = a + 2b + 4c. Since 2c ≠ 4c for c>0, the two expressions differ, so ◇ is not associative. Option B states this correctly. Option A incorrectly claims associativity, C misapplies associativity of addition, and D is wrong because the operation does stay within positive integers.",
+      "difficulty": "hard"
+    }
+  ]
+}

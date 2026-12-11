@@ -1,0 +1,150 @@
+{
+  "day": 325,
+  "batch_id": "DAY-325-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01392-MCQ-73",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements correctly defines a binary operation on a set S?",
+      "options": {
+        "A": "A rule that assigns to every ordered pair (a, b) of elements of S a unique element c that also belongs to S.",
+        "B": "A rule that assigns to each single element a of S another element of S.",
+        "C": "A subset of the Cartesian product S × S.",
+        "D": "A mapping from S to the set of real numbers."
+      },
+      "correct_option": "A",
+      "answer": "A rule that assigns to every ordered pair (a, b) of elements of S a unique element c that also belongs to S.",
+      "explanation": "A binary operation takes two inputs from the same set and produces a single output that must also lie in that set, satisfying closure. Option B describes a unary operation, C describes a relation, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "LU-01392-MCQ-74",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {0,1,2,3} and define a * b = (a + b) mod 4. Is the operation * closed on S?",
+      "options": {
+        "A": "Yes, because the result of (a + b) mod 4 is always an element of S.",
+        "B": "No, because some sums exceed 3.",
+        "C": "Yes, but only when a = b.",
+        "D": "No, because the operation is not defined for a = 0."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the result of (a + b) mod 4 is always an element of S.",
+      "explanation": "The modulo 4 operation always yields a remainder 0,1,2, or 3, which are exactly the elements of S. Hence the set is closed under *. Options B, C, and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "LU-01392-MCQ-75",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand commutative operations",
+      "question": "For integers, define a ⊕ b = a - b. Which of the following is true about the operation ⊕?",
+      "options": {
+        "A": "⊕ is commutative for all integer pairs.",
+        "B": "⊕ is not commutative; a ⊕ b ≠ b ⊕ a in general.",
+        "C": "⊕ is commutative only when a = b.",
+        "D": "⊕ is commutative only for non‑negative integers."
+      },
+      "correct_option": "B",
+      "answer": "⊕ is not commutative; a ⊕ b ≠ b ⊕ a in general.",
+      "explanation": "Subtraction depends on order: e.g., 5 ⊖ 3 = 2 while 3 ⊖ 5 = -2, so the results differ. Hence the operation is not commutative. Option C is true only for a = b (both give 0) but does not make the operation commutative overall. Options A and D are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01392-MCQ-76",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Understand associative operations",
+      "question": "On the set of all finite strings over the alphabet {a,b}, define the operation ◇ as concatenation: X ◇ Y = XY. Which statement correctly describes the associativity of ◇?",
+      "options": {
+        "A": "◇ is associative; (X ◇ Y) ◇ Z = X ◇ (Y ◇ Z) for all strings X, Y, Z.",
+        "B": "◇ is not associative; the order of concatenation changes the result.",
+        "C": "◇ is associative only when at least one of the strings is empty.",
+        "D": "◇ is associative only for strings of equal length."
+      },
+      "correct_option": "A",
+      "answer": "◇ is associative; (X ◇ Y) ◇ Z = X ◇ (Y ◇ Z) for all strings X, Y, Z.",
+      "explanation": "String concatenation groups without affecting the final string: (XY)Z = X(YZ). Therefore ◇ satisfies associativity for any strings. Options B, C, and D incorrectly claim restrictions that do not exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01392-MCQ-77",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify identity elements",
+      "question": "Consider the operation × defined on the set {1,2,3,4} as ordinary multiplication modulo 5. Which element acts as the identity for this operation?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "An identity e satisfies e × a ≡ a (mod 5) for every a in the set. Since 1×a ≡ a (mod 5) for all a, 1 is the identity. Multiplying by 2, 3, or 4 changes the result modulo 5, so they are not identities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01392-MCQ-78",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Identify inverses under an operation",
+      "question": "On the set S = {0,1,2,3,4} with the operation ⊕ defined as a ⊕ b = (a + b) mod 5, which element is the inverse of 2 under ⊕?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "1"
+      },
+      "correct_option": "B",
+      "answer": "3",
+      "explanation": "An inverse x of 2 satisfies 2 ⊕ x ≡ 0 (mod 5). Solving 2 + x ≡ 0 (mod 5) gives x ≡ 3. Hence 3 is the inverse. Options A, C, and D do not satisfy the condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "LU-01392-MCQ-79",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Define binary operation",
+      "question": "Which of the following statements correctly distinguishes a binary operation from a relation on a set S?",
+      "options": {
+        "A": "A binary operation assigns a unique element of S to each ordered pair (a, b) in S×S, whereas a relation is simply a subset of S×S.",
+        "B": "A binary operation is a subset of S×S, while a relation maps each pair to a single element of S.",
+        "C": "Both a binary operation and a relation are subsets of S×S, but only the operation must be symmetric.",
+        "D": "A binary operation must be commutative, while a relation need not be."
+      },
+      "correct_option": "A",
+      "answer": "A binary operation assigns a unique element of S to each ordered pair (a, b) in S×S, whereas a relation is simply a subset of S×S.",
+      "explanation": "A binary operation is a function from S×S to S, guaranteeing a single output for each pair. A relation merely indicates which pairs are related, without providing an output element. Options B, C, and D mischaracterize the definitions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01392-MCQ-80",
+      "learning_unit_id": "LU-01392",
+      "learning_point": "Check closure",
+      "question": "Let S = {1,2,3,4,5} and define a ⋆ b = a^b (exponentiation). Which of the following statements is true regarding the closure of ⋆ on S?",
+      "options": {
+        "A": "S is closed under ⋆ because a^b is always an element of S.",
+        "B": "S is not closed under ⋆; for example, 2^3 = 8 ∉ S.",
+        "C": "S is closed under ⋆ only when a = 1.",
+        "D": "Closure cannot be determined without knowing the exponentiation rule."
+      },
+      "correct_option": "B",
+      "answer": "S is not closed under ⋆; for example, 2^3 = 8 ∉ S.",
+      "explanation": "Closure requires that the result of the operation stay within the set. Since 2^3 = 8, which is not in S, the set fails closure. Option A is false, C is irrelevant to overall closure, and D is incorrect because the rule is standard exponentiation.",
+      "difficulty": "hard"
+    }
+  ]
+}
