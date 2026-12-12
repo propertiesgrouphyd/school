@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following statements correctly describes the effect on the value of a determinant when (i) two rows are interchanged, and (ii) a multiple of one row is added to another row?",
+      "options": {
+        "A": "Interchanging two rows multiplies the determinant by -1; adding a multiple of one row to another leaves the determinant unchanged.",
+        "B": "Interchanging two rows leaves the determinant unchanged; adding a multiple of one row to another multiplies the determinant by -1.",
+        "C": "Both operations multiply the determinant by -1.",
+        "D": "Both operations leave the determinant unchanged."
+      },
+      "correct_option": "A",
+      "answer": "Interchanging two rows multiplies the determinant by -1; adding a multiple of one row to another leaves the determinant unchanged.",
+      "explanation": "Swapping two rows changes the sign of the determinant (multiplies by -1). Adding a scalar multiple of one row to another row is a type of elementary row operation that does not alter the determinant's value. Therefore option A correctly captures both effects, while the other options misstate the properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Using determinant properties, find the value of the determinant \\(|2\\;4\\;6;\\;1\\;0\\;1;\\;3\\;6\\;9|\\).",
+      "options": {
+        "A": "0",
+        "B": "12",
+        "C": "-12",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Factor 2 from the first row: det = 2·det\\(|1\\;2\\;3;\\;1\\;0\\;1;\\;3\\;6\\;9|\\). Computing the 3×3 determinant gives 0 (the rows are linearly dependent). Hence the original determinant equals 2·0 = 0. Option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplify the determinant \\(D = \\begin{vmatrix}1&2&3&4\\\\2&4&6&8\\\\3&6&9&12\\\\4&8&12&16\\end{vmatrix}\\) and state its value.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Each row of the matrix is a multiple of the first row (Row2 = 2·Row1, Row3 = 3·Row1, Row4 = 4·Row1). A determinant with linearly dependent rows is zero. Therefore D = 0, making option A correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "The area of a triangle with vertices A(1,2), B(4,6) and C(7,10) equals \\(\\frac12\\) times the absolute value of the determinant \\(\\begin{vmatrix}1&2&1\\\\4&6&1\\\\7&10&1\\end{vmatrix}\\). Evaluate this determinant efficiently to find the area.",
+      "options": {
+        "A": "0",
+        "B": "6",
+        "C": "12",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Subtract the first row from the second and third rows: \\(R_2\\to R_2-R_1 = (3,4,0)\\) and \\(R_3\\to R_3-R_1 = (6,8,0)\\). The determinant becomes \\(\\begin{vmatrix}1&2&1\\\\3&4&0\\\\6&8&0\\end{vmatrix}\\). Expanding along the third column (only the first row has a non‑zero entry) gives \\(1\\times(3\\times8-4\\times6)=0\\). Hence the determinant is 0, so the triangle’s area is 0, indicating the points are collinear. Option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Identify the incorrect statement about the effect of elementary row operations on a determinant.",
+      "options": {
+        "A": "Swapping two rows changes the sign of the determinant.",
+        "B": "Multiplying a row by a scalar k multiplies the determinant by k.",
+        "C": "Adding a multiple of one row to another row leaves the determinant unchanged.",
+        "D": "Adding a multiple of one row to another row multiplies the determinant by that multiple."
+      },
+      "correct_option": "D",
+      "answer": "Adding a multiple of one row to another row multiplies the determinant by that multiple.",
+      "explanation": "Options A, B, and C correctly describe the three elementary row operations: swapping rows changes sign, scaling a row scales the determinant by the same factor, and adding a multiple of one row to another does not affect the determinant. Option D falsely claims the determinant is multiplied, which is a common misconception, making it the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Using determinant properties, what is the value of a determinant that contains two identical rows?",
+      "options": {
+        "A": "0",
+        "B": "A non‑zero constant depending on other entries",
+        "C": "It cannot be determined without further calculation",
+        "D": "It equals the product of the diagonal elements"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "One of the fundamental properties of determinants states that if any two rows (or columns) are identical, the determinant is zero because the rows are linearly dependent. Hence the correct answer is 0, option A. The other options contradict this property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Consider the two determinants:\n\\(D_1 = \\begin{vmatrix}1&2&3\\\\2&4&6\\\\3&6&9\\end{vmatrix}\\) and \\(D_2 = \\begin{vmatrix}1&2&3\\\\4&5&6\\\\7&8&10\\end{vmatrix}\\). Which one can be simplified to a non‑zero value after applying appropriate row and column operations, and why?",
+      "options": {
+        "A": "Only D₁ can be simplified to a non‑zero value.",
+        "B": "Only D₂ can be simplified to a non‑zero value.",
+        "C": "Both D₁ and D₂ simplify to non‑zero values.",
+        "D": "Neither D₁ nor D₂ simplifies to a non‑zero value."
+      },
+      "correct_option": "B",
+      "answer": "Only D₂ can be simplified to a non‑zero value.",
+      "explanation": "D₁ has rows that are multiples of each other (Row2 = 2·Row1, Row3 = 3·Row1), making it singular; its determinant is 0 regardless of operations. D₂ has linearly independent rows; after row‑column reductions it retains a non‑zero determinant (its value is 1). Therefore only D₂ can be simplified to a non‑zero value, making option B correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\(D = \\begin{vmatrix}1&2&0&0\\\\3&4&0&0\\\\0&0&5&6\\\\0&0&7&8\\end{vmatrix}\\) efficiently using determinant properties.",
+      "options": {
+        "A": "4",
+        "B": "-4",
+        "C": "0",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "4",
+      "explanation": "The matrix is block‑diagonal, consisting of two 2×2 blocks. The determinant of a block‑diagonal matrix equals the product of the determinants of its blocks. \\(\\det\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}=1\\times4-2\\times3=-2\\). \\(\\det\\begin{pmatrix}5&6\\\\7&8\\end{pmatrix}=5\\times8-6\\times7=-2\\). Multiplying the two results gives \\((-2)\\times(-2)=4\\). Hence D = 4, which corresponds to option A.",
+      "difficulty": "hard"
+    }
+  ]
+}

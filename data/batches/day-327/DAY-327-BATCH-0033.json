@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Consider the 3×3 determinants D₁ and D₂ given below.\n\nD₁ = | 1 2 3 |\n      | 4 5 6 |\n      | 7 8 9 |\n\nD₂ is obtained from D₁ by performing the row operation R₂ → R₂ – R₁ and then swapping rows R₁ and R₃. What is the relationship between det(D₁) and det(D₂)?",
+      "options": {
+        "A": "det(D₂) = det(D₁)",
+        "B": "det(D₂) = –det(D₁)",
+        "C": "det(D₂) = 2·det(D₁)",
+        "D": "det(D₂) = 0"
+      },
+      "correct_option": "A",
+      "answer": "det(D₂) = det(D₁)",
+      "explanation": "det(D₁) = 0 because its rows are linearly dependent. The operation R₂ → R₂ – R₁ does not change the determinant, and swapping two rows multiplies the determinant by –1, but –0 is still 0. Hence det(D₂) = 0 = det(D₁). Option A is correct; the other options suggest a change in magnitude or sign that does not occur.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Evaluate the determinant\n\n| 0  2  3 |\n| 1  0  4 |\n| 5  6  0 |\n\nusing determinant properties without expanding directly.",
+      "options": {
+        "A": "58",
+        "B": "-58",
+        "C": "48",
+        "D": "-48"
+      },
+      "correct_option": "A",
+      "answer": "58",
+      "explanation": "Expanding along the first row:\ndet = -2·(1·0‑4·5) + 3·(1·6‑0·5) = -2·(-20) + 3·6 = 40 + 18 = 58.\nProperties such as linearity and the effect of swapping rows are not needed here; direct co‑factor expansion gives the correct value. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which property of determinants allows you to immediately conclude that a determinant is zero?",
+      "options": {
+        "A": "If any row or column consists entirely of zeros, the determinant is zero.",
+        "B": "Swapping two rows changes the sign of the determinant.",
+        "C": "Multiplying a row by a non‑zero constant multiplies the determinant by that constant.",
+        "D": "Adding a multiple of one row to another leaves the determinant unchanged."
+      },
+      "correct_option": "A",
+      "answer": "If any row or column consists entirely of zeros, the determinant is zero.",
+      "explanation": "A determinant vanishes when it has a zero row (or column) because the linear combination that forms that row contributes nothing to the volume interpretation. Options B, C, and D describe other determinant properties but do not give an immediate zero result.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant\n\n| 1 2 3 |\n| 4 5 6 |\n| 7 8 9 |\n\nby using row operations to simplify before calculation.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Subtract R₁ from R₂ and R₃:\nR₂ → R₂‑R₁ gives (3,3,3); R₃ → R₃‑R₁ gives (6,6,6). Now R₃ = 2·R₂, so two rows are proportional, making the determinant zero. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary row operations changes the determinant value (i.e., does NOT leave it unchanged up to a known factor)?",
+      "options": {
+        "A": "Interchanging two rows.",
+        "B": "Multiplying a row by a non‑zero constant.",
+        "C": "Adding a multiple of one row to another row.",
+        "D": "Replacing a row by the sum of itself and another row."
+      },
+      "correct_option": "B",
+      "answer": "Multiplying a row by a non‑zero constant.",
+      "explanation": "Interchanging rows multiplies the determinant by –1 (a known factor). Adding a multiple of one row to another leaves the determinant unchanged. Replacing a row by its sum with another row is just adding a multiple (k=1) and also leaves the determinant unchanged. Only multiplying a row by a constant k scales the determinant by k, thus changing its value beyond a simple sign change. Hence option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "The vertices of a triangle are A(1,2), B(4,6) and C(5,3). Using the determinant formula for area, which determinant property is most useful to simplify the calculation?",
+      "options": {
+        "A": "Swapping two rows changes the sign of the determinant.",
+        "B": "Adding a multiple of one row to another does not change the determinant.",
+        "C": "A determinant with a zero row is zero.",
+        "D": "Multiplying a row by a scalar multiplies the determinant by the same scalar."
+      },
+      "correct_option": "B",
+      "answer": "Adding a multiple of one row to another does not change the determinant.",
+      "explanation": "To compute the area, we form a 3×3 matrix with a column of ones. By subtracting the first row from the second and third rows (a row‑addition operation), we create a row of zeros, making the determinant easy to evaluate. This uses the property that adding a multiple of one row to another leaves the determinant unchanged. Options A, C, and D are not directly employed in this simplification.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplify the determinant\n\n| 2 4 6 |\n| 1 2 3 |\n| 0 0 0 |\n\nby applying determinant properties.",
+      "options": {
+        "A": "0",
+        "B": "12",
+        "C": "-12",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The third row is entirely zero. A determinant with a zero row (or column) is always zero, regardless of the other entries. Hence the determinant simplifies to 0. The other options ignore this fundamental property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "For the system\n2x + y – z = 3\nx – 2y + 3z = 4\n3x + 4y – 2z = 5\n\nthe determinant of the coefficient matrix is required. Which determinant property allows you to compute it quickly without expanding the whole 3×3 matrix?",
+      "options": {
+        "A": "If two rows are identical, the determinant is zero.",
+        "B": "Adding a multiple of one row to another does not change the determinant.",
+        "C": "Swapping two rows changes the sign of the determinant.",
+        "D": "Multiplying a row by a scalar multiplies the determinant by that scalar."
+      },
+      "correct_option": "B",
+      "answer": "Adding a multiple of one row to another does not change the determinant.",
+      "explanation": "By performing row operations such as R₂ → R₂ – (1/2)R₁ and R₃ → R₃ – (3/2)R₁, we can create zeros in the first column, turning the matrix into an upper‑triangular form whose determinant is the product of the diagonal entries. Because adding a multiple of one row to another leaves the determinant unchanged, this method yields the determinant efficiently. Options A, C, and D describe other effects but are not the key simplification step here.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-41",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary operations on a square matrix does NOT change the value of its determinant?",
+      "options": {
+        "A": "Interchanging two rows",
+        "B": "Multiplying a row by a non‑zero scalar",
+        "C": "Adding a multiple of one row to another row",
+        "D": "Replacing a column by its negative"
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row to another row",
+      "explanation": "Adding a multiple of one row to another (Row_i → Row_i + k·Row_j) leaves the determinant unchanged. Interchanging rows changes the sign, multiplying a row multiplies the determinant by that scalar, and replacing a column by its negative multiplies the determinant by –1. Hence option C is the only operation that does not affect the determinant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-42",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Which property allows a quick evaluation of the determinant of a triangular matrix (upper or lower)?",
+      "options": {
+        "A": "The determinant equals the sum of the diagonal entries",
+        "B": "The determinant equals the product of the diagonal entries",
+        "C": "The determinant equals the product of the row sums",
+        "D": "The determinant is always zero for triangular matrices"
+      },
+      "correct_option": "B",
+      "answer": "The determinant equals the product of the diagonal entries",
+      "explanation": "For any triangular matrix, all entries below (or above) the main diagonal are zero. The determinant of such a matrix is the product of its diagonal elements. The other statements are false for triangular matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-43",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which statement correctly distinguishes a determinant from its associated matrix?",
+      "options": {
+        "A": "A determinant is a scalar value that can be computed from a square matrix, whereas a matrix is an array of numbers.",
+        "B": "A determinant is a rectangular array of numbers, while a matrix is a single number.",
+        "C": "Both determinant and matrix are always of the same size.",
+        "D": "A determinant can be added to a matrix of the same order."
+      },
+      "correct_option": "A",
+      "answer": "A determinant is a scalar value that can be computed from a square matrix, whereas a matrix is an array of numbers.",
+      "explanation": "The determinant is a single number (scalar) obtained from a square matrix using a specific rule. A matrix, on the other hand, is a rectangular (or square) arrangement of numbers. Options B, C, and D misuse the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-44",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\(\\Delta = \\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{vmatrix}\\) using row‑operation techniques.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "Expanding directly: \\(\\Delta = 1(1\\cdot0-4\\cdot6)-2(0\\cdot0-4\\cdot5)+3(0\\cdot6-1\\cdot5) = -24 +40 -15 = 1\\). Row operations (e.g., R3 → R3‑5R1) lead to the same result without changing the determinant, confirming the value is 1.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-45",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Given \\(D = \\begin{vmatrix} 2 & 3 & 1 \\\\ 4 & 6 & 2 \\\\ 5 & 7 & 3 \\end{vmatrix}\\). If we replace the second row by (Row2 – 2·Row1), what is the new value of the determinant?",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "-5",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The operation Row2 → Row2 – 2·Row1 does not change the determinant. However, the original matrix has Row2 = 2·Row1, making the rows linearly dependent, so its determinant is already 0. After the operation the second row becomes a zero row, which also yields determinant 0. Hence the answer is 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-46",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "In applying Cramer's rule, the coefficient matrix has its third column equal to 3 times the vector \\([1, -2, 4]^T\\). Which property lets you compute the determinant quickly?",
+      "options": {
+        "A": "The determinant is unchanged when a column is multiplied by a scalar.",
+        "B": "Multiplying a column by a scalar multiplies the determinant by the same scalar.",
+        "C": "Adding a multiple of one column to another column leaves the determinant unchanged.",
+        "D": "Swapping two columns changes the sign of the determinant but not its magnitude."
+      },
+      "correct_option": "B",
+      "answer": "Multiplying a column by a scalar multiplies the determinant by the same scalar.",
+      "explanation": "If a column of a matrix is multiplied by a scalar k, the determinant of the new matrix is k times the determinant of the original matrix. This property allows us to factor out the 3 from the third column, compute the determinant of the simpler matrix, and then multiply the result by 3. Options A, C, and D describe different properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-47",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Identify the false statement about the effect of elementary row operations on a determinant.",
+      "options": {
+        "A": "Interchanging two rows changes the sign of the determinant.",
+        "B": "Adding a multiple of one row to another row leaves the determinant unchanged.",
+        "C": "Multiplying a row by a scalar multiplies the determinant by that scalar.",
+        "D": "Interchanging two rows leaves the determinant unchanged."
+      },
+      "correct_option": "D",
+      "answer": "Interchanging two rows leaves the determinant unchanged.",
+      "explanation": "Swapping two rows actually changes the sign of the determinant (it multiplies it by –1). Therefore statement D is false. Statements A, B, and C correctly describe the effects of the respective operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-48",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Why is the determinant of a matrix that contains two identical rows equal to zero?",
+      "options": {
+        "A": "Because a determinant is always zero when any row contains a zero element.",
+        "B": "Because swapping the identical rows leaves the matrix unchanged but changes the sign of the determinant, forcing it to be zero.",
+        "C": "Because adding the two identical rows together doubles the determinant.",
+        "D": "Because the product of the diagonal entries becomes zero."
+      },
+      "correct_option": "B",
+      "answer": "Because swapping the identical rows leaves the matrix unchanged but changes the sign of the determinant, forcing it to be zero.",
+      "explanation": "If two rows are identical, swapping them does not alter the matrix, yet the determinant must change sign (property of row interchange). The only number that is equal to its own negative is zero, so the determinant must be zero. Options A, C, and D are unrelated to the reason for zero determinant in this case.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Consider the determinant D of the matrix \\(\\begin{pmatrix}2&1&3\\\\4&5&6\\\\7&8&9\\end{pmatrix}\\). If we perform the row operation \\(R_2 \\rightarrow R_2 - 2R_1\\), what is the value of the determinant after the operation?",
+      "options": {
+        "A": "-9",
+        "B": "0",
+        "C": "9",
+        "D": "-18"
+      },
+      "correct_option": "A",
+      "answer": "-9",
+      "explanation": "Adding a multiple of one row to another (R2 → R2 – 2R1) does not change the value of a determinant. The original determinant of the given matrix is calculated as \\(2(5\\cdot9-6\\cdot8)-1(4\\cdot9-6\\cdot7)+3(4\\cdot8-5\\cdot7) = -9\\). Hence the determinant remains \\(-9\\). Options B, C, and D are incorrect because they either assume a change in value or mis‑calculate the original determinant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "The determinant of a 3×3 matrix A is 12. Matrix B is obtained by interchanging the first and third rows of A. What is det(B)?",
+      "options": {
+        "A": "-12",
+        "B": "12",
+        "C": "0",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "-12",
+      "explanation": "Swapping two rows of a determinant changes its sign while keeping the magnitude unchanged. Therefore det(B) = –det(A) = –12. Option B ignores the sign change, C is unrelated, and D incorrectly doubles the value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "If a single row of a 3×3 determinant is multiplied by 3, the value of the determinant:",
+      "options": {
+        "A": "becomes three times the original determinant",
+        "B": "becomes nine times the original determinant",
+        "C": "remains unchanged",
+        "D": "becomes zero"
+      },
+      "correct_option": "A",
+      "answer": "becomes three times the original determinant",
+      "explanation": "A fundamental property of determinants states that multiplying one row (or one column) by a scalar k multiplies the determinant by the same factor k. Hence the determinant is tripled. Option B confuses the effect with multiplying two rows, C ignores the property, and D is false unless the row becomes a zero row.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Which property allows the quickest evaluation of the determinant of the upper‑triangular matrix \\(\\begin{pmatrix}1&2&3\\\\0&5&6\\\\0&0&9\\end{pmatrix}\\)?",
+      "options": {
+        "A": "Expanding along the first row",
+        "B": "The determinant of a triangular matrix equals the product of its diagonal entries",
+        "C": "Swapping rows to create zeros",
+        "D": "Multiplying the rows together"
+      },
+      "correct_option": "B",
+      "answer": "The determinant of a triangular matrix equals the product of its diagonal entries",
+      "explanation": "For any triangular (upper or lower) matrix, the determinant is simply the product of the diagonal elements. Here, det = 1 × 5 × 9 = 45. Option A would be slower, C is unnecessary, and D is not a valid determinant property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Compare the effect on a determinant of performing the column operation \\(C_3 \\rightarrow C_3 - C_1\\) with that of performing the row operation \\(R_3 \\rightarrow R_3 - R_1\\). Which statement is correct?",
+      "options": {
+        "A": "Both operations leave the determinant unchanged",
+        "B": "The column operation changes the sign of the determinant while the row operation does not",
+        "C": "The row operation multiplies the determinant by –1, but the column operation does not",
+        "D": "Both operations double the value of the determinant"
+      },
+      "correct_option": "A",
+      "answer": "Both operations leave the determinant unchanged",
+      "explanation": "Adding a multiple of one column to another (or a multiple of one row to another) is a determinant‑preserving operation; the value of the determinant remains the same. Options B, C, and D incorrectly attribute sign changes or scaling to these operations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Evaluate the determinant \\(\\begin{vmatrix}4&1&1\\\\1&4&1\\\\1&1&4\\end{vmatrix}\\) using determinant properties.",
+      "options": {
+        "A": "54",
+        "B": "48",
+        "C": "60",
+        "D": "72"
+      },
+      "correct_option": "A",
+      "answer": "54",
+      "explanation": "The matrix can be written as \\( (a-1)I + J \\) with a=4, where J is the matrix of all ones. Its determinant equals \\((a-1)^2 (a+2)\\). Substituting a=4 gives \\((4-1)^2(4+2)=3^2\\times6=54\\). Options B, C, and D result from arithmetic errors or misuse of the formula.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which property allows a common factor in a single row (or column) of a determinant to be taken outside the determinant?",
+      "options": {
+        "A": "Factorisation property – a common factor can be taken out of a row or column",
+        "B": "Row addition property – adding rows simplifies the determinant",
+        "C": "Row interchange property – swapping rows changes sign",
+        "D": "Zero row property – a row of zeros makes the determinant zero"
+      },
+      "correct_option": "A",
+      "answer": "Factorisation property – a common factor can be taken out of a row or column",
+      "explanation": "If every element of a particular row (or column) is multiplied by a constant k, the determinant is multiplied by k. This is the factorisation (or scalar multiplication) property. Options B, C, and D describe different properties that do not address common factors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "What is the value of a determinant that contains an entire row (or column) of zeros?",
+      "options": {
+        "A": "Zero",
+        "B": "Product of the non‑zero diagonal entries",
+        "C": "Sum of all the elements in the determinant",
+        "D": "It is undefined"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "If any row or column of a determinant consists solely of zeros, the determinant evaluates to zero because every term in its expansion contains at least one zero factor. Options B and C are unrelated to this property, and D is incorrect because the determinant is well‑defined and equals zero.",
+      "difficulty": "easy"
+    }
+  ]
+}

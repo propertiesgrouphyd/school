@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0034",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary row operations does NOT change the value of a determinant of a square matrix?",
+      "options": {
+        "A": "Interchanging two rows",
+        "B": "Multiplying a row by 2",
+        "C": "Adding a multiple of one row to another row",
+        "D": "Replacing a column by the sum of two columns"
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row to another row",
+      "explanation": "Adding a multiple of one row to another (or a column to another) leaves the determinant unchanged. Interchanging two rows changes the sign, multiplying a row by a non‑zero scalar multiplies the determinant by that scalar, and replacing a column by the sum of two columns is equivalent to a column operation that can change the value. Hence option C is the only operation that does not affect the determinant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Let A be a 3×3 matrix with det(A)=5. Matrix B is obtained from A by first interchanging its first and third rows and then multiplying the second row by 3. What is det(B)?",
+      "options": {
+        "A": "-15",
+        "B": "15",
+        "C": "-5",
+        "D": "5"
+      },
+      "correct_option": "A",
+      "answer": "-15",
+      "explanation": "Interchanging two rows changes the sign of the determinant, so after the first operation det becomes -5. Multiplying a row by 3 multiplies the determinant by 3, giving -5×3 = -15. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Given the determinant D = | 1 2 3; 4 5 6; 7 8 9 |, which statement is true?",
+      "options": {
+        "A": "D = 0 because two rows are proportional",
+        "B": "D = 0 because the sum of each column is the same",
+        "C": "D = 0 because the determinant can be reduced to a triangular matrix with a zero on the diagonal using row operations",
+        "D": "D \\neq 0 because the matrix is invertible"
+      },
+      "correct_option": "C",
+      "answer": "D = 0 because the determinant can be reduced to a triangular matrix with a zero on the diagonal using row operations",
+      "explanation": "By performing R3 → R3 – R2 and then R2 → R2 – R1, the matrix becomes upper triangular with a zero row, giving determinant 0. The rows are not proportional, and equal column sums do not guarantee a zero determinant. Hence option C correctly explains why D = 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\n| 2  -1   0 |\\n| 4   1   3 |\\n| -2  5   1 |\\nusing determinant properties to simplify the computation.",
+      "options": {
+        "A": "-18",
+        "B": "18",
+        "C": "-27",
+        "D": "27"
+      },
+      "correct_option": "A",
+      "answer": "-18",
+      "explanation": "Replace R2 by R2‑2R1 and R3 by R3+R1 (operations that do not change the determinant). The matrix becomes \\n|2 -1 0|\\n|0 3 3|\\n|0 4 1|. Now det = 2·(3·1‑3·4) = 2·(-9) = -18. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which elementary operation can be used to change a determinant D into -D?",
+      "options": {
+        "A": "Adding a multiple of one row to another row",
+        "B": "Multiplying a row by 2",
+        "C": "Interchanging two rows",
+        "D": "Replacing a column by the sum of two columns"
+      },
+      "correct_option": "C",
+      "answer": "Interchanging two rows",
+      "explanation": "Swapping any two rows (or two columns) reverses the orientation of the basis vectors, changing the sign of the determinant. Adding multiples or scaling by a factor other than -1 does not simply change the sign. Therefore option C is the correct operation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "If a determinant has two identical rows, what is its value?",
+      "options": {
+        "A": "Zero",
+        "B": "One",
+        "C": "The product of the diagonal entries",
+        "D": "Cannot be determined without further information"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "Having two identical rows makes the rows linearly dependent, which forces the determinant to be zero. This follows directly from the property that swapping identical rows leaves the determinant unchanged, implying it must be zero. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplifying a determinant by using the property that adding a multiple of one row to another does not change its value is an example of which of the following?",
+      "options": {
+        "A": "Expansion by minors",
+        "B": "Row operation property",
+        "C": "Cofactor expansion",
+        "D": "Laplace's theorem"
+      },
+      "correct_option": "B",
+      "answer": "Row operation property",
+      "explanation": "The statement refers to the elementary row operation that leaves the determinant unchanged, which is a row‑operation property. The other options describe different methods of evaluating determinants. Hence option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Find the value of the determinant \\n| 1  2  3 |\\n| 0  1  4 |\\n| 0  0  5 |\\nusing the fact that the determinant of an upper triangular matrix equals the product of its diagonal entries.",
+      "options": {
+        "A": "5",
+        "B": "10",
+        "C": "15",
+        "D": "20"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "The matrix is upper triangular; therefore its determinant is the product of the diagonal elements: 1 × 1 × 5 = 5. Hence option A is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}
