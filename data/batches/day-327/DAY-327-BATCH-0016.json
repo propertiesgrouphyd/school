@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0016",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-17",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Given the matrix A = [[2, 3], [1, 4]], which of the following matrices is the adjoint of A?",
+      "options": {
+        "A": "[[4, -3], [-1, 2]]",
+        "B": "[[4, -1], [-3, 2]]",
+        "C": "[[2, -3], [-1, 4]]",
+        "D": "[[4, 3], [1, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, -3], [-1, 2]]",
+      "explanation": "For a 2×2 matrix [[a,b],[c,d]], the adjoint is [[d, -b], [-c, a]]. Here a=2, b=3, c=1, d=4, so the adjoint is [[4, -3], [-1, 2]]. Options B, C, D arise from common sign or position mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-18",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "For the matrix B = [[1, 2], [3, 4]], what is B⁻¹ obtained using the adjoint method?",
+      "options": {
+        "A": "[[-2, 1], [1.5, -0.5]]",
+        "B": "[[2, -1], [-1.5, 0.5]]",
+        "C": "[[-0.5, 1], [1.5, -2]]",
+        "D": "[[0.5, -1], [-1.5, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[-2, 1], [1.5, -0.5]]",
+      "explanation": "det(B) = 1·4 – 2·3 = –2. The adjoint of B is [[4, -2], [-3, 1]]. Multiplying by 1/det gives (1/‑2)·[[4, -2], [-3, 1]] = [[‑2, 1], [1.5, ‑0.5]]. The other options use incorrect signs or scalar factors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-19",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "To verify that a matrix C is the inverse of a square matrix D, which statement is correct?",
+      "options": {
+        "A": "Checking only the product CD = I is sufficient.",
+        "B": "Checking only the product DC = I is sufficient.",
+        "C": "Both CD = I and DC = I must be checked.",
+        "D": "No product needs to be checked if det(D) ≠ 0."
+      },
+      "correct_option": "A",
+      "answer": "Checking only the product CD = I is sufficient.",
+      "explanation": "For square matrices, if CD = I then D is the inverse of C, and automatically DC = I holds. Hence verifying one product is enough. Option C is unnecessary, and D is incorrect because a non‑zero determinant alone does not guarantee the given matrix is the inverse.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-20",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "A 3×3 matrix M is invertible if and only if which condition holds?",
+      "options": {
+        "A": "det(M) ≠ 0",
+        "B": "det(M) = 0",
+        "C": "At least one row of M consists entirely of zeros",
+        "D": "The trace of M is non‑zero"
+      },
+      "correct_option": "A",
+      "answer": "det(M) ≠ 0",
+      "explanation": "A square matrix is invertible (non‑singular) precisely when its determinant is non‑zero. A zero determinant indicates linear dependence among rows/columns, making the matrix singular. Options B, C, D describe unrelated properties.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-21",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following correctly defines a singular matrix?",
+      "options": {
+        "A": "A matrix whose determinant is zero",
+        "B": "A matrix whose determinant is non‑zero",
+        "C": "A matrix that has an inverse",
+        "D": "A matrix with all entries equal to zero"
+      },
+      "correct_option": "A",
+      "answer": "A matrix whose determinant is zero",
+      "explanation": "Singular matrices have determinant zero and therefore do not possess an inverse. Non‑singular matrices have non‑zero determinants (Option B). Option C describes a non‑singular matrix, and Option D is a special case of a singular matrix but not the definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-22",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "The adjoint of a 2×2 matrix [[a, b], [c, d]] is given by which of the following?",
+      "options": {
+        "A": "[[d, -b], [-c, a]]",
+        "B": "[[a, -c], [-b, d]]",
+        "C": "[[d, b], [c, a]]",
+        "D": "[[a, b], [c, d]]"
+      },
+      "correct_option": "A",
+      "answer": "[[d, -b], [-c, a]]",
+      "explanation": "The adjoint (classical adjugate) of a 2×2 matrix is formed by swapping the diagonal entries and changing the signs of the off‑diagonal entries, giving [[d, -b], [-c, a]]. Options B, C, D are common misconceptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-23",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Which statement correctly distinguishes the formula for the inverse of a non‑singular matrix using its adjoint?",
+      "options": {
+        "A": "A⁻¹ = (1/det A) · adj(A)",
+        "B": "A⁻¹ = adj(A) · det A",
+        "C": "A⁻¹ = adj(A) without any scalar factor",
+        "D": "A⁻¹ = (det A) · adj(A)"
+      },
+      "correct_option": "A",
+      "answer": "A⁻¹ = (1/det A) · adj(A)",
+      "explanation": "The inverse of a non‑singular matrix A is obtained by multiplying its adjoint by the reciprocal of its determinant. Options B, C, D misuse the scalar factor, leading to incorrect results.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-24",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let P = [[0, 1], [1, 0]] and Q = [[0, 1], [1, 0]]. Is Q the inverse of P?",
+      "options": {
+        "A": "Yes, because PQ = I",
+        "B": "No, because PQ ≠ I",
+        "C": "Yes, because P is symmetric",
+        "D": "No, because the determinant of P is zero"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because PQ = I",
+      "explanation": "Multiplying P by Q gives [[0,1],[1,0]]·[[0,1],[1,0]] = [[1,0],[0,1]] = I, so Q is indeed the inverse of P. Symmetry (Option C) does not guarantee invertibility, and det(P) = -1 ≠ 0, so Option D is false.",
+      "difficulty": "easy"
+    }
+  ]
+}

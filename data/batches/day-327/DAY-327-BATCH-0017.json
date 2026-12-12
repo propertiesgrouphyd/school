@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix A = [[2, 3], [1, 4]]. Which statement correctly describes the condition that guarantees A has an inverse?",
+      "options": {
+        "A": "The determinant of A is non‑zero.",
+        "B": "The trace of A is non‑zero.",
+        "C": "The sum of all entries of A is non‑zero.",
+        "D": "All entries of A are positive."
+      },
+      "correct_option": "A",
+      "answer": "The determinant of A is non‑zero.",
+      "explanation": "A square matrix is invertible (non‑singular) if and only if its determinant is not zero. For A, det(A)=2·4‑3·1=5≠0, so the correct condition is that the determinant is non‑zero. The other options are not related to invertibility.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A 3×3 matrix C has determinant 0. Which description best fits C?",
+      "options": {
+        "A": "C is singular and does not have an inverse.",
+        "B": "C is non‑singular and has an inverse.",
+        "C": "C is orthogonal.",
+        "D": "C is a diagonal matrix."
+      },
+      "correct_option": "A",
+      "answer": "C is singular and does not have an inverse.",
+      "explanation": "When the determinant of a square matrix is zero, the matrix is called singular and it lacks an inverse. Hence option A is correct. Options B, C, and D describe unrelated properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "For the matrix A = [[2, 3], [1, 4]], which of the following matrices is the adjoint of A?",
+      "options": {
+        "A": "[[4, -3], [-1, 2]]",
+        "B": "[[4, 3], [1, 2]]",
+        "C": "(1/5) * [[4, -3], [-1, 2]]",
+        "D": "[[2, 3], [1, 4]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, -3], [-1, 2]]",
+      "explanation": "For a 2×2 matrix [[a, b], [c, d]], the adjoint is [[d, -b], [-c, a]]. Substituting a=2, b=3, c=1, d=4 gives [[4, -3], [-1, 2]]. Option C is the inverse (adjoint divided by determinant), not the adjoint itself. Options B and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Find the inverse of A = [[2, 3], [1, 4]] using its adjoint.",
+      "options": {
+        "A": "(1/5) * [[4, -3], [-1, 2]]",
+        "B": "(1/5) * [[4, 3], [1, 2]]",
+        "C": "[[4, -3], [-1, 2]]",
+        "D": "A does not have an inverse."
+      },
+      "correct_option": "A",
+      "answer": "(1/5) * [[4, -3], [-1, 2]]",
+      "explanation": "First compute the adjoint: [[4, -3], [-1, 2]]. The determinant of A is 5. The inverse is (1/det)·adjoint = (1/5)·[[4, -3], [-1, 2]]. Option A matches this result. Option B uses wrong signs, C omits the factor 1/5, and D is false because det≠0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let A = [[2, 3], [1, 4]] and B = (1/5) * [[4, -3], [-1, 2]]. Which statement correctly verifies that B is the inverse of A?",
+      "options": {
+        "A": "AB = I (the 2×2 identity matrix).",
+        "B": "AB = 2I.",
+        "C": "AB = the zero matrix.",
+        "D": "BA = (1/5)I."
+      },
+      "correct_option": "A",
+      "answer": "AB = I (the 2×2 identity matrix).",
+      "explanation": "Multiplying A by B gives [[2,3],[1,4]]·(1/5)[[4,-3],[-1,2]] = (1/5)[[8-3, -6+6], [4-4, -3+8]] = (1/5)[[5,0],[0,5]] = [[1,0],[0,1]] = I. Hence AB = I, confirming B is the inverse. Options B, C, and D are incorrect results of the product.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For the matrix M = [[k, 1, 2], [0, k‑1, 3], [0, 0, k+2]], which values of k make M invertible?",
+      "options": {
+        "A": "All k such that k ≠ 0, 1, and –2.",
+        "B": "k = 0 only.",
+        "C": "k = 1 only.",
+        "D": "k = –2 only."
+      },
+      "correct_option": "A",
+      "answer": "All k such that k ≠ 0, 1, and –2.",
+      "explanation": "M is upper‑triangular, so its determinant is the product of diagonal entries: det(M) = k·(k‑1)·(k+2). The matrix is invertible when det(M) ≠ 0, i.e., k ≠ 0, 1, –2. Therefore option A is correct; the other options give singular cases.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which statement correctly defines a non‑singular matrix?",
+      "options": {
+        "A": "A square matrix whose determinant is non‑zero.",
+        "B": "A matrix that contains at least one zero row.",
+        "C": "A matrix whose rows are linearly dependent.",
+        "D": "A matrix whose determinant is zero."
+      },
+      "correct_option": "A",
+      "answer": "A square matrix whose determinant is non‑zero.",
+      "explanation": "A non‑singular (invertible) matrix must have a non‑zero determinant. Options B and C describe singular matrices, and option D is the definition of a singular matrix.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "What is the adjoint of the matrix D = [[5, 2], [3, 1]]?",
+      "options": {
+        "A": "[[1, -2], [-3, 5]]",
+        "B": "[[1, 2], [3, 5]]",
+        "C": "(1/‑7) * [[1, -2], [-3, 5]]",
+        "D": "[[5, 2], [3, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, -2], [-3, 5]]",
+      "explanation": "For a 2×2 matrix [[a, b], [c, d]], the adjoint is [[d, -b], [-c, a]]. Substituting a=5, b=2, c=3, d=1 gives [[1, -2], [-3, 5]]. Option A matches this. Option C includes an unnecessary scaling factor, while B and D are incorrect.",
+      "difficulty": "easy"
+    }
+  ]
+}

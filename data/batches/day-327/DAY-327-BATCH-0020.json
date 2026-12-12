@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0020",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-49",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Consider the matrix A = [[2,1],[3,2]] and its inverse A⁻¹. Which of the following statements is true?",
+      "options": {
+        "A": "A·A⁻¹ = 2I",
+        "B": "A⁻¹·A = I",
+        "C": "A·A⁻¹ = the zero matrix",
+        "D": "det(A⁻¹) = 0"
+      },
+      "correct_option": "B",
+      "answer": "A⁻¹·A = I",
+      "explanation": "For any invertible square matrix, the product with its inverse (in either order) equals the identity matrix I. Hence statement B is correct. Statement A is false because the product equals I, not 2I. Statement C is false because the product is not the zero matrix. Statement D is false because det(A⁻¹) = 1/det(A) = 1, not zero.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-50",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For a square matrix A of order n, which statement is necessary and sufficient for A to be invertible?",
+      "options": {
+        "A": "A is symmetric.",
+        "B": "det(A) ≠ 0.",
+        "C": "A has at least one zero eigenvalue.",
+        "D": "The sum of the elements in each row of A is zero."
+      },
+      "correct_option": "B",
+      "answer": "det(A) ≠ 0.",
+      "explanation": "A square matrix is invertible (non‑singular) if and only if its determinant is non‑zero. Symmetry, eigenvalues, or row‑sum properties are not sufficient conditions. Therefore option B is the correct necessary and sufficient condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-51",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following correctly defines a singular matrix?",
+      "options": {
+        "A": "A matrix that has an inverse.",
+        "B": "A matrix whose determinant is non‑zero.",
+        "C": "A matrix whose determinant is zero.",
+        "D": "A matrix with equal number of rows and columns."
+      },
+      "correct_option": "C",
+      "answer": "A matrix whose determinant is zero.",
+      "explanation": "A singular matrix is one that does not have an inverse, and this occurs precisely when its determinant equals zero. Options A and B describe non‑singular matrices, while D only describes a square matrix, which may be either singular or non‑singular.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-52",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Find the adjoint of the matrix B = [[4,7],[2,5]].",
+      "options": {
+        "A": "[[5, -7],[-2, 4]]",
+        "B": "[[4, -2],[-7, 5]]",
+        "C": "[[5, 2],[-7, 4]]",
+        "D": "[[5, -2],[-7, 4]]"
+      },
+      "correct_option": "A",
+      "answer": "[[5, -7],[-2, 4]]",
+      "explanation": "For a 2×2 matrix [[a,b],[c,d]], the adjoint is [[d, -b],[-c, a]]. Swapping the diagonal entries (4↔5) and changing signs of the off‑diagonal entries gives [[5, -7],[-2, 4]]. The other options alter the positions or signs incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-53",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Using the adjoint method, what is the inverse of the matrix D = [[2,5],[1,3]]?",
+      "options": {
+        "A": "[[3, -5],[-1, 2]]",
+        "B": "[[-3, 5],[1, -2]]",
+        "C": "[[2, 5],[1, 3]]",
+        "D": "[[5, -2],[-3, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[3, -5],[-1, 2]]",
+      "explanation": "det(D) = (2)(3) – (5)(1) = 1. The adjoint of D is obtained by swapping the diagonal entries and changing signs of the off‑diagonal entries: [[3, -5],[-1, 2]]. Since det = 1, the inverse equals the adjoint. Option A matches this result; the others are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-54",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "The matrix E = [[1,2],[3,4]] is claimed to have inverse F = [[-2,1],[1.5,-0.5]]. Is this claim correct?",
+      "options": {
+        "A": "Yes, F is the inverse of E.",
+        "B": "No, because the product E·F is not the identity matrix.",
+        "C": "No, because det(E) = 0, so E is not invertible.",
+        "D": "No, because the inverse of E must have only integer entries."
+      },
+      "correct_option": "A",
+      "answer": "Yes, F is the inverse of E.",
+      "explanation": "Multiplying E and F gives [[1·(-2)+2·1.5, 1·1+2·(-0.5)],[3·(-2)+4·1.5, 3·1+4·(-0.5)]] = [[1,0],[0,1]] = I, confirming that F is indeed the inverse. The determinant of E is (1)(4)‑(2)(3)=‑2 ≠ 0, so E is invertible, and an inverse need not have integer entries. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-55",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Given the matrix F = [[0,1],[0,0]], which statement about its invertibility is correct?",
+      "options": {
+        "A": "It is invertible because its rows are linearly independent.",
+        "B": "It is not invertible because its determinant is zero.",
+        "C": "It is invertible because its rank is 2.",
+        "D": "It is not invertible because it is not a square matrix."
+      },
+      "correct_option": "B",
+      "answer": "It is not invertible because its determinant is zero.",
+      "explanation": "det(F) = (0)(0) – (1)(0) = 0, so the matrix is singular and has no inverse. Its rows are linearly dependent, and its rank is 1, not 2. The matrix is square, so option D is irrelevant. Therefore option B correctly explains the lack of invertibility.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-56",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A system of linear equations has a unique solution, and its coefficient matrix G is square. What can be said about G?",
+      "options": {
+        "A": "G is singular.",
+        "B": "G is non‑singular.",
+        "C": "G must be the zero matrix.",
+        "D": "G must be a diagonal matrix."
+      },
+      "correct_option": "B",
+      "answer": "G is non‑singular.",
+      "explanation": "A unique solution exists only when the coefficient matrix is invertible, i.e., non‑singular (det(G) ≠ 0). Hence G cannot be singular, zero, or necessarily diagonal. Option B correctly identifies G as non‑singular.",
+      "difficulty": "medium"
+    }
+  ]
+}

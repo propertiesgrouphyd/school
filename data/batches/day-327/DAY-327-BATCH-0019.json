@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01399-MCQ-41",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following correctly defines a singular matrix and a non‑singular matrix?",
+      "options": {
+        "A": "A square matrix whose determinant is zero is singular; if the determinant is non‑zero, it is non‑singular.",
+        "B": "A square matrix is singular when its rows are linearly independent; it is non‑singular when its rows are dependent.",
+        "C": "A matrix is singular only if it is not square; all square matrices are non‑singular.",
+        "D": "Singular matrices have an inverse, while non‑singular matrices do not."
+      },
+      "correct_option": "A",
+      "answer": "A square matrix whose determinant is zero is singular; if the determinant is non‑zero, it is non‑singular.",
+      "explanation": "The determinant decides invertibility. If det(A)=0, A has no inverse and is called singular. If det(A)≠0, A has an inverse and is called non‑singular. Options B, C, and D state incorrect criteria.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01399-MCQ-42",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Find the adjoint of the matrix \\(A=\\begin{pmatrix}2&3\\\\1&4\\end{pmatrix}\\).",
+      "options": {
+        "A": "\\begin{pmatrix}4&-3\\\\-1&2\\end{pmatrix}",
+        "B": "\\begin{pmatrix}4&3\\\\1&2\\end{pmatrix}",
+        "C": "\\begin{pmatrix}2&-1\\\\-3&4\\end{pmatrix}",
+        "D": "\\begin{pmatrix}2&1\\\\3&4\\end{pmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{pmatrix}4&-3\\\\-1&2\\end{pmatrix}",
+      "explanation": "For a 2×2 matrix \\(\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\), adjoint = \\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}. Substituting a=2, b=3, c=1, d=4 gives \\(\\begin{pmatrix}4&-3\\\\-1&2\\end{pmatrix}\\). The other options either miss the sign changes or the transpose.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01399-MCQ-43",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Which formula correctly gives the inverse of a non‑singular square matrix \\(A\\) using its adjoint?",
+      "options": {
+        "A": "\\(A^{-1}=\\dfrac{1}{\\det A}\\,\\operatorname{adj}(A)\\)",
+        "B": "\\(A^{-1}=\\det A\\,\\operatorname{adj}(A)\\)",
+        "C": "\\(A^{-1}=\\operatorname{adj}(A)\\) without any factor",
+        "D": "\\(A^{-1}=\\dfrac{\\operatorname{adj}(A)}{\\det A^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(A^{-1}=\\dfrac{1}{\\det A}\\,\\operatorname{adj}(A)\\)",
+      "explanation": "The inverse exists only when \\(\\det A\\neq0\\). The correct relationship is \\(A^{-1}=\\frac{1}{\\det A}\\,\\text{adj}(A)\\). Option B multiplies instead of dividing, C omits the determinant factor, and D uses an incorrect power of the determinant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "LU-01399-MCQ-44",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let \\(A=\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}\\) and \\(B=\\begin{pmatrix}\\frac12&0\\\\0&\\frac13\\end{pmatrix}\\). Which statement correctly verifies that \\(B\\) is the inverse of \\(A\\)?",
+      "options": {
+        "A": "AB = \\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}",
+        "B": "AB = \\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}",
+        "C": "AB = \\begin{pmatrix}\\frac12&0\\\\0&\\frac13\\end{pmatrix}",
+        "D": "AB = \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "AB = \\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}",
+      "explanation": "Multiplying \\(A\\) and \\(B\\): \\(\\begin{pmatrix}2&0\\\\0&3\\end{pmatrix}\\begin{pmatrix}\\frac12&0\\\\0&\\frac13\\end{pmatrix}=\\begin{pmatrix}1&0\\\\0&1\\end{pmatrix}\\), the identity matrix, confirming \\(B=A^{-1}\\). Options B, C, D give incorrect products.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "LU-01399-MCQ-45",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix \\(C=\\begin{pmatrix}1&2\\\\2&4\\end{pmatrix}\\). Which of the following is true about its invertibility?",
+      "options": {
+        "A": "C is invertible because its determinant is non‑zero.",
+        "B": "C is not invertible because its determinant is zero.",
+        "C": "C is invertible because it is a 2×2 matrix.",
+        "D": "C is not invertible because it contains a zero element."
+      },
+      "correct_option": "B",
+      "answer": "C is not invertible because its determinant is zero.",
+      "explanation": "det(C)=1·4−2·2=4−4=0. A zero determinant means the matrix is singular and has no inverse. Options A, C, and D give incorrect reasons.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01399-MCQ-46",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A 3×3 matrix \\(D\\) has determinant \\(\\det D = -7\\). In a real‑world problem, the matrix is used to transform coordinates. How should \\(D\\) be classified?",
+      "options": {
+        "A": "Singular, because the determinant is negative.",
+        "B": "Non‑singular, because the determinant is non‑zero.",
+        "C": "Singular, because any 3×3 matrix with determinant less than zero is singular.",
+        "D": "Non‑singular, because all 3×3 matrices are non‑singular by definition."
+      },
+      "correct_option": "B",
+      "answer": "Non‑singular, because the determinant is non‑zero.",
+      "explanation": "The sign of the determinant is irrelevant; only whether it is zero matters. Since \\(\\det D = -7 \\neq 0\\), the matrix is non‑singular and possesses an inverse. Options A and C misuse the sign, while D is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01399-MCQ-47",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "For the matrix \\(E=\\begin{pmatrix}5&2\\\\7&3\\end{pmatrix}\\), a student writes the adjoint as \\(\\begin{pmatrix}3&2\\\\7&5\\end{pmatrix}\\). What is the mistake?",
+      "options": {
+        "A": "The student failed to change the signs of the off‑diagonal cofactors.",
+        "B": "The student used the determinant instead of the cofactor matrix.",
+        "C": "The student transposed the matrix before finding cofactors.",
+        "D": "The student correctly computed the adjoint; there is no mistake."
+      },
+      "correct_option": "A",
+      "answer": "The student failed to change the signs of the off‑diagonal cofactors.",
+      "explanation": "For a 2×2 matrix \\(\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\), adjoint = \\(\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}\\). The correct adjoint of \\(E\\) is \\(\\begin{pmatrix}3&-2\\\\-7&5\\end{pmatrix}\\). The student's answer kept the signs positive, showing the sign‑change error. Options B and C describe different errors, and D is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01399-MCQ-48",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Which of the following steps is NOT required when computing \\(A^{-1}\\) of a non‑singular matrix \\(A\\) using its adjoint?",
+      "options": {
+        "A": "Calculate the determinant of \\(A\\).",
+        "B": "Form the matrix of cofactors of \\(A\\).",
+        "C": "Transpose the cofactor matrix to obtain \\(\\operatorname{adj}(A)\\).",
+        "D": "Multiply each entry of \\(A\\) by its corresponding cofactor."
+      },
+      "correct_option": "D",
+      "answer": "Multiply each entry of \\(A\\) by its corresponding cofactor.",
+      "explanation": "To find \\(A^{-1}\\) via adjoint, we (i) compute the determinant, (ii) find the cofactor matrix, (iii) transpose it to get the adjoint, and (iv) multiply the adjoint by \\(1/\\det A\\). We never multiply the original matrix entries by their cofactors; that would give the cofactor matrix itself, not the inverse. Hence option D is unnecessary.",
+      "difficulty": "medium"
+    }
+  ]
+}

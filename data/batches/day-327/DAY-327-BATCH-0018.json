@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Which of the following correctly describes the method of finding the inverse of a non‑singular matrix using its adjoint?",
+      "options": {
+        "A": "Compute the determinant, then multiply the adjoint by the reciprocal of the determinant.",
+        "B": "Compute the transpose of the matrix and divide each entry by the determinant.",
+        "C": "Add the identity matrix to the adjoint and then divide by the determinant.",
+        "D": "Replace each element by its cofactor without swapping the diagonal entries."
+      },
+      "correct_option": "A",
+      "answer": "Compute the determinant, then multiply the adjoint by the reciprocal of the determinant.",
+      "explanation": "For a non‑singular square matrix A, the inverse is given by A⁻¹ = (1/det A) adj(A). Hence the correct procedure is to find det A, compute adj(A), and multiply adj(A) by 1/det A. Options B, C and D describe incorrect procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let A = [[2,3],[1,4]] and B = (1/5)·[[4,‑3],[‑1,2]]. Which equation correctly verifies that B is the inverse of A?",
+      "options": {
+        "A": "AB = I",
+        "B": "BA = 2I",
+        "C": "A + B = I",
+        "D": "AB = 0"
+      },
+      "correct_option": "A",
+      "answer": "AB = I",
+      "explanation": "Multiplying A by B gives (1/5)·[[2·4+3·(‑1), 2·(‑3)+3·2],[1·4+4·(‑1), 1·(‑3)+4·2]] = (1/5)·[[5,0],[0,5]] = I. Hence AB = I, confirming B is the inverse. BA also equals I, but the option BA = 2I is false, and the other options do not represent the inverse condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix C = [[1,2],[2,4]]. Which statement about its invertibility is true?",
+      "options": {
+        "A": "det(C) = 0, therefore C is singular and has no inverse.",
+        "B": "det(C) ≠ 0, therefore C is invertible.",
+        "C": "The adjoint of C equals its inverse.",
+        "D": "C has an inverse given by (1/5)·adj(C)."
+      },
+      "correct_option": "A",
+      "answer": "det(C) = 0, therefore C is singular and has no inverse.",
+      "explanation": "det(C) = 1·4 – 2·2 = 0, so C is singular. A matrix is invertible only when its determinant is non‑zero. Hence options B, C and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A 3×3 matrix D is known to have determinant equal to zero. How should D be classified?",
+      "options": {
+        "A": "Singular matrix",
+        "B": "Non‑singular matrix",
+        "C": "Orthogonal matrix",
+        "D": "Skew‑symmetric matrix"
+      },
+      "correct_option": "A",
+      "answer": "Singular matrix",
+      "explanation": "A matrix with zero determinant is singular, meaning it does not possess an inverse. Non‑singular matrices have non‑zero determinants. Orthogonal and skew‑symmetric refer to different properties unrelated to the determinant being zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Which of the following statements about the adjoint of a matrix is FALSE?",
+      "options": {
+        "A": "The adjoint is the transpose of the cofactor matrix.",
+        "B": "The product of a matrix and its adjoint equals the determinant times the identity matrix.",
+        "C": "The adjoint of a matrix is the same as its inverse.",
+        "D": "The adjoint can be used to compute the inverse when the determinant is non‑zero."
+      },
+      "correct_option": "C",
+      "answer": "The adjoint of a matrix is the same as its inverse.",
+      "explanation": "The adjoint (adjugate) is not the inverse; the inverse is (1/det A)·adj(A) when det A ≠ 0. Options A, B and D correctly describe properties of the adjoint.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Using the adjoint method, what is the inverse of the matrix A = [[2,3],[1,4]]?",
+      "options": {
+        "A": "(1/5)·[[4,‑3],[‑1,2]]",
+        "B": "(1/5)·[[4,3],[1,2]]",
+        "C": "(1/5)·[[2,‑3],[‑1,4]]",
+        "D": "(1/5)·[[4,‑3],[1,‑2]]"
+      },
+      "correct_option": "A",
+      "answer": "(1/5)·[[4,‑3],[‑1,2]]",
+      "explanation": "det(A) = 2·4 – 3·1 = 5. The cofactor matrix is [[4,‑1],[‑3,2]]; its transpose (adjoint) is [[4,‑3],[‑1,2]]. Multiplying by 1/det gives (1/5)·[[4,‑3],[‑1,2]]. The other options contain sign or placement errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Which statement correctly compares the two verification methods for checking that B is the inverse of A (both are 2×2 square matrices)?",
+      "options": {
+        "A": "Both AB = I and BA = I must hold; for square matrices they are equivalent.",
+        "B": "Only AB = I is sufficient; BA may fail even if B is the inverse.",
+        "C": "Only BA = I is sufficient; AB may fail even if B is the inverse.",
+        "D": "Neither AB = I nor BA = I is needed; checking that det(A)·det(B) = 1 is enough."
+      },
+      "correct_option": "A",
+      "answer": "Both AB = I and BA = I must hold; for square matrices they are equivalent.",
+      "explanation": "For square matrices, if AB = I then automatically BA = I, and vice‑versa; both conditions confirm that B is the two‑sided inverse of A. Options B and C are false because one-sided identity does not guarantee the other side for non‑square matrices, but here matrices are square. Option D is insufficient because determinant condition alone does not guarantee the product equals the identity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For a 3×3 matrix M, which of the following statements is necessary and sufficient for M to be invertible?",
+      "options": {
+        "A": "det(M) ≠ 0",
+        "B": "All entries of M are non‑zero",
+        "C": "Rank(M) = 2",
+        "D": "Trace(M) ≠ 0"
+      },
+      "correct_option": "A",
+      "answer": "det(M) ≠ 0",
+      "explanation": "A square matrix is invertible (non‑singular) if and only if its determinant is non‑zero. The other conditions are neither necessary nor sufficient: a matrix can have zero entries and still be invertible; rank must be 3, not 2; trace being non‑zero does not guarantee invertibility.",
+      "difficulty": "hard"
+    }
+  ]
+}
