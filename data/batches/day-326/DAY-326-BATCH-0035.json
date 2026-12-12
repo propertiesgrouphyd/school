@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Given \\(A = \\begin{bmatrix}1 & 2\\\\3 & 4\\end{bmatrix}\\) and \\(B = \\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}\\), compute \\(AB\\) and \\(BA\\). Which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "AB is the zero matrix",
+        "D": "BA is the identity matrix"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "AB = \\(\\begin{bmatrix}2 & 1\\\\4 & 3\\end{bmatrix}\\) while BA = \\(\\begin{bmatrix}3 & 4\\\\1 & 2\\end{bmatrix}\\). Since the two products are different, matrix multiplication is generally non‑commutative. Options A, C and D are false because the products are not equal, not zero, and not the identity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "A company records its monthly sales in two \\(2\\times2\\) matrices: \\(S_1 = \\begin{bmatrix}5 & 7\\\\3 & 6\\end{bmatrix}\\) and \\(S_2 = \\begin{bmatrix}2 & 4\\\\1 & 5\\end{bmatrix}\\). What is the total sales matrix for the two months?",
+      "options": {
+        "A": "\\begin{bmatrix}7 & 11\\\\4 & 11\\end{bmatrix}",
+        "B": "\\begin{bmatrix}3 & 3\\\\2 & 1\\end{bmatrix}",
+        "C": "\\begin{bmatrix}10 & 12\\\\4 & 11\\end{bmatrix}",
+        "D": "\\begin{bmatrix}5 & 7\\\\3 & 6\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}7 & 11\\\\4 & 11\\end{bmatrix}",
+      "explanation": "Matrix addition is performed element‑wise: \\(\\begin{bmatrix}5+2 & 7+4\\\\3+1 & 6+5\\end{bmatrix}=\\begin{bmatrix}7 & 11\\\\4 & 11\\end{bmatrix}\\). Options B, C and D either subtract, add incorrectly, or leave the first matrix unchanged.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "If \\(A = \\begin{bmatrix}4 & 2\\\\1 & 3\\end{bmatrix}\\) and \\(B = \\begin{bmatrix}1 & 5\\\\2 & 0\\end{bmatrix}\\), which of the following is the correct result of \\(A - B\\)?",
+      "options": {
+        "A": "\\begin{bmatrix}5 & 7\\\\3 & 3\\end{bmatrix}",
+        "B": "\\begin{bmatrix}3 & -3\\\\-1 & 3\\end{bmatrix}",
+        "C": "\\begin{bmatrix}-3 & 3\\\\1 & -3\\end{bmatrix}",
+        "D": "\\begin{bmatrix}4 & 2\\\\1 & 3\\end{bmatrix}"
+      },
+      "correct_option": "B",
+      "answer": "\\begin{bmatrix}3 & -3\\\\-1 & 3\\end{bmatrix}",
+      "explanation": "Subtraction is also element‑wise: \\(\\begin{bmatrix}4-1 & 2-5\\\\1-2 & 3-0\\end{bmatrix}=\\begin{bmatrix}3 & -3\\\\-1 & 3\\end{bmatrix}\\). Option A adds the matrices, C reverses the order, and D ignores subtraction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Let \\(C = \\begin{bmatrix}-2 & 0\\\\5 & 3\\end{bmatrix}\\). What is \\(-3\\) times \\(C\\)?",
+      "options": {
+        "A": "\\begin{bmatrix}6 & 0\\\\-15 & -9\\end{bmatrix}",
+        "B": "\\begin{bmatrix}-6 & 0\\\\15 & 9\\end{bmatrix}",
+        "C": "\\begin{bmatrix}2 & 0\\\\-5 & -3\\end{bmatrix}",
+        "D": "\\begin{bmatrix}-2 & 0\\\\5 & 3\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}6 & 0\\\\-15 & -9\\end{bmatrix}",
+      "explanation": "Multiplying each entry of \\(C\\) by \\(-3\\) gives \\( -3\\times(-2)=6\\), \\(-3\\times0=0\\), \\(-3\\times5=-15\\), \\(-3\\times3=-9\\). Options B and C have wrong signs, D is the original matrix.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Consider the matrices \\(A_{2\\times3}, B_{3\\times2}, C_{2\\times2}, D_{2\\times3}\\). Which of the following products is NOT defined?",
+      "options": {
+        "A": "AB",
+        "B": "BA",
+        "C": "CD",
+        "D": "DC"
+      },
+      "correct_option": "D",
+      "answer": "DC",
+      "explanation": "For matrix multiplication, the number of columns of the first matrix must equal the number of rows of the second. \\(D\\) is \\(2\\times3\\) and \\(C\\) is \\(2\\times2\\); the inner dimensions (3 and 2) do not match, so \\(DC\\) is undefined. All other products satisfy the dimensional requirement.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(P = \\begin{bmatrix}0 & 1 & 0\\\\0 & 0 & 1\\\\1 & 0 & 0\\end{bmatrix}\\) and \\(Q = \\begin{bmatrix}2 & 0 & 0\\\\0 & 3 & 0\\\\0 & 0 & 4\\end{bmatrix}\\). Which statement is true about \\(PQ\\) and \\(QP\\)?",
+      "options": {
+        "A": "PQ = QP",
+        "B": "PQ \\neq QP",
+        "C": "PQ is the zero matrix",
+        "D": "QP is the identity matrix"
+      },
+      "correct_option": "B",
+      "answer": "PQ \\neq QP",
+      "explanation": "Computing, \\(PQ = \\begin{bmatrix}0 & 3 & 0\\\\0 & 0 & 4\\\\2 & 0 & 0\\end{bmatrix}\\) and \\(QP = \\begin{bmatrix}0 & 2 & 0\\\\0 & 0 & 3\\\\4 & 0 & 0\\end{bmatrix}\\). The two results differ, illustrating that matrix multiplication is not commutative. Options A, C, and D are false because the products are not equal, not zero, and not the identity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Two matrices can be added only if they:",
+      "options": {
+        "A": "have the same order (same number of rows and columns)",
+        "B": "have the same determinant",
+        "C": "have the same trace",
+        "D": "have the same rank"
+      },
+      "correct_option": "A",
+      "answer": "have the same order (same number of rows and columns)",
+      "explanation": "Matrix addition is defined element‑wise, which requires each matrix to have identical dimensions. Determinant, trace, or rank are unrelated to the ability to add matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Subtracting one matrix from another means:",
+      "options": {
+        "A": "adding the corresponding entries",
+        "B": "subtracting the corresponding entries",
+        "C": "multiplying the corresponding entries",
+        "D": "dividing the corresponding entries"
+      },
+      "correct_option": "B",
+      "answer": "subtracting the corresponding entries",
+      "explanation": "Matrix subtraction is performed entry‑wise: each element of the second matrix is subtracted from the corresponding element of the first. The other operations describe different matrix operations.",
+      "difficulty": "easy"
+    }
+  ]
+}

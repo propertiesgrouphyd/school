@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Given a 2×3 matrix A and a 3×2 matrix B, which of the following statements about the product AB is correct?",
+      "options": {
+        "A": "The product AB is defined and results in a 2×2 matrix.",
+        "B": "The product AB is undefined because the inner dimensions do not match.",
+        "C": "The product AB results in a 3×3 matrix.",
+        "D": "The product AB equals BA."
+      },
+      "correct_option": "A",
+      "answer": "The product AB is defined and results in a 2×2 matrix.",
+      "explanation": "Multiplication of an m×n matrix with an n×p matrix is defined and yields an m×p matrix. Here A is 2×3 and B is 3×2, so AB exists and is 2×2. Options B and C misuse dimension rules, and D is false because matrix multiplication is generally non‑commutative.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let P = [[1,2],[3,4]] and Q = [[0,1],[1,0]]. Which statement is true?",
+      "options": {
+        "A": "PQ = QP",
+        "B": "PQ ≠ QP",
+        "C": "Both PQ and QP are undefined",
+        "D": "PQ is the identity matrix"
+      },
+      "correct_option": "B",
+      "answer": "PQ ≠ QP",
+      "explanation": "Both products are defined (2×2), but calculating gives PQ = [[2,1],[4,3]] and QP = [[3,4],[1,2]], which are different. Hence matrix multiplication is not commutative. Options A, C, and D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "What is the sum of matrices A = [[1,2],[3,4]] and B = [[5,6],[7,8]]?",
+      "options": {
+        "A": "[[6,8],[10,12]]",
+        "B": "[[4,8],[10,12]]",
+        "C": "[[5,7],[9,11]]",
+        "D": "[[6,7],[10,13]]"
+      },
+      "correct_option": "A",
+      "answer": "[[6,8],[10,12]]",
+      "explanation": "Matrix addition is performed element‑wise: (1+5,2+6; 3+7,4+8) = [[6,8],[10,12]]. The other options contain incorrect element combinations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Find A – B for A = [[9,5],[2,7]] and B = [[4,1],[3,6]].",
+      "options": {
+        "A": "[[5,4],[-1,1]]",
+        "B": "[[13,6],[5,13]]",
+        "C": "[[5,4],[5,1]]",
+        "D": "[[13,4],[5,13]]"
+      },
+      "correct_option": "A",
+      "answer": "[[5,4],[-1,1]]",
+      "explanation": "Subtract corresponding entries: (9‑4,5‑1; 2‑3,7‑6) = [[5,4],[-1,1]]. Other options miscalculate one or more entries.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which statement correctly describes scalar multiplication of a matrix?",
+      "options": {
+        "A": "Each entry of the matrix is multiplied by the scalar.",
+        "B": "The scalar is added to each entry of the matrix.",
+        "C": "The dimensions of the matrix change after scalar multiplication.",
+        "D": "Scalar multiplication is the same as multiplying the matrix by a 1×1 matrix containing the scalar."
+      },
+      "correct_option": "A",
+      "answer": "Each entry of the matrix is multiplied by the scalar.",
+      "explanation": "Scalar multiplication means every element a_ij is replaced by k·a_ij where k is the scalar. It does not alter dimensions (C) and is not addition (B). While mathematically a 1×1 matrix can represent the scalar, the operation is defined as element‑wise multiplication, making D less precise for the definition asked.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Compute the product of X = [[2,0,1],[-1,3,2]] and Y = [[1,4],[0,-2],[5,3]].",
+      "options": {
+        "A": "[[7,11],[9,-4]]",
+        "B": "[[7,9],[11,-4]]",
+        "C": "[[6,10],[8,-2]]",
+        "D": "[[8,12],[10,-5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[7,11],[9,-4]]",
+      "explanation": "Multiplying row‑by‑column: first row·first column = 2·1+0·0+1·5 = 7; first row·second column = 2·4+0·(-2)+1·3 = 11; second row·first column = -1·1+3·0+2·5 = 9; second row·second column = -1·4+3·(-2)+2·3 = -4. Hence [[7,11],[9,-4]]. Other options contain arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let A = [[1,2,3],[4,5,6]] (2×3) and B = [[7,8],[9,10],[11,12]] (3×2). Which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB is defined but BA is not defined",
+        "C": "Both AB and BA are defined, and AB ≠ BA",
+        "D": "Neither AB nor BA is defined"
+      },
+      "correct_option": "C",
+      "answer": "Both AB and BA are defined, and AB ≠ BA",
+      "explanation": "AB (2×2) and BA (3×3) are both defined because inner dimensions match (3). Computing shows they are different, illustrating non‑commutativity. Option A is false, B is false because BA exists, D is false because both exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "In a physics experiment, displacement vectors for two intervals are D1 = [[3,-1],[2,4]] and D2 = [[-2,5],[0,-3]]. What is the resultant displacement matrix obtained by adding D1 and D2?",
+      "options": {
+        "A": "[[1,4],[2,1]]",
+        "B": "[[5,4],[2,7]]",
+        "C": "[[1,6],[2,1]]",
+        "D": "[[5,6],[2,7]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1,4],[2,1]]",
+      "explanation": "Add element‑wise: (3+(-2), -1+5; 2+0, 4+(-3)) = [[1,4],[2,1]]. The other options misplace one or more sums.",
+      "difficulty": "medium"
+    }
+  ]
+}

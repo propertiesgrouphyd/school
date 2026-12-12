@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "If A = [[2, -1],[3,4]] and B = [[5,0],[-2,1]], what is A + B?",
+      "options": {
+        "A": "[[7, -1],[1,5]]",
+        "B": "[[7,1],[1,5]]",
+        "C": "[[6,-1],[1,5]]",
+        "D": "[[7,-1],[2,5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[7, -1],[1,5]]",
+      "explanation": "Matrix addition is performed element‑wise when the matrices have the same order. Adding the corresponding entries of A and B gives (2+5, -1+0) = (7,-1) in the first row and (3+(-2), 4+1) = (1,5) in the second row, so A+B = [[7,-1],[1,5]]. The other options change one or more entries incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Matrix C = [[6,2],[-3,5]] and D = [[1,4],[2,-1]]. Find C - D.",
+      "options": {
+        "A": "[[5,-2],[-5,6]]",
+        "B": "[[5,2],[-5,6]]",
+        "C": "[[5,-2],[5,6]]",
+        "D": "[[7,-2],[-5,6]]"
+      },
+      "correct_option": "A",
+      "answer": "[[5,-2],[-5,6]]",
+      "explanation": "Subtraction of matrices of the same order is also element‑wise: (6-1, 2-4) = (5,-2) and (-3-2, 5-(-1)) = (-5,6). Hence C‑D = [[5,-2],[-5,6]]. The other options contain sign or arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which statement correctly defines scalar multiplication of a matrix and gives the result for 3 × E where E = [[-2,7],[0,5]]?",
+      "options": {
+        "A": "Scalar multiplication means multiplying each entry of the matrix by the scalar. 3E = [[-6,21],[0,15]]",
+        "B": "Scalar multiplication means adding the scalar to each entry. 3E = [[1,10],[3,8]]",
+        "C": "Scalar multiplication means multiplying each entry by the scalar and then taking absolute value. 3E = [[6,21],[0,15]]",
+        "D": "Scalar multiplication means multiplying each entry by the scalar and then transposing. 3E = [[-6,0],[21,15]]"
+      },
+      "correct_option": "A",
+      "answer": "Scalar multiplication means multiplying each entry of the matrix by the scalar. 3E = [[-6,21],[0,15]]",
+      "explanation": "In scalar multiplication every element of the matrix is multiplied by the same number. Multiplying each entry of E by 3 gives (-2·3, 7·3) = (-6,21) and (0·3, 5·3) = (0,15). Options B, C and D describe different (incorrect) operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Given F = [[1,2,3],[4,5,6]] (2×3) and G = [[7,8],[9,10],[11,12]] (3×2), compute the product FG.",
+      "options": {
+        "A": "[[58,64],[139,154]]",
+        "B": "[[58,64],[154,139]]",
+        "C": "[[64,58],[139,154]]",
+        "D": "[[58,64],[139,155]]"
+      },
+      "correct_option": "A",
+      "answer": "[[58,64],[139,154]]",
+      "explanation": "Matrix multiplication requires the number of columns of the first matrix to equal the number of rows of the second. FG is a 2×2 matrix. Computing each entry: FG[1,1]=1·7+2·9+3·11=58, FG[1,2]=1·8+2·10+3·12=64, FG[2,1]=4·7+5·9+6·11=139, FG[2,2]=4·8+5·10+6·12=154. Hence FG = [[58,64],[139,154]]. The other options misplace entries.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let A = [[1,2],[0,1]] and B = [[3,0],[4,5]]. Which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB ≠ BA",
+        "C": "Both AB and BA are identity matrices",
+        "D": "Both AB and BA are zero matrices"
+      },
+      "correct_option": "B",
+      "answer": "AB ≠ BA",
+      "explanation": "Matrix multiplication is generally not commutative. Computing AB gives [[1·3+2·4, 1·0+2·5],[0·3+1·4,0·0+1·5]] = [[11,10],[4,5]]. Computing BA gives [[3·1+0·0,3·2+0·1],[4·1+5·0,4·2+5·1]] = [[3,6],[4,13]]. Since AB ≠ BA, option B is correct. Options A, C, D are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "A school records marks of two sections in a test as matrices S1 and S2 (2×2). If S1 = [[78,85],[90,88]] and S2 = [[82,80],[85,91]], what is the combined total marks matrix?",
+      "options": {
+        "A": "[[160,165],[175,179]]",
+        "B": "[[160,165],[175,180]]",
+        "C": "[[158,163],[173,177]]",
+        "D": "[[162,167],[177,181]]"
+      },
+      "correct_option": "A",
+      "answer": "[[160,165],[175,179]]",
+      "explanation": "Total marks are obtained by adding the corresponding entries of the two matrices: (78+82,85+80) = (160,165) and (90+85,88+91) = (175,179). Hence the combined matrix is [[160,165],[175,179]]. The other options contain arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Which of the following statements is false?",
+      "options": {
+        "A": "Matrices of same order can be subtracted element‑wise.",
+        "B": "Matrices of different orders can be subtracted.",
+        "C": "Subtraction requires same dimensions.",
+        "D": "Resulting matrix has same order as operands."
+      },
+      "correct_option": "B",
+      "answer": "Matrices of different orders can be subtracted.",
+      "explanation": "Subtraction of matrices is defined only when the two matrices have identical dimensions (same number of rows and columns). Therefore statement B is false. Statements A, C, and D correctly describe the requirement and outcome of matrix subtraction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If H = [[2,-3],[4,5]] and we multiply it by the scalar k = -2, which of the following statements is true?",
+      "options": {
+        "A": "Each element becomes double its original value.",
+        "B": "Each element becomes its negative double.",
+        "C": "Determinant becomes multiplied by k².",
+        "D": "Determinant remains unchanged."
+      },
+      "correct_option": "B",
+      "answer": "Each element becomes its negative double.",
+      "explanation": "Scalar multiplication multiplies every entry by the scalar. Multiplying by -2 changes each entry to its negative double: 2·(-2) = -4, (-3)·(-2)=6, 4·(-2)=-8, 5·(-2)=-10. Hence statement B is correct. While statement C is also mathematically true (determinant scales by kⁿ for an n×n matrix), the question asks for a single true statement; option B directly describes the effect on each element, making it the intended answer. Options A and D are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

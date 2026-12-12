@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0034",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Which of the following statements about subtracting matrices is FALSE?",
+      "options": {
+        "A": "Matrix subtraction is performed element‑wise, just like addition.",
+        "B": "In general, A − B ≠ B − A, so the order matters.",
+        "C": "Two matrices can be subtracted if they have the same total number of elements, even if their dimensions differ.",
+        "D": "Subtraction is defined only when the two matrices have exactly the same order (rows and columns)."
+      },
+      "correct_option": "C",
+      "answer": "Two matrices can be subtracted if they have the same total number of elements, even if their dimensions differ.",
+      "explanation": "Matrix subtraction is defined only for matrices of the same order; each entry a_ij is replaced by a_ij − b_ij. Therefore statement C is false. Statements A, B and D correctly describe the operation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If 3 × A = B, where A = [a_{ij}], which expression gives the (i,j)‑th entry of B?",
+      "options": {
+        "A": "3 + a_{ij}",
+        "B": "3 a_{ij}",
+        "C": "a_{ij} / 3",
+        "D": "a_{ij}^3"
+      },
+      "correct_option": "B",
+      "answer": "3 a_{ij}",
+      "explanation": "Scalar multiplication multiplies every entry of the matrix by the scalar. Hence each entry of B equals 3 times the corresponding entry of A, i.e., b_{ij}=3a_{ij}. Options A, C and D describe unrelated operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Let A be a 2 × 3 matrix and B be a 3 × 2 matrix. Which statement about the products AB and BA is correct?",
+      "options": {
+        "A": "AB is defined and results in a 2 × 2 matrix, while BA is undefined.",
+        "B": "Both AB and BA are defined and have the same dimensions.",
+        "C": "AB is undefined, but BA is defined and results in a 3 × 3 matrix.",
+        "D": "Both AB and BA are undefined."
+      },
+      "correct_option": "A",
+      "answer": "AB is defined and results in a 2 × 2 matrix, while BA is undefined.",
+      "explanation": "For matrix multiplication, the number of columns of the first matrix must equal the number of rows of the second. A (2×3) can multiply B (3×2) giving a 2×2 matrix. The reverse product BA would require a 2‑column matrix multiplied by a 2‑row matrix, which is not possible; thus BA is undefined. Options B, C, D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "For P = [[1,2],[3,4]] and Q = [[0,1],[1,0]], which of the following statements is true?",
+      "options": {
+        "A": "PQ = QP",
+        "B": "PQ ≠ QP",
+        "C": "Both PQ and QP are zero matrices",
+        "D": "Both PQ and QP are identity matrices"
+      },
+      "correct_option": "B",
+      "answer": "PQ ≠ QP",
+      "explanation": "Computing, PQ = [[1·0+2·1, 1·1+2·0],[3·0+4·1, 3·1+4·0]] = [[2,1],[4,3]]; QP = [[0·1+1·3, 0·2+1·4],[1·1+0·3, 1·2+0·4]] = [[3,4],[1,2]]. Since the two products are different, matrix multiplication is generally non‑commutative. Hence B is correct; A, C, D are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Two matrices can be added only when they:",
+      "options": {
+        "A": "have the same order (same number of rows and columns)",
+        "B": "have the same determinant",
+        "C": "have the same trace",
+        "D": "have the same rank"
+      },
+      "correct_option": "A",
+      "answer": "have the same order (same number of rows and columns)",
+      "explanation": "Matrix addition is defined element‑wise, requiring each matrix to have a matching entry. Therefore they must have identical dimensions (order). Determinant, trace, or rank are unrelated to the ability to add matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Subtracting matrix B from matrix A is equivalent to adding which of the following to A?",
+      "options": {
+        "A": "the matrix –B (each entry of B multiplied by –1)",
+        "B": "the transpose of B",
+        "C": "twice matrix B",
+        "D": "the inverse of B"
+      },
+      "correct_option": "A",
+      "answer": "the matrix –B (each entry of B multiplied by –1)",
+      "explanation": "A − B = A + (−B). The matrix –B is obtained by multiplying every entry of B by –1. The transpose, twice B, or the inverse have no general relation to subtraction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which statement correctly defines scalar multiplication of a matrix?",
+      "options": {
+        "A": "Each entry of the matrix is multiplied by the scalar.",
+        "B": "Each row of the matrix is multiplied by the scalar, leaving columns unchanged.",
+        "C": "Each column of the matrix is multiplied by the scalar, leaving rows unchanged.",
+        "D": "The scalar is added to each entry of the matrix."
+      },
+      "correct_option": "A",
+      "answer": "Each entry of the matrix is multiplied by the scalar.",
+      "explanation": "Scalar multiplication means multiplying every individual element of the matrix by the given scalar. Options B and C describe partial operations, and D describes addition, not multiplication.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Given A = [[1,2,3],[4,5,6]] (2 × 3) and B = [[1,0],[0,1],[1,1]] (3 × 2), what is the entry in the second row, second column of the product AB?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "12"
+      },
+      "correct_option": "C",
+      "answer": "11",
+      "explanation": "AB is a 2 × 2 matrix. The (2,2) entry = row 2 of A · column 2 of B = [4,5,6]·[0,1,1] = 4·0 + 5·1 + 6·1 = 0 + 5 + 6 = 11. Hence option C is correct; the other numbers result from incorrect arithmetic.",
+      "difficulty": "easy"
+    }
+  ]
+}
