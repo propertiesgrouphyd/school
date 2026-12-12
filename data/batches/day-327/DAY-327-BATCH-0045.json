@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following expressions gives the area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) using determinants?",
+      "options": {
+        "A": "\\(\\frac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\)",
+        "B": "\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|",
+        "C": "\\(\\frac{1}{2}\\big|x_1(y_2+y_3)+x_2(y_3+y_1)+x_3(y_1+y_2)\\big|\\)",
+        "D": "\\(\\frac{1}{2}(x_1+x_2+x_3)(y_1+y_2+y_3)\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\)",
+      "explanation": "The area of a triangle formed by three points can be expressed as half the absolute value of the determinant \\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\). Expanding this determinant yields \\(\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\), which is option A. The other options either miss the factor 1/2 or use incorrect algebraic combinations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are A(2,3), B(5,7), and C(8,3).",
+      "options": {
+        "A": "12 square units",
+        "B": "9 square units",
+        "C": "15 square units",
+        "D": "6 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Using the determinant formula, \\(\\text{Area}=\\frac12\\big|\\begin{vmatrix}2&3&1\\\\5&7&1\\\\8&3&1\\end{vmatrix}\\big|=\\frac12| -24|=12\\). Hence the area is 12 square units. The other numbers result from incorrect arithmetic or omitting the 1/2 factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "The points P(x1,y1), Q(x2,y2), R(x3,y3) are collinear if and only if which condition holds?",
+      "options": {
+        "A": "\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0\\)",
+        "B": "\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=1\\)",
+        "C": "\\(x_1+x_2+x_3 = y_1+y_2+y_3\\)",
+        "D": "The slopes of PQ and QR are unequal"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0\\)",
+      "explanation": "Three points are collinear exactly when the determinant formed by their coordinates (with a column of 1's) is zero. This condition is equivalent to the slopes being equal, but the determinant statement is the precise algebraic test. Options B, C, and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "If the area of the triangle formed by points A(1,2), B(4,6) and C(k,8) is 9 square units, what are the possible values of k?",
+      "options": {
+        "A": "1 and 10",
+        "B": "2 and 9",
+        "C": "0 and 11",
+        "D": "3 and 8"
+      },
+      "correct_option": "A",
+      "answer": "1 and 10",
+      "explanation": "Area = \\(\\frac12|22-4k|=9\\) ⇒ |22-4k|=18 ⇒ 22-4k=18 or -18 ⇒ k=1 or k=10. Hence the two possible values are 1 and 10 (option A). The other pairs do not satisfy the equation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Using determinants, derive the area formula for a triangle with vertices O(0,0), A(a,0) and B(0,b). What is the area?",
+      "options": {
+        "A": "\\(\\frac{1}{2}ab\\)",
+        "B": "ab",
+        "C": "\\(\\frac{1}{4}ab\\)",
+        "D": "\\(\\frac{1}{2}(a+b)\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{2}ab\\)",
+      "explanation": "The determinant \\(\\begin{vmatrix}0&0&1\\\\a&0&1\\\\0&b&1\\end{vmatrix}= -ab\\). Area = \\(\\frac12| -ab| = \\frac12 ab\\). Thus option A is correct. Options B, C, D arise from forgetting the 1/2 factor or mixing dimensions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Three points representing trees are P(3,2), Q(7,5) and R(4,9). What is the area of triangle PQR?",
+      "options": {
+        "A": "12.5 square units",
+        "B": "10 square units",
+        "C": "15 square units",
+        "D": "8 square units"
+      },
+      "correct_option": "A",
+      "answer": "12.5 square units",
+      "explanation": "Determinant \\(\\begin{vmatrix}3&2&1\\\\7&5&1\\\\4&9&1\\end{vmatrix}=25\\). Area = \\(\\frac12|25|=12.5\\). Hence option A is correct. The other options result from arithmetic errors or omitting the 1/2 factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Which of the following statements is a common misconception when using determinants to test collinearity of three points?",
+      "options": {
+        "A": "If the determinant is zero, the points are always collinear, even when two points coincide.",
+        "B": "A non‑zero determinant guarantees collinearity.",
+        "C": "The determinant method works only for points in the first quadrant.",
+        "D": "Collinearity can be checked by simply adding the coordinates of the points."
+      },
+      "correct_option": "A",
+      "answer": "If the determinant is zero, the points are always collinear, even when two points coincide.",
+      "explanation": "The determinant being zero indicates the three points are linearly dependent, i.e., collinear, provided they are distinct. If two points coincide, the determinant is still zero, but the situation is degenerate and does not represent a proper triangle. Hence believing zero determinant always means a valid collinear set is a misconception. Options B, C, and D are plainly false statements, not typical misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "In triangle ABC with vertices A(1,2), B(4,6), C(7,2), D is the midpoint of BC. What is the ratio of the area of triangle ABD to the area of triangle ABC?",
+      "options": {
+        "A": "1:2",
+        "B": "1:3",
+        "C": "1:4",
+        "D": "2:3"
+      },
+      "correct_option": "A",
+      "answer": "1:2",
+      "explanation": "Area of ABC = \\(\\frac12|\\begin{vmatrix}1&2&1\\\\4&6&1\\\\7&2&1\\end{vmatrix}| = 12\\). Midpoint D of BC is (5.5,4). Area of ABD = \\(\\frac12|\\begin{vmatrix}1&2&1\\\\4&6&1\\\\5.5&4&1\\end{vmatrix}| = 6\\). Ratio = 6:12 = 1:2, which is option A. The other ratios do not match the computed areas.",
+      "difficulty": "medium"
+    }
+  ]
+}

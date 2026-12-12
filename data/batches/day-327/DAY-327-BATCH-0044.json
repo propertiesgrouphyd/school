@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "The area of a triangle with vertices \\((x_1,y_1), (x_2,y_2), (x_3,y_3)\\) can be expressed using a determinant. Which of the following formulas is the correct one derived from determinants?",
+      "options": {
+        "A": "(1/2) \\| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) \\|",
+        "B": "(1/2) \\| x_1(y_2 + y_3) + x_2(y_3 + y_1) + x_3(y_1 + y_2) \\|",
+        "C": "(1/2) \\| x_1 y_2 y_3 + x_2 y_3 y_1 + x_3 y_1 y_2 \\|",
+        "D": "(1/2) \\| x_1 + y_2 + x_2 + y_3 + x_3 + y_1 \\|"
+      },
+      "correct_option": "A",
+      "answer": "(1/2) \\| x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2) \\|",
+      "explanation": "The determinant method gives the signed area as 1/2 times the determinant of the matrix formed by the coordinates. Taking absolute value ensures a non‑negative area. Option A matches the standard formula; the other options either add instead of subtract, multiply coordinates incorrectly, or do not represent a determinant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are \\((2,3), (5,7), (8,3)\\) using the determinant formula.",
+      "options": {
+        "A": "12 square units",
+        "B": "9 square units",
+        "C": "15 square units",
+        "D": "6 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Using the formula \\(\\text{Area}=\\frac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\):\\n\\(2(7-3)+5(3-3)+8(3-7)=8+0-32=-24\\). Absolute value is 24, half of it is 12. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Using the determinant method, decide whether the points \\((1,2), (3,6), (5,10)\\) are collinear.",
+      "options": {
+        "A": "Yes, they are collinear",
+        "B": "No, they are not collinear",
+        "C": "Collinearity cannot be decided with determinants",
+        "D": "Only if the determinant is positive are they collinear"
+      },
+      "correct_option": "A",
+      "answer": "Yes, they are collinear",
+      "explanation": "Form the matrix \\[\\begin{vmatrix}1&2&1\\\\3&6&1\\\\5&10&1\\end{vmatrix}\\]. Its value is 0, indicating zero signed area, which means the three points lie on a straight line. Therefore they are collinear.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "A farmer's field is a right‑angled triangle with vertices at \\((0,0), (6,0)\\) and \\((6,8)\\). Using the determinant method, what is the area of the field?",
+      "options": {
+        "A": "24 square units",
+        "B": "12 square units",
+        "C": "48 square units",
+        "D": "18 square units"
+      },
+      "correct_option": "A",
+      "answer": "24 square units",
+      "explanation": "Apply the formula: \\(\\frac12|0(0-8)+6(8-0)+6(0-0)| = \\frac12|0+48+0| = 24\\). This matches the geometric calculation \\(\\frac12\\times6\\times8 = 24\\). Option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following statements about the determinant formula for the area of a triangle is **incorrect**?",
+      "options": {
+        "A": "The formula includes an absolute value to ensure the area is non‑negative.",
+        "B": "Changing the order of the vertices only changes the sign of the determinant, not its magnitude.",
+        "C": "The area is given by \\(\\frac12\\) times the determinant **without** taking absolute value.",
+        "D": "If the three points are collinear, the determinant equals zero."
+      },
+      "correct_option": "C",
+      "answer": "The area is given by \\(\\frac12\\) times the determinant **without** taking absolute value.",
+      "explanation": "The determinant may be positive or negative depending on vertex ordering, so the absolute value is essential. Statement C omits this and is therefore false. All other statements correctly describe the formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Triangle \\(\\triangle PQR\\) has vertices \\((1,2), (4,6), (7,2)\\). Triangle \\(\\triangle P'Q'R'\\) has vertices \\((1,2), (4,6), (7,5)\\). Which triangle has the larger area?",
+      "options": {
+        "A": "\\(\\triangle PQR\\)",
+        "B": "\\(\\triangle P'Q'R'\\)",
+        "C": "Both have equal area",
+        "D": "Cannot be determined without calculation"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\triangle PQR\\)",
+      "explanation": "Compute areas: \\(\\triangle PQR\\) gives \\(|-24|/2 = 12\\). \\(\\triangle P'Q'R'\\) gives \\(|-15|/2 = 7.5\\). Hence \\(\\triangle PQR\\) is larger. Option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Consider two sets of three points:\nSet A: \\((2,3), (4,7), (6,11)\\)\nSet B: \\((1,1), (2,3), (3,6)\\)\nWhich set(s) are collinear?",
+      "options": {
+        "A": "Only Set A",
+        "B": "Only Set B",
+        "C": "Both sets",
+        "D": "Neither set"
+      },
+      "correct_option": "A",
+      "answer": "Only Set A",
+      "explanation": "For Set A, the slope between successive points is \\((7-3)/(4-2)=2\\) and \\((11-7)/(6-4)=2\\); slopes equal → collinear. For Set B, slopes are 2 and 3, not equal → not collinear. Hence only Set A is collinear.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Find the area of the triangle formed by the intersection points of the lines \\(2x + y = 4\\), \\(x - y = 1\\) and \\(x + 2y = 5\\).",
+      "options": {
+        "A": "\\(\\frac{2}{3}\\) square units",
+        "B": "1 square unit",
+        "C": "\\(\\frac{4}{3}\\) square units",
+        "D": "\\(\\frac{5}{3}\\) square units"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{2}{3}\\) square units",
+      "explanation": "The three intersection points are:\nA \\((5/3, 2/3)\\), B \\((7/3, 4/3)\\), C \\((1, 2)\\).\nUsing the determinant formula, the signed sum equals \\(4/3\\); taking half gives area \\(2/3\\). Therefore option A is correct.",
+      "difficulty": "hard"
+    }
+  ]
+}
