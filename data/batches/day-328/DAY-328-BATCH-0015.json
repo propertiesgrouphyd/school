@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Which of the following statements about differentiability at x=0 is correct?",
+      "options": {
+        "A": "f(x)=|x| is non‑differentiable at x=0",
+        "B": "f(x)=x^{2} is non‑differentiable at x=0",
+        "C": "f(x)=\\sin x is non‑differentiable at x=0",
+        "D": "f(x)=e^{x} is non‑differentiable at x=0"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=|x| is non‑differentiable at x=0",
+      "explanation": "The absolute value function has a sharp corner at x=0, so the left‑hand and right‑hand slopes are –1 and +1, making the derivative undefined. Polynomials, sine and exponential functions are smooth everywhere, hence differentiable at 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition f'(x)=\\lim_{h\\to0}\\frac{f(x+h)-f(x)}{h}, find the derivative of f(x)=x^{3}.",
+      "options": {
+        "A": "3x^{2}",
+        "B": "2x",
+        "C": "x^{2}",
+        "D": "3x"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}",
+      "explanation": "Applying the limit: \\frac{(x+h)^{3}-x^{3}}{h}=\\frac{3x^{2}h+3xh^{2}+h^{3}}{h}=3x^{2}+3xh+h^{2}. Letting h\\to0 gives 3x^{2}.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "The derivative of a function f at a point a is defined as:",
+      "options": {
+        "A": "\\displaystyle\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+        "B": "\\displaystyle\\lim_{h\\to0}\\frac{f(a)-f(a-h)}{h}",
+        "C": "Slope of the secant line between (a,f(a)) and (a+1,f(a+1))",
+        "D": "The value f(a) itself"
+      },
+      "correct_option": "A",
+      "answer": "\\displaystyle\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+      "explanation": "The limit of the difference quotient as h approaches zero gives the instantaneous rate of change, which is the derivative. Options B–D describe different, incorrect concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative f'(a) represents:",
+      "options": {
+        "A": "The slope of the tangent to the curve y=f(x) at x=a",
+        "B": "The y‑intercept of that tangent line",
+        "C": "The curvature of the curve at a",
+        "D": "The area under the curve near a"
+      },
+      "correct_option": "A",
+      "answer": "The slope of the tangent to the curve y=f(x) at x=a",
+      "explanation": "A tangent line touches the curve at a single point; its slope equals the instantaneous rate of change, i.e., the derivative. The other options refer to unrelated geometric quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which statement correctly relates differentiability and continuity at a point a?",
+      "options": {
+        "A": "If f is differentiable at a, then f is continuous at a",
+        "B": "If f is continuous at a, then f is differentiable at a",
+        "C": "Differentiability and continuity are unrelated concepts",
+        "D": "Continuity guarantees the existence of a derivative everywhere"
+      },
+      "correct_option": "A",
+      "answer": "If f is differentiable at a, then f is continuous at a",
+      "explanation": "Differentiability implies the limit defining the derivative exists, which forces the function to be continuous at that point. The converse is false; a function can be continuous but not differentiable (e.g., |x| at 0).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Consider f(x)=|x|. Which statement about its differentiability at x=0 is correct?",
+      "options": {
+        "A": "f is differentiable at x=0",
+        "B": "f is not differentiable at x=0",
+        "C": "f is continuous but not differentiable at x=0",
+        "D": "f is neither continuous nor differentiable at x=0"
+      },
+      "correct_option": "B",
+      "answer": "f is not differentiable at x=0",
+      "explanation": "At x=0 the left‑hand derivative is –1 and the right‑hand derivative is +1, so the derivative does not exist. The function is however continuous, making option C partially true but option B directly answers the question.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(x) for f(x)=\\frac{1}{x}.",
+      "options": {
+        "A": "-\\frac{1}{x^{2}}",
+        "B": "\\frac{1}{x^{2}}",
+        "C": "-x",
+        "D": "x"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{1}{x^{2}}",
+      "explanation": "f'(x)=\\lim_{h\\to0}\\frac{\\frac{1}{x+h}-\\frac{1}{x}}{h}=\\lim_{h\\to0}\\frac{-h}{x(x+h)h}= -\\frac{1}{x^{2}} after simplifying and letting h\\to0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car travels a distance s(t)=5t^{2}+3t (metres) after t seconds. What does the derivative ds/dt represent at t=2 seconds?",
+      "options": {
+        "A": "The instantaneous speed of the car at t=2 s",
+        "B": "The average speed of the car over the interval [0,2]",
+        "C": "The total distance traveled up to t=2 s",
+        "D": "The acceleration of the car at t=2 s"
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous speed of the car at t=2 s",
+      "explanation": "ds/dt = 10t+3 gives the instantaneous rate of change of distance with respect to time, i.e., speed. At t=2, speed = 10(2)+3 = 23 m/s. Options B, C, and D describe different quantities.",
+      "difficulty": "medium"
+    }
+  ]
+}

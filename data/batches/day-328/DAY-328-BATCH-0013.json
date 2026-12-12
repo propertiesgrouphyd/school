@@ -1,0 +1,78 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Consider the function \\(f(x) = \\begin{cases} x^{2}, & x \\neq 2 \\\\ 5, & x = 2 \\end{cases}.\\) Which statement correctly describes the continuity of \\(f\\) at \\(x = 2\\)?",
+      "options": {
+        "A": "f is continuous at x = 2 because the limit equals 5.",
+        "B": "f is not continuous at x = 2 because the limit is 4 while f(2) = 5.",
+        "C": "f is continuous at x = 2 because it is defined by a polynomial.",
+        "D": "f is not continuous at x = 2 because the limit does not exist."
+      },
+      "correct_option": "B",
+      "answer": "f is not continuous at x = 2 because the limit is 4 while f(2) = 5.",
+      "explanation": "The limit of \\(f(x)\\) as \\(x \\to 2\\) is \\(\\lim_{x\\to2} x^{2}=4\\). However, the function value at 2 is \\(f(2)=5\\). Since the limit and the function value are not equal, the function is discontinuous at \\(x=2\\). Option B states this correctly. Option A is wrong because the limit is not 5. Option C ignores the actual limit, and Option D is incorrect because the limit does exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Let \\(f(x) = \\begin{cases} 2x+1, & x < 1 \\\\ x+2, & x \\ge 1 \\end{cases}.\\) Determine whether \\(f\\) is continuous at \\(x = 1\\).",
+      "options": {
+        "A": "f is continuous at x = 1 because the left-hand limit, right-hand limit, and f(1) are all equal.",
+        "B": "f is not continuous at x = 1 because the left-hand limit differs from the right-hand limit.",
+        "C": "f is continuous at x = 1 because both pieces are linear functions.",
+        "D": "f is not continuous at x = 1 because the limit does not exist."
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at x = 1 because the left-hand limit, right-hand limit, and f(1) are all equal.",
+      "explanation": "For \\(x\\to1^{-}\\), \\(\\lim_{x\\to1^{-}} f(x)=2(1)+1=3\\). For \\(x\\to1^{+}\\), \\(\\lim_{x\\to1^{+}} f(x)=1+2=3\\). The function value \\(f(1)\\) is given by the second piece, so \\(f(1)=1+2=3\\). Since left limit = right limit = function value, \\(f\\) is continuous at \\(x=1\\). Option A captures this reasoning. Options B, C, and D are incorrect for the reasons stated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "For the function \\(f(x) = \\begin{cases} \\dfrac{x^{2}-4}{x-2}, & x \\neq 2 \\\\ 5, & x = 2 \\end{cases},\\) what type of discontinuity does \\(f\\) have at \\(x = 2\\)?",
+      "options": {
+        "A": "Removable discontinuity",
+        "B": "Jump discontinuity",
+        "C": "Infinite discontinuity",
+        "D": "No discontinuity"
+      },
+      "correct_option": "A",
+      "answer": "Removable discontinuity",
+      "explanation": "For \\(x \\neq 2\\), \\(\\dfrac{x^{2}-4}{x-2}=x+2\\). Hence \\(\\lim_{x\\to2} f(x)=2+2=4\\). The defined value is \\(f(2)=5\\). The limit exists and is finite but does not equal the function value, indicating a removable (or point) discontinuity that could be removed by redefining \\(f(2)=4\\). Therefore, option A is correct. Options B and C describe other kinds of discontinuities, and option D is false because the function is not continuous at \\(x=2\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Which condition guarantees that a function \\(f\\) is continuous on the closed interval \\([2,5]\\)?",
+      "options": {
+        "A": "f is continuous at every point in (2,5) and both one‑sided limits exist at x = 2 and x = 5.",
+        "B": "f is differentiable on (2,5).",
+        "C": "f has a finite limit at every point of [2,5].",
+        "D": "f is continuous only at the endpoints x = 2 and x = 5."
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at every point in (2,5) and both one‑sided limits exist at x = 2 and x = 5.",
+      "explanation": "For continuity on a closed interval, the function must be continuous at every interior point and must have right‑hand continuity at the left endpoint and left‑hand continuity at the right endpoint. Option A states exactly this requirement. Differentiability (option B) implies continuity on the interior but does not address the endpoints. Option C mentions limits but does not ensure the function values match those limits. Option D is insufficient because continuity on the whole interval requires more than just the endpoints.",
+      "difficulty": "hard"
+    }
+  ]
+}

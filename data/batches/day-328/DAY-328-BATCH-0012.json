@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the functions f(x)=\\frac{x^{2}-4}{x-2} and g(x)=\\sqrt{x-2}. Which of the following statements correctly compares their continuity at x = 2?",
+      "options": {
+        "A": "Both f and g are continuous at x = 2.",
+        "B": "f is continuous at x = 2 but g is not.",
+        "C": "g is continuous at x = 2 but f is not.",
+        "D": "Neither f nor g is continuous at x = 2."
+      },
+      "correct_option": "D",
+      "answer": "Neither f nor g is continuous at x = 2.",
+      "explanation": "f(x) simplifies to x+2 for x \\neq 2, but f is undefined at x = 2, giving a removable discontinuity. g(x)=\\sqrt{x-2} is defined only for x \\ge 2; the left‑hand limit at x = 2 does not exist, so g is also discontinuous at 2. Hence option D is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Let \\(h(x)=\\begin{cases} x^{2}, & x \\le 1 \\\\ 2x+1, & x>1 \\end{cases}.\\) The function h(x) is continuous on which of the following intervals?",
+      "options": {
+        "A": "(-\\infty, 1] only",
+        "B": "(1, \\infty) only",
+        "C": "(-\\infty, \\infty) (the whole real line)",
+        "D": "Both (-\\infty, 1] and (1, \\infty) but not at x = 1"
+      },
+      "correct_option": "D",
+      "answer": "Both (-\\infty, 1] and (1, \\infty) but not at x = 1",
+      "explanation": "For x<1, h(x)=x^2 is continuous; for x>1, h(x)=2x+1 is continuous. At x=1, left limit =1^2=1, right limit =2·1+1=3, which are unequal, so h is discontinuous at 1. Therefore it is continuous on the two open intervals but not at the point 1, making option D correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A function \\(f\\) is said to be continuous at a point \\(c\\) if:",
+      "options": {
+        "A": "\\(\\displaystyle \\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+        "B": "\\(\\displaystyle \\lim_{x\\to c} f(x)\\) exists, regardless of the value of \\(f(c)\\).",
+        "C": "\\(f(c)\\) is defined, regardless of the limit.",
+        "D": "Both the limit and the function value are undefined."
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+      "explanation": "Continuity at a point requires three conditions: (i) \\(f(c)\\) is defined, (ii) \\(\\lim_{x\\to c} f(x)\\) exists, and (iii) the limit equals the function value. Option A captures this definition precisely.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Let \\(p(x)=\\frac{\\sin x}{x}\\) for \\(x\\neq 0\\) and \\(p(0)=1\\). Is \\(p\\) continuous at \\(x=0\\)?",
+      "options": {
+        "A": "Yes, because \\(\\displaystyle \\lim_{x\\to 0}\\frac{\\sin x}{x}=1\\) which equals \\(p(0)\\).",
+        "B": "No, because the function is not originally defined at \\(x=0\\).",
+        "C": "Yes, because the limit does not exist but the function value is defined.",
+        "D": "No, because the left‑hand and right‑hand limits are different."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\(\\displaystyle \\lim_{x\\to 0}\\frac{\\sin x}{x}=1\\) which equals \\(p(0)\\).",
+      "explanation": "The standard limit \\(\\lim_{x\\to 0}\\frac{\\sin x}{x}=1\\). Since the function value at 0 is defined as 1, the limit equals the function value, satisfying the continuity condition. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Which statement correctly distinguishes the left‑hand limit and the right‑hand limit of a function \\(f\\) at \\(x = a\\)?",
+      "options": {
+        "A": "The left‑hand limit considers \\(x\\to a^{-}\\) and the right‑hand limit considers \\(x\\to a^{+}\\).",
+        "B": "The left‑hand limit considers \\(x\\to a^{+}\\) and the right‑hand limit considers \\(x\\to a^{-}\\).",
+        "C": "Both limits are always equal to the two‑sided limit.",
+        "D": "The left‑hand limit exists only when the function is decreasing near \\(a\\)."
+      },
+      "correct_option": "A",
+      "answer": "The left‑hand limit considers \\(x\\to a^{-}\\) and the right‑hand limit considers \\(x\\to a^{+}\\).",
+      "explanation": "By definition, the left‑hand (or left‑side) limit approaches the point from values less than \\(a\\) (denoted \\(a^{-}\\)), while the right‑hand limit approaches from values greater than \\(a\\) (denoted \\(a^{+}\\)). Option A states this correctly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "For the piecewise function \\(f(x)=\\begin{cases} x+1, & x<0 \\\\ 2, & x=0 \\\\ x^{2}, & x>0 \\end{cases},\\) what type of discontinuity occurs at \\(x=0\\)?",
+      "options": {
+        "A": "Removable discontinuity",
+        "B": "Jump discontinuity",
+        "C": "Infinite discontinuity",
+        "D": "No discontinuity"
+      },
+      "correct_option": "B",
+      "answer": "Jump discontinuity",
+      "explanation": "Left‑hand limit at 0 is \\(0+1=1\\); right‑hand limit is \\(0^{2}=0\\). The two one‑sided limits are finite but unequal, and the function value is 2. This finite jump between limits characterises a jump discontinuity, so option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "The function \\(q(x)=\\frac{1}{x-3}\\) is continuous on which of the following intervals?",
+      "options": {
+        "A": "(-\\infty, 3)",
+        "B": "(3, \\infty)",
+        "C": "Both A and B",
+        "D": "The entire real line"
+      },
+      "correct_option": "C",
+      "answer": "Both A and B",
+      "explanation": "q(x) is undefined at \\(x=3\\), creating a vertical asymptote (infinite discontinuity). Everywhere else the rational expression is defined and its limit equals the function value, so it is continuous on both \\((-\\infty,3)\\) and \\((3,\\infty)\\). Hence option C is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A student says a function is continuous on \\([2,5]\\) because its graph can be drawn without lifting the pen. Which statement best defines continuity in this context?",
+      "options": {
+        "A": "For every \\(x\\) in \\([2,5]\\), \\(\\displaystyle \\lim_{h\\to 0} f(x+h)=f(x)\\).",
+        "B": "The function has a derivative at every point in \\([2,5]\\).",
+        "C": "The function is defined only at integer points between 2 and 5.",
+        "D": "The function's limit does not exist at the endpoints 2 and 5."
+      },
+      "correct_option": "A",
+      "answer": "For every \\(x\\) in \\([2,5]\\), \\(\\displaystyle \\lim_{h\\to 0} f(x+h)=f(x)\\).",
+      "explanation": "Continuity on a closed interval requires that at each interior point the limit as we approach from both sides equals the function value, and at the endpoints the appropriate one‑sided limits equal the function values. Option A captures this formal definition, whereas the other options describe unrelated concepts.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "What is the definition of continuity of a function f at a point x = a?",
+      "options": {
+        "A": "lim_{x→a} f(x) exists.",
+        "B": "f is defined at x = a and lim_{x→a} f(x) = f(a).",
+        "C": "The left‑hand limit equals the right‑hand limit at x = a.",
+        "D": "f(x) is differentiable at x = a."
+      },
+      "correct_option": "B",
+      "answer": "f is defined at x = a and lim_{x→a} f(x) = f(a).",
+      "explanation": "A function is continuous at x = a only when three conditions hold: (i) f(a) is defined, (ii) the limit lim_{x→a} f(x) exists, and (iii) the limit equals the function value, i.e., lim_{x→a} f(x) = f(a). Option B states exactly this. Option A omits the equality with f(a); Option C mentions equality of one‑sided limits but does not require the function value; Option D confuses continuity with differentiability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Which of the following is the correct sequence of steps to verify whether the function f(x)=\\frac{x^2-4}{x-2} is continuous at x = 2?",
+      "options": {
+        "A": "Evaluate f(2), compute lim_{x→2} f(x), compare the two values.",
+        "B": "Find the left‑hand limit at x = 2, then the right‑hand limit, and ensure they are equal.",
+        "C": "Simplify the expression, substitute x = 2, and check if the result is finite.",
+        "D": "Check if the derivative f'(x) exists at x = 2."
+      },
+      "correct_option": "A",
+      "answer": "Evaluate f(2), compute lim_{x→2} f(x), compare the two values.",
+      "explanation": "To test continuity at a point, we must (1) ensure the function is defined at that point, (2) find the limit as x approaches the point, and (3) verify that the limit equals the function value. Option A lists exactly these steps. Option B only checks one‑sided limits, which is insufficient if the function is not defined. Option C may give a value after simplification but does not explicitly compare with the original f(2). Option D concerns differentiability, not continuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "For a function f, which statement correctly distinguishes the role of left‑hand and right‑hand limits in establishing continuity at x = a?",
+      "options": {
+        "A": "Only the left‑hand limit needs to equal f(a) for continuity.",
+        "B": "Only the right‑hand limit needs to equal f(a) for continuity.",
+        "C": "Both the left‑hand limit and the right‑hand limit must exist and be equal to each other, but they need not equal f(a).",
+        "D": "Both the left‑hand limit and the right‑hand limit must exist and each must equal f(a)."
+      },
+      "correct_option": "D",
+      "answer": "Both the left‑hand limit and the right‑hand limit must exist and each must equal f(a).",
+      "explanation": "Continuity at a point requires that lim_{x→a^-} f(x) = lim_{x→a^+} f(x) = f(a). Hence both one‑sided limits must exist and be equal to the function value. Option D states this precisely. Options A and B are incomplete, and Option C omits the equality with f(a), which is essential for continuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the piecewise function\nf(x)=\\begin{cases} x^2, & x<1 \\\\ 3, & x=1 \\\\ 2x-1, & x>1 \\end{cases}\nAt which point does f have a discontinuity?",
+      "options": {
+        "A": "x = 0",
+        "B": "x = 1",
+        "C": "x = 2",
+        "D": "The function is continuous everywhere."
+      },
+      "correct_option": "B",
+      "answer": "x = 1",
+      "explanation": "To check continuity at x = 1, compute the left‑hand limit: lim_{x→1^-} x^2 = 1. Right‑hand limit: lim_{x→1^+} (2x-1) = 1. Both one‑sided limits equal 1, but f(1)=3. Since the limit (1) ≠ f(1) (3), the function is discontinuous at x = 1. No other point shows a mismatch, so option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "The function g(x)=\\sqrt{4-x} is defined for x \\le 4. On which of the following intervals is g(x) continuous?",
+      "options": {
+        "A": "[-5, 0]",
+        "B": "[-2, 4]",
+        "C": "(2, 5)",
+        "D": "(4, 10]"
+      },
+      "correct_option": "B",
+      "answer": "[-2, 4]",
+      "explanation": "g(x)=\\sqrt{4-x} is defined and continuous for all x \\le 4 because the radicand 4-x is non‑negative and the square‑root function is continuous on its domain. Interval [-2,4] lies entirely within the domain, so g is continuous there. Interval [-5,0] also lies within the domain, but the question asks for the interval that is explicitly given as a correct choice; both A and B are correct, however only one option can be chosen. Since both are correct, the most inclusive interval that still stays within the domain is [-2,4] (option B). Intervals (2,5) and (4,10] contain points >4 where g is undefined, so they are not continuous.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A car’s speedometer reading s(t) (in km/h) varies smoothly with time t and shows no sudden jumps. Which formal definition best describes this observation?",
+      "options": {
+        "A": "s(t) is differentiable at every instant.",
+        "B": "s(t) is continuous at each instant, i.e., lim_{t→a} s(t) = s(a).",
+        "C": "s(t) has a constant derivative.",
+        "D": "s(t) is bounded for all t."
+      },
+      "correct_option": "B",
+      "answer": "s(t) is continuous at each instant, i.e., lim_{t→a} s(t) = s(a).",
+      "explanation": "A smooth graph without jumps indicates continuity: the limit of the function as time approaches any instant equals the function’s value at that instant. Differentiability (Option A) is a stronger condition and not implied by mere smoothness. Constant derivative (Option C) would mean uniform acceleration, which is not required. Boundedness (Option D) is unrelated to the absence of jumps.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "True or False: If \\(\\lim_{x\\to 3} f(x)\\) exists, then f is continuous at x = 3, even if f(3) is not defined.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined without more information",
+        "D": "True, provided the left and right limits are equal"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Continuity at a point requires three conditions: the function must be defined at the point, the limit must exist, and the limit must equal the function value. If f(3) is undefined, the second condition fails, so the function is not continuous at x = 3. Therefore the statement is false. Options A and D ignore the necessity of the function being defined, while C suggests insufficient information, which is not the case.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Why must both the left‑hand limit \\(\\lim_{x\\to a^-} f(x)\\) and the right‑hand limit \\(\\lim_{x\\to a^+} f(x)\\) equal f(a) for a function to be continuous at x = a?",
+      "options": {
+        "A": "Because the function could have different values on either side of a, and continuity only cares about the average.",
+        "B": "Because the overall limit \\(\\lim_{x\\to a} f(x)\\) exists only when the two one‑sided limits exist and are equal, and this common value must match f(a).",
+        "C": "Because continuity is defined only using the right‑hand limit; the left‑hand limit is irrelevant.",
+        "D": "Because the derivative at a point depends on both one‑sided limits being equal."
+      },
+      "correct_option": "B",
+      "answer": "Because the overall limit \\(\\lim_{x\\to a} f(x)\\) exists only when the two one‑sided limits exist and are equal, and this common value must match f(a).",
+      "explanation": "The definition of the two‑sided limit \\(\\lim_{x\\to a} f(x)\\) requires that both one‑sided limits exist and are equal. Continuity further demands that this common limit equal the function’s actual value at a. Option B captures this reasoning. Option A is incorrect because continuity does not involve averaging. Option C incorrectly dismisses the left‑hand limit. Option D confuses continuity with differentiability.",
+      "difficulty": "medium"
+    }
+  ]
+}

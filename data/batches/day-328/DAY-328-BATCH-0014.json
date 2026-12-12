@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-001",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "Which of the following best defines the derivative of a function f at a point x = a?",
+      "options": {
+        "A": "f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+        "B": "The average rate of change of f over any interval containing a",
+        "C": "The slope of the secant line joining (a,f(a)) and (a+1,f(a+1))",
+        "D": "The definite integral of f from a to a+1"
+      },
+      "correct_option": "A",
+      "answer": "f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+      "explanation": "The derivative at a point is defined as the limit of the difference quotient as the increment h approaches zero. This limit gives the instantaneous rate of change. Options B, C and D describe other concepts (average rate, a specific secant slope, and an integral) and are not the definition of the derivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-002",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative of f at x = a represents:",
+      "options": {
+        "A": "The slope of the tangent line to the curve y = f(x) at x = a",
+        "B": "The area under the curve between x = 0 and x = a",
+        "C": "The curvature of the graph at x = a",
+        "D": "The y‑intercept of the line y = f(x)"
+      },
+      "correct_option": "A",
+      "answer": "The slope of the tangent line to the curve y = f(x) at x = a",
+      "explanation": "The derivative gives the instantaneous rate of change, which is visualized as the slope of the line that just touches the curve at the point (a,f(a)) without crossing it. The other options refer to area, curvature, or intercept, which are unrelated to the geometric meaning of the derivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-328-003",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f is differentiable at x = a, which of the following must be true?",
+      "options": {
+        "A": "f is continuous at x = a",
+        "B": "f attains a maximum at x = a",
+        "C": "f is decreasing at x = a",
+        "D": "f has a vertical tangent at x = a"
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at x = a",
+      "explanation": "Differentiability implies that the limit defining the derivative exists, which requires the function values to approach f(a) as x approaches a; hence f must be continuous at that point. The other statements are not guaranteed by differentiability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-328-004",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "For the function f(x)=|x|, at which point is f not differentiable?",
+      "options": {
+        "A": "x = 0",
+        "B": "x = 1",
+        "C": "x = -1",
+        "D": "f is differentiable everywhere"
+      },
+      "correct_option": "A",
+      "answer": "x = 0",
+      "explanation": "The absolute value function has a sharp corner at x = 0, causing the left-hand and right-hand limits of the difference quotient to be different. Therefore the derivative does not exist at x = 0. At other points the function behaves like a straight line and is differentiable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-328-005",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(3) for f(x)=x^2.",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "9",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "f'(x)=\\lim_{h\\to0}\\frac{(x+h)^2-x^2}{h}=\\lim_{h\\to0}\\frac{2xh+h^2}{h}=2x. Substituting x=3 gives f'(3)=2\\times3=6. The other numbers arise from incorrect substitution or forgetting the limit process.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-328-006",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car’s distance travelled is given by s(t)=5t^2 metres, where t is in seconds. What does the derivative ds/dt represent at t=2 seconds?",
+      "options": {
+        "A": "The instantaneous speed of the car at t=2 s",
+        "B": "The total distance travelled up to t=2 s",
+        "C": "The average speed of the car over the interval [0,2] s",
+        "D": "The acceleration of the car at t=2 s"
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous speed of the car at t=2 s",
+      "explanation": "ds/dt = 10t, so at t=2 s the derivative equals 20 m/s, which is the instantaneous speed. Total distance is s(2)=20 m, average speed over [0,2] is 10 m/s, and acceleration would be the second derivative (10 m/s²).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-007",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements reflects a common misconception about the geometric meaning of the derivative?",
+      "options": {
+        "A": "The derivative equals the slope of the tangent line to the curve at the point of interest.",
+        "B": "The derivative equals the slope of the secant line for an infinitesimally small interval around the point.",
+        "C": "The derivative gives the instantaneous rate of change of the function at that point.",
+        "D": "The derivative exists only at points where the function is continuous."
+      },
+      "correct_option": "B",
+      "answer": "The derivative equals the slope of the secant line for an infinitesimally small interval around the point.",
+      "explanation": "The derivative is the limit of the secant slope as the interval shrinks to zero, resulting in the tangent slope. Saying it \"equals the slope of the secant line for an infinitesimally small interval\" confuses the limit process and is a misconception. Options A, C, and D are correct statements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-008",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Why does differentiability of f at x = a guarantee that f is continuous at x = a?",
+      "options": {
+        "A": "Because the limit that defines the derivative also forces the function values to approach f(a).",
+        "B": "Because the derivative is the integral of f, and integrals are always continuous.",
+        "C": "Because continuity is defined as the existence of a derivative.",
+        "D": "Because every differentiable function is a linear function, which is continuous."
+      },
+      "correct_option": "A",
+      "answer": "Because the limit that defines the derivative also forces the function values to approach f(a).",
+      "explanation": "The derivative at a point is defined by \\(\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\). For this limit to exist, \\(f(a+h)\\) must approach \\(f(a)\\) as h→0, which is precisely the definition of continuity at a. The other options misstate relationships between derivatives, integrals, and continuity.",
+      "difficulty": "medium"
+    }
+  ]
+}
