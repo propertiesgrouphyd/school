@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate tangent",
+      "question": "What is the derivative of \\(\\tan x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "sec²x",
+        "B": "sec x·tan x",
+        "C": "cos²x",
+        "D": "-csc²x"
+      },
+      "correct_option": "A",
+      "answer": "sec²x",
+      "explanation": "Using the standard trigonometric derivative, \\(\\frac{d}{dx}\\tan x = \\sec^2 x\\). Option B is the derivative of \\(\\sec x\\), Option C is not a derivative of any basic trig function, and Option D is the derivative of \\(\\cot x\\). Hence, A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "Find \\(\\frac{d}{dx}\\bigl[\\cot(2x)\\bigr]\\).",
+      "options": {
+        "A": "-2\\csc^2(2x)",
+        "B": "2\\csc^2(2x)",
+        "C": "-\\csc^2(2x)",
+        "D": "2\\sec^2(2x)"
+      },
+      "correct_option": "A",
+      "answer": "-2\\csc^2(2x)",
+      "explanation": "First differentiate the outer function: \\(\\frac{d}{du}\\cot u = -\\csc^2 u\\). Then apply the chain rule with \\(u=2x\\) giving \\(\\frac{du}{dx}=2\\). Hence \\(\\frac{d}{dx}\\cot(2x) = -\\csc^2(2x)\\times2 = -2\\csc^2(2x)\\). The other options miss the sign or the factor 2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate secant",
+      "question": "If \\(y = \\sec(3x)\\), what is \\(\\frac{dy}{dx}\\)?",
+      "options": {
+        "A": "3\\sec(3x)\\tan(3x)",
+        "B": "\\sec(3x)\\tan(3x)",
+        "C": "3\\sec^2(3x)",
+        "D": "-3\\sec(3x)\\tan(3x)"
+      },
+      "correct_option": "A",
+      "answer": "3\\sec(3x)\\tan(3x)",
+      "explanation": "The derivative of \\(\\sec u\\) is \\(\\sec u\\tan u\\)·\\(du/dx\\). Here \\(u=3x\\) so \\(du/dx=3\\). Therefore \\(dy/dx = \\sec(3x)\\tan(3x)\\times3 = 3\\sec(3x)\\tan(3x)\\). Option D has the wrong sign, and B and C miss the factor 3 or the tan term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosecant",
+      "question": "A particle moves so that its position is given by \\(y = \\csc\\theta\\) where \\(\\theta = \\frac{\\pi}{4}t\\). What is \\(\\frac{dy}{dt}\\) at \\(t = 2\\)?",
+      "options": {
+        "A": "0",
+        "B": "-\\frac{\\pi}{4}",
+        "C": "\\frac{\\pi}{4}",
+        "D": "-\\frac{\\pi}{2}"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "First, \\(dy/d\\theta = -\\csc\\theta\\cot\\theta\\). With \\(\\theta = \\frac{\\pi}{4}t\\), \\(d\\theta/dt = \\frac{\\pi}{4}\\). At \\(t=2\\), \\(\\theta = \\frac{\\pi}{4}\\times2 = \\frac{\\pi}{2}\\). \\(\\csc(\\pi/2)=1\\) and \\(\\cot(\\pi/2)=0\\). Hence \\(dy/dt = -1\\times0\\times\\frac{\\pi}{4}=0\\). The other options ignore the zero factor from \\(\\cot(\\pi/2)\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Apply chain rule to trigonometric functions",
+      "question": "Which of the following is the correct derivative of \\(f(x)=\\sin^{2}x\\)?",
+      "options": {
+        "A": "2\\sin x",
+        "B": "2\\sin x\\cos x",
+        "C": "\\cos^{2}x",
+        "D": "-2\\sin x\\cos x"
+      },
+      "correct_option": "B",
+      "answer": "2\\sin x\\cos x",
+      "explanation": "Write \\(\\sin^{2}x = (\\sin x)^{2}\\). Using the chain rule, \\(d/dx (u^{2}) = 2u\\,du/dx\\) with \\(u=\\sin x\\) and \\(du/dx = \\cos x\\). Thus \\(f'(x)=2\\sin x\\cos x\\). Option A forgets the factor \\(\\cos x\\); C is unrelated; D has the wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate sine",
+      "question": "If \\(y = \\sin(5x^{2})\\), what is \\(\\frac{dy}{dx}\\)?",
+      "options": {
+        "A": "10x\\cos(5x^{2})",
+        "B": "5x\\cos(5x^{2})",
+        "C": "10x\\sin(5x^{2})",
+        "D": "5\\cos(5x^{2})"
+      },
+      "correct_option": "A",
+      "answer": "10x\\cos(5x^{2})",
+      "explanation": "Let \\(u = 5x^{2}\\). Then \\(du/dx = 10x\\). The derivative of \\(\\sin u\\) is \\(\\cos u\\cdot du/dx\\). Hence \\(dy/dx = \\cos(5x^{2})\\times10x = 10x\\cos(5x^{2})\\). The other options miss the factor 10x or confuse sine and cosine.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosine",
+      "question": "Which statement correctly describes the derivatives of \\(\\sin x\\) and \\(\\cos x\\)?",
+      "options": {
+        "A": "\\(\\frac{d}{dx}\\sin x = \\cos x\\) and \\(\\frac{d}{dx}\\cos x = -\\sin x\\)",
+        "B": "\\(\\frac{d}{dx}\\sin x = -\\cos x\\) and \\(\\frac{d}{dx}\\cos x = \\sin x\\)",
+        "C": "Both derivatives are \\(\\cos x\\)",
+        "D": "Both derivatives are \\(-\\sin x\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{d}{dx}\\sin x = \\cos x\\) and \\(\\frac{d}{dx}\\cos x = -\\sin x\\)",
+      "explanation": "The fundamental trigonometric derivatives are: \\(d/dx[\\sin x] = \\cos x\\) and \\(d/dx[\\cos x] = -\\sin x\\). Option B swaps signs, while C and D incorrectly state both derivatives are the same.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate tangent",
+      "question": "For \\(y = \\tan(x^{3})\\), find \\(\\frac{dy}{dx}\\).",
+      "options": {
+        "A": "3x^{2}\\sec^{2}(x^{3})",
+        "B": "x^{3}\\sec^{2}(x^{3})",
+        "C": "3\\sec^{2}(x^{3})",
+        "D": "x^{2}\\sec^{2}(x^{3})"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}\\sec^{2}(x^{3})",
+      "explanation": "Let \\(u = x^{3}\\). Then \\(du/dx = 3x^{2}\\). The derivative of \\(\\tan u\\) is \\(\\sec^{2}u\\). Applying the chain rule: \\(dy/dx = \\sec^{2}(x^{3})\\times3x^{2} = 3x^{2}\\sec^{2}(x^{3})\\). The other options miss either the factor \\(3x^{2}\\) or the correct placement of the exponent.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "What is the derivative of \\(\\cot x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "-csc^2 x",
+        "B": "csc^2 x",
+        "C": "-sec^2 x",
+        "D": "sec^2 x"
+      },
+      "correct_option": "A",
+      "answer": "-csc^2 x",
+      "explanation": "The derivative of \\(\\cot x\\) is \\(\\frac{d}{dx}(\\cot x) = -\\csc^2 x\\). This follows from the identity \\(\\cot x = \\frac{\\cos x}{\\sin x}\\) and applying the quotient rule, or directly from the standard trigonometric derivative table. Options B, C, and D are incorrect because they either miss the negative sign or involve the secant function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate secant",
+      "question": "Which expression gives the derivative of \\(\\sec x\\)?",
+      "options": {
+        "A": "sec x tan x",
+        "B": "sec x cot x",
+        "C": "tan x",
+        "D": "sec^2 x"
+      },
+      "correct_option": "A",
+      "answer": "sec x tan x",
+      "explanation": "The standard derivative formula is \\(\\frac{d}{dx}(\\sec x) = \\sec x \\tan x\\). Option B mixes cotangent, option C omits the secant factor, and option D is the derivative of \\(\\tan x\\), not \\(\\sec x\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosecant",
+      "question": "Select the correct derivative of \\(\\csc x\\).",
+      "options": {
+        "A": "-csc x cot x",
+        "B": "-csc x tan x",
+        "C": "csc x cot x",
+        "D": "csc x tan x"
+      },
+      "correct_option": "A",
+      "answer": "-csc x cot x",
+      "explanation": "Using the derivative rule, \\(\\frac{d}{dx}(\\csc x) = -\\csc x \\cot x\\). The negative sign is essential; options B and D replace cotangent with tangent, and option C lacks the negative sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Apply chain rule to trigonometric functions",
+      "question": "If \\(y = \\sin(3x)\\), what is \\(\\frac{dy}{dx}\\)?",
+      "options": {
+        "A": "3\\cos(3x)",
+        "B": "\\cos(3x)",
+        "C": "3\\sin(3x)",
+        "D": "-3\\cos(3x)"
+      },
+      "correct_option": "A",
+      "answer": "3\\cos(3x)",
+      "explanation": "Apply the chain rule: \\(\\frac{d}{dx}\\sin(u) = \\cos(u)\\cdot u'\\) with \\(u = 3x\\) and \\(u' = 3\\). Hence \\(dy/dx = 3\\cos(3x)\\). The other options either miss the factor 3, differentiate incorrectly, or introduce an incorrect sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate sine",
+      "question": "Find \\(\\frac{d}{dx}[\\sin(2x^2)]\\).",
+      "options": {
+        "A": "4x\\cos(2x^2)",
+        "B": "2\\cos(2x^2)",
+        "C": "4x\\sin(2x^2)",
+        "D": "2x\\cos(2x^2)"
+      },
+      "correct_option": "A",
+      "answer": "4x\\cos(2x^2)",
+      "explanation": "Let \\(u = 2x^2\\). Then \\(\\frac{du}{dx}=4x\\). Using the chain rule, \\(\\frac{d}{dx}\\sin(u)=\\cos(u)\\cdot\\frac{du}{dx}=4x\\cos(2x^2)\\). Options B and D miss the correct derivative of the inner function, and option C differentiates sine as if it were cosine.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosine",
+      "question": "A particle moves with displacement \\(s(t)=5\\cos(\\pi t)\\) meters. What is its velocity \\(v(t)\\)?",
+      "options": {
+        "A": "-5\\pi\\sin(\\pi t)",
+        "B": "5\\pi\\sin(\\pi t)",
+        "C": "-5\\sin(\\pi t)",
+        "D": "5\\sin(\\pi t)"
+      },
+      "correct_option": "A",
+      "answer": "-5\\pi\\sin(\\pi t)",
+      "explanation": "Velocity is the derivative of displacement: \\(v(t)=\\frac{d}{dt}[5\\cos(\\pi t)] = 5\\cdot(-\\sin(\\pi t))\\cdot\\pi = -5\\pi\\sin(\\pi t)\\). Option B has the wrong sign, while C and D ignore the factor \\(\\pi\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate tangent",
+      "question": "Which of the following is the correct derivative of \\(\\tan x\\)?",
+      "options": {
+        "A": "sec^2 x",
+        "B": "sec x",
+        "C": "tan^2 x",
+        "D": "1+\\tan x"
+      },
+      "correct_option": "A",
+      "answer": "sec^2 x",
+      "explanation": "The derivative of \\(\\tan x\\) is \\(\\sec^2 x\\). A common mistake is to think the derivative is simply \\(\\sec x\\) (option B) or to confuse it with the identity \\(1+\\tan^2 x = \\sec^2 x\\) (option D). Option C is unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "If \\(y = \\cot(2x+1)\\), what is \\(\\frac{dy}{dx}\\)?",
+      "options": {
+        "A": "-2\\csc^2(2x+1)",
+        "B": "-\\csc^2(2x+1)",
+        "C": "2\\csc^2(2x+1)",
+        "D": "\\csc^2(2x+1)"
+      },
+      "correct_option": "A",
+      "answer": "-2\\csc^2(2x+1)",
+      "explanation": "Using the chain rule, \\(\\frac{d}{dx}\\cot(u) = -\\csc^2(u)\\cdot u'\\). Here \\(u = 2x+1\\) and \\(u' = 2\\). Hence \\(dy/dx = -2\\csc^2(2x+1)\\). Options B and D miss the factor 2, while C has the wrong sign.",
+      "difficulty": "medium"
+    }
+  ]
+}
