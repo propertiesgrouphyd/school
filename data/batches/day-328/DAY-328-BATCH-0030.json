@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "If f(x)=3x^2 + 5 sin x, what is f'(x)?",
+      "options": {
+        "A": "6x + 5 cos x",
+        "B": "6x - 5 cos x",
+        "C": "3x^2 + 5 cos x",
+        "D": "6x + 5 sin x"
+      },
+      "correct_option": "A",
+      "answer": "6x + 5 cos x",
+      "explanation": "The sum rule states that the derivative of a sum is the sum of the derivatives. d/dx[3x^2]=6x and d/dx[5 sin x]=5 cos x, so f'(x)=6x+5 cos x.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "A company's total cost C(x) = (2x^3)(e^x). Using the product rule, what is C'(x)?",
+      "options": {
+        "A": "2x^3 e^x",
+        "B": "6x^2 e^x",
+        "C": "e^x (6x^2 + 2x^3)",
+        "D": "2x^3 e^x + 6x^2"
+      },
+      "correct_option": "C",
+      "answer": "e^x (6x^2 + 2x^3)",
+      "explanation": "For u=2x^3, u'=6x^2; v=e^x, v'=e^x. Product rule: C' = u'v + uv' = 6x^2 e^x + 2x^3 e^x = e^x(6x^2+2x^3).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "If g(x)= (x^2 +1)/(x-3), what is g'(x)?",
+      "options": {
+        "A": "(x^2 -6x -1)/(x-3)^2",
+        "B": "(2x(x-3) + (x^2+1))/(x-3)^2",
+        "C": "(2x(x-3) - (x^2+1))/(x-3)",
+        "D": "(x^2 -6x +1)/(x-3)^2"
+      },
+      "correct_option": "A",
+      "answer": "(x^2 -6x -1)/(x-3)^2",
+      "explanation": "Quotient rule: (u/v)' = (u'v - uv')/v^2. Here u=x^2+1, u'=2x; v=x-3, v'=1. So g' = (2x(x-3) - (x^2+1))/ (x-3)^2 = (x^2 -6x -1)/(x-3)^2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Let h(x)= sin(3x^2 +2). Using the chain rule, what is h'(x)?",
+      "options": {
+        "A": "6x cos(3x^2 +2)",
+        "B": "3x cos(3x^2 +2)",
+        "C": "6x sin(3x^2 +2)",
+        "D": "cos(3x^2 +2)"
+      },
+      "correct_option": "A",
+      "answer": "6x cos(3x^2 +2)",
+      "explanation": "Chain rule: derivative of sin(u) is cos(u)·u'. Here u=3x^2+2, u'=6x. Hence h'(x)=cos(3x^2+2)·6x = 6x cos(3x^2+2).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "Which of the following statements about derivatives of standard trigonometric functions is correct?",
+      "options": {
+        "A": "d/dx [tan x] = sec^2 x",
+        "B": "d/dx [sec x] = tan x",
+        "C": "d/dx [cot x] = csc^2 x",
+        "D": "d/dx [csc x] = -cot x"
+      },
+      "correct_option": "A",
+      "answer": "d/dx [tan x] = sec^2 x",
+      "explanation": "The derivative of tan x is sec^2 x. The derivative of sec x is sec x tan x (not tan x), derivative of cot x is -csc^2 x (sign error in option C), and derivative of csc x is -csc x cot x (option D is incomplete). Hence only option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "If y = (x^2 +1)^5, what is dy/dx?",
+      "options": {
+        "A": "10x (x^2 +1)^4",
+        "B": "5 (x^2 +1)^4",
+        "C": "5 (x^2 +1)^5",
+        "D": "2x (x^2 +1)^5"
+      },
+      "correct_option": "A",
+      "answer": "10x (x^2 +1)^4",
+      "explanation": "Apply the chain rule: derivative of (u)^5 is 5u^4·u'. Here u = x^2+1, u' = 2x. So dy/dx = 5(x^2+1)^4·2x = 10x (x^2+1)^4.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "According to the sum rule of differentiation, the derivative of f(x)+g(x) is ...",
+      "options": {
+        "A": "f'(x) + g'(x)",
+        "B": "f'(x) - g'(x)",
+        "C": "f(x) + g'(x)",
+        "D": "f'(x) * g'(x)"
+      },
+      "correct_option": "A",
+      "answer": "f'(x) + g'(x)",
+      "explanation": "The sum rule states that the derivative of a sum equals the sum of the derivatives: (f+g)' = f' + g'.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "The product rule states that the derivative of u(x)v(x) is ...",
+      "options": {
+        "A": "u'(x)v(x) + u(x)v'(x)",
+        "B": "u'(x)v'(x)",
+        "C": "u(x)v(x)",
+        "D": "u'(x)v(x) - u(x)v'(x)"
+      },
+      "correct_option": "A",
+      "answer": "u'(x)v(x) + u(x)v'(x)",
+      "explanation": "The product rule: (uv)' = u'v + uv'. It adds the derivative of the first times the second to the first times the derivative of the second.",
+      "difficulty": "easy"
+    }
+  ]
+}

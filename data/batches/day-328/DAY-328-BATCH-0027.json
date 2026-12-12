@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-001",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Given f(x)=x^3 + \\sin x, what is f'(x)?",
+      "options": {
+        "A": "3x^2 + \\cos x",
+        "B": "3x^2 - \\cos x",
+        "C": "x^3 + \\cos x",
+        "D": "3x + \\sin x"
+      },
+      "correct_option": "A",
+      "answer": "3x^2 + \\cos x",
+      "explanation": "Using the sum rule, the derivative of a sum is the sum of the derivatives: (x^3)' = 3x^2 and (\\sin x)' = \\cos x, so f'(x)=3x^2+\\cos x. The other options either change the sign or differentiate incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-002",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "Which of the following correctly represents the derivative of the product of two differentiable functions u(x) and v(x)?",
+      "options": {
+        "A": "(u+v)' = u' + v'",
+        "B": "(uv)' = u'v + uv'",
+        "C": "(uv)' = u'v'",
+        "D": "(uv)' = u'v' + uv"
+      },
+      "correct_option": "B",
+      "answer": "(uv)' = u'v + uv'",
+      "explanation": "The product rule states that the derivative of a product uv is u'v + uv'. Option B matches this rule. Option A is the sum rule, while C and D are incorrect formulations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-328-003",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "The quotient rule for differentiation states that if y = u(x)/v(x), then y' equals ... Which option correctly gives the quotient rule and distinguishes it from the product rule?",
+      "options": {
+        "A": "y' = (u'v - uv')/v^2 ; product rule is y' = u'v + uv'",
+        "B": "y' = (u'v + uv')/v ; product rule is y' = u'v - uv'",
+        "C": "y' = (u'v - uv')/v ; product rule is y' = u'v + uv'",
+        "D": "y' = (u'v + uv')/v^2 ; product rule is y' = u'v - uv'"
+      },
+      "correct_option": "A",
+      "answer": "y' = (u'v - uv')/v^2 ; product rule is y' = u'v + uv'",
+      "explanation": "The quotient rule is y' = (u'v - uv')/v^2. Option A states this correctly and also correctly recalls the product rule as u'v + uv'. The other options give wrong formulas for either rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-328-004",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Find dy/dx for y = (3x^2 + 2)^5.",
+      "options": {
+        "A": "30x(3x^2 + 2)^4",
+        "B": "5(3x^2 + 2)^5 \\cdot 6x",
+        "C": "(3x^2 + 2)^5 \\cdot 5",
+        "D": "6x(3x^2 + 2)^5"
+      },
+      "correct_option": "A",
+      "answer": "30x(3x^2 + 2)^4",
+      "explanation": "Let u = 3x^2+2. Then y = u^5. By the chain rule, dy/dx = 5u^4 * du/dx = 5(3x^2+2)^4 * 6x = 30x(3x^2+2)^4. Option A matches this; others miss the chain multiplication or have incorrect powers.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-328-005",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "What is the derivative of f(x)=e^{2x}?",
+      "options": {
+        "A": "2e^{2x}",
+        "B": "e^{2x}",
+        "C": "2e^{x}",
+        "D": "e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "2e^{2x}",
+      "explanation": "The derivative of e^{kx} with respect to x is k e^{kx}. Here k=2, so f'(x)=2e^{2x}. The other options either omit the factor 2 or use the wrong exponent.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-328-006",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "A particle moves along a line with position s(t)= (t^2 + 1)^3 meters. What is its velocity v(t) at time t?",
+      "options": {
+        "A": "6t(t^2+1)^2",
+        "B": "(t^2+1)^3 \\cdot 3",
+        "C": "3(t^2+1)^3 \\cdot 2t",
+        "D": "2t(t^2+1)^3"
+      },
+      "correct_option": "A",
+      "answer": "6t(t^2+1)^2",
+      "explanation": "s(t) = [u(t)]^3 with u = t^2+1. ds/dt = 3u^2 * du/dt = 3(t^2+1)^2 * 2t = 6t(t^2+1)^2. Option A is correct; others misapply the chain or product rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-007",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "A student claims that the derivative of f(x)=x^2 + 5x is (x^2)' * (5x)' = 2x * 5 = 10x. Which statement correctly identifies the mistake?",
+      "options": {
+        "A": "The student incorrectly multiplied the derivatives; the sum rule says f'(x)= (x^2)' + (5x)' = 2x +5.",
+        "B": "The student should have added the functions before differentiating.",
+        "C": "The derivative of a sum is the product of derivatives.",
+        "D": "The correct derivative is 2x*5x."
+      },
+      "correct_option": "A",
+      "answer": "The student incorrectly multiplied the derivatives; the sum rule says f'(x)= (x^2)' + (5x)' = 2x +5.",
+      "explanation": "The sum rule states that the derivative of a sum is the sum of the derivatives, not the product. Hence f'(x)=2x+5. The student's multiplication is the misconception addressed in option A. Other options repeat the error or are nonsensical.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-008",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "Why is the product rule necessary when differentiating h(x)=x^2 \\sin x, rather than simply differentiating each factor separately and adding the results?",
+      "options": {
+        "A": "Because the derivative of a product involves both the derivative of the first function times the second and the first times the derivative of the second; thus h'(x)=2x \\sin x + x^2 \\cos x.",
+        "B": "Because \\sin x is not differentiable.",
+        "C": "Because x^2 and \\sin x are independent variables.",
+        "D": "Because adding the derivatives gives the same result."
+      },
+      "correct_option": "A",
+      "answer": "Because the derivative of a product involves both the derivative of the first function times the second and the first times the derivative of the second; thus h'(x)=2x \\sin x + x^2 \\cos x.",
+      "explanation": "The product rule states (uv)' = u'v + uv'. For h(x)=x^2 \\sin x, u=x^2, v=\\sin x, giving h'(x)=2x \\sin x + x^2 \\cos x. Options B and C are false statements, and D is incorrect because simply adding the separate derivatives ignores the necessary cross term.",
+      "difficulty": "medium"
+    }
+  ]
+}

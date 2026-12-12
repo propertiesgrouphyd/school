@@ -1,0 +1,78 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-97",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements about the geometric interpretation of the derivative at a point is FALSE?",
+      "options": {
+        "A": "The derivative at x = a equals the slope of the tangent line to the curve y = f(x) at x = a.",
+        "B": "If the derivative at x = a exists, the graph must have a sharp corner at that point.",
+        "C": "A horizontal tangent corresponds to a derivative value of zero.",
+        "D": "The derivative gives the instantaneous rate of change of y with respect to x."
+      },
+      "correct_option": "B",
+      "answer": "If the derivative at x = a exists, the graph must have a sharp corner at that point.",
+      "explanation": "The existence of a derivative at a point guarantees that the graph is smooth (no sharp corner) there; a sharp corner implies the left‑hand and right‑hand slopes are different, so the derivative does not exist. Options A, C and D correctly describe the geometric meaning of the derivative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-98",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f is differentiable at x = a, which of the following statements must be true?",
+      "options": {
+        "A": "f is continuous at x = a.",
+        "B": "f attains a local maximum at x = a.",
+        "C": "The second derivative f''(a) exists.",
+        "D": "f is increasing in some neighbourhood of x = a."
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at x = a.",
+      "explanation": "Differentiability implies continuity: if f'(a) exists, the limit defining the derivative exists, which forces the limit of f(x) as x→a to equal f(a). The other statements are not necessary; a differentiable function need not have a maximum, need not have a second derivative, and need not be monotonic near a.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-99",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Which of the following functions is NOT differentiable at x = 0?",
+      "options": {
+        "A": "f(x) = x^3",
+        "B": "g(x) = |x|",
+        "C": "h(x) = \\sin x",
+        "D": "k(x) = e^x"
+      },
+      "correct_option": "B",
+      "answer": "g(x) = |x|",
+      "explanation": "The absolute value function has a sharp corner at x = 0, so the left‑hand and right‑hand derivatives are -1 and 1 respectively; they are not equal, hence the derivative does not exist there. The other three functions are smooth polynomials, trigonometric, or exponential functions and are differentiable everywhere, including at 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-100",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition f'(a)=\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}, find the derivative of f(x)=\\frac{1}{x} at x = 2.",
+      "options": {
+        "A": "-\\frac{1}{4}",
+        "B": "\\frac{1}{4}",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{1}{4}",
+      "explanation": "Applying the limit: f'(2)=\\lim_{h\\to0}\\frac{\\frac{1}{2+h}-\\frac{1}{2}}{h}=\\lim_{h\\to0}\\frac{2-(2+h)}{2(2+h)h}=\\lim_{h\\to0}\\frac{-h}{2(2+h)h}=\\lim_{h\\to0}\\frac{-1}{2(2+h)}=-\\frac{1}{4}. Hence the derivative at 2 is -1/4. The other options arise from sign or algebraic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

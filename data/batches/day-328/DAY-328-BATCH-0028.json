@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "For the functions f(x)= (x^2+1)/(x-3) and g(x)= (2x-5)/(x^2+4), which of the following statements correctly gives their derivatives obtained by applying the quotient rule?",
+      "options": {
+        "A": "f'(x)= (x^2-6x-1)/(x-3)^2 and g'(x)= (-2x^2+10x+8)/(x^2+4)^2",
+        "B": "f'(x)= (2x(x-3)-(x^2+1))/(x-3)^2 and g'(x)= (2(x^2+4)-(2x-5)·2x)/(x^2+4)^2",
+        "C": "f'(x)= (2x(x-3)+(x^2+1))/(x-3)^2 and g'(x)= (2(x^2+4)+(2x-5)·2x)/(x^2+4)^2",
+        "D": "f'(x)= (x^2+6x+1)/(x-3)^2 and g'(x)= (2x^2-10x-8)/(x^2+4)^2"
+      },
+      "correct_option": "A",
+      "answer": "f'(x)= (x^2-6x-1)/(x-3)^2 and g'(x)= (-2x^2+10x+8)/(x^2+4)^2",
+      "explanation": "Applying the quotient rule (u/v)' = (u'v - uv')/v^2: For f, u=x^2+1, u'=2x, v=x-3, v'=1, giving f' = (2x(x-3) - (x^2+1))/ (x-3)^2 = (x^2-6x-1)/(x-3)^2. For g, u=2x-5, u'=2, v=x^2+4, v'=2x, giving g' = (2(x^2+4) - (2x-5)·2x)/(x^2+4)^2 = (-2x^2+10x+8)/(x^2+4)^2. Option A matches these results; the other options contain sign or algebraic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "If y = sin((3x^2 + 2)^5), what is dy/dx?",
+      "options": {
+        "A": "30x (3x^2+2)^4 cos((3x^2+2)^5)",
+        "B": "5(3x^2+2)^4 cos((3x^2+2)^5)",
+        "C": "15x (3x^2+2)^4 sin((3x^2+2)^5)",
+        "D": "30x (3x^2+2)^5 cos((3x^2+2)^4)"
+      },
+      "correct_option": "A",
+      "answer": "30x (3x^2+2)^4 cos((3x^2+2)^5)",
+      "explanation": "Using the chain rule: dy/dx = cos((3x^2+2)^5) * d/dx[(3x^2+2)^5]. The inner derivative is 5(3x^2+2)^4 * (6x) = 30x (3x^2+2)^4. Multiplying gives dy/dx = 30x (3x^2+2)^4 cos((3x^2+2)^5). Option A is exactly this expression; the other options miss factors or mix sine and cosine incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "What is the derivative of the function f(x)= e^{3x}?",
+      "options": {
+        "A": "3e^{3x}",
+        "B": "e^{3x}",
+        "C": "9e^{3x}",
+        "D": "3xe^{3x}"
+      },
+      "correct_option": "A",
+      "answer": "3e^{3x}",
+      "explanation": "The derivative of e^{u} with respect to x is e^{u}·u'. Here u = 3x, so u' = 3. Hence f'(x) = e^{3x}·3 = 3e^{3x}. Option A is correct; the others either omit the chain factor or incorrectly square it.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "Find dy/dx for y = (\\ln x)^2, where x>0.",
+      "options": {
+        "A": "(2\\ln x)/x",
+        "B": "2\\ln x",
+        "C": "(\\ln x)/x^2",
+        "D": "2/x"
+      },
+      "correct_option": "A",
+      "answer": "(2\\ln x)/x",
+      "explanation": "Let u = \\ln x, then y = u^2. By the chain rule, dy/dx = 2u·du/dx = 2\\ln x·(1/x) = (2\\ln x)/x. Option A reflects this; the other options miss either the factor 2 or the division by x.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Which statement correctly describes the sum rule for differentiation?",
+      "options": {
+        "A": "The derivative of (f(x)+g(x)) is f'(x)+g'(x).",
+        "B": "The derivative of (f(x)+g(x)) is f'(x)·g'(x).",
+        "C": "The derivative of (f(x)+g(x)) is (f(x)·g(x))'.",
+        "D": "The derivative of (f(x)+g(x)) is f'(x)-g'(x)."
+      },
+      "correct_option": "A",
+      "answer": "The derivative of (f(x)+g(x)) is f'(x)+g'(x).",
+      "explanation": "The sum rule states that differentiation distributes over addition: (f+g)' = f' + g'. Option A states this precisely. Option B describes a product, C is the product rule, and D incorrectly uses subtraction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "If h(x)= (x^2+1)·\\sin x, what is h'(x)?",
+      "options": {
+        "A": "2x\\sin x + (x^2+1)\\cos x",
+        "B": "2x\\cos x + (x^2+1)\\sin x",
+        "C": "2x\\sin x - (x^2+1)\\cos x",
+        "D": "(x^2+1)\\sin x + x^2\\cos x"
+      },
+      "correct_option": "A",
+      "answer": "2x\\sin x + (x^2+1)\\cos x",
+      "explanation": "Product rule: (uv)' = u'v + uv'. Here u = x^2+1 (u' = 2x) and v = sin x (v' = cos x). Thus h' = 2x·sin x + (x^2+1)·cos x, which is option A. The other options mix up the derivatives or signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Find the derivative of \\(p(x)=\\dfrac{x^3-2x}{x^2+1}\\).",
+      "options": {
+        "A": "\\dfrac{x^4+5x^2-2}{(x^2+1)^2}",
+        "B": "\\dfrac{3x^2-2}{x^2+1}",
+        "C": "\\dfrac{x^4-5x^2+2}{(x^2+1)^2}",
+        "D": "\\dfrac{(3x^2-2)(x^2+1)-(x^3-2x)(2x)}{(x^2+1)^2}"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{x^4+5x^2-2}{(x^2+1)^2}",
+      "explanation": "Using the quotient rule with u = x^3-2x (u' = 3x^2-2) and v = x^2+1 (v' = 2x):\n\\(p' = \\frac{(3x^2-2)(x^2+1) - (x^3-2x)(2x)}{(x^2+1)^2}\\).\nSimplifying the numerator gives \\(x^4 + 5x^2 - 2\\). Hence the derivative is \\(\\frac{x^4+5x^2-2}{(x^2+1)^2}\\), which is option A. Option D shows the unsimplified form; options B and C are algebraically incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "The temperature of a reaction is given by \\(T(t)=5\\sin(t^2+1)\\) where t is time in seconds. What is the rate of change \\(dT/dt\\) at t = 2 seconds?",
+      "options": {
+        "A": "20\\cos 5",
+        "B": "10\\cos 5",
+        "C": "20\\sin 5",
+        "D": "5\\cos 5"
+      },
+      "correct_option": "A",
+      "answer": "20\\cos 5",
+      "explanation": "Differentiate using the chain rule: \\(dT/dt = 5\\cos(t^2+1)·2t = 10t\\cos(t^2+1)\\). At t = 2, this becomes \\(20\\cos(2^2+1) = 20\\cos 5\\). Option A matches this result; the other options miss the factor of 2t or use sine instead of cosine.",
+      "difficulty": "medium"
+    }
+  ]
+}

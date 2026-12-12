@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-017",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "Many students mistakenly think that the derivative of \\(\\sin x\\) is \\(-\\cos x\\). What is the correct derivative of \\(\\sin x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "-\\cos x",
+        "B": "\\cos x",
+        "C": "\\sin x",
+        "D": "-\\sin x"
+      },
+      "correct_option": "B",
+      "answer": "\\cos x",
+      "explanation": "The derivative of \\(\\sin x\\) is \\(\\cos x\\). The sign error is a common misconception; the sine function increases where cosine is positive, so the derivative is positive \\(\\cos x\\). Options A, C, and D are incorrect because they either have the wrong sign or represent unrelated functions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-018",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "Find the derivative of \\(y = (3x^{2}+2)^{5}\\).",
+      "options": {
+        "A": "5(3x^{2}+2)^{4}",
+        "B": "15x(3x^{2}+2)^{4}",
+        "C": "30x(3x^{2}+2)^{4}",
+        "D": "5(3x^{2}+2)^{4}\\cdot6x"
+      },
+      "correct_option": "C",
+      "answer": "30x(3x^{2}+2)^{4}",
+      "explanation": "Using the chain rule, \\(\\frac{dy}{dx}=5(3x^{2}+2)^{4}\\cdot\\frac{d}{dx}(3x^{2}+2)=5(3x^{2}+2)^{4}\\cdot6x=30x(3x^{2}+2)^{4}\\). Option D shows the intermediate step but not the simplified result; option A omits the inner derivative, and option B has an incorrect coefficient.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-019",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Which of the following correctly applies the sum rule for differentiation?",
+      "options": {
+        "A": "\\frac{d}{dx}[x^{3}+\\sin x]=3x^{2}+\\cos x",
+        "B": "\\frac{d}{dx}[x^{3}+\\sin x]=3x^{2}\\sin x",
+        "C": "\\frac{d}{dx}[x^{3}+\\sin x]=(3x^{2})(\\cos x)",
+        "D": "\\frac{d}{dx}[x^{3}+\\sin x]=3x^{2}-\\cos x"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{d}{dx}[x^{3}+\\sin x]=3x^{2}+\\cos x",
+      "explanation": "The sum rule states that the derivative of a sum is the sum of the derivatives: \\(\\frac{d}{dx}(x^{3})=3x^{2}\\) and \\(\\frac{d}{dx}(\\sin x)=\\cos x\\). Hence the correct result is \\(3x^{2}+\\cos x\\). Options B, C, and D misuse multiplication or sign.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-020",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "If \\(f(x)=x^{2}\\,e^{x}\\), what is \\(f'(x)\\)?",
+      "options": {
+        "A": "2x e^{x}+x^{2} e^{x}",
+        "B": "2x e^{x}-x^{2} e^{x}",
+        "C": "2x e^{x}",
+        "D": "x^{2} e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "2x e^{x}+x^{2} e^{x}",
+      "explanation": "Product rule: \\((uv)'=u'v+uv'\\). Here \\(u=x^{2}\\) (\\(u'=2x\\)) and \\(v=e^{x}\\) (\\(v'=e^{x}\\)). So \\(f'=2x e^{x}+x^{2} e^{x}\\). Options B changes the sign, C omits the second term, D omits the derivative of \\(x^{2}\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-021",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "The derivative of a quotient \\(\\frac{u(x)}{v(x)}\\) is given by which formula?",
+      "options": {
+        "A": "\\frac{v u' - u v'}{v^{2}}",
+        "B": "\\frac{u v' - v u'}{v^{2}}",
+        "C": "\\frac{v u' + u v'}{v^{2}}",
+        "D": "\\frac{u' v - v' u}{v}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{v u' - u v'}{v^{2}}",
+      "explanation": "The quotient rule states \\(\\left(\\frac{u}{v}\\right)' = \\frac{v u' - u v'}{v^{2}}\\). Option B reverses the terms, C uses a plus sign, and D lacks the square on the denominator.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-022",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "For the function \\(y=\\sin(x^{2})\\), which expression correctly represents its derivative using the chain rule?",
+      "options": {
+        "A": "\\cos(x^{2})",
+        "B": "2x\\sin(x^{2})",
+        "C": "2x\\cos(x^{2})",
+        "D": "-2x\\sin(x^{2})"
+      },
+      "correct_option": "C",
+      "answer": "2x\\cos(x^{2})",
+      "explanation": "First differentiate the outer function: \\(\\frac{d}{dx}\\sin(u)=\\cos(u)\\). Then multiply by the derivative of the inner function \\(u=x^{2}\\) which is \\(2x\\). Hence \\(y'=2x\\cos(x^{2})\\). Options A and B miss one part of the chain, D has an incorrect sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-328-023",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "The derivative of a function \\(f\\) at a point \\(a\\) is defined as:",
+      "options": {
+        "A": "\\displaystyle\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}",
+        "B": "\\displaystyle\\lim_{x\\to a}\\frac{f(x)+f(a)}{x+a}",
+        "C": "f'(x)=f(x)^{2}",
+        "D": "The derivative is the area under the curve of \\(f\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\displaystyle\\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a}",
+      "explanation": "The definition of the derivative at \\(a\\) is the limit of the difference quotient \\(\\frac{f(x)-f(a)}{x-a}\\) as \\(x\\) approaches \\(a\\). Options B, C, and D describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-328-024",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "A particle moves along a line with its position given by \\(s(t)=t^{3}\\) meters, where \\(t\\) is in seconds. What is its velocity at \\(t=2\\) seconds?",
+      "options": {
+        "A": "12 \\text{ m/s}",
+        "B": "8 \\text{ m/s}",
+        "C": "6 \\text{ m/s}",
+        "D": "4 \\text{ m/s}"
+      },
+      "correct_option": "A",
+      "answer": "12 \\text{ m/s}",
+      "explanation": "Velocity is the derivative of position: \\(v(t)=s'(t)=3t^{2}\\). At \\(t=2\\), \\(v=3(2)^{2}=12\\) m/s. The other options correspond to incorrect evaluations of the derivative.",
+      "difficulty": "easy"
+    }
+  ]
+}
