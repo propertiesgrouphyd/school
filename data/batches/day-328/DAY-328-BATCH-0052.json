@@ -1,0 +1,78 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-97",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosecant",
+      "question": "What is the derivative of the function y = cosec x with respect to x?",
+      "options": {
+        "A": "-cosec x cot x",
+        "B": "-cosec x tan x",
+        "C": "cosec x cot x",
+        "D": "-cot x"
+      },
+      "correct_option": "A",
+      "answer": "-cosec x cot x",
+      "explanation": "Using the definition cosec x = 1/sin x, differentiate: d/dx(cosec x) = d/dx(1/sin x) = -(cos x)/(sin^2 x) = -cosec x cot x. Option A matches this result; the other options either miss the negative sign or replace cot x with tan x, which is a common mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-98",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Apply chain rule to trigonometric functions",
+      "question": "If y = sin(3x²), what is dy/dx?",
+      "options": {
+        "A": "6x cos(3x²)",
+        "B": "3x cos(3x²)",
+        "C": "6 cos(3x²)",
+        "D": "6x sin(3x²)"
+      },
+      "correct_option": "A",
+      "answer": "6x cos(3x²)",
+      "explanation": "First differentiate the outer function: d/dθ sin θ = cos θ, where θ = 3x². Then multiply by the derivative of the inner function: d/dx(3x²) = 6x. Hence dy/dx = cos(3x²)·6x = 6x cos(3x²). Option A is correct; the others either omit the factor 6x or confuse sine with cosine.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-99",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate sine",
+      "question": "Which of the following statements about the derivative of sin x is true?",
+      "options": {
+        "A": "d/dx [sin x] = cos x",
+        "B": "d/dx [sin x] = -cos x",
+        "C": "d/dx [sin x] = sec x",
+        "D": "d/dx [sin x] = tan x"
+      },
+      "correct_option": "A",
+      "answer": "d/dx [sin x] = cos x",
+      "explanation": "The fundamental differentiation rule for the sine function states that the derivative of sin x with respect to x is cos x. Option A states this correctly. Options B, C, and D give incorrect derivatives that are often confused with other trigonometric identities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-100",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosine",
+      "question": "Let y = cos(tan x). Find dy/dx.",
+      "options": {
+        "A": "-sin(tan x) sec² x",
+        "B": "-sin(tan x) tan x",
+        "C": "-cos(tan x) sec² x",
+        "D": "sin(tan x) sec² x"
+      },
+      "correct_option": "A",
+      "answer": "-sin(tan x) sec² x",
+      "explanation": "Apply the chain rule twice. First, differentiate the outer cosine: d/dθ cos θ = -sin θ, where θ = tan x. Then multiply by the derivative of the inner function: d/dx(tan x) = sec² x. Hence dy/dx = -sin(tan x)·sec² x. Option A matches this result; the other options either miss the negative sign, replace sin with cos, or use tan x instead of sec² x.",
+      "difficulty": "hard"
+    }
+  ]
+}
