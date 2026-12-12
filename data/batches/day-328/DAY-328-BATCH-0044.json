@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate secant",
+      "question": "What is the derivative of the function f(x)=sec x with respect to x?",
+      "options": {
+        "A": "sec x tan x",
+        "B": "sec x",
+        "C": "tan x",
+        "D": "sec^2 x"
+      },
+      "correct_option": "A",
+      "answer": "sec x tan x",
+      "explanation": "Using the definition sec x = 1/cos x, differentiate: d/dx(sec x)=sec x tan x. Option A matches this result. Options B, C, and D are common confusions but are not the correct derivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosecant",
+      "question": "If y = cosec x, what is dy/dx?",
+      "options": {
+        "A": "-cosec x cot x",
+        "B": "cosec x cot x",
+        "C": "-cot x",
+        "D": "sec x"
+      },
+      "correct_option": "A",
+      "answer": "-cosec x cot x",
+      "explanation": "cosec x = 1/sin x. Differentiating gives dy/dx = -cos x / sin^2 x = -cosec x cot x. Hence option A is correct; the others miss the negative sign or use unrelated functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Apply chain rule to trigonometric functions",
+      "question": "Find dy/dx for y = sin(3x^2).",
+      "options": {
+        "A": "6x cos(3x^2)",
+        "B": "3x cos(3x^2)",
+        "C": "6x sin(3x^2)",
+        "D": "3x sin(3x^2)"
+      },
+      "correct_option": "A",
+      "answer": "6x cos(3x^2)",
+      "explanation": "Let u = 3x^2, then y = sin u. dy/du = cos u and du/dx = 6x. By chain rule, dy/dx = cos(3x^2)·6x = 6x cos(3x^2). Option A is correct; the others either miss the factor 6x or confuse sine with cosine.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate sine",
+      "question": "A particle moves along a line with displacement s(t)=sin(5t) meters. What is its instantaneous velocity at time t?",
+      "options": {
+        "A": "5 cos(5t)",
+        "B": "cos(5t)",
+        "C": "5 sin(5t)",
+        "D": "-5 cos(5t)"
+      },
+      "correct_option": "A",
+      "answer": "5 cos(5t)",
+      "explanation": "Velocity is the derivative of displacement: v(t)=d/dt[sin(5t)]=cos(5t)·5=5 cos(5t). Option A gives the correct magnitude and sign; the others are either missing the factor 5 or have the wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosine",
+      "question": "Which of the following is the correct derivative of f(x)=cos x?",
+      "options": {
+        "A": "-sin x",
+        "B": "sin x",
+        "C": "-cos x",
+        "D": "cos x"
+      },
+      "correct_option": "A",
+      "answer": "-sin x",
+      "explanation": "The derivative of cos x is -sin x. Many students mistakenly think it is sin x (option B). Options C and D are derivatives of other functions. Hence A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate tangent",
+      "question": "The derivative of tan x is:",
+      "options": {
+        "A": "sec^2 x",
+        "B": "sec x tan x",
+        "C": "cos^2 x",
+        "D": "tan^2 x"
+      },
+      "correct_option": "A",
+      "answer": "sec^2 x",
+      "explanation": "tan x = sin x / cos x. Differentiating gives (sec^2 x). Option A is the standard result. Option B is the derivative of sec x, while C and D are unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "How does the derivative of cot x compare with that of tan x?",
+      "options": {
+        "A": "d/dx cot x = -csc^2 x, whereas d/dx tan x = sec^2 x",
+        "B": "Both are sec^2 x",
+        "C": "Both are -csc^2 x",
+        "D": "d/dx cot x = csc^2 x"
+      },
+      "correct_option": "A",
+      "answer": "d/dx cot x = -csc^2 x, whereas d/dx tan x = sec^2 x",
+      "explanation": "Derivative of tan x is sec^2 x. Derivative of cot x is -csc^2 x. Option A correctly states both results; the other options incorrectly equate the derivatives or miss the negative sign.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate secant",
+      "question": "If y = sec x·tan x, find dy/dx.",
+      "options": {
+        "A": "sec x·tan^2 x + sec^3 x",
+        "B": "sec x·tan x·(tan x + sec x)",
+        "C": "sec x·tan x·(sec x + tan x)",
+        "D": "sec^2 x·tan x"
+      },
+      "correct_option": "A",
+      "answer": "sec x·tan^2 x + sec^3 x",
+      "explanation": "Using product rule: y' = (sec x)'·tan x + sec x·(tan x)'. Since (sec x)' = sec x tan x and (tan x)' = sec^2 x, we get y' = sec x tan x·tan x + sec x·sec^2 x = sec x·tan^2 x + sec^3 x. Option A matches this expression; the other options are algebraic rearrangements that are not equivalent.",
+      "difficulty": "hard"
+    }
+  ]
+}

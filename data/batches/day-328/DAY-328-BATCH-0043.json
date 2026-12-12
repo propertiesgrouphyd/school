@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-328-025",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "Find the derivative of the function y = cot(3x).",
+      "options": {
+        "A": "-3 csc^2(3x)",
+        "B": "3 csc^2(3x)",
+        "C": "-3 sec^2(3x)",
+        "D": "3 tan^2(3x)"
+      },
+      "correct_option": "A",
+      "answer": "-3 csc^2(3x)",
+      "explanation": "For u = 3x, du/dx = 3. The derivative of cot u is -csc^2 u * du/dx, giving -csc^2(3x) * 3 = -3 csc^2(3x). Option A matches this result; the other options have incorrect sign or use the wrong trigonometric function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-328-026",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate secant",
+      "question": "A particle moves along a line with position s(t) = sec(2t) meters. What is its velocity at t = π/6?",
+      "options": {
+        "A": "4√3",
+        "B": "2√3",
+        "C": "8√3",
+        "D": "√3"
+      },
+      "correct_option": "A",
+      "answer": "4√3",
+      "explanation": "Derivative of sec u is sec u·tan u·du/dx. Here u = 2t, du/dt = 2, so ds/dt = sec(2t)·tan(2t)·2. At t = π/6, 2t = π/3, sec(π/3)=2 and tan(π/3)=√3, giving ds/dt = 2·2·√3 = 4√3. Option A is correct; the others miss the factor 2 or use incorrect trigonometric values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-027",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosecant",
+      "question": "Which of the following is the correct derivative of y = csc x?",
+      "options": {
+        "A": "-csc x cot x",
+        "B": "-csc x tan x",
+        "C": "csc x cot x",
+        "D": "sec x csc x"
+      },
+      "correct_option": "A",
+      "answer": "-csc x cot x",
+      "explanation": "The derivative of csc x is -csc x cot x. Option A states this correctly. Option B confuses cot with tan, a common mistake. Options C and D have the wrong sign or unrelated functions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-028",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Apply chain rule to trigonometric functions",
+      "question": "Find d/dx [ sin(5x^2) ].",
+      "options": {
+        "A": "10x cos(5x^2)",
+        "B": "5x cos(5x^2)",
+        "C": "10x sin(5x^2)",
+        "D": "5x sin(5x^2)"
+      },
+      "correct_option": "A",
+      "answer": "10x cos(5x^2)",
+      "explanation": "Let u = 5x^2. Then du/dx = 10x. The derivative of sin u is cos u·du/dx, giving 10x·cos(5x^2). Option A matches this; the others either miss the factor 10x or differentiate the wrong outer function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-029",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate sine",
+      "question": "Which expression correctly represents the derivative of y = sin(2x + π/4)?",
+      "options": {
+        "A": "2 cos(2x + π/4)",
+        "B": "cos(2x + π/4)",
+        "C": "-2 cos(2x + π/4)",
+        "D": "2 sin(2x + π/4)"
+      },
+      "correct_option": "A",
+      "answer": "2 cos(2x + π/4)",
+      "explanation": "For u = 2x + π/4, du/dx = 2. The derivative of sin u is cos u·du/dx, giving 2 cos(2x + π/4). Option A is correct; B omits the factor 2, C has the wrong sign, and D differentiates to a sine instead of cosine.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-030",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cosine",
+      "question": "If y = (cos x)^3, what is dy/dx?",
+      "options": {
+        "A": "-3 cos^2 x sin x",
+        "B": "3 cos^2 x sin x",
+        "C": "-3 sin^2 x cos x",
+        "D": "3 sin x cos^2 x"
+      },
+      "correct_option": "A",
+      "answer": "-3 cos^2 x sin x",
+      "explanation": "Write y = [cos x]^3. Using the chain rule, dy/dx = 3[cos x]^2 * (d/dx cos x) = 3 cos^2 x * (-sin x) = -3 cos^2 x sin x. Option A reflects this; the other options have incorrect signs or mix up sine and cosine powers.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-031",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate tangent",
+      "question": "What is the derivative of tan x with respect to x?",
+      "options": {
+        "A": "sec^2 x",
+        "B": "tan^2 x",
+        "C": "sec x tan x",
+        "D": "cos^2 x"
+      },
+      "correct_option": "A",
+      "answer": "sec^2 x",
+      "explanation": "The standard derivative formula is d/dx[tan x] = sec^2 x. Option A states this directly. Options B and C are unrelated derivatives, and D is the square of cosine, which is the reciprocal of sec^2 x.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-032",
+      "learning_unit_id": "LU-01406",
+      "learning_point": "Differentiate cotangent",
+      "question": "Select the correct derivative of the function f(x) = cot x.",
+      "options": {
+        "A": "-csc^2 x",
+        "B": "csc^2 x",
+        "C": "-sec^2 x",
+        "D": "tan^2 x"
+      },
+      "correct_option": "A",
+      "answer": "-csc^2 x",
+      "explanation": "The derivative of cot x is -csc^2 x. Option A matches this rule. Option B has the wrong sign, C involves secant instead of cosecant, and D is unrelated.",
+      "difficulty": "easy"
+    }
+  ]
+}
