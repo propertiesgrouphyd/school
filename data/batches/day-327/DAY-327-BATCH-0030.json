@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-25",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Given the matrix \\(A = \\begin{pmatrix} 2 & 1 & 3 \\\\ 4 & 2 & 6 \\\\ 1 & 0 & 1 \\end{pmatrix}\\), find \\(\\det A\\) by using suitable row or column operations.",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Replace Row2 by Row2 − 2·Row1: \\( (4,2,6) - 2(2,1,3) = (0,0,0) \\). A determinant with an entire zero row is zero, so \\(\\det A = 0\\). The other options arise from common arithmetic mistakes but do not follow the determinant properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-26",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "A 3×3 determinant \\(D\\) has the value 5. If every entry of the second column is multiplied by 3, what is the new determinant?",
+      "options": {
+        "A": "5",
+        "B": "15",
+        "C": "10",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "answer": "15",
+      "explanation": "Multiplying a single column by a scalar multiplies the determinant by the same scalar. Hence the new determinant = 3 × 5 = 15. Option A ignores the column‑scaling rule, C uses an incorrect factor, and D would be true only if a column became zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-27",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Consider the upper‑triangular matrix \\(U = \\begin{pmatrix} 2 & 5 & 1 \\\\ 0 & 3 & 4 \\\\ 0 & 0 & 6 \\end{pmatrix}\\). What is \\(\\det U\\)?",
+      "options": {
+        "A": "36",
+        "B": "11",
+        "C": "12",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "36",
+      "explanation": "For a triangular matrix, the determinant equals the product of the diagonal entries: 2 × 3 × 6 = 36. Some students mistakenly add the diagonal entries (2+3+6 = 11), which is why option B is a distractor. Options C and D are unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-28",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant of \\(M = \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 4 & 5 \\\\ 0 & 0 & 6 \\end{pmatrix}\\) using the quickest method.",
+      "options": {
+        "A": "24",
+        "B": "30",
+        "C": "36",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "24",
+      "explanation": "The matrix is upper‑triangular; therefore \\(\\det M = 1 \\times 4 \\times 6 = 24\\). Expanding by cofactors would give the same result but with more work. Options B, C, D result from incorrect multiplication or omission of a factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-29",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Let \\(D\\) be the determinant of a matrix \\(A\\). If we replace Row2 by Row2 − 3·Row1 and then replace Column3 by Column3 + 2·Column2, what is the determinant of the resulting matrix compared to \\(D\\)?",
+      "options": {
+        "A": "Same as the original determinant",
+        "B": "Negative of the original determinant",
+        "C": "Three times the original determinant",
+        "D": "Two times the original determinant"
+      },
+      "correct_option": "A",
+      "answer": "Same as the original determinant",
+      "explanation": "Adding a multiple of one row to another row (or a multiple of one column to another column) leaves the determinant unchanged. No row/column is swapped or multiplied by a scalar, so the determinant remains \\(D\\). Options B, C, D correspond to other determinant properties that are not invoked here.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-30",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "If \\(\\det A = 7\\), what is the determinant of the matrix obtained by first interchanging two rows of \\(A\\) and then multiplying the third column by \\(-2\\)?",
+      "options": {
+        "A": "-14",
+        "B": "14",
+        "C": "-7",
+        "D": "7"
+      },
+      "correct_option": "B",
+      "answer": "14",
+      "explanation": "Interchanging two rows changes the sign of the determinant: \\(-7\\). Multiplying a column by \\(-2\\) multiplies the determinant by \\(-2\\): \\(-2)·(-7) = 14. Hence the final determinant is 14. Options A and C miss one of the two operations, and D ignores both.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-31",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "What is the value of a determinant that contains two identical rows?",
+      "options": {
+        "A": "Zero",
+        "B": "Non‑zero",
+        "C": "Depends on the other entries",
+        "D": "Cannot be determined"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "A fundamental property of determinants states that if any two rows (or columns) are identical, the determinant equals zero. The other options contradict this property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-32",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Find the determinant of the diagonal matrix \\(D = \\operatorname{diag}(4, -3, 2)\\).",
+      "options": {
+        "A": "-24",
+        "B": "24",
+        "C": "-9",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "-24",
+      "explanation": "The determinant of a diagonal (or triangular) matrix is the product of its diagonal entries: 4 × (‑3) × 2 = -24. Option B ignores the negative sign, C multiplies only two entries, and D would be true only if a diagonal entry were zero.",
+      "difficulty": "easy"
+    }
+  ]
+}

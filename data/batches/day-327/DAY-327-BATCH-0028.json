@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-9",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Let \\(A = \\begin{pmatrix} 2 & 3 & 1 \\\\ 0 & -1 & 4 \\\\ 5 & 2 & 0 \\end{pmatrix}\\). If we interchange row 1 and row 3 to obtain matrix B, and then add 2 times row 2 to row 1 of B to obtain matrix C, which statement is true about the determinants?",
+      "options": {
+        "A": "\\(\\det B = -\\det A\\) and \\(\\det C = \\det B\\)",
+        "B": "\\(\\det B = -\\det A\\) and \\(\\det C = \\det A\\)",
+        "C": "\\(\\det B = \\det A\\) and \\(\\det C = -\\det A\\)",
+        "D": "\\(\\det B = \\det A\\) and \\(\\det C = \\det A\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\det B = -\\det A\\) and \\(\\det C = \\det B\\)",
+      "explanation": "Interchanging two rows multiplies the determinant by –1, so \\(\\det B = -\\det A\\). Adding a multiple of one row to another row does not change the determinant, therefore \\(\\det C = \\det B\\). Hence option A is correct; the other options either miss the sign change or incorrectly claim a further change after the row‑addition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-10",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Evaluate the determinant \\(\\Delta = \\begin{vmatrix} 1 & 2 & 3 & 4\\\\ 2 & 4 & 6 & 8\\\\ 3 & 6 & 9 & 12\\\\ 4 & 8 & 12 & 16 \\end{vmatrix}\\) using determinant properties without expanding fully.",
+      "options": {
+        "A": "0",
+        "B": "24",
+        "C": "-24",
+        "D": "48"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Each row of the matrix is a multiple of the first row (row 2 = 2·row 1, row 3 = 3·row 1, row 4 = 4·row 1). Hence the rows are linearly dependent, making the determinant zero. Option A is correct; the other numerical values would arise only if the rows were independent.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-11",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which of the following properties can be used to simplify the evaluation of a determinant?",
+      "options": {
+        "A": "Swapping two rows multiplies the determinant by –1",
+        "B": "Multiplying a row by a scalar multiplies the determinant by the same scalar",
+        "C": "Adding a multiple of one row to another leaves the determinant unchanged",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "answer": "All of the above",
+      "explanation": "All three statements are standard determinant properties: (A) changes sign, (B) scales the determinant, and (C) leaves it unchanged. Using any of them appropriately can reduce the amount of computation needed. Therefore option D is the correct choice.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-12",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate \\(\\begin{vmatrix} 1 & 2 & 3\\\\ 4 & 5 & 6\\\\ 7 & 8 & 9 \\end{vmatrix}\\) by applying suitable row operations.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Subtracting twice the first row from the second and three times the first row from the third transforms the matrix to \\(\\begin{pmatrix}1&2&3\\\\0&0&0\\\\0&0&0\\end{pmatrix}\\). A determinant with an entire zero row is zero. Hence the original determinant is 0, making option A correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-13",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which elementary row operation changes the sign of a determinant?",
+      "options": {
+        "A": "Interchanging two rows",
+        "B": "Multiplying a row by 2",
+        "C": "Adding a multiple of one row to another",
+        "D": "Transposing the matrix"
+      },
+      "correct_option": "A",
+      "answer": "Interchanging two rows",
+      "explanation": "Only swapping two rows (or two columns) reverses the orientation of the basis vectors, which multiplies the determinant by –1. Scaling a row multiplies the determinant by the scale factor, and adding a multiple of one row to another leaves the determinant unchanged. Transposition does not affect the value. Therefore option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-14",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Matrix \\(M = \\begin{pmatrix} 1 & 2\\\\ 3 & 4 \\end{pmatrix}\\) has determinant \\(-2\\). If the two rows of \\(M\\) are interchanged, what is the determinant of the new matrix?",
+      "options": {
+        "A": "-2",
+        "B": "2",
+        "C": "0",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "Interchanging two rows changes the sign of the determinant. The original determinant is \\(-2\\); after swapping rows it becomes \\(2\\). Options A, C, and D do not reflect this sign change, so B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-15",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplify the determinant \\(\\begin{vmatrix} 0 & 1 & 2\\\\ 1 & 2 & 3\\\\ 2 & 3 & 4 \\end{vmatrix}\\) by first swapping row 1 with row 3 and then evaluating.",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Swapping rows changes the sign, but the original determinant is already 0 (the rows are linearly dependent). After the swap the determinant remains 0. Hence option A is correct; the other values would arise only if the original determinant were non‑zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-16",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "The vertices of a triangle are A(1, 2), B(4, 6) and C(7, 2). Using the determinant formula for area, what is the area of the triangle?",
+      "options": {
+        "A": "6",
+        "B": "12",
+        "C": "18",
+        "D": "24"
+      },
+      "correct_option": "B",
+      "answer": "12",
+      "explanation": "Area = \\(\\frac12\\big|\\det\\begin{pmatrix}1&2&1\\\\4&6&1\\\\7&2&1\\end{pmatrix}\\big|\\). Computing the determinant gives \\(-24\\); its absolute value is 24, and half of that is 12. Therefore the triangle’s area is 12 square units. Options A, C, and D are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

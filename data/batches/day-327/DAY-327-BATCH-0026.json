@@ -1,0 +1,78 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-97",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "A student thinks that the adjoint of a matrix is obtained by swapping its rows. For the matrix A = [[2, 3], [1, 4]], which of the following is the correct adjoint?",
+      "options": {
+        "A": "[[4, -3], [-1, 2]]",
+        "B": "[[4, 3], [1, 2]]",
+        "C": "[[2, -1], [-3, 4]]",
+        "D": "[[-4, 3], [1, -2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, -3], [-1, 2]]",
+      "explanation": "For a 2×2 matrix [[a, b], [c, d]], the adjoint is [[d, -b], [-c, a]]. Substituting a=2, b=3, c=1, d=4 gives [[4, -3], [-1, 2]]. Options B, C, and D arise from incorrect row‑swap or sign mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-98",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Find the inverse of the matrix B = [[1, 2], [3, 4]] using the adjoint method.",
+      "options": {
+        "A": "[[2, -1], [-2, 1]]",
+        "B": "[[-2, 1], [1.5, -0.5]]",
+        "C": "[[-2, 1], [1.5, -0.5]]",
+        "D": "[[0.5, -0.25], [-0.75, 0.125]]"
+      },
+      "correct_option": "B",
+      "answer": "[[-2, 1], [1.5, -0.5]]",
+      "explanation": "Determinant of B is (1)(4) – (2)(3) = –2. The adjoint is [[4, -2], [-3, 1]]. Multiplying the adjoint by 1/det = –1/2 gives [[-2, 1], [1.5, -0.5]]. Option B matches this result; the other options arise from arithmetic or sign errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-99",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let C = [[0, 1], [-1, 0]] and D = [[0, -1], [1, 0]]. Which statement correctly verifies that D is the inverse of C?\n\nMethod 1: Compute CD and check if it equals the identity matrix I.\nMethod 2: Compute the determinant of C and use the adjoint to obtain an inverse, then compare with D.",
+      "options": {
+        "A": "Only Method 1 correctly verifies the inverse.",
+        "B": "Only Method 2 correctly verifies the inverse.",
+        "C": "Both Method 1 and Method 2 correctly verify that D is the inverse of C.",
+        "D": "Neither method correctly verifies the inverse."
+      },
+      "correct_option": "C",
+      "answer": "Both Method 1 and Method 2 correctly verify that D is the inverse of C.",
+      "explanation": "Multiplying C and D gives CD = [[1, 0], [0, 1]] = I, and similarly DC = I, so Method 1 works. The determinant of C is 1, its adjoint is [[0, -1], [1, 0]] which equals D; thus Method 2 also confirms D as the inverse. Hence both methods are valid.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-100",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Which of the following statements gives the necessary and sufficient condition for a square matrix to be invertible?",
+      "options": {
+        "A": "A square matrix is invertible if and only if its determinant is non‑zero.",
+        "B": "A square matrix is invertible if its trace is non‑zero.",
+        "C": "A square matrix is invertible if the sum of its diagonal entries is non‑zero.",
+        "D": "A square matrix is invertible if its rank is one less than its order."
+      },
+      "correct_option": "A",
+      "answer": "A square matrix is invertible if and only if its determinant is non‑zero.",
+      "explanation": "The determinant being non‑zero is both necessary and sufficient for the existence of an inverse of a square matrix. Options B, C, and D are not sufficient conditions; a matrix can have non‑zero trace or diagonal sum yet be singular, and rank n‑1 indicates singularity.",
+      "difficulty": "hard"
+    }
+  ]
+}

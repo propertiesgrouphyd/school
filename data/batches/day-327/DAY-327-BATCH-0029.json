@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-17",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following statements about row operations on a determinant is incorrect?",
+      "options": {
+        "A": "Interchanging two rows changes the sign of the determinant.",
+        "B": "Multiplying a row by a scalar k multiplies the determinant by k.",
+        "C": "Adding a multiple of one row to another row leaves the determinant unchanged.",
+        "D": "Adding a multiple of one row to another row and then multiplying the original row by 2 leaves the determinant unchanged."
+      },
+      "correct_option": "D",
+      "answer": "Adding a multiple of one row to another row and then multiplying the original row by 2 leaves the determinant unchanged.",
+      "explanation": "Interchanging rows (A) changes sign, multiplying a row (B) scales the determinant, and adding a multiple of one row to another (C) does not affect the determinant. However, statement D combines two operations: after adding a multiple, the original row is multiplied by 2, which does change the determinant (it gets multiplied by 2). Hence D is the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-18",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Find the determinant of the matrix \\(\\begin{pmatrix}2&3&1\\\\4&6&2\\\\5&7&3\\end{pmatrix}\\) using determinant properties.",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "-2",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Observe that the second row is exactly twice the first row (4 = 2·2, 6 = 2·3, 2 = 2·1). When two rows of a matrix are proportional, the determinant is zero. Hence the determinant of the given matrix is 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-19",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Consider the determinants \\(D_1=\\begin{vmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{vmatrix}\\) and \\(D_2=\\begin{vmatrix}1&2&3\\\\2&4&6\\\\3&6&9\\end{vmatrix}\\). Which statement correctly compares their simplifications using row operations?",
+      "options": {
+        "A": "Both determinants become zero after simplifying.",
+        "B": "D₁ is non‑zero while D₂ simplifies to zero.",
+        "C": "D₁ simplifies to zero while D₂ is non‑zero.",
+        "D": "Neither determinant can be reduced to zero using row operations."
+      },
+      "correct_option": "A",
+      "answer": "Both determinants become zero after simplifying.",
+      "explanation": "For D₁, R₃ = R₃ – R₂ gives a row proportional to R₁, leading to a zero row after further operations, so D₁ = 0. For D₂, each row is a multiple of the first row (R₂ = 2·R₁, R₃ = 3·R₁), making the determinant zero directly. Hence both determinants simplify to zero.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-20",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\(\\begin{vmatrix}1&2&3\\\\0&1&4\\\\5&6&0\\end{vmatrix}\\) efficiently using row/column operations.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "Expanding directly: \\(1(1\\cdot0-4\\cdot6)-2(0\\cdot0-4\\cdot5)+3(0\\cdot6-1\\cdot5) = -24 +40 -15 = 1\\). No row operation changes the value, so the determinant equals 1.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-21",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary operations does NOT change the value of a determinant?",
+      "options": {
+        "A": "Swapping two rows",
+        "B": "Multiplying a row by -1",
+        "C": "Adding a multiple of one row to another row",
+        "D": "Multiplying a column by 2"
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row to another row",
+      "explanation": "Adding a scalar multiple of one row to another (or similarly for columns) leaves the determinant unchanged. Swapping rows changes the sign (A), multiplying a row by a scalar multiplies the determinant by that scalar (B and D). Hence C is the operation that does not affect the determinant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-22",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Which of the following statements about determinants is always true?",
+      "options": {
+        "A": "The determinant of a triangular matrix equals the sum of its diagonal entries.",
+        "B": "Multiplying a row by a scalar leaves the determinant unchanged.",
+        "C": "If two rows of a matrix are identical, the determinant is zero.",
+        "D": "The determinant of a matrix is the sum of its diagonal elements."
+      },
+      "correct_option": "C",
+      "answer": "If two rows of a matrix are identical, the determinant is zero.",
+      "explanation": "When any two rows (or columns) are identical, the determinant vanishes. Options A and D confuse determinant with trace, and B is false because multiplying a row by a scalar multiplies the determinant by that scalar.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-23",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "What does 'simplifying a determinant' primarily involve?",
+      "options": {
+        "A": "Reducing the determinant to a smaller order using row or column operations before evaluating.",
+        "B": "Directly computing the numerical value using cofactor expansion without any prior operations.",
+        "C": "Replacing each element by its absolute value.",
+        "D": "Adding all the elements of the determinant together."
+      },
+      "correct_option": "A",
+      "answer": "Reducing the determinant to a smaller order using row or column operations before evaluating.",
+      "explanation": "Simplification means applying determinant properties (like row/column operations) to obtain zeros or lower‑order determinants, making the final evaluation easier. Options B, C, and D describe unrelated procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-24",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\(\\begin{vmatrix}1&2&3\\\\2&4&6\\\\3&5&7\\end{vmatrix}\\) by using an appropriate row operation.",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "-5",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Perform R₂ → R₂ – 2·R₁: \\(R₂ = [0,0,0]\\). A determinant with a zero row is zero, so the original determinant equals 0.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-001",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary row operations leaves the value of a determinant unchanged?",
+      "options": {
+        "A": "Swapping two rows of the matrix.",
+        "B": "Multiplying a row by a non‑zero constant.",
+        "C": "Adding a multiple of one row to another row.",
+        "D": "Replacing a row by its negative."
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row to another row.",
+      "explanation": "Row replacement (adding a multiple of one row to another) does not change the determinant. Swapping rows changes the sign, multiplying a row scales the determinant by that factor, and negating a row multiplies the determinant by -1.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-002",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "If a 3×3 determinant has two identical rows, what is its value?",
+      "options": {
+        "A": "Zero",
+        "B": "Product of the diagonal entries",
+        "C": "Sum of all the elements",
+        "D": "Cannot be determined without further information"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "A determinant becomes zero when any two rows (or columns) are identical because the rows are linearly dependent, making the matrix singular.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-003",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplifying a determinant by converting it to an upper‑triangular matrix using row operations and then taking the product of the diagonal entries is an example of which determinant property?",
+      "options": {
+        "A": "Expansion by minors",
+        "B": "Row reduction that preserves determinant value",
+        "C": "Direct evaluation without using properties",
+        "D": "Using the property that the determinant of a triangular matrix equals the product of its diagonal entries"
+      },
+      "correct_option": "D",
+      "answer": "Using the property that the determinant of a triangular matrix equals the product of its diagonal entries",
+      "explanation": "When a matrix is transformed into an upper‑triangular form using row‑replacement operations (which do not change the determinant), the determinant equals the product of its diagonal entries. This directly uses the triangular‑matrix property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-004",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Find the determinant of the matrix \\n\\[\\begin{pmatrix}1&2&3\\\\0&1&4\\\\0&0&5\\end{pmatrix}\\].",
+      "options": {
+        "A": "5",
+        "B": "12",
+        "C": "0",
+        "D": "20"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "The matrix is upper triangular; therefore its determinant is the product of the diagonal entries: 1 × 1 × 5 = 5.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-005",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Given the matrix \\n\\[A=\\begin{pmatrix}2&4&6\\\\1&3&5\\\\0&2&4\\end{pmatrix}\\], the operation R₂ → R₂ – (1/2)R₁ is performed. What is the determinant of the resulting matrix?",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "–4",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The row operation R₂ → R₂ – (1/2)R₁ is a row‑replacement operation, which leaves the determinant unchanged. The original determinant is 0 because the rows are linearly dependent, so the determinant after the operation remains 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-006",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "In a 4×4 determinant, swapping any two rows changes the sign of the determinant. Which determinant property does this statement illustrate?",
+      "options": {
+        "A": "Multiplying a row by a scalar multiplies the determinant by that scalar.",
+        "B": "Swapping two rows changes the sign of the determinant.",
+        "C": "Adding a multiple of one row to another leaves the determinant unchanged.",
+        "D": "The determinant of a triangular matrix equals the product of its diagonal entries."
+      },
+      "correct_option": "B",
+      "answer": "Swapping two rows changes the sign of the determinant.",
+      "explanation": "The row‑interchange property states that each swap of two rows multiplies the determinant by –1, thereby changing its sign. The other options describe different determinant properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-007",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which of the following statements about determinants is incorrect?",
+      "options": {
+        "A": "The determinant of a triangular matrix equals the product of its diagonal entries.",
+        "B": "Swapping two rows changes the sign of the determinant.",
+        "C": "Multiplying a row by a scalar k multiplies the determinant by k.",
+        "D": "The determinant of the sum of two matrices equals the sum of their determinants."
+      },
+      "correct_option": "D",
+      "answer": "The determinant of the sum of two matrices equals the sum of their determinants.",
+      "explanation": "Determinant is not additive; det(A + B) ≠ det(A) + det(B) in general. All other statements are standard determinant properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-008",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "You are given the matrix \\n\\[B=\\begin{pmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{pmatrix}\\]. To compute its determinant efficiently, you perform the operations R₂ → R₂ – 4R₁ and R₃ → R₃ – 7R₁. Why does this approach help?",
+      "options": {
+        "A": "These operations convert B into a triangular matrix whose determinant is the product of the diagonal entries, and such row operations do not change the determinant.",
+        "B": "The operations double the determinant, making calculation easier.",
+        "C": "Subtracting multiples of rows eliminates the need to compute cofactors, but changes the determinant sign.",
+        "D": "The determinant becomes zero after these operations, indicating the matrix is singular."
+      },
+      "correct_option": "A",
+      "answer": "These operations convert B into a triangular matrix whose determinant is the product of the diagonal entries, and such row operations do not change the determinant.",
+      "explanation": "Row‑replacement operations (R_i → R_i – kR_j) leave the determinant unchanged. After applying them, the matrix acquires zeros below the first column, moving toward an upper‑triangular form where the determinant is simply the product of the diagonal entries, allowing a quick evaluation.",
+      "difficulty": "medium"
+    }
+  ]
+}
