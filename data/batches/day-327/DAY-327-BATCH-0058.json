@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0058",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Which of the following matrices correctly represents the system of equations 2x + 3y = 5 and -x + 4y = 6?",
+      "options": {
+        "A": "[[2, 3], [-1, 4]]",
+        "B": "[[2, 3, 5], [-1, 4, 6]]",
+        "C": "[[5, 2], [6, -1]]",
+        "D": "[[2, 5], [-1, 6]]"
+      },
+      "correct_option": "B",
+      "answer": "[[2, 3, 5], [-1, 4, 6]]",
+      "explanation": "The augmented matrix includes the coefficients of the variables together with the constants on the right-hand side. For the given equations the augmented matrix is [[2,3,5],[-1,4,6]]. Option B matches this. Options A and D omit the constants, and C rearranges numbers incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "A system of two linear equations in two variables is inconsistent when:",
+      "options": {
+        "A": "the determinant of the coefficient matrix is zero and the augmented matrix also has zero determinant",
+        "B": "the determinant of the coefficient matrix is non‑zero",
+        "C": "the determinant of the coefficient matrix is zero but the determinant of the augmented matrix is non‑zero",
+        "D": "both determinants are non‑zero"
+      },
+      "correct_option": "C",
+      "answer": "the determinant of the coefficient matrix is zero but the determinant of the augmented matrix is non‑zero",
+      "explanation": "If the coefficient determinant is zero, the equations are linearly dependent. When the augmented determinant is non‑zero, the constants do not satisfy the same dependence, leading to no solution (inconsistent). Option C states this condition. Option A would give infinitely many solutions, B gives a unique solution, and D cannot occur because the augmented determinant is defined only when the coefficient determinant is zero.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Cramer's rule can be applied to a system of linear equations only when:",
+      "options": {
+        "A": "the system has a unique solution",
+        "B": "the system is homogeneous",
+        "C": "the determinant of the coefficient matrix is zero",
+        "D": "the number of equations exceeds the number of variables"
+      },
+      "correct_option": "A",
+      "answer": "the system has a unique solution",
+      "explanation": "Cramer's rule requires the determinant of the coefficient matrix to be non‑zero, which guarantees a unique solution. Hence the system must have a unique solution. Option B is irrelevant, C is the opposite condition, and D violates the square‑matrix requirement of Cramer's rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Solve the system using Cramer's rule: 3x + 2y = 7, 5x – y = 1. What is the value of x?",
+      "options": {
+        "A": "9/13",
+        "B": "-9/13",
+        "C": "13/9",
+        "D": "-13/9"
+      },
+      "correct_option": "A",
+      "answer": "9/13",
+      "explanation": "Determinant D = 3(-1) – 2·5 = -13. Dx = 7(-1) – 2·1 = -9. Hence x = Dx/D = (-9)/(-13) = 9/13. Option A is correct; the other options are sign or reciprocal errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system: x + 2y = 4, 2x + 4y = k. For which value of k does the system have infinitely many solutions?",
+      "options": {
+        "A": "k = 4",
+        "B": "k = 8",
+        "C": "k = 0",
+        "D": "k = 2"
+      },
+      "correct_option": "B",
+      "answer": "k = 8",
+      "explanation": "The second equation is exactly twice the first. For consistency, its constant term must also be twice: 2·4 = 8. Thus k = 8 gives infinitely many solutions. Options A, C, D do not satisfy this condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A shop sells pens (x) and notebooks (y). The revenue equation is 12x + 7y = 150 and the cost equation is 5x + 2y = 70. Which augmented matrix correctly represents these two equations?",
+      "options": {
+        "A": "[[12, 7, 150], [5, 2, 70]]",
+        "B": "[[12, 5, 150], [7, 2, 70]]",
+        "C": "[[150, 12, 7], [70, 5, 2]]",
+        "D": "[[12, 7], [5, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[12, 7, 150], [5, 2, 70]]",
+      "explanation": "An augmented matrix places the coefficients and the constant term in the same row. For the given equations the rows are [12,7|150] and [5,2|70], which is option A. Option B swaps coefficients, C rearranges order, D omits constants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "True or False: If the determinant of the coefficient matrix of a 2×2 linear system is zero, the system must be inconsistent (i.e., have no solution).",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined without more information",
+        "D": "Both A and B are correct"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "A zero determinant indicates either no solution or infinitely many solutions. Consistency depends on whether the augmented matrix's determinant is also zero. Hence the statement is false. Option A is incorrect; C is unnecessary because the determinant condition alone is insufficient; D is contradictory.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "For the system: x – y + 2z = 3, 2x + y – z = 4, –x + 3y + z = 2, find the value of y using determinants (Cramer's rule).",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "The coefficient determinant D = 19. Replacing the y‑column with constants gives Dy = 19. Hence y = Dy/D = 1. Option A is correct; the other options arise from sign or arithmetic mistakes.",
+      "difficulty": "medium"
+    }
+  ]
+}

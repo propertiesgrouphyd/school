@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which of the following statements correctly defines the method of solving a system of linear equations using determinants?",
+      "options": {
+        "A": "It involves computing the determinant of the coefficient matrix and using Cramer's rule to find each variable.",
+        "B": "It replaces each variable by its reciprocal and then solves the resulting equations.",
+        "C": "It adds the equations together to eliminate variables without using any determinants.",
+        "D": "It converts the system into a set of inequalities and solves them graphically."
+      },
+      "correct_option": "A",
+      "answer": "It involves computing the determinant of the coefficient matrix and using Cramer's rule to find each variable.",
+      "explanation": "The determinant method uses the determinant of the coefficient matrix (D) and the determinants obtained by replacing each column with the constant column (Dx, Dy, …). Cramer's rule then gives the value of each variable as the ratio of the appropriate determinant to D. The other options describe unrelated techniques.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Using Cramer's rule, find the value of x for the system: 2x + 3y = 5, 4x – y = 11.",
+      "options": {
+        "A": "19/7",
+        "B": "5/2",
+        "C": "3",
+        "D": "-19/7"
+      },
+      "correct_option": "A",
+      "answer": "19/7",
+      "explanation": "The coefficient determinant D = (2)(-1) – (3)(4) = -14. Dx = (5)(-1) – (3)(11) = -38. Hence x = Dx/D = (-38)/(-14) = 19/7. The other options are results of incorrect arithmetic or swapping determinants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system: x + 2y = 4, 2x + 4y = 9. What does the determinant tell us about the nature of its solutions?",
+      "options": {
+        "A": "The system has no solution.",
+        "B": "The system has infinitely many solutions.",
+        "C": "The system has a unique solution.",
+        "D": "The system is dependent and consistent."
+      },
+      "correct_option": "A",
+      "answer": "The system has no solution.",
+      "explanation": "The determinant of the coefficient matrix is (1)(4) – (2)(2) = 0, indicating the rows are linearly dependent. Since the constants (4 and 9) are not in the same ratio as the coefficients, the equations are inconsistent, leading to no solution. Option B would be correct only if the constants were in the same ratio.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A firm has the equations 3a + 5b = 20 and 2a – b = 3 for quantities a and b. Which of the following correctly represents this system in matrix form Ax = B?",
+      "options": {
+        "A": "[[3,5],[2,-1]] * [a,b]^T = [20,3]^T",
+        "B": "[[3,2],[5,-1]] * [a,b]^T = [20,3]^T",
+        "C": "[[5,3],[-1,2]] * [a,b]^T = [20,3]^T",
+        "D": "[[3,5],[2,-1]] * [b,a]^T = [20,3]^T"
+      },
+      "correct_option": "A",
+      "answer": "[[3,5],[2,-1]] * [a,b]^T = [20,3]^T",
+      "explanation": "The coefficient matrix A contains the coefficients of a and b in the same order as the variables vector x = [a, b]^T. Hence A = [[3,5],[2,-1]] and the constant vector B = [20,3]^T. Options B and C rearrange coefficients incorrectly, and D swaps the variable order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "True or False: If the determinant of the coefficient matrix of a linear system is non‑zero, the system is always inconsistent.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined without solving",
+        "D": "Only true for systems with more equations than variables"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "A non‑zero determinant implies that the coefficient matrix is invertible, guaranteeing a unique solution; therefore the system is consistent, not inconsistent. Option A is the common misconception. Options C and D are irrelevant to the determinant criterion.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "If the determinant D of a 2×2 system is 10 and the determinant Dx (obtained by replacing the x‑column with the constants) is 30, what is the value of x?",
+      "options": {
+        "A": "3",
+        "B": "0.33",
+        "C": "13",
+        "D": "-3"
+      },
+      "correct_option": "A",
+      "answer": "3",
+      "explanation": "Cramer's rule gives x = Dx / D = 30 / 10 = 3. Option B is the reciprocal, C and D are unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Compared to finding the inverse of a 3×3 coefficient matrix, which statement about Cramer's rule is correct?",
+      "options": {
+        "A": "Cramer's rule requires computing three determinants, which is generally more computationally intensive than finding the inverse.",
+        "B": "Cramer's rule is less efficient for large systems because the number of determinant calculations grows factorially.",
+        "C": "Both methods have the same computational complexity for a 3×3 system.",
+        "D": "Cramer's rule cannot be applied to a 3×3 system."
+      },
+      "correct_option": "B",
+      "answer": "Cramer's rule is less efficient for large systems because the number of determinant calculations grows factorially.",
+      "explanation": "Cramer's rule needs a separate determinant for each variable (n determinants for an n×n system) plus the main determinant, leading to O(n!) operations, which becomes costly as n increases. Computing the inverse (e.g., via Gaussian elimination) is O(n³) and is usually more efficient for larger n. Option A is false for small n, C is inaccurate, and D is incorrect because Cramer's rule works for any square system with non‑zero determinant.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "For what value(s) of k does the system (k)x + 2y = 4, 4x + (k) y = 8 have infinitely many solutions?",
+      "options": {
+        "A": "k = 2",
+        "B": "k = -2",
+        "C": "k = 2√2",
+        "D": "k = 0"
+      },
+      "correct_option": "C",
+      "answer": "k = 2√2",
+      "explanation": "The coefficient determinant is k² – 8. For infinitely many solutions, D = 0 and the constant terms must be in the same ratio as the coefficients. Setting k² – 8 = 0 gives k = ±2√2. Substituting k = 2√2, the ratios k/4 = 2/k = 1/2, matching the constant ratio 4/8 = 1/2, so the system is dependent with infinitely many solutions. k = -2√2 also makes D = 0 but violates the constant‑ratio condition, leading to no solution. Hence only k = 2√2 satisfies both conditions.",
+      "difficulty": "hard"
+    }
+  ]
+}

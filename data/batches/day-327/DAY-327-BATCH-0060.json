@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "For a system of two linear equations, a student claims: “If the determinant of the coefficient matrix is zero, the system has no solution.” Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "A zero determinant always means the system has infinitely many solutions.",
+        "B": "A zero determinant always means the system has a unique solution.",
+        "C": "If the determinant is zero, the system may be either inconsistent (no solution) or dependent (infinitely many solutions).",
+        "D": "A zero determinant implies the equations are contradictory, so the system is always inconsistent."
+      },
+      "correct_option": "C",
+      "answer": "If the determinant is zero, the system may be either inconsistent (no solution) or dependent (infinitely many solutions).",
+      "explanation": "When the determinant of the coefficient matrix (D) is zero, the rows (or equations) are linearly dependent. This can lead to two possibilities: (i) the equations represent the same line (or plane), giving infinitely many solutions (consistent dependent), or (ii) they represent parallel lines that never meet, giving no solution (inconsistent). Hence option C correctly captures both cases, while the other options state absolute outcomes that are not always true.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Solve the system using determinants (Cramer's rule):\n2x + 3y = 13\n4x – y = 5\nWhat is the value of x?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "First compute the determinant of the coefficient matrix: D = |2 3; 4 –1| = (2)(–1) – (3)(4) = –2 – 12 = –14. Replace the x‑column with the constants to get Dx: Dx = |13 3; 5 –1| = (13)(–1) – (3)(5) = –13 – 15 = –28. Then x = Dx / D = (–28)/(–14) = 2. The other options arise from common arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Which of the following statements about Cramer's rule for an n‑variable linear system is correct?",
+      "options": {
+        "A": "Cramer's rule can be applied even when the determinant of the coefficient matrix is zero.",
+        "B": "Cramer's rule requires the computation of (n + 1) determinants, each of order n.",
+        "C": "Cramer's rule yields integer solutions only when all coefficients are integers.",
+        "D": "Cramer's rule is always computationally faster than Gaussian elimination for large n."
+      },
+      "correct_option": "B",
+      "answer": "Cramer's rule requires the computation of (n + 1) determinants, each of order n.",
+      "explanation": "For an n‑variable system, Cramer's rule needs the determinant of the coefficient matrix (D) and n additional determinants (D₁, D₂, …, Dₙ) obtained by replacing each column with the constant column. Thus (n + 1) determinants of order n are required, making statement B correct. Statement A is false because a zero determinant makes the rule inapplicable. Statement C is false; solutions can be rational or irrational regardless of integer coefficients. Statement D is false; for large n, Gaussian elimination is generally more efficient.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system:\n x + 2y = 4\n2x + 4y = 8\nThe determinant of the coefficient matrix is zero. Which condition correctly describes the nature of the solutions?",
+      "options": {
+        "A": "The system is inconsistent and has no solution because the determinant is zero.",
+        "B": "The system has a unique solution because the constants are proportional.",
+        "C": "The equations are multiples of each other, leading to infinitely many solutions.",
+        "D": "The system has exactly two distinct solutions."
+      },
+      "correct_option": "C",
+      "answer": "The equations are multiples of each other, leading to infinitely many solutions.",
+      "explanation": "Both equations represent the same line (the second is twice the first). Hence the system is consistent but dependent, giving infinitely many solutions. A zero determinant indicates dependence or inconsistency; here the proportional constants show dependence, not inconsistency. Options A, B, and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Write the matrix form AX = B for the system:\n3x – y + 2z = 7\n‑x + 4y – z = –3\nWhich of the following correctly represents A, X, and B?",
+      "options": {
+        "A": "A = [[3, -1, 2], [-1, 4, -1]], X = [x, y, z]^T, B = [7, -3]^T",
+        "B": "A = [[3, -1], [2, -1]], X = [x, y]^T, B = [7, -3]^T",
+        "C": "A = [[3, -1, 2], [-1, 4, -1]], X = [x, y]^T, B = [7, -3]^T",
+        "D": "A = [[3, -1, 2], [-1, 4, -1]], X = [x, y, z], B = [7, -3]"
+      },
+      "correct_option": "A",
+      "answer": "A = [[3, -1, 2], [-1, 4, -1]], X = [x, y, z]^T, B = [7, -3]^T",
+      "explanation": "The coefficient matrix A must contain the coefficients of x, y, z from each equation, giving a 2 × 3 matrix. The variable vector X is a column vector of the three unknowns, and B is a column vector of constants. Option A correctly reflects this structure. Options B and C have incorrect dimensions, and D omits the transpose notation for column vectors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "In the context of linear systems, what does the term “consistent” mean?",
+      "options": {
+        "A": "The system has exactly one solution.",
+        "B": "The system has at least one solution.",
+        "C": "The system has no solution.",
+        "D": "The determinant of the coefficient matrix is non‑zero."
+      },
+      "correct_option": "B",
+      "answer": "The system has at least one solution.",
+      "explanation": "A consistent system is one that possesses at least one solution—either a unique solution or infinitely many solutions. Option A describes a uniquely solvable system, which is a subset of consistent systems. Option C describes an inconsistent system, and option D is a sufficient condition for a unique solution but not the definition of consistency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which of the following statements correctly distinguishes the determinant (Cramer's) method from the substitution method for solving linear systems?",
+      "options": {
+        "A": "The determinant method works only for systems with integer coefficients.",
+        "B": "The determinant method provides the solution directly as a ratio of determinants, without solving intermediate equations.",
+        "C": "Substitution is always faster than the determinant method for any size system.",
+        "D": "The determinant method cannot be applied to a 3 × 3 system."
+      },
+      "correct_option": "B",
+      "answer": "The determinant method provides the solution directly as a ratio of determinants, without solving intermediate equations.",
+      "explanation": "Cramer's rule expresses each variable as the ratio of a determinant formed by replacing the corresponding column with the constants to the determinant of the coefficient matrix, giving a direct formula. Option A is false; the method works for any real coefficients. Option C is not universally true; substitution may become cumbersome for larger systems. Option D is false; Cramer's rule applies to any n × n system with non‑zero determinant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Using Cramer's rule, find the value of y for the system:\n x + 2y = 5\n3x – y = 4",
+      "options": {
+        "A": "11/7",
+        "B": "5/7",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "11/7",
+      "explanation": "First compute the determinant of the coefficient matrix: D = |1 2; 3 –1| = (1)(–1) – (2)(3) = –1 – 6 = –7. For y, replace the y‑column with the constants: Dy = |1 5; 3 4| = (1)(4) – (5)(3) = 4 – 15 = –11. Hence y = Dy / D = (–11)/(–7) = 11/7. The other options result from sign or arithmetic mistakes.",
+      "difficulty": "easy"
+    }
+  ]
+}

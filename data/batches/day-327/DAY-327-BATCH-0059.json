@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Consider a system of n linear equations in n variables. Which statement correctly compares the determinant evaluations required by Cramer's rule versus Gaussian elimination?",
+      "options": {
+        "A": "Cramer's rule requires evaluating n determinants, while Gaussian elimination requires n+1 determinants.",
+        "B": "Cramer's rule requires evaluating n+1 determinants, while Gaussian elimination does not involve determinant evaluation.",
+        "C": "Both methods require the same number of determinant evaluations.",
+        "D": "Gaussian elimination always requires more determinant evaluations than Cramer's rule for any system size."
+      },
+      "correct_option": "B",
+      "answer": "Cramer's rule requires evaluating n+1 determinants, while Gaussian elimination does not involve determinant evaluation.",
+      "explanation": "Cramer's rule solves for each variable by replacing the corresponding column of the coefficient matrix with the constant column, leading to n+1 determinant calculations (the original determinant plus one for each variable). Gaussian elimination transforms the matrix to an upper‑triangular form using row operations and never computes a determinant explicitly. Hence option B is correct; the other options misstate the count or the nature of the methods.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "For the system 2x + 3y = 5 and 4x + 6y = 10, what does the determinant of the coefficient matrix indicate about the number of solutions?",
+      "options": {
+        "A": "The system has no solution (inconsistent).",
+        "B": "The system has a unique solution.",
+        "C": "The system has infinitely many solutions.",
+        "D": "The determinant does not provide any information about solutions."
+      },
+      "correct_option": "C",
+      "answer": "The system has infinitely many solutions.",
+      "explanation": "The coefficient matrix is [[2,3],[4,6]] whose determinant is (2)(6)‑(3)(4)=12‑12=0. A zero determinant means the equations are linearly dependent. Since the second equation is exactly twice the first, the system is consistent and dependent, giving infinitely many solutions. Options A and B are incorrect because they correspond to non‑zero determinant cases, and D is false because the determinant does give crucial information.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Write the matrix equation Ax = b for the system:\n2x – y + 3z = 7\n‑x + 4y – z = –3\n5x + 2y + z = 4",
+      "options": {
+        "A": "[[2, -1, 3], [-1, 4, -1], [5, 2, 1]]·[x y z]^T = [7, -3, 4]^T",
+        "B": "[[2, 1, -3], [1, -4, 1], [5, -2, -1]]·[x y z]^T = [7, -3, 4]^T",
+        "C": "[[2, -1, 3], [-1, 4, -1], [5, 2, 1]]·[x y z]^T = [7, 3, -4]^T",
+        "D": "[[2, -1, 3], [-1, 4, -1], [5, 2, 1]]·[x y z] = [7, -3, 4]"
+      },
+      "correct_option": "A",
+      "answer": "[[2, -1, 3], [-1, 4, -1], [5, 2, 1]]·[x y z]^T = [7, -3, 4]^T",
+      "explanation": "The coefficient matrix A consists of the coefficients of x, y, z in each equation: first row (2,‑1,3), second row (‑1,4,‑1), third row (5,2,1). The variable vector is [x y z]^T and the constant vector is [7,‑3,4]^T. Option A matches this construction. Option B has incorrect signs, C has wrong constants, and D omits the transpose on the variable vector, which is required for proper matrix multiplication notation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "A system of linear equations is said to be consistent if:",
+      "options": {
+        "A": "it has exactly one solution.",
+        "B": "it has at least one solution.",
+        "C": "its coefficient determinant is non‑zero.",
+        "D": "the number of equations equals the number of variables."
+      },
+      "correct_option": "B",
+      "answer": "it has at least one solution.",
+      "explanation": "Consistency means the system is solvable; it may have a unique solution or infinitely many solutions, but there must be at least one. Option A is too restrictive, C is a sufficient condition for a unique solution but not necessary for consistency (determinant zero can still give infinite solutions), and D is unrelated to consistency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which statement best distinguishes solving a linear system by Cramer's rule (using determinants) from solving it by substitution?",
+      "options": {
+        "A": "Cramer's rule gives explicit formulas for each variable using determinants, whereas substitution solves variables sequentially by replacing them.",
+        "B": "Cramer's rule works only for homogeneous systems, while substitution works for any system.",
+        "C": "Both methods require the same number of arithmetic operations for a 3×3 system.",
+        "D": "Substitution always yields integer solutions, whereas Cramer's rule may produce fractions."
+      },
+      "correct_option": "A",
+      "answer": "Cramer's rule gives explicit formulas for each variable using determinants, whereas substitution solves variables sequentially by replacing them.",
+      "explanation": "Cramer's rule expresses each variable as a ratio of two determinants, providing a direct formula. Substitution, on the other hand, solves one equation for a variable and substitutes into the others step‑by‑step. Options B, C, and D are false: Cramer's rule applies to any non‑singular system, the operation counts differ, and substitution does not guarantee integer results.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Solve for x using Cramer's rule in the system:\n3x + 2y = 13\n5x – y = 9",
+      "options": {
+        "A": "31/13",
+        "B": "2",
+        "C": "13/31",
+        "D": "-31/13"
+      },
+      "correct_option": "A",
+      "answer": "31/13",
+      "explanation": "Coefficient matrix D = |3 2; 5 -1| = (3)(-1) – (2)(5) = -3 –10 = -13.\nReplace the x‑column with constants: Dx = |13 2; 9 -1| = (13)(-1) – (2)(9) = -13 –18 = -31.\nThus x = Dx/D = (-31)/(-13) = 31/13. Option A is correct; the other options are incorrect values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Given the system x + y = 2 and 2x + 2y = 5, what is the number of solutions?",
+      "options": {
+        "A": "Exactly one solution",
+        "B": "Infinitely many solutions",
+        "C": "No solution",
+        "D": "Cannot be determined without further computation"
+      },
+      "correct_option": "C",
+      "answer": "No solution",
+      "explanation": "The second equation is twice the first left‑hand side but the constant term is 5, not 4. Hence the equations are inconsistent; the coefficient matrix determinant is zero and the augmented matrix rank is higher, leading to no solution. Therefore option C is correct. Options A and B correspond to consistent cases, and D is unnecessary because inconsistency is evident.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A manufacturer’s profit from products P and Q is described by the equations 4P + 3Q = 1200 and 2P – Q = 300. Which matrix equation correctly represents this system?",
+      "options": {
+        "A": "[[4, 3], [2, -1]]·[P Q]^T = [1200, 300]^T",
+        "B": "[[4, 3], [2, 1]]·[P Q]^T = [1200, 300]^T",
+        "C": "[[4, -3], [2, -1]]·[P Q]^T = [1200, 300]^T",
+        "D": "[[4, 3], [2, -1]]·[P Q] = [1200, 300]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, 3], [2, -1]]·[P Q]^T = [1200, 300]^T",
+      "explanation": "The coefficient matrix consists of the coefficients of P and Q: first row (4, 3), second row (2, ‑1). The variable vector is [P Q]^T and the constant vector is [1200 300]^T. Option A matches this format. Option B has the wrong sign for Q in the second equation, C flips the sign of the first equation’s Q coefficient, and D omits the transpose on the variable vector, which is required for proper matrix multiplication.",
+      "difficulty": "medium"
+    }
+  ]
+}
