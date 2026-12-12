@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-1",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "What is the derivative of \\(\\sin^{-1} x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "\\(\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+        "B": "\\(-\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+        "C": "\\(\\frac{x}{\\sqrt{1-x^{2}}}\\)",
+        "D": "\\(\\frac{1}{1+x^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+      "explanation": "For \\(y = \\sin^{-1}x\\), differentiate implicitly: \\(x = \\sin y\\). Differentiating gives \\(1 = \\cos y \\; dy/dx\\). Since \\(\\cos y = \\sqrt{1-\\sin^{2}y}=\\sqrt{1-x^{2}}\\), we obtain \\(dy/dx = 1/\\sqrt{1-x^{2}}\\). Options B, C, D are incorrect because they either have the wrong sign or correspond to derivatives of other inverse functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-2",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "Select the correct derivative of \\(\\cos^{-1} x\\).",
+      "options": {
+        "A": "\\(\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+        "B": "\\(-\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+        "C": "\\(\\frac{x}{\\sqrt{1-x^{2}}}\\)",
+        "D": "\\(\\frac{1}{1+x^{2}}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(-\\frac{1}{\\sqrt{1-x^{2}}}\\)",
+      "explanation": "Let \\(y = \\cos^{-1}x\\). Then \\(x = \\cos y\\). Differentiating gives \\(1 = -\\sin y \\; dy/dx\\). Since \\(\\sin y = \\sqrt{1-\\cos^{2}y}=\\sqrt{1-x^{2}}\\), we have \\(dy/dx = -1/\\sqrt{1-x^{2}}\\). Option A misses the negative sign; C and D are unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-3",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "Which of the following expressions gives \\(\\frac{d}{dx}\\big(\\tan^{-1} x\\big)\\)?",
+      "options": {
+        "A": "\\(\\frac{1}{1+x^{2}}\\)",
+        "B": "\\(-\\frac{1}{1+x^{2}}\\)",
+        "C": "\\(\\frac{x}{1+x^{2}}\\)",
+        "D": "\\(\\frac{1}{\\sqrt{1-x^{2}}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{1+x^{2}}\\)",
+      "explanation": "For \\(y = \\tan^{-1}x\\), we have \\(x = \\tan y\\). Differentiating: \\(1 = \\sec^{2}y \\; dy/dx\\). Since \\(\\sec^{2}y = 1+\\tan^{2}y = 1+x^{2}\\), we get \\(dy/dx = 1/(1+x^{2})\\). Options B, C, D are incorrect signs or formulas for other inverse functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-4",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Find \\(\\dfrac{d}{dx}\\big(\\sec^{-1} x\\big)\\) for \\(|x|>1\\).",
+      "options": {
+        "A": "\\(\\frac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "B": "\\(-\\frac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "C": "\\(\\frac{x}{\\sqrt{x^{2}-1}}\\)",
+        "D": "\\(\\frac{1}{\\sqrt{x^{2}-1}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+      "explanation": "Let \\(y = \\sec^{-1}x\\) so \\(x = \\sec y\\). Differentiating: \\(1 = \\sec y \\tan y \\; dy/dx\\). Using \\(\\sec y = x\\) and \\(\\tan^{2}y = \\sec^{2}y-1 = x^{2}-1\\), we have \\(\\tan y = \\sqrt{x^{2}-1}\\) (sign taken as positive for principal value). Hence \\(dy/dx = 1/(|x|\\sqrt{x^{2}-1})\\). Option B has wrong sign; C and D miss the absolute value or denominator.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-5",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "If \\(y = \\sin^{-1}(3x)\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\(\\frac{3}{\\sqrt{1-9x^{2}}}\\)",
+        "B": "\\(\\frac{1}{3\\sqrt{1-9x^{2}}}\\)",
+        "C": "\\(\\frac{3x}{\\sqrt{1-9x^{2}}}\\)",
+        "D": "\\(\\frac{1}{\\sqrt{1-9x^{2}}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{3}{\\sqrt{1-9x^{2}}}\\)",
+      "explanation": "Using the chain rule, \\(dy/dx = (d/dx)[\\sin^{-1}u]\\big|_{u=3x} \\cdot du/dx\\). The derivative of \\(\\sin^{-1}u\\) is \\(1/\\sqrt{1-u^{2}}\\). Here \\(u=3x\\) and \\(du/dx = 3\\). Hence \\(dy/dx = 3 / \\sqrt{1-(3x)^{2}} = 3/\\sqrt{1-9x^{2}}\\). Options B, C, D either invert the factor 3 or introduce extra \\(x\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-6",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "A particle moves such that its position angle \\(\\theta\\) (in radians) satisfies \\(\\theta = \\sin^{-1}(2t^{2})\\), where \\(t\\) is time in seconds. What is \\(d\\theta/dt\\) at \\(t = 0.5\\) seconds?",
+      "options": {
+        "A": "\\(\\dfrac{4}{\\sqrt{3}}\\)",
+        "B": "\\(\\dfrac{2}{\\sqrt{3}}\\)",
+        "C": "\\(\\dfrac{4}{3}\\)",
+        "D": "\\(\\dfrac{2}{3}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{4}{\\sqrt{3}}\\)",
+      "explanation": "Let \\(\\theta = \\sin^{-1}(u)\\) with \\(u = 2t^{2}\\). Then \\(d\\theta/dt = \\frac{1}{\\sqrt{1-u^{2}}}\\cdot du/dt\\). Compute \\(du/dt = 4t\\). At \\(t=0.5\\), \\(u = 2(0.5)^{2}=0.5\\) and \\(du/dt = 4(0.5)=2\\). Hence \\(d\\theta/dt = 2 / \\sqrt{1-0.5^{2}} = 2 / \\sqrt{1-0.25}=2/\\sqrt{0.75}=2/(\\sqrt{3}/2)=4/\\sqrt{3}\\). Option B misses a factor of 2; C and D are unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-7",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "A student claims that \\(\\frac{d}{dx}\\big(\\cos^{-1}x\\big) = \\frac{1}{\\sqrt{1-x^{2}}}\\). Identify the flaw in this statement.",
+      "options": {
+        "A": "The derivative of \\(\\cos^{-1}x\\) is actually \\(-\\frac{1}{\\sqrt{1-x^{2}}}\\).",
+        "B": "The derivative should be \\(\\frac{x}{\\sqrt{1-x^{2}}}\\).",
+        "C": "The function \\(\\cos^{-1}x\\) is not differentiable.",
+        "D": "The correct derivative is \\(\\frac{1}{1+x^{2}}\\)."
+      },
+      "correct_option": "A",
+      "answer": "The derivative of \\(\\cos^{-1}x\\) is actually \\(-\\frac{1}{\\sqrt{1-x^{2}}}\\).",
+      "explanation": "Using implicit differentiation, \\(y = \\cos^{-1}x\\) gives \\(x = \\cos y\\). Differentiating yields \\(1 = -\\sin y \\; dy/dx\\). Since \\(\\sin y = \\sqrt{1-x^{2}}\\), we obtain \\(dy/dx = -1/\\sqrt{1-x^{2}}\\). The student's answer missed the negative sign, which is the common misconception. Options B, C, D are unrelated or incorrect statements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "DAY-329-BATCH-0001-MCQ-8",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "If \\(y = \\tan^{-1}(x^{2})\\), which of the following expressions correctly represents \\(dy/dx\\)?",
+      "options": {
+        "A": "\\(\\dfrac{2x}{1+x^{4}}\\)",
+        "B": "\\(\\dfrac{2x}{1+x^{2}}\\)",
+        "C": "\\(\\dfrac{2x}{1-x^{4}}\\)",
+        "D": "\\(\\dfrac{x}{1+x^{4}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{2x}{1+x^{4}}\\)",
+      "explanation": "Apply the chain rule: \\(dy/dx = \\frac{1}{1+(x^{2})^{2}} \\cdot \\frac{d}{dx}(x^{2}) = \\frac{1}{1+x^{4}} \\cdot 2x = 2x/(1+x^{4})\\). Option B uses the wrong denominator (1+x^{2}); C has a wrong sign; D lacks the factor 2.",
+      "difficulty": "medium"
+    }
+  ]
+}

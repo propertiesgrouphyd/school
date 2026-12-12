@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0003",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-17",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "What is the derivative of \\(\\cos^{-1} x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\frac{1}{\\sqrt{1-x^{2}}}",
+        "C": "-\\sqrt{1-x^{2}}",
+        "D": "\\frac{1}{1+x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "For \\(y = \\cos^{-1} x\\), differentiate implicitly: \\(x = \\cos y\\). Differentiating gives \\(1 = -\\sin y \\cdot \\frac{dy}{dx}\\). Since \\(\\sin y = \\sqrt{1-\\cos^{2} y}=\\sqrt{1-x^{2}}\\), we obtain \\(\\frac{dy}{dx}= -\\frac{1}{\\sqrt{1-x^{2}}}\\). Option A is correct; the other options either miss the negative sign or give an incorrect form.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-18",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "If \\(y = \\tan^{-1}(3x^{2})\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\frac{6x}{1+9x^{4}}",
+        "B": "\\frac{6x}{1+3x^{2}}",
+        "C": "\\frac{3}{1+9x^{4}}",
+        "D": "\\frac{6x}{1+x^{4}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{6x}{1+9x^{4}}",
+      "explanation": "Let \\(u = 3x^{2}\\). Then \\(y = \\tan^{-1} u\\) and \\(dy/du = 1/(1+u^{2})\\). Also \\(du/dx = 6x\\). By the chain rule, \\(dy/dx = (1/(1+u^{2}))\\cdot 6x = \\frac{6x}{1+(3x^{2})^{2}} = \\frac{6x}{1+9x^{4}}\\). Option A matches this result.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-19",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Which of the following statements about the derivatives of \\(\\sec^{-1}x\\) and \\(\\csc^{-1}x\\) is correct?",
+      "options": {
+        "A": "\\(\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "B": "Both derivatives are positive: \\(\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "C": "Both derivatives are negative: \\(-\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "D": "The derivative of \\(\\sec^{-1}x\\) is negative and that of \\(\\csc^{-1}x\\) is positive"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+      "explanation": "For \\(y = \\sec^{-1}x\\), \\(dy/dx = 1/(|x|\\sqrt{x^{2}-1})\\). For \\(y = \\csc^{-1}x\\), the derivative carries a negative sign: \\(dy/dx = -1/(|x|\\sqrt{x^{2}-1})\\). Option A states these formulas correctly; the other options ignore the sign difference.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-20",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Find \\(\\dfrac{d}{dx}\\left[\\sin^{-1}\\left(\\frac{2x}{1+x^{2}}\\right)\\right]\\) for \\(|x|<1\\).",
+      "options": {
+        "A": "-\\frac{2}{1+x^{2}}",
+        "B": "\\frac{2}{1+x^{2}}",
+        "C": "-\\frac{2}{1-x^{2}}",
+        "D": "\\frac{2}{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{2}{1+x^{2}}",
+      "explanation": "Let \\(u = \\frac{2x}{1+x^{2}}\\). Then \\(du/dx = \\frac{2(1-x^{2})}{(1+x^{2})^{2}}\\). The derivative of \\(\\sin^{-1}u\\) is \\(du/dx /\\sqrt{1-u^{2}}\\). For \\(|x|<1\\), \\(\\sqrt{1-u^{2}} = \\frac{1-x^{2}}{1+x^{2}}\\). Hence \\(dy/dx = \\frac{2(1-x^{2})}{(1+x^{2})^{2}} \\cdot \\frac{1+x^{2}}{1-x^{2}} = -\\frac{2}{1+x^{2}}\\). Option A is the simplified correct result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-21",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "What is \\(\\dfrac{d}{dx}\\left[\\sin^{-1}x\\right]\\)?",
+      "options": {
+        "A": "\\frac{1}{\\sqrt{1-x^{2}}}",
+        "B": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+        "C": "\\frac{1}{1+x^{2}}",
+        "D": "-\\frac{1}{1+x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "Using implicit differentiation, let \\(y = \\sin^{-1}x\\) so \\(x = \\sin y\\). Differentiating gives \\(1 = \\cos y \\cdot dy/dx\\). Since \\(\\cos y = \\sqrt{1-\\sin^{2}y}=\\sqrt{1-x^{2}}\\), we obtain \\(dy/dx = 1/\\sqrt{1-x^{2}}\\). Option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-22",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "The derivative of \\(\\cos^{-1}x\\) is:",
+      "options": {
+        "A": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\frac{1}{\\sqrt{1-x^{2}}}",
+        "C": "-\\sqrt{1-x^{2}}",
+        "D": "\\frac{1}{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "From implicit differentiation of \\(y = \\cos^{-1}x\\) (i.e., \\(x = \\cos y\\)), we get \\(1 = -\\sin y \\cdot dy/dx\\). Since \\(\\sin y = \\sqrt{1-x^{2}}\\), \\(dy/dx = -1/\\sqrt{1-x^{2}}\\). Option A reflects the correct negative sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-23",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "Which expression correctly gives the derivative of \\(\\tan^{-1}x\\)?",
+      "options": {
+        "A": "\\frac{1}{1+x^{2}}",
+        "B": "-\\frac{1}{1+x^{2}}",
+        "C": "\\frac{1}{\\sqrt{1+x^{2}}}",
+        "D": "-\\frac{1}{\\sqrt{1+x^{2}}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{1+x^{2}}",
+      "explanation": "For \\(y = \\tan^{-1}x\\), differentiate implicitly: \\(x = \\tan y\\). Then \\(1 = \\sec^{2}y \\cdot dy/dx\\). Since \\(\\sec^{2}y = 1+\\tan^{2}y = 1+x^{2}\\), we have \\(dy/dx = 1/(1+x^{2})\\). Option A is the standard formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-24",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Find the derivative of \\(y = \\sec^{-1}x\\) for \\(|x|>1\\).",
+      "options": {
+        "A": "\\frac{1}{|x|\\sqrt{x^{2}-1}}",
+        "B": "-\\frac{1}{|x|\\sqrt{x^{2}-1}}",
+        "C": "\\frac{1}{x\\sqrt{x^{2}-1}}",
+        "D": "-\\frac{1}{x\\sqrt{x^{2}-1}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{|x|\\sqrt{x^{2}-1}}",
+      "explanation": "Let \\(y = \\sec^{-1}x\\) so \\(x = \\sec y\\). Differentiating gives \\(1 = \\sec y \\tan y \\cdot dy/dx\\). Using \\(\\sec y = x\\) and \\(\\tan y = \\sqrt{\\sec^{2}y-1}=\\sqrt{x^{2}-1}\\), we obtain \\(dy/dx = 1/(|x|\\sqrt{x^{2}-1})\\). The absolute value ensures the derivative is positive for both \\(x>1\\) and \\(x<-1\\). Option A is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}

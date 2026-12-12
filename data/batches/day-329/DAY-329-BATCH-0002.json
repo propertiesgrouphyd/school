@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-9",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "For |x|>1, which of the following correctly states the derivatives of y = sec^{-1} x and y = cosec^{-1} x?",
+      "options": {
+        "A": "d/dx[sec^{-1} x] = 1/(|x|√(x^2−1)) and d/dx[cosec^{-1} x] = −1/(|x|√(x^2−1))",
+        "B": "Both derivatives are 1/(|x|√(x^2−1))",
+        "C": "Both derivatives are −1/(|x|√(x^2−1))",
+        "D": "d/dx[sec^{-1} x] = −1/(|x|√(x^2−1)) and d/dx[cosec^{-1} x] = 1/(|x|√(x^2−1))"
+      },
+      "correct_option": "A",
+      "answer": "d/dx[sec^{-1} x] = 1/(|x|√(x^2−1)) and d/dx[cosec^{-1} x] = −1/(|x|√(x^2−1))",
+      "explanation": "For |x|>1, the derivative of sec^{-1} x is 1/(|x|√(x^2−1)) and the derivative of cosec^{-1} x is the negative of that, i.e., −1/(|x|√(x^2−1)). Option A states this correctly, while the other options either give the same sign for both or reverse the signs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-10",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Let y = sin^{-1}\\left(\\frac{2x}{1+x^2}\\right), where |x|<1. Find dy/dx.",
+      "options": {
+        "A": "2/(1+x^2)",
+        "B": "1/(1+x^2)",
+        "C": "(1 - x^2)/(1 + x^2)",
+        "D": "2(1 - x^2)/(1 + x^2)^2"
+      },
+      "correct_option": "A",
+      "answer": "2/(1+x^2)",
+      "explanation": "Set u = 2x/(1+x^2). Then du/dx = 2(1 - x^2)/(1+x^2)^2. The derivative of arcsin u is du/√(1-u^2). Since 1-u^2 = (x^2-1)^2/(1+x^2)^2, √(1-u^2)=|x^2-1|/(1+x^2) = (1 - x^2)/(1+x^2) for |x|<1. Hence dy/dx = [2(1 - x^2)/(1+x^2)^2] ÷ [(1 - x^2)/(1+x^2)] = 2/(1+x^2). Option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-11",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "What is the derivative of f(x)=sin^{-1} x with respect to x?",
+      "options": {
+        "A": "1/√(1−x^2)",
+        "B": "−1/√(1−x^2)",
+        "C": "1/(1+x^2)",
+        "D": "−1/(1+x^2)"
+      },
+      "correct_option": "A",
+      "answer": "1/√(1−x^2)",
+      "explanation": "The standard derivative formula for the inverse sine function is d/dx[sin^{-1} x] = 1/√(1−x^2) for |x|<1. Option A matches this formula; the other options give incorrect signs or correspond to different inverse functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-12",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "Find d/dx[cos^{-1} x].",
+      "options": {
+        "A": "−1/√(1−x^2)",
+        "B": "1/√(1−x^2)",
+        "C": "−1/(1+x^2)",
+        "D": "1/(1+x^2)"
+      },
+      "correct_option": "A",
+      "answer": "−1/√(1−x^2)",
+      "explanation": "The derivative of the inverse cosine is the negative of the derivative of the inverse sine: d/dx[cos^{-1} x] = −1/√(1−x^2). Option A states this correctly; the other options either miss the negative sign or use the formula for a different inverse function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-13",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "The derivative of tan^{-1} x is:",
+      "options": {
+        "A": "1/(1+x^2)",
+        "B": "−1/(1+x^2)",
+        "C": "1/√(1−x^2)",
+        "D": "−1/√(1−x^2)"
+      },
+      "correct_option": "A",
+      "answer": "1/(1+x^2)",
+      "explanation": "For the inverse tangent function, d/dx[tan^{-1} x] = 1/(1+x^2). This distinguishes it from the derivatives of inverse sine and cosine, which involve square‑root denominators. Option A is the correct expression.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-14",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "If y = cot^{-1} x, then dy/dx equals:",
+      "options": {
+        "A": "−1/(1+x^2)",
+        "B": "1/(1+x^2)",
+        "C": "−1/(|x|√(x^2−1))",
+        "D": "1/(|x|√(x^2−1))"
+      },
+      "correct_option": "A",
+      "answer": "−1/(1+x^2)",
+      "explanation": "The derivative of the inverse cotangent is d/dx[cot^{-1} x] = −1/(1+x^2). Options C and D correspond to derivatives of inverse secant and cosecant, while option B has the wrong sign. Hence A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-15",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Given y = tan^{-1}(3x^2 - 1), find dy/dx.",
+      "options": {
+        "A": "6x / [1 + (3x^2 - 1)^2]",
+        "B": "6x / [1 - (3x^2 - 1)^2]",
+        "C": "3x / [1 + (3x^2 - 1)^2]",
+        "D": "6x^2 / [1 + (3x^2 - 1)^2]"
+      },
+      "correct_option": "A",
+      "answer": "6x / [1 + (3x^2 - 1)^2]",
+      "explanation": "Let u = 3x^2 - 1. Then du/dx = 6x. Using the chain rule, dy/dx = du/dx * d/du[tan^{-1} u] = 6x * 1/(1+u^2) = 6x / [1 + (3x^2 - 1)^2]. Option A matches this result.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-16",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "A particle moves such that its displacement s (in meters) from the origin at time t (seconds) is given by s = sin^{-1}(t/5), for 0 ≤ t ≤ 5. What is its instantaneous velocity at t = 3 s?",
+      "options": {
+        "A": "1/4 m/s",
+        "B": "1/5 m/s",
+        "C": "5/4 m/s",
+        "D": "2/5 m/s"
+      },
+      "correct_option": "A",
+      "answer": "1/4 m/s",
+      "explanation": "s = sin^{-1}(t/5). ds/dt = (1/√(1-(t/5)^2)) * (1/5) by the chain rule. At t = 3, √(1-(3/5)^2) = √(1-9/25) = √(16/25) = 4/5. Thus ds/dt = (1/5) / (4/5) = 1/4 m/s. Option A is correct; the other options arise from arithmetic errors.",
+      "difficulty": "medium"
+    }
+  ]
+}
