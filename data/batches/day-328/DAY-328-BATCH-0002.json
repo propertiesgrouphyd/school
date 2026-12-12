@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-9",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the functions\n\nf(x) = \\begin{cases}\\frac{x^{2}-4}{x-2}, & x \\neq 2 \\\\ 5, & x = 2\\end{cases}\n\nand\n\ng(x) = \\sqrt{x-1}, \\; x \\ge 1.\n\nWhich statement correctly compares their continuity at x = 2?",
+      "options": {
+        "A": "Both f and g are continuous at x = 2.",
+        "B": "f is continuous at x = 2, but g is discontinuous there.",
+        "C": "f is discontinuous at x = 2, while g is continuous there.",
+        "D": "Both f and g are discontinuous at x = 2."
+      },
+      "correct_option": "C",
+      "answer": "f is discontinuous at x = 2, while g is continuous there.",
+      "explanation": "For f, \\lim_{x\\to2}\\frac{x^{2}-4}{x-2}=\\lim_{x\\to2}(x+2)=4, but f(2)=5, so the limit does not equal the function value – a discontinuity. For g, \\sqrt{x-1} is defined and continuous for all x \\ge 1, and \\lim_{x\\to2}\\sqrt{x-1}=\\sqrt{1}=1 = g(2). Hence g is continuous at 2 while f is not.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-10",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Let \\(h(x) = \\begin{cases} x^{2}, & x \\le 1 \\\\ 2x-1, & x > 1 \\end{cases}\\). On which of the following intervals is \\(h\\) continuous?",
+      "options": {
+        "A": "Only on \\((-\\infty, 1]\\)",
+        "B": "Only on \\((1, \\infty)\\)",
+        "C": "On \\((-\\infty, \\infty)\\) except at \\(x = 1\\)",
+        "D": "On the entire real line \\((-\\infty, \\infty)\\)"
+      },
+      "correct_option": "D",
+      "answer": "On the entire real line \\((-\\infty, \\infty)\\)",
+      "explanation": "Both pieces are polynomials, hence continuous on their domains. At \\(x=1\\), left‑hand limit = 1^{2}=1, right‑hand limit = 2·1-1=1, and h(1)=1^{2}=1. Since the two‑sided limit exists and equals the function value, h is continuous at 1. Therefore h is continuous everywhere.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-11",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "Which of the following statements correctly defines continuity of a function \\(f\\) at a point \\(c\\)?",
+      "options": {
+        "A": "The limit \\(\\lim_{x\\to c} f(x)\\) exists and is equal to \\(f(c)\\).",
+        "B": "The limit \\(\\lim_{x\\to c} f(x)\\) exists, but it may differ from \\(f(c)\\).",
+        "C": "The function value \\(f(c)\\) exists regardless of the behavior of the limit.",
+        "D": "The left‑hand limit equals the right‑hand limit, irrespective of the function value at \\(c\\)."
+      },
+      "correct_option": "A",
+      "answer": "The limit \\(\\lim_{x\\to c} f(x)\\) exists and is equal to \\(f(c)\\).",
+      "explanation": "Continuity at \\(c\\) requires three conditions: (i) \\(f(c)\\) is defined, (ii) \\(\\lim_{x\\to c} f(x)\\) exists, and (iii) the limit equals the function value. Option A captures all three, while the other options omit or misstate one of them.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-12",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Define \\(p(x)=\\begin{cases}\\dfrac{\\sin x}{x}, & x\\neq 0 \\\\ 1, & x=0\\end{cases}\\). Is \\(p\\) continuous at \\(x=0\\)?",
+      "options": {
+        "A": "Yes, because \\(\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1\\) which equals \\(p(0)\\).",
+        "B": "No, because the limit does not exist at \\(x=0\\).",
+        "C": "No, because the function is not defined at \\(x=0\\).",
+        "D": "Yes, because \\(p\\) is a polynomial function."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\(\\lim_{x\\to0}\\dfrac{\\sin x}{x}=1\\) which equals \\(p(0)\\).",
+      "explanation": "The well‑known limit \\(\\lim_{x\\to0}\\frac{\\sin x}{x}=1\\). Since the function is defined to be 1 at \\(x=0\\), the limit equals the function value, satisfying the definition of continuity. Options B, C, and D are incorrect for the reasons stated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-328-13",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "For a function \\(f\\), which statement correctly distinguishes the left‑hand limit from the right‑hand limit at \\(x = a\\)?",
+      "options": {
+        "A": "The left‑hand limit uses values of \\(x\\) greater than \\(a\\), while the right‑hand limit uses values less than \\(a\\).",
+        "B": "The left‑hand limit is \\(\\lim_{x\\to a^-} f(x)\\) and the right‑hand limit is \\(\\lim_{x\\to a^+} f(x)\\).",
+        "C": "Both limits are always equal to the two‑sided limit \\(\\lim_{x\\to a} f(x)\\).",
+        "D": "A left‑hand limit exists only when the function is continuous at \\(a\\)."
+      },
+      "correct_option": "B",
+      "answer": "The left‑hand limit is \\(\\lim_{x\\to a^-} f(x)\\) and the right‑hand limit is \\(\\lim_{x\\to a^+} f(x)\\).",
+      "explanation": "The left‑hand limit considers approach from values smaller than \\(a\\) (denoted \\(a^-\\)), while the right‑hand limit considers approach from values larger than \\(a\\) (denoted \\(a^+\\)). Option A reverses the direction, C is false when a two‑sided limit does not exist, and D is incorrect because one‑sided limits can exist even if the function is discontinuous.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-328-14",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Let \\(q(x)=\\begin{cases} x+2, & x<3 \\\\ 6, & x=3 \\\\ 2x-1, & x>3 \\end{cases}\\). What type of discontinuity does \\(q\\) have at \\(x=3\\)?",
+      "options": {
+        "A": "Jump discontinuity",
+        "B": "Removable discontinuity",
+        "C": "Infinite discontinuity",
+        "D": "No discontinuity"
+      },
+      "correct_option": "B",
+      "answer": "Removable discontinuity",
+      "explanation": "Left‑hand limit at 3: \\(3+2=5\\). Right‑hand limit at 3: \\(2\\cdot3-1=5\\). The two‑sided limit exists and equals 5, but the function value is \\(q(3)=6\\). Since the limit exists but differs from the function value, the discontinuity is removable. It can be removed by redefining \\(q(3)=5\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-328-15",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Consider \\(r(x)=\\begin{cases}\\dfrac{x^{2}-9}{x-3}, & x\\neq3 \\\\ 6, & x=3\\end{cases}\\). On which interval is \\(r\\) continuous?",
+      "options": {
+        "A": "Only on \\((-\\infty,3)\\)",
+        "B": "Only on \\((3,\\infty)\\)",
+        "C": "On \\((-\\infty,\\infty)\\) except at \\(x=3\\)",
+        "D": "On the whole real line \\((-\\infty,\\infty)\\)"
+      },
+      "correct_option": "D",
+      "answer": "On the whole real line \\((-\\infty,\\infty)\\)",
+      "explanation": "For \\(x\\neq3\\), \\(r(x)=\\frac{(x-3)(x+3)}{x-3}=x+3\\), a polynomial, hence continuous. At \\(x=3\\), \\(\\lim_{x\\to3} r(x)=\\lim_{x\\to3}(x+3)=6\\), which equals the defined value \\(r(3)=6\\). Therefore \\(r\\) is continuous everywhere.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-328-16",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A road elevation profile is modeled by a function \\(E(x)\\). For the elevation to be smooth (no sudden jumps) at a point \\(x = a\\), which condition must be satisfied?",
+      "options": {
+        "A": "The left‑hand limit equals the right‑hand limit, but they may differ from \\(E(a)\\).",
+        "B": "The limit \\(\\lim_{x\\to a} E(x)\\) exists and equals \\(E(a)\\).",
+        "C": "The derivative \\(E'(a)\\) must exist.",
+        "D": "The function \\(E\\) needs to be defined only for \\(x>a\\)."
+      },
+      "correct_option": "B",
+      "answer": "The limit \\(\\lim_{x\\to a} E(x)\\) exists and equals \\(E(a)\\).",
+      "explanation": "Smoothness without jumps corresponds to continuity. Continuity at \\(a\\) requires that the two‑sided limit exists and matches the function value at \\(a\\). Option A describes a condition for a removable discontinuity, C is about differentiability (a stronger condition), and D is irrelevant.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Consider the function f defined by f(x)= (x^2-4)/(x-2) for x\\u2260 2 and f(2)=4. Which statement correctly describes the continuity of f on the interval [1,3]?",
+      "options": {
+        "A": "f is continuous on the entire interval [1,3]",
+        "B": "f is discontinuous only at x=2",
+        "C": "f is continuous everywhere except at x=2",
+        "D": "f is not continuous anywhere on [1,3]"
+      },
+      "correct_option": "A",
+      "answer": "f is continuous on the entire interval [1,3]",
+      "explanation": "For x\\u22602, f(x) simplifies to x+2, which is continuous. At x=2, the limit of (x^2-4)/(x-2) as x\\u2192 2 equals 4, and f(2) is defined as 4, so the limit equals the function value. Hence f is continuous at x=2 and therefore on the whole interval [1,3]. Options B, C and D are incorrect because the function has no discontinuity at x=2 after the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A function g is said to be continuous at a point c if which of the following conditions holds?",
+      "options": {
+        "A": "\\u2206lim_{x\\u2192c} g(x) exists and equals g(c)",
+        "B": "g is differentiable at c",
+        "C": "g has a jump at c",
+        "D": "The limit \\u2206lim_{x\\u2192c} g(x) does not exist"
+      },
+      "correct_option": "A",
+      "answer": "\\u2206lim_{x\\u2192c} g(x) exists and equals g(c)",
+      "explanation": "Continuity at c requires that the limit of g(x) as x approaches c exists and is exactly the value of the function at c. Differentiability (B) is a stronger condition, not required for continuity. A jump (C) indicates discontinuity, and D contradicts the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Which of the following statements reflects a common misconception about continuity at a point c?",
+      "options": {
+        "A": "If \\u2206lim_{x\\u2192c^-} f(x)=\\u2206lim_{x\\u2192c^+} f(x)=f(c), then f is continuous at c.",
+        "B": "If the left‑hand and right‑hand limits at c are equal, the function is automatically continuous at c, even if f(c) is not defined.",
+        "C": "Continuity at c requires that the two one‑sided limits exist and are equal to each other and to f(c).",
+        "D": "A function can be continuous at c only when the limit exists and matches the function value."
+      },
+      "correct_option": "B",
+      "answer": "If the left‑hand and right‑hand limits at c are equal, the function is automatically continuous at c, even if f(c) is not defined.",
+      "explanation": "The misconception is that equality of the one‑sided limits alone guarantees continuity. In reality, continuity also demands that the function be defined at c and that its value equals the common limit. Options A, C and D correctly state the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Let h(x)=\\begin{cases}x^{2}, & x<1\\\\2x-1, & x\\u22651\\end{cases}. Determine whether h is continuous at x=1.",
+      "options": {
+        "A": "Continuous at x=1",
+        "B": "Discontinuous because the left‑hand limit differs from the right‑hand limit",
+        "C": "Discontinuous because h(1) is undefined",
+        "D": "Discontinuous because the overall limit does not exist"
+      },
+      "correct_option": "A",
+      "answer": "Continuous at x=1",
+      "explanation": "Left‑hand limit as x\\u21921^- is (1)^2=1. Right‑hand limit as x\\u21921^+ is 2(1)-1=1. Since h(1)=2(1)-1=1, the limit exists and equals the function value, so h is continuous at x=1. Options B, C and D are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Which of the following functions exhibits a jump discontinuity?",
+      "options": {
+        "A": "f_{1}(x)=\\frac{x^{2}-1}{x-1} \\text{ for } x\\u22601,\\; f_{1}(1)=2",
+        "B": "f_{2}(x)=\\frac{1}{x}",
+        "C": "f_{3}(x)=\\lfloor x\\rfloor",
+        "D": "f_{4}(x)=\\sin x"
+      },
+      "correct_option": "C",
+      "answer": "f_{3}(x)=\\lfloor x\\rfloor",
+      "explanation": "The floor function jumps from one integer value to the next at each integer, creating a jump discontinuity. f_{1} has a removable discontinuity that is removed by defining f_{1}(1)=2, f_{2} has an infinite (essential) discontinuity at x=0, and f_{4} is continuous everywhere. Hence only option C is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Define p(x)=\\begin{cases}\\frac{\\sin x}{x}, & x\\neq0\\\\1, & x=0\\end{cases}. What is the largest interval containing x=0 on which p is continuous?",
+      "options": {
+        "A": "(-\\u221e,\\u221e)",
+        "B": "(-\\pi,\\pi)",
+        "C": "(-1,1)",
+        "D": "No interval containing 0"
+      },
+      "correct_option": "A",
+      "answer": "(-\\u221e,\\u221e)",
+      "explanation": "The limit of sin x / x as x\\u21920 is 1, and p(0) is defined as 1, so p is continuous at 0. For all other x, sin x / x is continuous. Hence p is continuous for every real number, giving the interval (-\\u221e,\\u221e). Options B, C are unnecessarily restrictive and D is false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "Which statement correctly defines continuity of a function f at a point c?",
+      "options": {
+        "A": "\\u2206lim_{x\\u2192c} f(x) exists and equals f(c)",
+        "B": "f is differentiable at c",
+        "C": "f has a maximum at c",
+        "D": "f is integrable over any interval containing c"
+      },
+      "correct_option": "A",
+      "answer": "\\u2206lim_{x\\u2192c} f(x) exists and equals f(c)",
+      "explanation": "Continuity at c requires that the limit as x approaches c exists and matches the function's value at c. Differentiability (B) is stronger than continuity, while C and D are unrelated properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "The function q(x)=\\sqrt{x} is defined for x\\u22650. Is q continuous at x=0?",
+      "options": {
+        "A": "Yes, because \\u2206lim_{x\\u21920^+} \\sqrt{x}=0 = q(0)",
+        "B": "No, because the left‑hand limit does not exist",
+        "C": "Yes, because q is differentiable at 0",
+        "D": "No, because the function is not defined for negative x"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\u2206lim_{x\\u21920^+} \\sqrt{x}=0 = q(0)",
+      "explanation": "For x\\u22650, \\sqrt{x} is continuous. The right‑hand limit as x\\u21920^+ is 0, which equals q(0). Since the function is not required to have a left‑hand limit at the endpoint of its domain, q is continuous at 0. Option B misinterprets endpoint continuity, C is irrelevant, and D does not affect continuity at the endpoint.",
+      "difficulty": "easy"
+    }
+  ]
+}

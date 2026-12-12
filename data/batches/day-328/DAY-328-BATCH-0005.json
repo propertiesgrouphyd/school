@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "For a function f, which of the following statements correctly defines continuity at x = a using left‑hand and right‑hand limits?",
+      "options": {
+        "A": "lim_{x\\to a^-} f(x) = lim_{x\\to a^+} f(x) = f(a)",
+        "B": "lim_{x\\to a} f(x) exists, but may differ from f(a)",
+        "C": "Only the left‑hand limit needs to equal f(a)",
+        "D": "Only the right‑hand limit needs to equal f(a)"
+      },
+      "correct_option": "A",
+      "answer": "lim_{x\\to a^-} f(x) = lim_{x\\to a^+} f(x) = f(a)",
+      "explanation": "Continuity at a point requires that the left‑hand limit, the right‑hand limit, and the function value are all equal. Option A states exactly this condition. Options B, C and D omit part of the requirement, so they are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the piecewise function \\(f(x)=\\begin{cases}x^{2}, & x<2\\\\5, & x=2\\\\4x-3, & x>2\\end{cases}\\). At which point is f discontinuous?",
+      "options": {
+        "A": "x = 1",
+        "B": "x = 2",
+        "C": "x = 3",
+        "D": "No point of discontinuity"
+      },
+      "correct_option": "B",
+      "answer": "x = 2",
+      "explanation": "For x=2, \\(\\lim_{x\\to2^-}f(x)=4\\) while \\(f(2)=5\\). The left‑hand limit does not equal the function value, so the function is discontinuous at x=2. At other points the definitions match the limits, so there is no other discontinuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Which of the following statements about the function \\(g(x)=\\sin x\\) on the interval \\([0,\\pi]\\) is true?",
+      "options": {
+        "A": "sin x is continuous on [0,\\pi] and attains both a maximum and a minimum on this interval.",
+        "B": "sin x is discontinuous at x = \\pi/2.",
+        "C": "sin x is continuous only on the open interval (0,\\pi).",
+        "D": "sin x is not defined at x = 0."
+      },
+      "correct_option": "A",
+      "answer": "sin x is continuous on [0,\\pi] and attains both a maximum and a minimum on this interval.",
+      "explanation": "The sine function is continuous everywhere on the real line, hence on the closed interval [0,π]. By the Extreme Value Theorem it attains a maximum (1 at π/2) and a minimum (0 at both ends). Options B, C and D are false statements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A student says: “A function is continuous at a point if you can draw its graph at that point without lifting the pen.” Which of the following best captures the formal definition?",
+      "options": {
+        "A": "It is the formal definition of continuity at a point.",
+        "B": "It describes continuity informally but omits the requirement that the limit equals the function value.",
+        "C": "It is incorrect because continuity also requires differentiability.",
+        "D": "It applies only to functions that are monotonic."
+      },
+      "correct_option": "B",
+      "answer": "It describes continuity informally but omits the requirement that the limit equals the function value.",
+      "explanation": "The “no‑lifting‑the‑pen” description conveys the idea of no jumps, but the precise definition demands that \\(\\lim_{x\\to a}f(x)\\) exists and equals \\(f(a)\\). Hence option B is the most accurate. Option A overstates the statement, while C and D introduce unrelated conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "True or false: If \\(\\lim_{x\\to a} f(x)\\) exists, then f is continuous at a.",
+      "options": {
+        "A": "True for every function.",
+        "B": "False; continuity also requires that f(a) be defined and equal to the limit.",
+        "C": "True only when the limit equals zero.",
+        "D": "False only when the limit is infinite."
+      },
+      "correct_option": "B",
+      "answer": "False; continuity also requires that f(a) be defined and equal to the limit.",
+      "explanation": "Existence of the two‑sided limit is necessary but not sufficient for continuity. The function must also be defined at a and its value must match the limit. Therefore statement B correctly identifies the misconception. Options A, C and D are incorrect interpretations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Given that \\(\\lim_{x\\to3^-} f(x)=7\\) and \\(\\lim_{x\\to3^+} f(x)=7\\), which of the following must be true?",
+      "options": {
+        "A": "f(3) must be equal to 7.",
+        "B": "The two‑sided limit of f(x) as x approaches 3 exists and equals 7.",
+        "C": "f is differentiable at x = 3.",
+        "D": "f is discontinuous at x = 3."
+      },
+      "correct_option": "B",
+      "answer": "The two‑sided limit of f(x) as x approaches 3 exists and equals 7.",
+      "explanation": "When the left‑hand and right‑hand limits are equal, the overall limit exists and equals that common value (7). This does not guarantee that \\(f(3)\\) equals 7 nor that f is differentiable. Hence only option B is necessarily true.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Let \\(f(x)=\\frac{x^{2}-4}{x-2}\\) (undefined at x=2) and \\(g(x)=\\begin{cases}\\frac{x^{2}-4}{x-2}, & x\\neq2\\\\5, & x=2\\end{cases}\\). Which description of their discontinuities at x=2 is correct?",
+      "options": {
+        "A": "Both f and g have removable discontinuities at x = 2.",
+        "B": "f has a removable discontinuity at x = 2, whereas g has a jump (non‑removable) discontinuity at x = 2.",
+        "C": "f is continuous at x = 2, while g has a removable discontinuity.",
+        "D": "f has a jump discontinuity and g has a removable discontinuity."
+      },
+      "correct_option": "B",
+      "answer": "f has a removable discontinuity at x = 2, whereas g has a jump (non‑removable) discontinuity at x = 2.",
+      "explanation": "For f, simplifying gives \\(x+2\\) for \\(x\\neq2\\); the limit as x→2 is 4, but f(2) is undefined – a removable (hole) discontinuity. For g, the limit is still 4, but g(2)=5, so the function jumps from the limiting value to a different defined value – a non‑removable (jump) discontinuity. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Define \\(h(x)=\\begin{cases}\\sin x, & x\\le \\pi\\\\0, & x>\\pi\\end{cases}\\). Which statement about the continuity of h on the interval \\([0,2\\pi]\\) is correct?",
+      "options": {
+        "A": "The function is continuous on the whole interval [0,2π].",
+        "B": "The function is discontinuous only at x = π, and the discontinuity is removable.",
+        "C": "The function is discontinuous only at x = π, and the discontinuity is a jump discontinuity.",
+        "D": "The function is discontinuous at x = 0."
+      },
+      "correct_option": "C",
+      "answer": "The function is discontinuous only at x = π, and the discontinuity is a jump discontinuity.",
+      "explanation": "For x<π, h(x)=sin x, which is continuous. At x=π, the left‑hand limit is sin π=0, while the right‑hand limit (from the constant 0 branch) is also 0, but the definition changes abruptly from sin x to the constant 0, creating a jump in the expression. Since the left‑hand and right‑hand limits are equal (0) but the functional expression changes, the point is a jump (piecewise) discontinuity. No other point in [0,2π] causes a break. Hence option C is correct.",
+      "difficulty": "hard"
+    }
+  ]
+}
