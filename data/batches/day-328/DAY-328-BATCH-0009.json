@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Consider the function \n\\[f(x)=\\begin{cases}\\frac{x^{2}-4}{x-2}, & x\\neq 2\\\\4, & x=2\\end{cases}\\]\nIs the function continuous on the closed interval \\([1,3]\\)?",
+      "options": {
+        "A": "Yes, because the limit as x→2 equals the defined value f(2) and the function is a polynomial elsewhere.",
+        "B": "No, because the expression is undefined at x=2 before defining f(2).",
+        "C": "No, because a rational function cannot be continuous on a closed interval.",
+        "D": "Yes, but only on (1,3) not at the endpoints."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the limit as x→2 equals the defined value f(2) and the function is a polynomial elsewhere.",
+      "explanation": "For x≠2 the fraction simplifies to x+2, a polynomial which is continuous everywhere. At x=2, \\(\\lim_{x\\to2}\\frac{x^{2}-4}{x-2}=\\lim_{x\\to2}(x+2)=4\\) and the function is defined as f(2)=4, so the limit equals the function value. Hence f is continuous at every point of [1,3]. Options B, C and D misinterpret the definition of continuity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A student argues: “The function \\(g(x)=\\sqrt{x}\\) is continuous at \\(x=0\\) because \\(\\sqrt{0}=0\\).” Which of the following statements correctly defines continuity at a point?",
+      "options": {
+        "A": "A function f is continuous at c if \\(\\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+        "B": "A function is continuous at c only if it is differentiable at c.",
+        "C": "A function is continuous at c if its graph can be drawn without lifting the pen, regardless of limits.",
+        "D": "A function is continuous at c if the left‑hand limit equals the right‑hand limit, even when the function is not defined at c."
+      },
+      "correct_option": "A",
+      "answer": "A function f is continuous at c if \\(\\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+      "explanation": "The precise definition of continuity at a point c requires that the limit of f(x) as x approaches c exists and is exactly the function’s value at c. Differentiability (option B) is a stronger condition, not required for continuity. Option C is an informal description that can be misleading, and option D omits the necessity that the function be defined at c.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "True or false: If the left‑hand limit and the right‑hand limit of a function at a point are different, the function can still be continuous at that point.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "True, provided the function value equals the larger of the two limits",
+        "D": "False, unless the function is defined only on one side of the point"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Continuity at a point requires that the two one‑sided limits exist and are equal to each other and to the function’s value. If the left‑hand and right‑hand limits differ, the overall limit does not exist, so the function cannot be continuous there. Options C and D introduce incorrect conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Let \\(f(x)=\\begin{cases}x, & x<1\\\\2, & x\\ge 1\\end{cases}\\). Which statement about the continuity of f at \\(x=1\\) is correct?",
+      "options": {
+        "A": "f is continuous at x=1 because the left‑hand and right‑hand limits are equal.",
+        "B": "f is not continuous at x=1 because the left‑hand limit (1) differs from the right‑hand limit (2).",
+        "C": "f is not continuous at x=1 because the overall limit does not exist, even though the function value is defined.",
+        "D": "f is continuous at x=1 because the function value equals the right‑hand limit."
+      },
+      "correct_option": "B",
+      "answer": "f is not continuous at x=1 because the left‑hand limit (1) differs from the right‑hand limit (2).",
+      "explanation": "For x→1⁻, \\(\\lim f(x)=1\\). For x→1⁺, \\(\\lim f(x)=2\\). Since the one‑sided limits are unequal, the two‑sided limit does not exist, and continuity fails regardless of the function’s defined value (which is 2). Option A is wrong because the limits are not equal; option C is partially correct but does not explain the cause; option D ignores the left‑hand limit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Match each function with the type of discontinuity it exhibits at the indicated point.\n(i) \\(f_1(x)=\\dfrac{x^{2}-1}{x-1}\\) at \\(x=1\\)\n(ii) \\(f_2(x)=\\lfloor x \\rfloor\\) at \\(x=2\\)\n(iii) \\(f_3(x)=\\dfrac{1}{x-3}\\) at \\(x=3\\)\nWhich option gives the correct classification?\nA. Removable, Jump, Infinite\nB. Jump, Removable, Infinite\nC. Infinite, Jump, Removable\nD. Removable, Infinite, Jump",
+      "options": {
+        "A": "Removable, Jump, Infinite",
+        "B": "Jump, Removable, Infinite",
+        "C": "Infinite, Jump, Removable",
+        "D": "Removable, Infinite, Jump"
+      },
+      "correct_option": "A",
+      "answer": "Removable, Jump, Infinite",
+      "explanation": "For (i), \\(f_1(x)=\\frac{(x-1)(x+1)}{x-1}=x+1\\) for \\(x\\neq1\\); the limit as x→1 is 2, but the function is undefined at 1, a removable discontinuity. For (ii), the greatest‑integer function jumps from 1 to 2 at x=2, a jump discontinuity. For (iii), the denominator becomes zero, causing the function to blow up; this is an infinite (essential) discontinuity. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "A function \\(f\\) is continuous on the interval \\([2,5]\\) with \\(f(2) = -1\\) and \\(f(5) = 4\\). Which of the following values is guaranteed to be taken by \\(f\\) at some point in \\([2,5]\\) according to the Intermediate Value Theorem?",
+      "options": {
+        "A": "-2",
+        "B": "0",
+        "C": "6",
+        "D": "10"
+      },
+      "correct_option": "B",
+      "answer": "0",
+      "explanation": "The Intermediate Value Theorem states that a continuous function on a closed interval attains every value between its endpoints. Since -1 < 0 < 4, the value 0 must be assumed at some c in (2,5). The other numbers lie outside the range defined by the endpoint values, so they are not guaranteed.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "Which statement precisely defines continuity of a function \\(f\\) at a point \\(c\\)?",
+      "options": {
+        "A": "The limit \\(\\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+        "B": "The derivative \\(f'(c)\\) exists.",
+        "C": "The function is integrable over any interval containing \\(c\\).",
+        "D": "The function is monotonic in a neighbourhood of \\(c\\)."
+      },
+      "correct_option": "A",
+      "answer": "The limit \\(\\lim_{x\\to c} f(x)\\) exists and equals \\(f(c)\\).",
+      "explanation": "Continuity at a point requires that the two‑sided limit exists and matches the function’s actual value at that point. Differentiability (B) is a stronger condition, while integrability (C) and monotonicity (D) are unrelated to the definition of continuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Let \\(f(x)=\\begin{cases}x^{2}, & x\\le 1\\\\2x-1, & x>1\\end{cases}\\). Is \\(f\\) continuous at \\(x=1\\)?",
+      "options": {
+        "A": "Yes, because the function is defined at x=1.",
+        "B": "No, because the left‑hand limit differs from the right‑hand limit.",
+        "C": "No, because the function is not defined for x>1 at x=1.",
+        "D": "Yes, because both one‑sided limits equal 1, which is also f(1)."
+      },
+      "correct_option": "D",
+      "answer": "Yes, because both one‑sided limits equal 1, which is also f(1).",
+      "explanation": "Left‑hand limit as x→1⁻: \\(\\lim x^{2}=1\\). Right‑hand limit as x→1⁺: \\(\\lim (2x-1)=1\\). Both equal the function value at 1 (using the first piece, f(1)=1). Hence the limit exists and matches the function value, satisfying continuity. Options A, B, and C miss the requirement of matching limits.",
+      "difficulty": "easy"
+    }
+  ]
+}

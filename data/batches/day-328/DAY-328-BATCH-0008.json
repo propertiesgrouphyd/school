@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Consider the function \\(f(x)=\\begin{cases} x^{2}, & x \\neq 2 \\\\ 5, & x = 2 \\end{cases}\\). Which of the following statements about the continuity of \\(f\\) at \\(x=2\\) is correct?",
+      "options": {
+        "A": "The function is continuous at \\(x=2\\) because the limit as \\(x\\to2\\) equals 5.",
+        "B": "The function is continuous at \\(x=2\\) because the left‑hand and right‑hand limits are equal.",
+        "C": "The function is not continuous at \\(x=2\\) because the limit as \\(x\\to2\\) is 4, which differs from \\(f(2)=5\\).",
+        "D": "The function is not continuous at \\(x=2\\) because the limit does not exist."
+      },
+      "correct_option": "C",
+      "answer": "The function is not continuous at \\(x=2\\) because the limit as \\(x\\to2\\) is 4, which differs from \\(f(2)=5\\).",
+      "explanation": "To test continuity at a point, the limit of the function as \\(x\\) approaches the point must exist and equal the function’s value there. Here \\(\\lim_{x\\to2}x^{2}=4\\) while \\(f(2)=5\\). Since 4 \\neq 5, the function is not continuous at \\(x=2\\). Options A and B ignore the mismatch, and D is wrong because the limit does exist (it is 4).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Let \\(g(x)=\\begin{cases} 3x+1, & x<1 \\\\ 2, & x=1 \\\\ x^{2}, & x>1 \\end{cases}\\). Which condition correctly determines whether \\(g\\) is continuous at \\(x=1\\)?",
+      "options": {
+        "A": "The left‑hand limit \\(\\lim_{x\\to1^-}g(x)\\) must equal the right‑hand limit \\(\\lim_{x\\to1^+}g(x)\\).",
+        "B": "Both the left‑hand limit and the right‑hand limit must equal the function value \\(g(1)\\).",
+        "C": "Only the left‑hand limit needs to equal \\(g(1)\\) because the function is defined for \\(x<1\\).",
+        "D": "Continuity at \\(x=1\\) is guaranteed because the piecewise definitions are polynomials."
+      },
+      "correct_option": "B",
+      "answer": "Both the left‑hand limit and the right‑hand limit must equal the function value \\(g(1)\\).",
+      "explanation": "A function is continuous at a point if \\(\\lim_{x\\to a^-}f(x)=\\lim_{x\\to a^+}f(x)=f(a)\\). For \\(g\\) at \\(x=1\\), \\(\\lim_{x\\to1^-}g(x)=3(1)+1=4\\) and \\(\\lim_{x\\to1^+}g(x)=1^{2}=1\\). Since these limits are not equal, and neither equals \\(g(1)=2\\), the function is discontinuous. Option A omits the need to match the function value, C is incomplete, and D is false because piecewise definitions can create discontinuities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Which of the following pairs correctly matches the function with the type of discontinuity it exhibits at the indicated point?\n\n1. \\(h_1(x)=\\frac{x^2-4}{x-2}\\) at \\(x=2\\)\n2. \\(h_2(x)=\\begin{cases} \\sin x, & x<0 \\\\ 1, & x=0 \\\\ \\cos x, & x>0 \\end{cases}\\) at \\(x=0\\)",
+      "options": {
+        "A": "1 – Removable discontinuity; 2 – Jump discontinuity",
+        "B": "1 – Jump discontinuity; 2 – Removable discontinuity",
+        "C": "1 – Infinite discontinuity; 2 – Jump discontinuity",
+        "D": "1 – Removable discontinuity; 2 – Infinite discontinuity"
+      },
+      "correct_option": "A",
+      "answer": "1 – Removable discontinuity; 2 – Jump discontinuity",
+      "explanation": "For \\(h_1\\), simplifying gives \\(h_1(x)=x+2\\) for \\(x\\neq2\\); the limit as \\(x\\to2\\) is 4, but \\(h_1\\) is undefined at \\(x=2\\). This is a removable discontinuity. For \\(h_2\\), \\(\\lim_{x\\to0^-}\\sin x =0\\) and \\(\\lim_{x\\to0^+}\\cos x =1\\); the left‑hand and right‑hand limits differ, giving a jump discontinuity. Options B, C, D misclassify one or both functions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "A function \\(p(x)\\) is said to be continuous on the closed interval \\([a,b]\\) if and only if:",
+      "options": {
+        "A": "It is continuous at every interior point of \\((a,b)\\) and has finite one‑sided limits at \\(a\\) and \\(b\\).",
+        "B": "It is continuous at every point of \\([a,b]\\) and differentiable at every interior point.",
+        "C": "It is continuous at every interior point of \\((a,b)\\) and \\(p(a)=\\lim_{x\\to a^+}p(x)\\), \\(p(b)=\\lim_{x\\to b^-}p(x)\\).",
+        "D": "It is continuous at every point of \\([a,b]\\) and its derivative exists at \\(a\\) and \\(b\\)."
+      },
+      "correct_option": "C",
+      "answer": "It is continuous at every interior point of \\((a,b)\\) and \\(p(a)=\\lim_{x\\to a^+}p(x)\\), \\(p(b)=\\lim_{x\\to b^-}p(x)\\).",
+      "explanation": "Continuity on a closed interval requires continuity at all interior points and that the function’s value at the endpoints equals the appropriate one‑sided limits. Option A omits the equality of the endpoint values, B adds an unnecessary differentiability condition, and D incorrectly demands derivatives at the endpoints.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "Which statement precisely defines continuity of a function \\(f\\) at a point \\(c\\)?",
+      "options": {
+        "A": "The limit \\(\\lim_{x\\to c}f(x)\\) exists.",
+        "B": "The function value \\(f(c)\\) exists.",
+        "C": "Both the limit \\(\\lim_{x\\to c}f(x)\\) exists and equals \\(f(c)\\).",
+        "D": "The left‑hand limit equals the right‑hand limit at \\(c\\)."
+      },
+      "correct_option": "C",
+      "answer": "Both the limit \\(\\lim_{x\\to c}f(x)\\) exists and equals \\(f(c)\\).",
+      "explanation": "Continuity at \\(c\\) requires three conditions: (i) \\(f(c)\\) is defined, (ii) \\(\\lim_{x\\to c}f(x)\\) exists, and (iii) the limit equals the function value. Option C captures this definition. Options A and B are necessary but not sufficient alone, and D is part of the limit existence but does not address the function value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "For the function \\(q(x)=\\sqrt{x}\\) defined for \\(x\\ge0\\), is \\(q\\) continuous at \\(x=0\\)?",
+      "options": {
+        "A": "Yes, because \\(\\lim_{x\\to0^+}\\sqrt{x}=0\\) and \\(q(0)=0\\).",
+        "B": "No, because the left‑hand limit does not exist.",
+        "C": "No, because \\(\\sqrt{x}\\) is not defined for negative \\(x\\).",
+        "D": "Yes, because the function is differentiable at \\(x=0\\)."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\(\\lim_{x\\to0^+}\\sqrt{x}=0\\) and \\(q(0)=0\\).",
+      "explanation": "Continuity at a boundary point requires the one‑sided limit from the domain side to equal the function value. Here the right‑hand limit as \\(x\\to0^+\\) is 0, which matches \\(q(0)=0\\). The absence of a left‑hand limit is irrelevant because the domain does not include negative numbers. Option D mentions differentiability, which is not required for continuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "What is the difference between the left‑hand limit \\(\\lim_{x\\to c^-}f(x)\\) and the right‑hand limit \\(\\lim_{x\\to c^+}f(x)\\)?",
+      "options": {
+        "A": "The left‑hand limit approaches \\(c\\) from values greater than \\(c\\), while the right‑hand limit approaches from values less than \\(c\\).",
+        "B": "The left‑hand limit approaches \\(c\\) from values less than \\(c\\), while the right‑hand limit approaches from values greater than \\(c\\).",
+        "C": "Both limits are identical; the terms are interchangeable.",
+        "D": "Only the left‑hand limit is needed to determine continuity."
+      },
+      "correct_option": "B",
+      "answer": "The left‑hand limit approaches \\(c\\) from values less than \\(c\\), while the right‑hand limit approaches from values greater than \\(c\\).",
+      "explanation": "By definition, \\(\\lim_{x\\to c^-}f(x)\\) considers \\(x\\) values that are slightly less than \\(c\\) (approaching from the left), whereas \\(\\lim_{x\\to c^+}f(x)\\) considers values slightly greater than \\(c\\) (approaching from the right). Option A reverses the directions, C is false because the limits can differ, and D is incorrect because both one‑sided limits must agree for continuity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "The function \\(r(x)=\\begin{cases} \\frac{1}{x}, & x\\neq0 \\\\ 0, & x=0 \\end{cases}\\) has which type of discontinuity at \\(x=0\\)?",
+      "options": {
+        "A": "Removable discontinuity",
+        "B": "Jump discontinuity",
+        "C": "Infinite (essential) discontinuity",
+        "D": "Continuous point"
+      },
+      "correct_option": "C",
+      "answer": "Infinite (essential) discontinuity",
+      "explanation": "As \\(x\\to0\\), \\(\\frac{1}{x}\\) grows without bound, so the limit does not exist (it is infinite). The function value at 0 is defined as 0, but the limit fails to exist, characterizing an infinite or essential discontinuity. It is not removable because the limit does not approach a finite number, nor a jump because the one‑sided limits are not finite. Hence option C is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}

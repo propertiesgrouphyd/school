@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the functions f(x)= (x^2-4)/(x-2) and g(x)= √(x-1). Which of the following statements correctly compares their continuity at x = 2?",
+      "options": {
+        "A": "Both f and g are continuous at x = 2.",
+        "B": "f is discontinuous at x = 2, while g is continuous at x = 2.",
+        "C": "f is continuous at x = 2, while g is discontinuous at x = 2.",
+        "D": "Both f and g are discontinuous at x = 2."
+      },
+      "correct_option": "B",
+      "answer": "f is discontinuous at x = 2, while g is continuous at x = 2.",
+      "explanation": "For f(x), simplifying gives f(x)=x+2 for x≠2, so the limit as x→2 is 4, but f(2) is undefined – a removable discontinuity. For g(x)=√(x-1), g(2)=√1=1 and the limit as x→2 exists and equals 1, so g is continuous at 2. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Let h(x)= { x^2 for x ≤ 1, 2x‑1 for x > 1 }. On which of the following intervals is h(x) continuous?",
+      "options": {
+        "A": "(-∞, 0]",
+        "B": "[0, 1]",
+        "C": "(1, ∞)",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "answer": "All of the above",
+      "explanation": "For x ≤ 1, h(x)=x^2, a polynomial, hence continuous. For x > 1, h(x)=2x‑1, also a polynomial, hence continuous. At x=1, left‑hand limit =1^2=1, right‑hand limit =2·1‑1=1, and h(1)=1, so continuity holds. Therefore h is continuous on every real interval listed, making option D correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "Which of the following best defines continuity of a function f at a point c?",
+      "options": {
+        "A": "The limit of f(x) as x approaches c exists.",
+        "B": "The function f is defined at c.",
+        "C": "The limit of f(x) as x approaches c exists and equals f(c).",
+        "D": "The function f is differentiable at c."
+      },
+      "correct_option": "C",
+      "answer": "The limit of f(x) as x approaches c exists and equals f(c).",
+      "explanation": "Continuity at c requires three conditions: (i) f(c) is defined, (ii) the limit as x→c exists, and (iii) the limit equals the function value. Option C captures this complete definition, whereas the other options state only parts of it.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Given f(x)= (x^2‑9)/(x‑3) for x≠3 and f(3)=6, is f continuous at x = 3?",
+      "options": {
+        "A": "Yes, because the limit as x→3 equals 6, which is f(3).",
+        "B": "No, because the limit as x→3 does not exist.",
+        "C": "No, because f(3) is undefined.",
+        "D": "Yes, because the function is a polynomial."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the limit as x→3 equals 6, which is f(3).",
+      "explanation": "For x≠3, (x^2‑9)/(x‑3) simplifies to x+3. Hence limₓ→3 f(x)=3+3=6. Since f(3) is defined as 6, the limit equals the function value, satisfying continuity. Options B, C, and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Which statement correctly distinguishes left‑hand limit and right‑hand limit of a function at x = a?",
+      "options": {
+        "A": "The left‑hand limit considers x→a⁻, while the right‑hand limit considers x→a⁺.",
+        "B": "The left‑hand limit uses values greater than a, and the right‑hand limit uses values less than a.",
+        "C": "Both limits are always equal for any function.",
+        "D": "A left‑hand limit exists only when the function is continuous at a."
+      },
+      "correct_option": "A",
+      "answer": "The left‑hand limit considers x→a⁻, while the right‑hand limit considers x→a⁺.",
+      "explanation": "By definition, the left‑hand (or left‑side) limit approaches the point from values smaller than a (x→a⁻), and the right‑hand limit approaches from larger values (x→a⁺). Options B, C, and D misstate these definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "For f(x)= { 2x+1, x<0; 5, x=0; x^2, x>0 }, the discontinuity at x = 0 is of type:",
+      "options": {
+        "A": "Removable discontinuity",
+        "B": "Jump discontinuity",
+        "C": "Infinite discontinuity",
+        "D": "No discontinuity"
+      },
+      "correct_option": "B",
+      "answer": "Jump discontinuity",
+      "explanation": "Left‑hand limit at 0: 2·0+1 = 1. Right‑hand limit at 0: 0^2 = 0. Since the two one‑sided limits are different, there is a jump (finite) discontinuity. The function value f(0)=5 does not affect the classification. Hence option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "The function p(x)=1/(x‑2) is continuous on which of the following intervals?",
+      "options": {
+        "A": "(-∞, 2)",
+        "B": "(2, ∞)",
+        "C": "Both (-∞, 2) and (2, ∞)",
+        "D": "Neither interval"
+      },
+      "correct_option": "C",
+      "answer": "Both (-∞, 2) and (2, ∞)",
+      "explanation": "p(x) is undefined only at x = 2, where it has an infinite discontinuity. Everywhere else the rational function is continuous. Therefore it is continuous on both intervals that exclude 2, making option C correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A student claims that a function f is continuous on [a, b] if it has a limit at every interior point of the interval. Which of the following statements best evaluates the claim?",
+      "options": {
+        "A": "The claim is correct; limits guarantee continuity.",
+        "B": "The claim is incomplete; continuity also requires the function to be defined at every point of [a, b].",
+        "C": "The claim is false; continuity does not involve limits.",
+        "D": "The claim is correct only if the function is differentiable."
+      },
+      "correct_option": "B",
+      "answer": "The claim is incomplete; continuity also requires the function to be defined at every point of [a, b].",
+      "explanation": "Continuity on a closed interval requires (i) the function be defined at every point of the interval, (ii) the limit exist at each interior point, and (iii) the one‑sided limits at the endpoints equal the function values there. The student's statement omits the necessity of the function being defined, so option B correctly points out the incompleteness.",
+      "difficulty": "medium"
+    }
+  ]
+}

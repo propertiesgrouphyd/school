@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "For a function f(x), which of the following statements correctly defines continuity at x = a using left‑hand and right‑hand limits?",
+      "options": {
+        "A": "lim_{x→a^-} f(x) = lim_{x→a^+} f(x) = f(a)",
+        "B": "lim_{x→a^-} f(x) = f(a) but lim_{x→a^+} f(x) may be different",
+        "C": "Only the right‑hand limit needs to exist and equal f(a)",
+        "D": "The function is continuous if it is differentiable at a"
+      },
+      "correct_option": "A",
+      "answer": "lim_{x→a^-} f(x) = lim_{x→a^+} f(x) = f(a)",
+      "explanation": "A function is continuous at a point a when both the left‑hand limit and the right‑hand limit exist and are equal to the function value f(a). Options B, C, and D describe insufficient or unrelated conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the piecewise function\nf(x) = { x^2   for x < 2,\n        5     for x = 2,\n        2x+1 for x > 2 }.\nAt which point is f(x) discontinuous?",
+      "options": {
+        "A": "x = 1",
+        "B": "x = 2",
+        "C": "x = 3",
+        "D": "The function is continuous everywhere"
+      },
+      "correct_option": "B",
+      "answer": "x = 2",
+      "explanation": "For x < 2, the limit as x→2^- is 4. For x > 2, the limit as x→2^+ is 5. Since the two one‑sided limits are different and also differ from f(2)=5, the function is discontinuous at x = 2. No other point causes a mismatch.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Which statement is true about the function g(x)=1/(x-1) on the interval (−∞, 0]?",
+      "options": {
+        "A": "g is continuous on the interval (−∞, 0].",
+        "B": "g is discontinuous at x = 0.",
+        "C": "g is continuous everywhere except at x = 1, which lies inside the interval.",
+        "D": "g is not defined on the interval."
+      },
+      "correct_option": "A",
+      "answer": "g is continuous on the interval (−∞, 0].",
+      "explanation": "g(x) is undefined only at x = 1. Since the interval (−∞, 0] does not contain x = 1, g has no point of discontinuity there and is therefore continuous on the whole interval. Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Define continuity",
+      "question": "A student says: “A function is continuous at x = a if its graph can be drawn without lifting the pen at that point.” Which of the following best captures the formal definition?",
+      "options": {
+        "A": "The left‑hand limit and right‑hand limit at a exist and are equal to f(a).",
+        "B": "The derivative of the function exists at a.",
+        "C": "The function is bounded in a neighbourhood of a.",
+        "D": "The function has a removable discontinuity at a."
+      },
+      "correct_option": "A",
+      "answer": "The left‑hand limit and right‑hand limit at a exist and are equal to f(a).",
+      "explanation": "Continuity at a point a requires that lim_{x→a^-} f(x) and lim_{x→a^+} f(x) both exist and equal the actual function value f(a). The pen‑lifting description is a visual aid but the precise condition is given in option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Check continuity at a point",
+      "question": "Identify the misconception in the following statement: “If lim_{x→a} f(x) exists, then f is continuous at a.”",
+      "options": {
+        "A": "The statement is always true.",
+        "B": "The statement is false because f(a) may not equal the limit.",
+        "C": "The statement is false because limits may not exist.",
+        "D": "The statement is true only for polynomial functions."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false because f(a) may not equal the limit.",
+      "explanation": "Existence of the two‑sided limit alone does not guarantee continuity; the function value at a must also equal that limit. Hence the misconception lies in ignoring the requirement f(a)=lim_{x→a} f(x). Options A, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Use left and right limits",
+      "question": "Given that lim_{x→3^-} h(x)=4 and lim_{x→3^+} h(x)=4, which of the following must be true?",
+      "options": {
+        "A": "h is continuous at x=3 regardless of the value h(3).",
+        "B": "h(3) must equal 4 for the function to be continuous at x=3.",
+        "C": "The two one‑sided limits being equal guarantee that the two‑sided limit exists.",
+        "D": "The function cannot have a jump discontinuity at x=3."
+      },
+      "correct_option": "C",
+      "answer": "The two one‑sided limits being equal guarantee that the two‑sided limit exists.",
+      "explanation": "When the left‑hand and right‑hand limits at a point are equal, the overall (two‑sided) limit exists and equals that common value. Continuity additionally requires h(3) to equal this limit, which is not assured by the given information. Option D is true but not guaranteed because a removable discontinuity is also possible; option C directly follows from the premise.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Identify discontinuities",
+      "question": "Consider the functions\nf(x)=\\frac{x^{2}-4}{x-2} and\ng(x)=\\begin{cases}\\frac{\\sin x}{x}, & x\\neq0 \\\\ 2, & x=0\\end{cases}.\nWhich description correctly classifies the discontinuities of f and g at the indicated points?",
+      "options": {
+        "A": "f has a jump discontinuity at x=2; g has a removable discontinuity at x=0.",
+        "B": "f has a removable discontinuity at x=2; g is continuous at x=0.",
+        "C": "f has a removable discontinuity at x=2; g has a removable discontinuity at x=0.",
+        "D": "Both f and g are continuous everywhere."
+      },
+      "correct_option": "C",
+      "answer": "f has a removable discontinuity at x=2; g has a removable discontinuity at x=0.",
+      "explanation": "f(x) simplifies to x+2 for all x≠2, so the limit as x→2 exists (equals 4) but f(2) is undefined, giving a removable discontinuity. For g, lim_{x→0} sin x / x = 1, yet g(0)=2, so the discontinuity at 0 is removable. Hence option C is correct; the other options mischaracterize the type or existence of discontinuities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01403",
+      "learning_point": "Understand continuity on intervals",
+      "question": "Let p(x)=\\sqrt{x-1}, defined for x\\ge 1. On which of the following intervals is p(x) continuous?",
+      "options": {
+        "A": "[1, 4]",
+        "B": "(0, 2)",
+        "C": "(−∞, 1]",
+        "D": "(0, 1)"
+      },
+      "correct_option": "A",
+      "answer": "[1, 4]",
+      "explanation": "The domain of p(x) is x\\ge1. Within any interval that lies completely inside this domain, the square‑root function is continuous. Interval [1, 4] satisfies this condition, so p(x) is continuous there. Intervals B, C, and D either include points outside the domain or lie entirely outside it, making the function undefined or not continuous on those intervals.",
+      "difficulty": "hard"
+    }
+  ]
+}
