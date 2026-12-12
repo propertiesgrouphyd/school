@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-73",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary row or column operations does NOT change the value of a determinant?",
+      "options": {
+        "A": "Swapping two rows (or two columns)",
+        "B": "Multiplying a row (or column) by a non‑zero scalar",
+        "C": "Adding a multiple of one row (or column) to another row (or column)",
+        "D": "Replacing a row (or column) by its negative"
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row (or column) to another row (or column)",
+      "explanation": "Adding a scalar multiple of one row to another row (or similarly for columns) leaves the determinant unchanged. Swapping rows changes the sign, multiplying a row multiplies the determinant by that scalar, and changing a row to its negative multiplies the determinant by -1. Hence option C is the operation that does NOT affect the determinant value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-74",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Find the value of the determinant of the matrix using determinant properties:\n\\[ \\begin{vmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 3 & 5 & 7 \\end{vmatrix} \\]",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The second row is exactly twice the first row (R2 = 2·R1). When two rows are proportional, the determinant is zero. Therefore the determinant equals 0, which is option A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-75",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Simplify the determinant and find its value:\n\\[ \\begin{vmatrix} 2 & 4 & 6 \\\\ 1 & 0 & -1 \\\\ 3 & 5 & 7 \\end{vmatrix} \\]",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-2",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Factor 2 from the first row: \\(\\det = 2\\times \\begin{vmatrix}1&2&3\\\\1&0&-1\\\\3&5&7\\end{vmatrix}\\). Now subtract the first row from the third row (R3 → R3‑3·R1) and the second row from the first row (R1 → R1‑R2). The resulting matrix has two identical rows, making its determinant zero. Hence the original determinant is 2·0 = 0, option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-76",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "In a physics problem, the area scaling factor of a linear transformation is given by the determinant of the matrix\n\\[ \\begin{pmatrix} 1 & 2 & 3 \\\\ 2 & 4 & 6 \\\\ 4 & 5 & 6 \\end{pmatrix}. \\]\nEvaluate this determinant efficiently.",
+      "options": {
+        "A": "0",
+        "B": "5",
+        "C": "-5",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The second row is twice the first row (R2 = 2·R1). Whenever two rows are proportional, the determinant is zero regardless of the third row. Therefore the determinant, which represents the area scaling factor, is 0 (option A).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-77",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Identify the incorrect statement about the effect of elementary row operations on a determinant.",
+      "options": {
+        "A": "Swapping two rows changes the sign of the determinant.",
+        "B": "Adding a multiple of one row to another row leaves the determinant unchanged.",
+        "C": "Multiplying a row by a non‑zero scalar leaves the determinant unchanged.",
+        "D": "Replacing a row by the sum of itself and another row leaves the determinant unchanged."
+      },
+      "correct_option": "C",
+      "answer": "Multiplying a row by a non‑zero scalar leaves the determinant unchanged.",
+      "explanation": "Option C is a common misconception. Multiplying a row by a scalar k multiplies the determinant by the same factor k. The other statements are true: swapping rows changes the sign, adding a multiple of one row to another does not affect the determinant, and replacing a row by its sum with another row is a special case of the addition operation, which also leaves the determinant unchanged. Hence C is the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-78",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "If \\(\\det(A) = 5\\), what is the determinant of the matrix obtained by interchanging two rows of \\(A\\)?",
+      "options": {
+        "A": "-5",
+        "B": "5",
+        "C": "0",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "-5",
+      "explanation": "Interchanging two rows of a matrix changes the sign of its determinant while keeping the magnitude unchanged. Therefore the new determinant is \\(-5\\), which corresponds to option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-79",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Consider the two determinants:\n\\[ D_1 = \\begin{vmatrix} 1 & 2 & 3 \\\\ 4 & 5 & 6 \\\\ 7 & 8 & 9 \\end{vmatrix}, \\]\nand\n\\[ D_2 = \\begin{vmatrix} 1 & 2 & 3 \\\\ 0 & -3 & -6 \\\\ 0 & -6 & -12 \\end{vmatrix}, \\]\nwhere \\(D_2\\) is obtained from \\(D_1\\) by the row operation \\(R_2 \\to R_2 - 4R_1\\) and \\(R_3 \\to R_3 - 7R_1\\). Which statement is true?",
+      "options": {
+        "A": "Both determinants are non‑zero but have opposite signs.",
+        "B": "Both determinants are equal and equal to zero.",
+        "C": "\\(D_1\\) is zero while \\(D_2\\) is non‑zero.",
+        "D": "The determinants differ by a factor of 2."
+      },
+      "correct_option": "B",
+      "answer": "Both determinants are equal and equal to zero.",
+      "explanation": "The original determinant \\(D_1\\) has rows that are linearly dependent (the third row equals the sum of the first two rows), so \\(D_1 = 0\\). The row operations used to obtain \\(D_2\\) (adding multiples of one row to another) do not change the determinant value. Hence \\(D_2\\) is also zero, making option B the correct statement.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-80",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant of the 4×4 matrix efficiently (as required in competitive exams):\n\\[ \\begin{vmatrix} 1 & 2 & 3 & 4 \\\\ 2 & 4 & 6 & 8 \\\\ 3 & 6 & 9 & 12 \\\\ 4 & 8 & 12 & 16 \\end{vmatrix}. \\]",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Each row of the matrix is a multiple of the first row (R2 = 2·R1, R3 = 3·R1, R4 = 4·R1). When any two rows are linearly dependent, the determinant of the matrix is zero. Hence the determinant is 0, which is option A.",
+      "difficulty": "hard"
+    }
+  ]
+}

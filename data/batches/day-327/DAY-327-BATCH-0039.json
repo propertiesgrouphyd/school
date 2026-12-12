@@ -1,0 +1,78 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-97",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "In a determinant, if a multiple of one row is added to another row, how does the value of the determinant change?",
+      "options": {
+        "A": "It remains unchanged",
+        "B": "It gets multiplied by that multiple",
+        "C": "It becomes zero",
+        "D": "It changes sign"
+      },
+      "correct_option": "A",
+      "answer": "It remains unchanged",
+      "explanation": "Adding a scalar multiple of one row to another is a type III row operation, which does not alter the determinant. Therefore the determinant stays the same. Options B, C and D describe effects of other operations: scaling a row multiplies the determinant, a zero row makes the determinant zero, and swapping rows changes its sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-98",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Given the matrix A = [[2, -1, 0], [4, 3, 1], [0, 6, 5]], which of the following is the value of det(A) after applying determinant properties that preserve its value?",
+      "options": {
+        "A": "38",
+        "B": "-38",
+        "C": "0",
+        "D": "19"
+      },
+      "correct_option": "A",
+      "answer": "38",
+      "explanation": "Perform the row operation R2 → R2 – 2R1 (which does not change the determinant): the matrix becomes [[2,-1,0],[0,5,1],[0,6,5]]. Expanding along the first column gives det = 2·det[[5,1],[6,5]] = 2·(5·5‑1·6) = 2·19 = 38. Hence option A is correct. Options B and D have incorrect signs or values, and C would require a dependent row, which is not the case.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-99",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Consider the determinants D₁ = \\begin{vmatrix}1 & 2 & 3\\\\4 & 5 & 6\\\\7 & 8 & 9\\end{vmatrix} and D₂ = \\begin{vmatrix}1 & 2 & 3\\\\2 & 4 & 6\\\\3 & 6 & 9\\end{vmatrix}. After simplifying each using row operations, which statement is true?",
+      "options": {
+        "A": "Both determinants are zero",
+        "B": "D₁ = 0 but D₂ \\u2260 0",
+        "C": "D₁ \\u2260 0 but D₂ = 0",
+        "D": "Both are non‑zero and equal"
+      },
+      "correct_option": "A",
+      "answer": "Both determinants are zero",
+      "explanation": "In D₁ the rows are linearly dependent (R₃ = R₁ + R₂), giving determinant zero. In D₂ each row is a multiple of the first row (R₂ = 2R₁, R₃ = 3R₁), also yielding zero. Hence both determinants are zero. The other options contradict the dependence analysis.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-100",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Evaluate the determinant \\begin{vmatrix}1 & 2 & 0 & 0\\\\3 & 4 & 0 & 0\\\\0 & 0 & 5 & 6\\\\0 & 0 & 7 & 8\\end{vmatrix} using determinant properties that allow efficient computation.",
+      "options": {
+        "A": "4",
+        "B": "-4",
+        "C": "0",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "4",
+      "explanation": "The matrix is block‑diagonal with two 2×2 blocks. The determinant equals the product of the determinants of the blocks: det[[1,2],[3,4]] = 1·4‑2·3 = -2 and det[[5,6],[7,8]] = 5·8‑6·7 = -2. Their product is (-2)·(-2) = 4. Hence option A is correct. Options B and D have incorrect signs or magnitude, and C would require a zero row or column, which is not present.",
+      "difficulty": "hard"
+    }
+  ]
+}

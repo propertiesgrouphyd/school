@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0037",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Which of the following elementary row operations does NOT change the value of a determinant?",
+      "options": {
+        "A": "Interchanging two rows",
+        "B": "Multiplying a row by a non‑zero scalar",
+        "C": "Adding a multiple of one row to another row",
+        "D": "All of the above change the determinant"
+      },
+      "correct_option": "C",
+      "answer": "Adding a multiple of one row to another row",
+      "explanation": "Adding a multiple of one row to another is a linear operation that leaves the determinant unchanged. Interchanging rows changes the sign, and multiplying a row by a scalar multiplies the determinant by that scalar. Hence option C is the only operation that does not affect the determinant value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "Which property of determinants allows a common factor taken from a single row to be factored out of the determinant?",
+      "options": {
+        "A": "Determinant is a linear function of each row",
+        "B": "Swapping two rows changes the sign of the determinant",
+        "C": "Determinant of a triangular matrix equals the product of its diagonal entries",
+        "D": "Determinant of a matrix equals determinant of its transpose"
+      },
+      "correct_option": "A",
+      "answer": "Determinant is a linear function of each row",
+      "explanation": "Linearity in each row means that if a row is multiplied by a scalar k, the whole determinant is multiplied by k. Therefore a common factor can be taken out. The other options describe different properties that do not address factoring a common factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Which statement correctly distinguishes cofactor expansion from using row‑operation techniques for simplifying a determinant?",
+      "options": {
+        "A": "Cofactor expansion reduces the order of the determinant by one at each step, while row operations keep the order unchanged",
+        "B": "Row‑operation techniques can change the determinant value unless the effect of the operation is accounted for, whereas cofactor expansion never changes the determinant value",
+        "C": "Cofactor expansion can only be applied to 2×2 matrices, while row operations work for any size",
+        "D": "Row operations always increase the magnitude of the determinant, while cofactor expansion may increase or decrease it"
+      },
+      "correct_option": "B",
+      "answer": "Row‑operation techniques can change the determinant value unless the effect of the operation is accounted for, whereas cofactor expansion never changes the determinant value",
+      "explanation": "When you perform a row operation you must adjust the determinant according to the operation (sign change for swaps, scaling factor for multiplication). Cofactor expansion directly computes the determinant without altering it, so the value remains the same throughout the expansion. Options A, C and D are inaccurate descriptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Find the value of the determinant \\(\\begin{vmatrix}2&4&6\\\\1&3&5\\\\0&2&4\\end{vmatrix}\\) using determinant properties rather than full cofactor expansion.",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "-4",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Factor 2 from the first row: determinant = 2·|1 2 3; 1 3 5; 0 2 4|. Subtract Row1 from Row2 gives a row of zeros, making the determinant zero. Hence the original determinant is 0. The other options result from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Apply row and column operations",
+      "question": "Given \\(D=\\begin{vmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{vmatrix}\\). If we replace the third row by (Row3 – Row1), what is the new determinant?",
+      "options": {
+        "A": "0",
+        "B": "12",
+        "C": "-12",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The operation Row3 → Row3 – Row1 is of the type ‘adding a multiple of another row’, which does not change the determinant. The original determinant of the matrix is 0 because its rows are linearly dependent (Row3 = Row1 + Row2). Therefore the new determinant remains 0. The other values ignore the linear dependence or the effect of the row operation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Use determinant properties",
+      "question": "In solving a system of linear equations, the coefficient matrix is \\(A\\). If two rows of \\(A\\) are interchanged before computing \\(\\det A\\), how does the determinant change?",
+      "options": {
+        "A": "Its sign is reversed",
+        "B": "Its magnitude is doubled",
+        "C": "It remains exactly the same",
+        "D": "It becomes zero"
+      },
+      "correct_option": "A",
+      "answer": "Its sign is reversed",
+      "explanation": "Swapping any two rows (or columns) of a matrix multiplies the determinant by –1, i.e., the sign is reversed while the magnitude stays unchanged. Hence option A is correct. Doubling magnitude, staying same, or becoming zero are not general consequences of a row swap.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Simplify determinants",
+      "question": "Identify the false statement about determinant properties:",
+      "options": {
+        "A": "Multiplying a row by 2 multiplies the determinant by 2",
+        "B": "Adding a multiple of one row to another leaves the determinant unchanged",
+        "C": "Swapping two rows leaves the determinant unchanged",
+        "D": "Factoring a common factor from a row multiplies the determinant by that factor"
+      },
+      "correct_option": "C",
+      "answer": "Swapping two rows leaves the determinant unchanged",
+      "explanation": "Swapping two rows actually changes the sign of the determinant, not its magnitude. Therefore statement C is false. Statements A, B, and D correctly describe how scaling, row addition, and factoring affect the determinant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01400",
+      "learning_point": "Evaluate determinants efficiently",
+      "question": "Consider the matrix \\(M=\\begin{pmatrix}1&2&3&4\\\\2&4&6&8\\\\0&1&0&1\\\\0&0&5&0\\end{pmatrix}\\). By applying suitable row operations, what is \\(\\det M\\)?",
+      "options": {
+        "A": "0",
+        "B": "10",
+        "C": "-10",
+        "D": "20"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Replace Row2 with Row2 – 2·Row1, giving Row2 = [0,0,0,0]. A matrix with an entire zero row has determinant 0. Row operations used (Row2 → Row2 – 2Row1) do not change the determinant value because the operation is adding a multiple of another row. Hence the determinant of the original matrix is 0. The other options arise from incorrect computation or ignoring the zero row.",
+      "difficulty": "medium"
+    }
+  ]
+}
