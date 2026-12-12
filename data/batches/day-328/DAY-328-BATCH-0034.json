@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0034",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Let \\(f(x)=\\dfrac{x^{2}+1}{x-3}\\). What is \\(f'(x)\\) using the quotient rule?",
+      "options": {
+        "A": "\\(\\dfrac{2x(x-3)-(x^{2}+1)}{(x-3)^{2}}\\)",
+        "B": "\\(\\dfrac{2x(x-3)+(x^{2}+1)}{(x-3)^{2}}\\)",
+        "C": "\\(\\dfrac{2x}{x-3}\\)",
+        "D": "\\(\\dfrac{x^{2}+1}{(x-3)^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{2x(x-3)-(x^{2}+1)}{(x-3)^{2}}\\)",
+      "explanation": "The quotient rule states that if \\(f(x)=\\dfrac{u(x)}{v(x)}\\), then \\(f'(x)=\\dfrac{u'v-u v'}{v^{2}}\\). Here \\(u=x^{2}+1\\) (so \\(u'=2x\\)) and \\(v=x-3\\) (so \\(v'=1\\)). Substituting gives \\(f'(x)=\\dfrac{2x(x-3)-(x^{2}+1)}{(x-3)^{2}}\\). Option B has a sign error, C omits the denominator square, and D differentiates only the numerator.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Find \\(\\dfrac{dy}{dx}\\) if \\(y=\\sin(3x^{2}+2)\\).",
+      "options": {
+        "A": "6x\\,\\cos(3x^{2}+2)",
+        "B": "3x^{2}+2\\,\\cos(3x^{2}+2)",
+        "C": "6x\\,\\sin(3x^{2}+2)",
+        "D": "\\cos(3x^{2}+2)"
+      },
+      "correct_option": "A",
+      "answer": "6x\\,\\cos(3x^{2}+2)",
+      "explanation": "Using the chain rule, differentiate the outer function \\(\\sin u\\) to get \\(\\cos u\\) and multiply by the derivative of the inner function \\(u=3x^{2}+2\\), which is \\(6x\\). Hence \\(dy/dx = 6x\\cos(3x^{2}+2)\\). Options B, C, and D either miss the chain factor or use the wrong trigonometric function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "For the functions \\(f(x)=e^{2x},\\; g(x)=\\ln(x^{2}),\\; h(x)=\\tan^{-1}x\\), which set of derivatives is correct?",
+      "options": {
+        "A": "\\(f'(x)=2e^{2x},\\; g'(x)=\\dfrac{2}{x},\\; h'(x)=\\dfrac{1}{1+x^{2}}\\)",
+        "B": "\\(f'(x)=e^{2x},\\; g'(x)=\\dfrac{1}{x},\\; h'(x)=\\dfrac{2}{1+x^{2}}\\)",
+        "C": "\\(f'(x)=2e^{2x},\\; g'(x)=\\dfrac{1}{x^{2}},\\; h'(x)=\\dfrac{1}{1+x}\\)",
+        "D": "\\(f'(x)=e^{2x},\\; g'(x)=\\dfrac{2}{x^{2}},\\; h'(x)=\\dfrac{1}{1-x^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(f'(x)=2e^{2x},\\; g'(x)=\\dfrac{2}{x},\\; h'(x)=\\dfrac{1}{1+x^{2}}\\)",
+      "explanation": "Derivative of \\(e^{2x}\\) is \\(2e^{2x}\\) (constant multiple rule). \\(\\ln(x^{2}) = 2\\ln x\\) so its derivative is \\(2\\cdot\\dfrac{1}{x}=\\dfrac{2}{x}\\). The derivative of \\(\\tan^{-1}x\\) is \\(\\dfrac{1}{1+x^{2}}\\). Options B, C, and D contain incorrect constants or algebraic forms.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "Let \\(y = (x^{2}+1)^{5}\\,\\sqrt{x}\\). Find \\(\\dfrac{dy}{dx}\\).",
+      "options": {
+        "A": "10x(x^{2}+1)^{4}\\sqrt{x} + \\dfrac{(x^{2}+1)^{5}}{2\\sqrt{x}}",
+        "B": "5(x^{2}+1)^{4}\\sqrt{x} + \\dfrac{(x^{2}+1)^{5}}{2\\sqrt{x}}",
+        "C": "10x(x^{2}+1)^{5}\\sqrt{x} + \\dfrac{(x^{2}+1)^{4}}{2\\sqrt{x}}",
+        "D": "5(x^{2}+1)^{4}x^{\\frac{1}{2}} - \\dfrac{(x^{2}+1)^{5}}{2x^{\\frac{3}{2}}}"
+      },
+      "correct_option": "A",
+      "answer": "10x(x^{2}+1)^{4}\\sqrt{x} + \\dfrac{(x^{2}+1)^{5}}{2\\sqrt{x}}",
+      "explanation": "Treat \\(y = u\\,v\\) with \\(u=(x^{2}+1)^{5}\\) and \\(v=x^{1/2}\\). \\(u' = 5(x^{2}+1)^{4}\\cdot2x = 10x(x^{2}+1)^{4}\\). \\(v' = \\dfrac{1}{2}x^{-1/2}=\\dfrac{1}{2\\sqrt{x}}\\). By the product rule, \\(y' = u'v + uv' = 10x(x^{2}+1)^{4}\\sqrt{x} + (x^{2}+1)^{5}\\dfrac{1}{2\\sqrt{x}}\\). Option A matches this; the others have misplaced powers or signs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "If \\(f(x)=x^{3}+5x^{2}-7\\), what is \\(f'(x)\\)?",
+      "options": {
+        "A": "3x^{2}+10x",
+        "B": "3x^{2}+5x",
+        "C": "x^{3}+5x^{2}",
+        "D": "3x^{2}+10"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}+10x",
+      "explanation": "The sum rule states that the derivative of a sum is the sum of the derivatives. \\(d/dx[x^{3}] = 3x^{2}\\) and \\(d/dx[5x^{2}] = 10x\\); the constant \\(-7\\) differentiates to 0. Hence \\(f'(x)=3x^{2}+10x\\). Options B, C, and D contain incorrect coefficients or missing terms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "Find \\(\\dfrac{d}{dx}\\big[(x^{2}+1)\\sin x\\big]\\).",
+      "options": {
+        "A": "2x\\sin x + (x^{2}+1)\\cos x",
+        "B": "2x\\cos x + (x^{2}+1)\\sin x",
+        "C": "2x\\sin x - (x^{2}+1)\\cos x",
+        "D": "(x^{2}+1)\\sin x + x^{2}\\cos x"
+      },
+      "correct_option": "A",
+      "answer": "2x\\sin x + (x^{2}+1)\\cos x",
+      "explanation": "Using the product rule \\((uv)' = u'v + uv'\\) with \\(u = x^{2}+1\\) (so \\(u' = 2x\\)) and \\(v = \\sin x\\) (so \\(v' = \\cos x\\)), we obtain \\(d/dx = 2x\\sin x + (x^{2}+1)\\cos x\\). Options B, C, and D either swap the derivatives or change signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Which of the following correctly states the quotient rule for \\(\\dfrac{d}{dx}\\big[\\dfrac{u(x)}{v(x)}\\big]\\)?",
+      "options": {
+        "A": "\\(\\dfrac{u'v - uv'}{v^{2}}\\)",
+        "B": "\\(\\dfrac{u'v + uv'}{v^{2}}\\)",
+        "C": "\\(\\dfrac{uv' - u'v}{v}\\)",
+        "D": "\\(\\dfrac{u' + v'}{v}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{u'v - uv'}{v^{2}}\\)",
+      "explanation": "The quotient rule is \\((u/v)' = (u'v - uv')/v^{2}\\). Option B has a plus sign, C has the numerator reversed and missing square, D is not a valid rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "If \\(y = (3x+2)^{4}\\), find \\(\\dfrac{dy}{dx}\\).",
+      "options": {
+        "A": "12(3x+2)^{3}",
+        "B": "4(3x+2)^{3}",
+        "C": "12(3x+2)^{4}",
+        "D": "3(3x+2)^{3}"
+      },
+      "correct_option": "A",
+      "answer": "12(3x+2)^{3}",
+      "explanation": "Apply the chain rule: derivative of \\((u)^{4}\\) is \\(4u^{3}\\) times \\(du/dx\\). Here \\(u = 3x+2\\) and \\(du/dx = 3\\). Hence \\(dy/dx = 4(3x+2)^{3}\\times3 = 12(3x+2)^{3}\\). Options B, C, and D miss the factor 3 or have incorrect powers.",
+      "difficulty": "easy"
+    }
+  ]
+}

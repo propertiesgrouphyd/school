@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Given h(x)= (2x^3 + 4x) + (5 sin x), which of the following is the correct derivative h'(x) obtained by applying the sum rule?",
+      "options": {
+        "A": "h'(x)=6x^2 + 4 + 5 cos x",
+        "B": "h'(x)=6x^2 + 4 + 5 sin x",
+        "C": "h'(x)=2x^3 + 4x + 5 cos x",
+        "D": "h'(x)=6x^2 + 5 cos x"
+      },
+      "correct_option": "A",
+      "answer": "h'(x)=6x^2 + 4 + 5 cos x",
+      "explanation": "The sum rule states that the derivative of a sum is the sum of the derivatives. d/dx(2x^3+4x)=6x^2+4 and d/dx(5 sin x)=5 cos x. Adding them gives h'(x)=6x^2+4+5 cos x, which is option A. The other options either miss a term or differentiate incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "If y = (x^2 + 1)(e^x), what is dy/dx using the product rule?",
+      "options": {
+        "A": "dy/dx = (2x)(e^x) + (x^2 + 1)(e^x)",
+        "B": "dy/dx = (2x)(e^x) - (x^2 + 1)(e^x)",
+        "C": "dy/dx = (2x + e^x)(x^2 + 1)",
+        "D": "dy/dx = (2x + 1)(e^x)"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = (2x)(e^x) + (x^2 + 1)(e^x)",
+      "explanation": "For u(x)=x^2+1 and v(x)=e^x, u'=2x and v'=e^x. The product rule gives (uv)' = u'v + uv' = (2x)(e^x) + (x^2+1)(e^x), which is option A. Options B, C, D misuse signs or combine terms incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Which formula correctly represents the quotient rule for differentiating f(x)=u(x)/v(x)?",
+      "options": {
+        "A": "f'(x)= (u'v - uv')/v^2",
+        "B": "f'(x)= (u'v + uv')/v^2",
+        "C": "f'(x)= (u'v - uv')/v",
+        "D": "f'(x)= (u'v + uv')/v"
+      },
+      "correct_option": "A",
+      "answer": "f'(x)= (u'v - uv')/v^2",
+      "explanation": "The quotient rule states that the derivative of u/v is (u'v - uv') divided by v squared. Option A matches this rule. Options B, C, D have incorrect signs or denominator.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "To differentiate the function y = sin(3x^2 + 2), which rule must be applied?",
+      "options": {
+        "A": "Product rule",
+        "B": "Chain rule",
+        "C": "Quotient rule",
+        "D": "Sum rule"
+      },
+      "correct_option": "B",
+      "answer": "Chain rule",
+      "explanation": "The outer function sin(u) with u=3x^2+2 requires the chain rule: dy/dx = cos(3x^2+2)·(6x). Hence the chain rule is needed. The other rules are not applicable here.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "What is the derivative of the standard function f(x)=e^{2x}?",
+      "options": {
+        "A": "2e^{2x}",
+        "B": "e^{2x}",
+        "C": "2e^{x}",
+        "D": "e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "2e^{2x}",
+      "explanation": "For the exponential function e^{kx}, the derivative is k·e^{kx}. Here k=2, so f'(x)=2e^{2x}. Option A is correct; the others miss the factor 2 or the exponent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "Find dy/dx for y = (3x^2 + 1)^4 using the chain rule.",
+      "options": {
+        "A": "dy/dx = 12x(3x^2 + 1)^3",
+        "B": "dy/dx = 4(3x^2 + 1)^3",
+        "C": "dy/dx = 12x(3x^2 + 1)^4",
+        "D": "dy/dx = 4(3x^2 + 1)^4"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = 12x(3x^2 + 1)^3",
+      "explanation": "Let u=3x^2+1, then y=u^4. dy/du=4u^3 and du/dx=6x. Hence dy/dx=4u^3·6x=24x u^3 = 12x(3x^2+1)^3. Option A is correct; others either omit the inner derivative or misplace the exponent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "If f(x)= x^5 + 7\\cos x + 3, what is f'(x)?",
+      "options": {
+        "A": "5x^4 - 7\\sin x",
+        "B": "5x^4 + 7\\sin x",
+        "C": "5x^5 - 7\\sin x",
+        "D": "5x^4 - 7\\cos x"
+      },
+      "correct_option": "A",
+      "answer": "5x^4 - 7\\sin x",
+      "explanation": "Apply the sum rule: derivative of x^5 is 5x^4, derivative of 7cos x is -7 sin x, derivative of constant 3 is 0. Hence f'(x)=5x^4 - 7 sin x, which is option A. Other options have sign or power errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "A particle moves along a line with position s(t)= (t^2 + 1)(\\ln t). What is its velocity at time t?",
+      "options": {
+        "A": "v(t)= (2t)(\\ln t) + (t^2 + 1)(1/t)",
+        "B": "v(t)= (2t)(\\ln t) - (t^2 + 1)(1/t)",
+        "C": "v(t)= (2t + \\ln t)(t^2 + 1)",
+        "D": "v(t)= (2t + 1/t)(\\ln t)"
+      },
+      "correct_option": "A",
+      "answer": "v(t)= (2t)(\\ln t) + (t^2 + 1)(1/t)",
+      "explanation": "Let u=t^2+1 (u'=2t) and v=\\ln t (v'=1/t). Velocity is the derivative s'(t)=u'v + uv' = (2t)(\\ln t) + (t^2+1)(1/t). This matches option A. Options B, C, D misuse signs or combine terms incorrectly.",
+      "difficulty": "medium"
+    }
+  ]
+}

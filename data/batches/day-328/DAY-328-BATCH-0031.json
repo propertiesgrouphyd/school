@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01405-MCQ-33",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Which of the following expressions correctly represents the derivative of the quotient \\(\\frac{f(x)}{g(x)}\\) where both \\(f\\) and \\(g\\) are differentiable and \\(g(x) \\neq 0\\)?",
+      "options": {
+        "A": "(f'(x)g(x) - f(x)g'(x)) / [g(x)]^{2}",
+        "B": "f'(x)g'(x)",
+        "C": "f'(x) + g'(x)",
+        "D": "f'(x)g(x) + f(x)g'(x)"
+      },
+      "correct_option": "A",
+      "answer": "(f'(x)g(x) - f(x)g'(x)) / [g(x)]^{2}",
+      "explanation": "The quotient rule states that if \\(y = \\frac{f(x)}{g(x)}\\), then \\(y' = \\frac{f'(x)g(x) - f(x)g'(x)}{[g(x)]^{2}}\\). Options B, C, and D are formulas for other rules (product, sum, and an incorrect combination).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "LU-01405-MCQ-34",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Find \\(\\frac{d}{dx}[\\sin(x^{2})]\\).",
+      "options": {
+        "A": "2x\\cos(x^{2})",
+        "B": "\\cos(x^{2})",
+        "C": "2\\sin(x)",
+        "D": "\\frac{\\cos(x)}{2x}"
+      },
+      "correct_option": "A",
+      "answer": "2x\\cos(x^{2})",
+      "explanation": "Let \\(u = x^{2}\\). Then \\(\\frac{d}{dx}\\sin(u) = \\cos(u)\\cdot\\frac{du}{dx} = \\cos(x^{2})\\cdot2x = 2x\\cos(x^{2})\\). The other options ignore the derivative of the inner function or differentiate incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "LU-01405-MCQ-35",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "What is the derivative of \\(y = e^{3x}\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "3e^{3x}",
+        "B": "e^{3x}",
+        "C": "3xe^{3x}",
+        "D": "\\frac{e^{3x}}{3}"
+      },
+      "correct_option": "A",
+      "answer": "3e^{3x}",
+      "explanation": "For the exponential function \\(e^{kx}\\), the derivative is \\(k e^{kx}\\). Here \\(k = 3\\), so \\(\\frac{dy}{dx}=3e^{3x}\\). Options B, C, and D are common mistakes: forgetting the constant multiplier, multiplying by \\(x\\), or dividing instead of multiplying.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01405-MCQ-36",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "A particle moves along a line with position function \\(s(t) = (4t^{2}+1)^{3}\\). What is its velocity \\(v(t)=\\frac{ds}{dt}\\)?",
+      "options": {
+        "A": "12t(4t^{2}+1)^{2}",
+        "B": "24t(4t^{2}+1)^{2}",
+        "C": "8t(4t^{2}+1)^{3}",
+        "D": "3(4t^{2}+1)^{2}"
+      },
+      "correct_option": "B",
+      "answer": "24t(4t^{2}+1)^{2}",
+      "explanation": "Let \\(u = 4t^{2}+1\\). Then \\(s = u^{3}\\). Using the chain rule, \\(ds/dt = 3u^{2}\\cdot du/dt = 3(4t^{2}+1)^{2}\\cdot 8t = 24t(4t^{2}+1)^{2}\\). Option A missed the factor 2, C applied the power rule incorrectly, and D omitted the derivative of the inner function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01405-MCQ-37",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Which of the following statements about the sum rule for differentiation is FALSE?",
+      "options": {
+        "A": "The derivative of \\(f(x)+g(x)\\) is \\(f'(x)+g'(x)\\).",
+        "B": "The derivative of \\(f(x)g(x)\\) is \\(f'(x)+g'(x)\\).",
+        "C": "If both \\(f\\) and \\(g\\) are differentiable, their sum is also differentiable.",
+        "D": "The sum rule can be applied repeatedly to more than two functions."
+      },
+      "correct_option": "B",
+      "answer": "The derivative of \\(f(x)g(x)\\) is \\(f'(x)+g'(x)\\).",
+      "explanation": "The sum rule applies only to sums, not products. The correct product rule is \\((fg)' = f'g + fg'\\). Options A, C, and D correctly describe the sum rule, while B confuses it with the product rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01405-MCQ-38",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "If \\(u(x)=x^{2}\\) and \\(v(x)=\\ln x\\), what is \\(\\frac{d}{dx}[u(x)v(x)]\\)?",
+      "options": {
+        "A": "2x\\ln x + \\frac{x^{2}}{x}",
+        "B": "2x\\ln x - \\frac{x^{2}}{x}",
+        "C": "x^{2}\\ln x",
+        "D": "2\\ln x + \\frac{x^{2}}{x}"
+      },
+      "correct_option": "A",
+      "answer": "2x\\ln x + \\frac{x^{2}}{x}",
+      "explanation": "Using the product rule \\((uv)' = u'v + uv'\\): \\(u' = 2x\\), \\(v = \\ln x\\) gives \\(2x\\ln x\\); \\(u = x^{2}\\), \\(v' = 1/x\\) gives \\(x^{2}\\cdot 1/x = x\\). Adding them yields \\(2x\\ln x + x\\), which matches option A (written as \\(\\frac{x^{2}}{x}\\)). The other options either subtract the second term or omit it entirely.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "LU-01405-MCQ-39",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Which of the following expressions is equivalent to the derivative of \\(\\frac{f(x)}{g(x)}\\) obtained by first rewriting the quotient as a product and then applying the product rule?",
+      "options": {
+        "A": "(f'(x)g(x) - f(x)g'(x)) / [g(x)]^{2}",
+        "B": "(f'(x)g(x) + f(x)g'(x)) / [g(x)]^{2}",
+        "C": "f'(x)g(x) - f(x)g'(x)",
+        "D": "f'(x)/g(x) + f(x)g'(x)/[g(x)]^{2}"
+      },
+      "correct_option": "A",
+      "answer": "(f'(x)g(x) - f(x)g'(x)) / [g(x)]^{2}",
+      "explanation": "Writing \\(\\frac{f}{g}=f\\cdot g^{-1}\\) and applying the product rule gives \\(f' g^{-1} + f(-1)g^{-2}g' = \\frac{f' g - f g'}{g^{2}}\\), which is option A. Option B has a plus sign, C lacks the denominator, and D has an incorrect sign for the second term.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01405-MCQ-40",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Let \\(y = \\sqrt{1 + \\tan^{2}(3x)}\\). Find \\(\\frac{dy}{dx}\\).",
+      "options": {
+        "A": "3\\sec(3x)\\tan(3x)",
+        "B": "(3\\sec^{2}(3x)) / (2\\sqrt{1+\\tan^{2}(3x)})",
+        "C": "3\\tan(3x) / \\sqrt{1+\\tan^{2}(3x)}",
+        "D": "6\\sec^{2}(3x)"
+      },
+      "correct_option": "A",
+      "answer": "3\\sec(3x)\\tan(3x)",
+      "explanation": "First note that \\(1+\\tan^{2}\\theta = \\sec^{2}\\theta\\). Hence \\(y = \\sqrt{\\sec^{2}(3x)} = \\sec(3x)\\) (positive branch). Differentiating, \\(dy/dx = \\sec(3x)\\tan(3x)\\cdot 3 = 3\\sec(3x)\\tan(3x)\\). Options B and C arise from differentiating the original radical without simplifying, leading to extra factors, while D omits the \\(\\tan\\) term.",
+      "difficulty": "hard"
+    }
+  ]
+}
