@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Which of the following matrices is symmetric?",
+      "options": {
+        "A": "[[1, 2], [2, 1]]",
+        "B": "[[0, 1], [2, 0]]",
+        "C": "[[3, 4, 5], [6, 7, 8]]",
+        "D": "[[1, 0], [1, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 2], [2, 1]]",
+      "explanation": "A matrix is symmetric if it equals its transpose, i.e., a_{ij}=a_{ji} for all i,j. Option A satisfies this condition because swapping rows and columns leaves the matrix unchanged. Options B, C, and D either are not square or have unequal off‑diagonal entries, so they are not symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Select the matrix that is skew‑symmetric.",
+      "options": {
+        "A": "[[0, 2], [-2, 0]]",
+        "B": "[[1, 0], [0, 1]]",
+        "C": "[[0, 3], [3, 0]]",
+        "D": "[[2, -1], [-1, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, 2], [-2, 0]]",
+      "explanation": "A skew‑symmetric matrix satisfies A^T = -A and therefore has zeros on the diagonal. Option A meets both criteria: its transpose is [[0, -2], [2, 0]] = -[[0, 2], [-2, 0]]. Options B and D are symmetric, and option C is symmetric, not skew‑symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Given A = [[2, 3], [5, 7]], which pair correctly represents its symmetric part S = (A + A^T)/2 and its skew‑symmetric part K = (A – A^T)/2?",
+      "options": {
+        "A": "S = [[2, 4], [4, 7]], K = [[0, -1], [1, 0]]",
+        "B": "S = [[2, 5], [5, 7]], K = [[0, -2], [2, 0]]",
+        "C": "S = [[2, 3], [3, 7]], K = [[0, 0], [2, 0]]",
+        "D": "S = [[2, 4], [4, 7]], K = [[0, 1], [-1, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "S = [[2, 4], [4, 7]], K = [[0, -1], [1, 0]]",
+      "explanation": "For any square matrix A, S = (A + A^T)/2 and K = (A – A^T)/2. Computing A^T = [[2, 5], [3, 7]], we get S = [[2, (3+5)/2], [(5+3)/2, 7]] = [[2, 4], [4, 7]] and K = [[0, (3-5)/2], [(5-3)/2, 0]] = [[0, -1], [1, 0]]. Option A matches these calculations; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "A data table is represented by the matrix \\(\\begin{bmatrix}1 & 2 & 3\\\\4 & 5 & 6\\end{bmatrix}\\). What is its transpose?",
+      "options": {
+        "A": "[[1, 4], [2, 5], [3, 6]]",
+        "B": "[[1, 2], [3, 4], [5, 6]]",
+        "C": "[[6, 5, 4], [3, 2, 1]]",
+        "D": "[[1, 2, 3, 4, 5, 6]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 4], [2, 5], [3, 6]]",
+      "explanation": "The transpose of a matrix is obtained by interchanging its rows and columns. The given 2×3 matrix becomes a 3×2 matrix where the first row becomes the first column, etc. Option A correctly shows this transformation; the other options either keep the original order or rearrange elements incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Which of the following statements about the transpose of a product of two matrices is true?",
+      "options": {
+        "A": "(AB)^T = A^T B^T",
+        "B": "(AB)^T = B^T A^T",
+        "C": "(A + B)^T = A^T + B^T",
+        "D": "(A - B)^T = A^T - B^T"
+      },
+      "correct_option": "B",
+      "answer": "(AB)^T = B^T A^T",
+      "explanation": "The correct property is (AB)^T = B^T A^T; the order of multiplication reverses after transposition. Option A is a common misconception. Options C and D are true for sums and differences, but the question specifically asks about the product, so B is the only correct answer.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "For the matrix \\(\\begin{bmatrix}2 & x\\\\y & 5\\end{bmatrix}\\) to be symmetric, which condition must hold?",
+      "options": {
+        "A": "x = y",
+        "B": "x = -y",
+        "C": "x + y = 0",
+        "D": "No condition is needed"
+      },
+      "correct_option": "A",
+      "answer": "x = y",
+      "explanation": "A matrix is symmetric when its (i,j) entry equals its (j,i) entry. Here the (1,2) entry is x and the (2,1) entry is y, so we require x = y. Options B and C impose incorrect relations, and D ignores the symmetry requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Which of the following matrices is skew‑symmetric?",
+      "options": {
+        "A": "[[0, 2], [-2, 0]]",
+        "B": "[[1, 0], [0, -1]]",
+        "C": "[[0, 3], [3, 0]]",
+        "D": "[[2, -2], [-2, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, 2], [-2, 0]]",
+      "explanation": "A skew‑symmetric matrix satisfies A^T = -A and has zeros on its diagonal. Option A meets both criteria. Option B is diagonal with non‑zero entries, Option C is symmetric, and Option D is symmetric with equal diagonal entries, so none of them are skew‑symmetric.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Let \\(A = \\begin{bmatrix}4 & -1 & 2\\\\3 & 5 & -6\\\\-2 & 7 & 0\\end{bmatrix}\\). Which matrix below is the symmetric part \\(S = (A + A^T)/2\\) of A?",
+      "options": {
+        "A": "[[4, 1, 0], [1, 5, 0.5], [0, 0.5, 0]]",
+        "B": "[[4, 2, 1], [2, 5, -1], [1, -1, 0]]",
+        "C": "[[4, -1, 2], [-1, 5, -6], [2, -6, 0]]",
+        "D": "[[4, 0, -2], [0, 5, 7], [-2, 7, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, 1, 0], [1, 5, 0.5], [0, 0.5, 0]]",
+      "explanation": "Compute A^T = [[4, 3, -2], [-1, 5, 7], [2, -6, 0]]. Adding A and A^T gives [[8, 2, 0], [2, 10, 1], [0, 1, 0]]. Dividing by 2 yields the symmetric part S = [[4, 1, 0], [1, 5, 0.5], [0, 0.5, 0]], which matches option A. The other options either mix up signs or fail to average the matrix with its transpose.",
+      "difficulty": "hard"
+    }
+  ]
+}

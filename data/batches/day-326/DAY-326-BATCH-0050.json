@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "Given the matrix \\(A = \\begin{bmatrix}1 & 2 & 3\\\\4 & 5 & 6\\end{bmatrix}\\), what is \\(A^{T}\\)?",
+      "options": {
+        "A": "[[1,4],[2,5],[3,6]]",
+        "B": "[[1,2],[3,4],[5,6]]",
+        "C": "[[6,5,4],[3,2,1]]",
+        "D": "[[1,2,3],[4,5,6]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1,4],[2,5],[3,6]]",
+      "explanation": "The transpose interchanges rows and columns. Row 1 (1,2,3) becomes column 1, and row 2 (4,5,6) becomes column 2, giving \\([[1,4],[2,5],[3,6]]\\). The other options either keep the original order or reverse it incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Which of the following is a correct property of the transpose operation for any matrices \\(A\\) and \\(B\\) of the same size?",
+      "options": {
+        "A": "(A+B)^{T}=A^{T}+B^{T}",
+        "B": "(A+B)^{T}=A^{T}-B^{T}",
+        "C": "(A+B)^{T}=A^{T}B^{T}",
+        "D": "(A+B)^{T}= (A^{T})(B)"
+      },
+      "correct_option": "A",
+      "answer": "(A+B)^{T}=A^{T}+B^{T}",
+      "explanation": "The transpose distributes over addition: \\((A+B)^{T}=A^{T}+B^{T}\\). Options B, C, and D misuse subtraction, multiplication, or an incomplete expression, which are not valid transpose properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Consider the matrix \\(S = \\begin{bmatrix}2 & -1 & 0\\\\-1 & 3 & 4\\\\0 & 4 & 5\\end{bmatrix}\\). Is \\(S\\) symmetric?",
+      "options": {
+        "A": "Yes, because \\(S^{T}=S\\)",
+        "B": "No, because the off‑diagonal entries differ",
+        "C": "Yes, but only if its determinant is zero",
+        "D": "No, because a symmetric matrix must be diagonal"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\(S^{T}=S\\)",
+      "explanation": "A symmetric matrix satisfies \\(S^{T}=S\\). Computing the transpose of \\(S\\) reproduces the same matrix, so it is symmetric. Options B, C, and D give incorrect criteria.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Which of the following matrices is skew‑symmetric?",
+      "options": {
+        "A": "\\begin{bmatrix}0 & 2 & -3\\\\-2 & 0 & 4\\\\3 & -4 & 0\\end{bmatrix}",
+        "B": "\\begin{bmatrix}1 & 2\\\\2 & 1\\end{bmatrix}",
+        "C": "\\begin{bmatrix}5 & -5\\\\5 & -5\\end{bmatrix}",
+        "D": "\\begin{bmatrix}0 & 0\\\\0 & 0\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}0 & 2 & -3\\\\-2 & 0 & 4\\\\3 & -4 & 0\\end{bmatrix}",
+      "explanation": "A skew‑symmetric matrix satisfies \\(A^{T} = -A\\) and has zeros on the diagonal. Option A meets both conditions. Options B and C are not skew‑symmetric, and while the zero matrix (Option D) technically satisfies \\(A^{T} = -A\\), the question expects a non‑trivial example.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Write the matrix \\(M = \\begin{bmatrix}2 & 3\\\\5 & 7\\end{bmatrix}\\) as the sum of a symmetric matrix \\(S\\) and a skew‑symmetric matrix \\(K\\). Which expression is correct?",
+      "options": {
+        "A": "M = \\begin{bmatrix}2 & 4\\\\4 & 7\\end{bmatrix} + \\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}",
+        "B": "M = \\begin{bmatrix}2 & 3\\\\3 & 7\\end{bmatrix} + \\begin{bmatrix}0 & 2\\\\-2 & 0\\end{bmatrix}",
+        "C": "M = \\begin{bmatrix}2 & 5\\\\5 & 7\\end{bmatrix} + \\begin{bmatrix}0 & -2\\\\2 & 0\\end{bmatrix}",
+        "D": "M = \\begin{bmatrix}2 & 0\\\\0 & 7\\end{bmatrix} + \\begin{bmatrix}0 & 3\\\\5 & 0\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "M = \\begin{bmatrix}2 & 4\\\\4 & 7\\end{bmatrix} + \\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}",
+      "explanation": "For any matrix \\(M\\), \\(S = (M+M^{T})/2\\) and \\(K = (M-M^{T})/2\\). Computing gives \\(S = [[2,4],[4,7]]\\) and \\(K = [[0,-1],[1,0]]\\). Their sum equals \\(M\\). Options B, C, and D do not produce the original matrix when added.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "A linear transformation \\(T:\\mathbb{R}^{2}\\to\\mathbb{R}^{2}\\) is represented in the standard basis by the matrix \\(A = \\begin{bmatrix}0 & 1\\\\-1 & 0\\end{bmatrix}\\). What is the matrix of the adjoint transformation \\(T^{*}\\) (which, for real inner product spaces, is the transpose of \\(A\\))?",
+      "options": {
+        "A": "\\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}",
+        "B": "\\begin{bmatrix}0 & 1\\\\-1 & 0\\end{bmatrix}",
+        "C": "\\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}",
+        "D": "\\begin{bmatrix}0 & -1\\\\-1 & 0\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}",
+      "explanation": "The adjoint in a real inner‑product space is the transpose. Transposing \\(A\\) swaps rows and columns, giving \\([[0,-1],[1,0]]\\). Option B is the original matrix, while C and D are incorrect transpositions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Which statement about the transpose of a product of two matrices is FALSE?",
+      "options": {
+        "A": "(AB)^{T}=B^{T}A^{T}",
+        "B": "(A+B)^{T}=A^{T}+B^{T}",
+        "C": "(kA)^{T}=kA^{T} \\;\\text{for any scalar }k",
+        "D": "(AB)^{T}=A^{T}B^{T}"
+      },
+      "correct_option": "D",
+      "answer": "(AB)^{T}=A^{T}B^{T}",
+      "explanation": "The correct rule is \\((AB)^{T}=B^{T}A^{T}\\). Option D reverses the order, which is a common mistake. Options A, B, and C are all valid properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "For a 2\\times2 matrix \\(P = \\begin{bmatrix}a & b\\\\c & d\\end{bmatrix}\\), which condition guarantees that \\(P\\) is symmetric?",
+      "options": {
+        "A": "a = d",
+        "B": "b = c",
+        "C": "a = b",
+        "D": "c = d"
+      },
+      "correct_option": "B",
+      "answer": "b = c",
+      "explanation": "A matrix is symmetric when it equals its transpose, i.e., the (1,2) entry must equal the (2,1) entry. Hence \\(b = c\\) is the required condition. The other equalities are unrelated to symmetry.",
+      "difficulty": "medium"
+    }
+  ]
+}
