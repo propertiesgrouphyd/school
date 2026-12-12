@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-65",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Find the derivative of \\(y = \\sin^{-1}(3x^{2})\\) with respect to \\(x\\).",
+      "options": {
+        "A": "\\(\\dfrac{6x}{\\sqrt{1-9x^{4}}}\\)",
+        "B": "\\(\\dfrac{3x}{\\sqrt{1-9x^{4}}}\\)",
+        "C": "\\(\\dfrac{6x}{1-9x^{4}}\\)",
+        "D": "\\(\\dfrac{3x}{1-9x^{4}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{6x}{\\sqrt{1-9x^{4}}}\\)",
+      "explanation": "Using the chain rule, \\(\\frac{d}{dx}\\sin^{-1}(u)=\\frac{1}{\\sqrt{1-u^{2}}}\\cdot\\frac{du}{dx}\\). Here \\(u=3x^{2}\\), so \\(\\frac{du}{dx}=6x\\). Substituting gives \\(\\frac{6x}{\\sqrt{1-(3x^{2})^{2}}}=\\frac{6x}{\\sqrt{1-9x^{4}}}\\). Options B, C and D either miss the factor 2 or place the denominator incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-66",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "If \\(y = \\sin^{-1}\\left(\\dfrac{2t+1}{5}\\right)\\), find \\(\\dfrac{dy}{dt}\\) at \\(t = 0\\).",
+      "options": {
+        "A": "\\(\\dfrac{1}{\\sqrt{6}}\\)",
+        "B": "\\(\\dfrac{2}{5}\\)",
+        "C": "0",
+        "D": "\\(\\dfrac{\\sqrt{6}}{1}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{1}{\\sqrt{6}}\\)",
+      "explanation": "First differentiate: \\(\\frac{dy}{dt}=\\frac{1}{\\sqrt{1-\\left(\\frac{2t+1}{5}\\right)^{2}}}\\cdot\\frac{2}{5}\\). At \\(t=0\\), \\(\\frac{2t+1}{5}=\\frac{1}{5}\\). Hence \\(\\frac{dy}{dt}=\\frac{2/5}{\\sqrt{1-1/25}}=\\frac{2/5}{\\sqrt{24/25}}=\\frac{2/5}{(2\\sqrt{6})/5}=\\frac{1}{\\sqrt{6}}\\). The other options either ignore the chain rule or evaluate the expression incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-67",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "What is the derivative of \\(y = \\cos^{-1} x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "-\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "C": "-\\sqrt{1-x^{2}}",
+        "D": "\\sqrt{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\dfrac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "The derivative of \\(\\arccos x\\) is \\(-1/\\sqrt{1-x^{2}}\\). A common mistake is to forget the negative sign, which is why option B is incorrect. Options C and D are not derivatives of any inverse trigonometric function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-68",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "If \\(y = \\tan^{-1}(x^{2})\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\dfrac{2x}{1+x^{4}}",
+        "B": "\\dfrac{2x}{1+x^{2}}",
+        "C": "\\dfrac{x}{1+x^{4}}",
+        "D": "\\dfrac{2x}{1-x^{4}}"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{2x}{1+x^{4}}",
+      "explanation": "Using the chain rule, \\(\\frac{d}{dx}\\tan^{-1}(u)=\\frac{1}{1+u^{2}}\\cdot\\frac{du}{dx}\\). Here \\(u=x^{2}\\) so \\(\\frac{du}{dx}=2x\\). Hence \\(\\frac{dy}{dx}=\\frac{2x}{1+(x^{2})^{2}}=\\frac{2x}{1+x^{4}}\\). Options B, C, and D either use the wrong denominator or miss the factor 2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-69",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "For \\(|x|>1\\), which pair correctly gives the derivatives of \\(y=\\sec^{-1}x\\) and \\(y=\\csc^{-1}x\\)?",
+      "options": {
+        "A": "\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}, \\quad \\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}",
+        "B": "\\dfrac{d}{dx}\\sec^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}, \\quad \\dfrac{d}{dx}\\csc^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}",
+        "C": "\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{\\sqrt{x^{2}-1}}, \\quad \\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{\\sqrt{x^{2}-1}}",
+        "D": "\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{x}{|x|\\sqrt{x^{2}-1}}, \\quad \\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{x}{|x|\\sqrt{x^{2}-1}}"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}, \\quad \\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}",
+      "explanation": "The standard derivatives are \\(\\frac{d}{dx}\\sec^{-1}x = \\frac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\frac{d}{dx}\\csc^{-1}x = -\\frac{1}{|x|\\sqrt{x^{2}-1}}\\) for \\(|x|>1\\). Option A matches these formulas. Option B swaps the signs, option C omits the absolute value, and option D introduces an extra factor \\(x\\) which is incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-70",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Find \\(\\dfrac{d}{dx}\\big[\\sin^{-1}\\big(\\dfrac{3x-4}{5x+2}\\big)\\big]\\).",
+      "options": {
+        "A": "\\dfrac{26}{(5x+2)^{2}\\sqrt{1-\\left(\\dfrac{3x-4}{5x+2}\\right)^{2}}}",
+        "B": "\\dfrac{26}{(5x+2)\\sqrt{1-\\left(\\dfrac{3x-4}{5x+2}\\right)^{2}}}",
+        "C": "\\dfrac{26}{(5x+2)^{2}\\big(1-\\left(\\dfrac{3x-4}{5x+2}\\right)^{2}\\big)}",
+        "D": "\\dfrac{2}{(5x+2)\\sqrt{1-\\left(\\dfrac{3x-4}{5x+2}\\right)^{2}}}"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{26}{(5x+2)^{2}\\sqrt{1-\\left(\\dfrac{3x-4}{5x+2}\\right)^{2}}}",
+      "explanation": "Let \\(u=\\frac{3x-4}{5x+2}\\). Then \\(\\frac{du}{dx}=\\frac{(3)(5x+2)-(3x-4)(5)}{(5x+2)^{2}}=\\frac{15x+6-15x+20}{(5x+2)^{2}}=\\frac{26}{(5x+2)^{2}}\\). The derivative of \\(\\arcsin u\\) is \\(\\frac{1}{\\sqrt{1-u^{2}}}\\). Hence \\(\\frac{d}{dx}=\\frac{26}{(5x+2)^{2}\\sqrt{1-u^{2}}}\\). Option A reflects this result. Options B and D miss a factor of \\((5x+2)\\) in the denominator, while C places the square root incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-71",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "What is the derivative of \\(\\sin^{-1} x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\sqrt{1-x^{2}}",
+        "C": "-\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "D": "\\dfrac{1}{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "The standard derivative formula is \\(\\frac{d}{dx}\\arcsin x = \\frac{1}{\\sqrt{1-x^{2}}}\\) for \\(|x|<1\\). Option B is the denominator's reciprocal, C adds an incorrect negative sign, and D is the derivative of \\(\\ln(1-x^{2})\\), not \\(\\arcsin x\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-72",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "Select the correct derivative of \\(\\cos^{-1} x\\).",
+      "options": {
+        "A": "-\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\dfrac{1}{\\sqrt{1-x^{2}}}",
+        "C": "-\\sqrt{1-x^{2}}",
+        "D": "\\sqrt{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\dfrac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "For the inverse cosine, \\(\\frac{d}{dx}\\arccos x = -\\frac{1}{\\sqrt{1-x^{2}}}\\). The negative sign distinguishes it from the derivative of \\(\\arcsin x\\). Options B, C, and D either miss the negative sign or are not derivatives of any inverse trigonometric function.",
+      "difficulty": "easy"
+    }
+  ]
+}

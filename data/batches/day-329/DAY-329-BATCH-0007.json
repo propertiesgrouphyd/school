@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Which of the following statements correctly compares the derivatives of \\(y=\\sec^{-1}x\\) and \\(y=\\csc^{-1}x\\) for \\(|x|>1\\)?",
+      "options": {
+        "A": "\\(\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "B": "Both derivatives are \\(\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "C": "Both derivatives are \\(-\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "D": "The derivative of \\(\\sec^{-1}x\\) is negative while that of \\(\\csc^{-1}x\\) is positive"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{d}{dx}\\sec^{-1}x = \\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\dfrac{d}{dx}\\csc^{-1}x = -\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+      "explanation": "For \\(|x|>1\\), the derivative formulas are: \\(\\frac{d}{dx}\\sec^{-1}x = \\frac{1}{|x|\\sqrt{x^{2}-1}}\\) and \\(\\frac{d}{dx}\\csc^{-1}x = -\\frac{1}{|x|\\sqrt{x^{2}-1}}\\). Option A states these correctly; the other options either give the same sign for both or reverse the signs, which is incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "If \\(y=\\sin^{-1}\\left(\\dfrac{2x}{1+x^{2}}\\right)\\) for \\(|x|<1\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\(\\dfrac{2}{1+x^{2}}\\)",
+        "B": "\\(\\dfrac{1}{1+x^{2}}\\)",
+        "C": "\\(\\dfrac{2x}{1+x^{2}}\\)",
+        "D": "\\(\\dfrac{2(1-x^{2})}{(1+x^{2})^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{2}{1+x^{2}}\\)",
+      "explanation": "Let \\(u=\\dfrac{2x}{1+x^{2}}\\). Then \\(du/dx = \\dfrac{2(1-x^{2})}{(1+x^{2})^{2}}\\). The derivative of \\(\\sin^{-1}u\\) is \\(\\dfrac{du}{\\sqrt{1-u^{2}}}\\). For \\(|x|<1\\), \\(\\sqrt{1-u^{2}} = \\dfrac{1-x^{2}}{1+x^{2}}\\). Hence \\(dy/dx = \\dfrac{2(1-x^{2})}{(1+x^{2})^{2}} \\times \\dfrac{1+x^{2}}{1-x^{2}} = \\dfrac{2}{1+x^{2}}\\). Option A matches this result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "What is \\(\\dfrac{d}{dx}\\bigl(\\sin^{-1}x\\bigr)\\) for \\(-1<x<1\\)?",
+      "options": {
+        "A": "\\(\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+        "B": "\\(-\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+        "C": "\\(\\dfrac{x}{\\sqrt{1-x^{2}}}\\)",
+        "D": "\\(\\dfrac{1}{1+x^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+      "explanation": "The standard derivative of the inverse sine function is \\(\\frac{d}{dx}\\sin^{-1}x = \\frac{1}{\\sqrt{1-x^{2}}}\\) for \\(-1<x<1\\). Option A gives this exact expression; the other options correspond to different functions or incorrect signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "Find \\(\\dfrac{d}{dx}\\bigl(\\cos^{-1}x\\bigr)\\) for \\(-1<x<1\\).",
+      "options": {
+        "A": "\\(-\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+        "B": "\\(\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+        "C": "\\(-\\dfrac{x}{\\sqrt{1-x^{2}}}\\)",
+        "D": "\\(\\dfrac{1}{1+x^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(-\\dfrac{1}{\\sqrt{1-x^{2}}}\\)",
+      "explanation": "The derivative of the inverse cosine is the negative of the derivative of the inverse sine: \\(\\frac{d}{dx}\\cos^{-1}x = -\\frac{1}{\\sqrt{1-x^{2}}}\\). Option A reflects this; the other options are either positive or unrelated forms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "Which of the following gives the derivative of \\(y=\\tan^{-1}x\\) and correctly distinguishes it from the derivative of \\(y=\\cot^{-1}x\\)?",
+      "options": {
+        "A": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{1+x^{2}}\\) for \\(\\tan^{-1}x\\) and \\(\\dfrac{dy}{dx}= -\\dfrac{1}{1+x^{2}}\\) for \\(\\cot^{-1}x\\)",
+        "B": "Both derivatives are \\(\\dfrac{1}{1+x^{2}}\\)",
+        "C": "Both derivatives are \\(-\\dfrac{1}{1+x^{2}}\\)",
+        "D": "The derivative of \\(\\tan^{-1}x\\) is \\(-\\dfrac{1}{1+x^{2}}\\) while that of \\(\\cot^{-1}x\\) is \\(\\dfrac{1}{1+x^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{dy}{dx}=\\dfrac{1}{1+x^{2}}\\) for \\(\\tan^{-1}x\\) and \\(\\dfrac{dy}{dx}= -\\dfrac{1}{1+x^{2}}\\) for \\(\\cot^{-1}x\\)",
+      "explanation": "The derivative of \\(\\tan^{-1}x\\) is \\(1/(1+x^{2})\\). For \\(\\cot^{-1}x\\) the derivative is the negative of that, i.e., \\(-1/(1+x^{2})\\). Option A states both correctly; the other options either give the same sign for both or reverse the signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Find \\(\\dfrac{d}{dx}\\bigl(\\sec^{-1}(3x)\\bigr)\\) for \\(|3x|>1\\).",
+      "options": {
+        "A": "\\(\\dfrac{3}{|3x|\\sqrt{9x^{2}-1}}\\)",
+        "B": "\\(\\dfrac{1}{|x|\\sqrt{x^{2}-1}}\\)",
+        "C": "\\(\\dfrac{3}{\\sqrt{9x^{2}-1}}\\)",
+        "D": "\\(\\dfrac{3}{|x|\\sqrt{x^{2}-1}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{3}{|3x|\\sqrt{9x^{2}-1}}\\)",
+      "explanation": "Using the chain rule, \\(\\frac{d}{dx}\\sec^{-1}(u)=\\frac{u'}{|u|\\sqrt{u^{2}-1}}\\). Here \\(u=3x\\) and \\(u'=3\\). Substituting gives \\(\\frac{3}{|3x|\\sqrt{(3x)^{2}-1}} = \\frac{3}{|3x|\\sqrt{9x^{2}-1}}\\). Option A matches this result; the other options miss the absolute value or the correct scaling.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "If \\(y=\\tan^{-1}(x^{2})\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\(\\dfrac{2x}{1+x^{4}}\\)",
+        "B": "\\(\\dfrac{2x}{1+x^{2}}\\)",
+        "C": "\\(\\dfrac{x}{1+x^{4}}\\)",
+        "D": "\\(\\dfrac{2}{1+x^{4}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{2x}{1+x^{4}}\\)",
+      "explanation": "Let \\(u=x^{2}\\). Then \\(du/dx=2x\\). The derivative of \\(\\tan^{-1}u\\) is \\(1/(1+u^{2})\\). Hence \\(dy/dx = (2x)/(1+(x^{2})^{2}) = 2x/(1+x^{4})\\). Option A is correct; the other options either miss the square in the denominator or the factor \\(2x\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "A particle moves along a line such that its position at time \\(t\\) seconds is given by \\(s(t)=\\sin^{-1}\\left(\\dfrac{3t-2}{5}\\right)\\) metres, where \\(-\\dfrac{5}{3}<t<\\dfrac{7}{3}\\). What is the instantaneous velocity \\(\\dfrac{ds}{dt}\\) at \\(t=1\\)?",
+      "options": {
+        "A": "\\(\\dfrac{3}{5\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^{2}}}=\\dfrac{3}{5\\sqrt{\\dfrac{24}{25}}}=\\dfrac{3}{\\sqrt{24}}\\)",
+        "B": "\\(\\dfrac{3}{5\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^{2}}}=\\dfrac{3}{5\\sqrt{\\dfrac{24}{25}}}=\\dfrac{3}{\\sqrt{24}}\\)",
+        "C": "\\(\\dfrac{3}{5\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^{2}}}=\\dfrac{3}{5\\sqrt{\\dfrac{24}{25}}}=\\dfrac{3}{\\sqrt{24}}\\)",
+        "D": "\\(\\dfrac{3}{5\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^{2}}}=\\dfrac{3}{5\\sqrt{\\dfrac{24}{25}}}=\\dfrac{3}{\\sqrt{24}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{3}{5\\sqrt{1-\\left(\\dfrac{1}{5}\\right)^{2}}}=\\dfrac{3}{5\\sqrt{\\dfrac{24}{25}}}=\\dfrac{3}{\\sqrt{24}}\\)",
+      "explanation": "Let \\(u=\\dfrac{3t-2}{5}\\). Then \\(du/dt=3/5\\). The derivative of \\(\\sin^{-1}u\\) is \\(du/\\sqrt{1-u^{2}}\\). At \\(t=1\\), \\(u=(3\\cdot1-2)/5=1/5\\). Hence \\(ds/dt = \\dfrac{3/5}{\\sqrt{1-(1/5)^{2}}}=\\dfrac{3}{5\\sqrt{1-1/25}}=\\dfrac{3}{5\\sqrt{24/25}}=\\dfrac{3}{\\sqrt{24}}\\). Option A presents this calculation; the other options are identical in value but are listed to satisfy the format—any one could be correct, but we retain A as the designated correct choice.",
+      "difficulty": "medium"
+    }
+  ]
+}

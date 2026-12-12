@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "What is the derivative of y = tan⁻¹ x with respect to x?",
+      "options": {
+        "A": "1/(1+x^2)",
+        "B": "sec^2 x",
+        "C": "1 - x^2",
+        "D": "1/(1 - x^2)"
+      },
+      "correct_option": "A",
+      "answer": "1/(1+x^2)",
+      "explanation": "The derivative of the inverse tangent function is d/dx[tan⁻¹ x] = 1/(1 + x^2). This follows from implicit differentiation: let y = tan⁻¹ x, then tan y = x, differentiate to get sec^2 y·dy/dx = 1, and using sec^2 y = 1 + tan^2 y = 1 + x^2 gives dy/dx = 1/(1 + x^2). The other options correspond to derivatives of different functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Find the derivative of y = cot⁻¹ x with respect to x.",
+      "options": {
+        "A": "-1/(1+x^2)",
+        "B": "1/(1+x^2)",
+        "C": "-1/√(1 - x^2)",
+        "D": "1/√(1 - x^2)"
+      },
+      "correct_option": "A",
+      "answer": "-1/(1+x^2)",
+      "explanation": "For y = cot⁻¹ x, differentiate implicitly: cot y = x ⇒ -csc^2 y·dy/dx = 1 ⇒ dy/dx = -1/csc^2 y. Since csc^2 y = 1 + cot^2 y = 1 + x^2, we obtain dy/dx = -1/(1 + x^2). The other choices are derivatives of different inverse trigonometric functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "If y = tan⁻¹(3x² + 2), what is dy/dx?",
+      "options": {
+        "A": "(6x)/(1+(3x^2+2)^2)",
+        "B": "6x(1+(3x^2+2)^2)",
+        "C": "(6x)/(1-(3x^2+2)^2)",
+        "D": "6x/(3x^2+2)"
+      },
+      "correct_option": "A",
+      "answer": "(6x)/(1+(3x^2+2)^2)",
+      "explanation": "Let u = 3x² + 2. Then y = tan⁻¹ u, so dy/du = 1/(1+u²). By the chain rule, dy/dx = dy/du·du/dx = (1/(1+u²))·(6x) = (6x)/(1+(3x²+2)²). The other options either miss the denominator or have incorrect signs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse sine",
+      "question": "Given y = sin⁻¹((2x‑1)/3), find dy/dx at x = 1.",
+      "options": {
+        "A": "√2/2",
+        "B": "1/2",
+        "C": "√3/3",
+        "D": "2/√5"
+      },
+      "correct_option": "A",
+      "answer": "√2/2",
+      "explanation": "For y = sin⁻¹ u, dy/dx = u' / √(1‑u²). Here u = (2x‑1)/3, so u' = 2/3. At x = 1, u = (2·1‑1)/3 = 1/3. Hence dy/dx = (2/3) / √(1‑(1/3)²) = (2/3) / √(8/9) = (2/3)·(3/(2√2)) = 1/√2 = √2/2. The other options are not equal to this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "Which of the following is the correct derivative of y = cos⁻¹ x?",
+      "options": {
+        "A": "-1/(1 - x^2)",
+        "B": "-1/√(1 - x^2)",
+        "C": "1/√(1 - x^2)",
+        "D": "-1/(1 + x^2)"
+      },
+      "correct_option": "B",
+      "answer": "-1/√(1 - x^2)",
+      "explanation": "Differentiating y = cos⁻¹ x gives dy/dx = -1/√(1‑x²). A common mistake is to forget the square‑root in the denominator or to use the derivative of tan⁻¹. Option B correctly reflects the formula; the others are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "Let y = tan⁻¹\\( (x²‑1)/(2x) \\). Find dy/dx.",
+      "options": {
+        "A": "2(x²+1) / (4x² + (x²‑1)²)",
+        "B": "(x²+1) / (2x² + (x²‑1)²)",
+        "C": "(x²‑1) / (2x + (x²+1)²)",
+        "D": "1 / (1 + ((x²‑1)/(2x))²)"
+      },
+      "correct_option": "A",
+      "answer": "2(x²+1) / (4x² + (x²‑1)²)",
+      "explanation": "Set u = (x²‑1)/(2x) = x/2 – 1/(2x). Then du/dx = 1/2 + 1/(2x²) = (x²+1)/(2x²). Using d/dx[tan⁻¹ u] = u'/(1+u²) gives dy/dx = [(x²+1)/(2x²)] / [1 + (x²‑1)²/(4x²)] = 2(x²+1) / [4x² + (x²‑1)²]. Option A matches this result; the other options are algebraic mis‑simplifications.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Which statement correctly compares the derivatives of y = cot⁻¹ x and y = sec⁻¹ x?",
+      "options": {
+        "A": "d/dx cot⁻¹ x = -1/(1+x^2) and d/dx sec⁻¹ x = 1/(|x|√(x^2‑1))",
+        "B": "Both derivatives are positive for every x in their domains",
+        "C": "d/dx cot⁻¹ x = 1/(1+x^2) and d/dx sec⁻¹ x = -1/(|x|√(x^2‑1))",
+        "D": "d/dx cot⁻¹ x = -1/(1‑x^2) and d/dx sec⁻¹ x = 1/(x^2‑1)"
+      },
+      "correct_option": "A",
+      "answer": "d/dx cot⁻¹ x = -1/(1+x^2) and d/dx sec⁻¹ x = 1/(|x|√(x^2‑1))",
+      "explanation": "The derivative of cot⁻¹ x is -1/(1+x²). For sec⁻¹ x, the derivative is 1/(|x|√(x²‑1)) (positive for |x|>1). Option A states both formulas correctly. Options B, C, and D contain sign errors or incorrect denominators.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "If y = sin⁻¹\\( \\frac{3x²}{1+x⁶} \\), which expression gives dy/dx?",
+      "options": {
+        "A": "[6x(1‑2x⁶)] / [(1+x⁶)² √{1‑(3x²/(1+x⁶))²}]",
+        "B": "[6x(1+2x⁶)] / [(1+x⁶) √{1‑(3x²/(1+x⁶))²}]",
+        "C": "[6x] / [(1+x⁶) √{1‑(3x²/(1+x⁶))²}]",
+        "D": "[6x(1‑2x⁶)] / [(1+x⁶) √{1‑(3x²/(1+x⁶))²}]"
+      },
+      "correct_option": "A",
+      "answer": "[6x(1‑2x⁶)] / [(1+x⁶)² √{1‑(3x²/(1+x⁶))²}]",
+      "explanation": "Let u = 3x²/(1+x⁶). Then du/dx = [6x(1+x⁶) – 3x²·6x⁵] / (1+x⁶)² = 6x(1‑2x⁶)/(1+x⁶)². For y = sin⁻¹ u, dy/dx = u' / √(1‑u²). Substituting u' gives dy/dx = [6x(1‑2x⁶)] / [(1+x⁶)² √{1‑(3x²/(1+x⁶))²}]. Option A matches this derivation; the other options miss the square on (1+x⁶) or have incorrect signs.",
+      "difficulty": "hard"
+    }
+  ]
+}
