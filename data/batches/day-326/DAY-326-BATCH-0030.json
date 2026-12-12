@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}\\). Which of the following statements is true?\n\nA) \\(AB = BA\\)\nB) \\(AB \\neq BA\\)\nC) Both \\(AB\\) and \\(BA\\) are zero matrices\nD) Both products are undefined",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "Both AB and BA are zero matrices",
+        "D": "Both products are undefined"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "Multiplying the given matrices gives \\(AB = \\begin{bmatrix}2&1\\\\4&3\\end{bmatrix}\\) and \\(BA = \\begin{bmatrix}3&4\\\\1&2\\end{bmatrix}\\). Since the two results are different, matrix multiplication is generally non‑commutative. Options A, C and D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "A company records its monthly sales (in thousands) in matrix \\(S = \\begin{bmatrix}5&7&9\\\\2&4&6\\end{bmatrix}\\) and the returns in matrix \\(R = \\begin{bmatrix}1&0&3\\\\3&5&2\\end{bmatrix}\\). What is the matrix representing total (sales + returns) for each product?",
+      "options": {
+        "A": "\\begin{bmatrix}6&7&12\\\\5&9&8\\end{bmatrix}",
+        "B": "\\begin{bmatrix}4&7&6\\\\-1&-1&4\\end{bmatrix}",
+        "C": "\\begin{bmatrix}5&7&9\\\\2&4\\end{bmatrix}",
+        "D": "Addition is not possible because the matrices have different dimensions"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}6&7&12\\\\5&9&8\\end{bmatrix}",
+      "explanation": "Both matrices are of order 2×3, so they can be added element‑wise: \\(S+R = \\begin{bmatrix}5+1&7+0&9+3\\\\2+3&4+5&6+2\\end{bmatrix}=\\begin{bmatrix}6&7&12\\\\5&9&8\\end{bmatrix}\\). Options B and C are incorrect calculations, and D is false because the orders match.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Which statement about matrix subtraction is correct?",
+      "options": {
+        "A": "Matrices of different orders can be subtracted as long as they have the same number of elements.",
+        "B": "Subtraction is defined only when the two matrices have the same order.",
+        "C": "Subtracting a matrix from itself always gives a zero matrix, regardless of order.",
+        "D": "Matrix subtraction is the same operation as matrix addition."
+      },
+      "correct_option": "B",
+      "answer": "Subtraction is defined only when the two matrices have the same order.",
+      "explanation": "For subtraction, each element of the second matrix must correspond to an element of the first; therefore both matrices must have identical dimensions (same number of rows and columns). Option A is false because equal element count is insufficient, C is true only when orders match, and D confuses the two distinct operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If the scalar 3 multiplies the matrix \\(C = \\begin{bmatrix}-2&4\\\\0&5\\end{bmatrix}\\), what is the resulting matrix?",
+      "options": {
+        "A": "\\begin{bmatrix}-6&12\\\\0&15\\end{bmatrix}",
+        "B": "\\begin{bmatrix}6&-12\\\\0&-15\\end{bmatrix}",
+        "C": "\\begin{bmatrix}1&2\\\\0&1\\end{bmatrix}",
+        "D": "Scalar multiplication is not defined for this matrix."
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}-6&12\\\\0&15\\end{bmatrix}",
+      "explanation": "Scalar multiplication multiplies each entry by the scalar: \\(3\\times(-2)=-6\\), \\(3\\times4=12\\), \\(3\\times0=0\\), \\(3\\times5=15\\). Hence the resulting matrix is \\(\\begin{bmatrix}-6&12\\\\0&15\\end{bmatrix}\\). Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Given the matrices\n\\(P\\) (2×3), \\(Q\\) (3×2), \\(R\\) (2×2) and \\(S\\) (2×3), which of the following statements is true?\n\nA) Only the product \\(PQ\\) is defined.\nB) Only the product \\(RS\\) is defined.\nC) Both \\(PQ\\) and \\(RS\\) are defined.\nD) Neither \\(PQ\\) nor \\(RS\\) is defined.",
+      "options": {
+        "A": "Only the product PQ is defined.",
+        "B": "Only the product RS is defined.",
+        "C": "Both PQ and RS are defined.",
+        "D": "Neither PQ nor RS is defined."
+      },
+      "correct_option": "C",
+      "answer": "Both PQ and RS are defined.",
+      "explanation": "For matrix multiplication, the number of columns of the first matrix must equal the number of rows of the second. \\(P\\) is 2×3 and \\(Q\\) is 3×2, so \\(PQ\\) is defined (resulting in a 2×2 matrix). \\(R\\) is 2×2 and \\(S\\) is 2×3, so \\(RS\\) is also defined (resulting in a 2×3 matrix). Hence both products exist. Options A, B, and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "For two non‑zero 2×2 matrices \\(A\\) and \\(B\\), the equality \\(AB = BA\\) holds only if\n\nA) at least one of the matrices is a scalar multiple of the identity matrix.\nB) both matrices are diagonal matrices.\nC) both matrices are the zero matrix.\nD) the equality holds for all 2×2 matrices.",
+      "options": {
+        "A": "At least one of the matrices is a scalar multiple of the identity matrix.",
+        "B": "Both matrices are diagonal matrices.",
+        "C": "Both matrices are the zero matrix.",
+        "D": "The equality holds for all 2×2 matrices."
+      },
+      "correct_option": "A",
+      "answer": "At least one of the matrices is a scalar multiple of the identity matrix.",
+      "explanation": "In general matrix multiplication is non‑commutative. The equality \\(AB = BA\\) for arbitrary non‑zero 2×2 matrices occurs when one matrix commutes with every matrix, which is true only for scalar multiples of the identity matrix. While some diagonal matrices may commute, it is not guaranteed for all diagonal pairs, so option B is not universally correct. Option C is a special case of the zero matrix, but the question states non‑zero matrices. Option D is false because non‑commutativity is the norm.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Two matrices can be added only when they have",
+      "options": {
+        "A": "the same number of rows.",
+        "B": "the same number of columns.",
+        "C": "the same order (identical number of rows and columns).",
+        "D": "the same determinant."
+      },
+      "correct_option": "C",
+      "answer": "the same order (identical number of rows and columns).",
+      "explanation": "Matrix addition is defined element‑wise; therefore each element of the first matrix must correspond to an element in the same position of the second matrix. This requires both matrices to have exactly the same dimensions (order). Having only the same rows or columns is insufficient, and determinants are unrelated to the ability to add matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Matrix subtraction \\(A - B\\) is defined when",
+      "options": {
+        "A": "A has more rows than B.",
+        "B": "A and B have the same order.",
+        "C": "The determinant of A is greater than that of B.",
+        "D": "A is a square matrix and B is any matrix."
+      },
+      "correct_option": "B",
+      "answer": "A and B have the same order.",
+      "explanation": "Subtraction, like addition, requires a one‑to‑one correspondence between the entries of the two matrices, which is possible only if both matrices share the same number of rows and columns. The other options describe unrelated conditions.",
+      "difficulty": "easy"
+    }
+  ]
+}

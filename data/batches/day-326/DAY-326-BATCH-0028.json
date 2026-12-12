@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Which of the following statements about matrix multiplication compatibility is correct?",
+      "options": {
+        "A": "A 2×3 matrix can be multiplied with a 4×2 matrix.",
+        "B": "A 3×2 matrix can be multiplied with a 2×5 matrix.",
+        "C": "A 4×4 matrix can be multiplied with a 3×4 matrix.",
+        "D": "A 5×1 matrix can be multiplied with a 2×5 matrix."
+      },
+      "correct_option": "B",
+      "answer": "A 3×2 matrix can be multiplied with a 2×5 matrix.",
+      "explanation": "For two matrices A (m×n) and B (p×q) to be multiplied, the number of columns of A must equal the number of rows of B (n = p). In option B, the first matrix is 3×2 (n=2) and the second is 2×5 (p=2), so the condition is satisfied and the product is defined. All other options violate the column‑row equality, so they are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(A=\\begin{pmatrix}1&2\\\\0&1\\end{pmatrix}\\) and \\(B=\\begin{pmatrix}3&0\\\\4&5\\end{pmatrix}\\). Which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "Both AB and BA are undefined",
+        "D": "Both AB and BA equal the identity matrix"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "Compute AB = \\(\\begin{pmatrix}1\\cdot3+2\\cdot4 & 1\\cdot0+2\\cdot5\\\\0\\cdot3+1\\cdot4 & 0\\cdot0+1\\cdot5\\end{pmatrix}=\\begin{pmatrix}11&10\\\\4&5\\end{pmatrix}\\). Compute BA = \\(\\begin{pmatrix}3\\cdot1+0\\cdot0 & 3\\cdot2+0\\cdot1\\\\4\\cdot1+5\\cdot0 & 4\\cdot2+5\\cdot1\\end{pmatrix}=\\begin{pmatrix}3&6\\\\4&13\\end{pmatrix}\\). Since AB and BA are different, matrix multiplication is generally non‑commutative. Options A, C and D are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Which of the following correctly describes the addition of two matrices?",
+      "options": {
+        "A": "Add corresponding entries of two matrices of the same order.",
+        "B": "Multiply corresponding entries of two matrices of the same order.",
+        "C": "Add rows of the first matrix to columns of the second matrix.",
+        "D": "Add a scalar to each entry of a matrix."
+      },
+      "correct_option": "A",
+      "answer": "Add corresponding entries of two matrices of the same order.",
+      "explanation": "Matrix addition is defined only for matrices of identical dimensions (same number of rows and columns). The operation is performed by adding each element of the first matrix to the element in the same position of the second matrix. Options B, C, and D describe different operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "If \\(C = \\begin{pmatrix}1&2\\\\3&4\\end{pmatrix} - \\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}\\), what is matrix \\(C\\)?",
+      "options": {
+        "A": "\\begin{pmatrix}1&1\\\\2&4\\end{pmatrix}",
+        "B": "\\begin{pmatrix}1&3\\\\4&4\\end{pmatrix}",
+        "C": "\\begin{pmatrix}0&1\\\\2&4\\end{pmatrix}",
+        "D": "\\begin{pmatrix}1&2\\\\3&3\\end{pmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{pmatrix}1&1\\\\2&4\\end{pmatrix}",
+      "explanation": "Subtracting matrices is done entry‑wise: \\(1-0=1, 2-1=1, 3-1=2, 4-0=4\\). Hence \\(C = \\begin{pmatrix}1&1\\\\2&4\\end{pmatrix}\\). The other options result from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which statement correctly distinguishes scalar multiplication from matrix multiplication?",
+      "options": {
+        "A": "Scalar multiplication multiplies each entry by the scalar, while matrix multiplication combines rows and columns of two matrices.",
+        "B": "Scalar multiplication changes the dimensions of a matrix, whereas matrix multiplication never does.",
+        "C": "Scalar multiplication is always commutative, but matrix multiplication is never commutative.",
+        "D": "Scalar multiplication can be performed only on square matrices, while matrix multiplication can be performed on any compatible pair."
+      },
+      "correct_option": "A",
+      "answer": "Scalar multiplication multiplies each entry by the scalar, while matrix multiplication combines rows and columns of two matrices.",
+      "explanation": "In scalar multiplication, a single number (the scalar) is multiplied with every element of the matrix, leaving the matrix size unchanged. Matrix multiplication involves two matrices; each entry of the product is a sum of products of row elements of the first matrix with column elements of the second. Options B, C, and D contain false statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Find the product \\(AB\\) where \\(A=\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}\\) and \\(B=\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}\\).",
+      "options": {
+        "A": "\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}",
+        "B": "\\begin{pmatrix}1&2\\\\3&4\\end{pmatrix}",
+        "C": "\\begin{pmatrix}0&1\\\\1&0\\end{pmatrix}",
+        "D": "\\begin{pmatrix}5&5\\\\5&5\\end{pmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}",
+      "explanation": "Multiplying: first row of A with columns of B gives (1·0+2·1, 1·1+2·0) = (2,1). Second row: (3·0+4·1, 3·1+4·0) = (4,3). Thus \\(AB = \\begin{pmatrix}2&1\\\\4&3\\end{pmatrix}\\). The other options are unrelated matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Given \\(P=\\begin{pmatrix}2&1\\\\0&3\\end{pmatrix}\\) and \\(Q=\\begin{pmatrix}1&0\\\\4&2\\end{pmatrix}\\), which statement is correct?",
+      "options": {
+        "A": "PQ = QP",
+        "B": "PQ \\neq QP",
+        "C": "Both PQ and QP are the zero matrix",
+        "D": "Both PQ and QP are the identity matrix"
+      },
+      "correct_option": "B",
+      "answer": "PQ \\neq QP",
+      "explanation": "Compute PQ = \\(\\begin{pmatrix}6&2\\\\12&6\\end{pmatrix}\\) and QP = \\(\\begin{pmatrix}2&1\\\\8&10\\end{pmatrix}\\). Since the two products are different, matrix multiplication is not commutative. Options A, C, and D are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Class A obtained marks (out of 100) in two subjects as \\(\\begin{pmatrix}80&75\\\\68&90\\end{pmatrix}\\). Class B obtained \\(\\begin{pmatrix}70&85\\\\60&80\\end{pmatrix}\\). What is the matrix representing the total marks of the two classes combined?",
+      "options": {
+        "A": "\\begin{pmatrix}150&160\\\\128&170\\end{pmatrix}",
+        "B": "\\begin{pmatrix}150&160\\\\128&180\\end{pmatrix}",
+        "C": "\\begin{pmatrix}140&160\\\\128&170\\end{pmatrix}",
+        "D": "\\begin{pmatrix}150&150\\\\128&170\\end{pmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{pmatrix}150&160\\\\128&170\\end{pmatrix}",
+      "explanation": "Add the corresponding entries: (80+70, 75+85) = (150,160) for the first row; (68+60, 90+80) = (128,170) for the second row. Hence the total marks matrix is \\(\\begin{pmatrix}150&160\\\\128&170\\end{pmatrix}\\). The other options contain at least one incorrect entry.",
+      "difficulty": "medium"
+    }
+  ]
+}

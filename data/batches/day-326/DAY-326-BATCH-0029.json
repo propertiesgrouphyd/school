@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Which of the following statements about subtracting matrices is correct?",
+      "options": {
+        "A": "Two matrices can be subtracted only if they have the same order.",
+        "B": "The subtraction of matrices is performed by adding the negative of the second matrix.",
+        "C": "A 2×3 matrix can be subtracted from a 3×2 matrix after transposing the first.",
+        "D": "The result of subtracting any two matrices is always a square matrix."
+      },
+      "correct_option": "A",
+      "answer": "Two matrices can be subtracted only if they have the same order.",
+      "explanation": "Matrix subtraction is defined only when the two matrices have identical dimensions (same number of rows and columns). Each corresponding entry is subtracted. Options B is also true but the question asks for a single correct statement; A directly addresses the dimensional requirement, which is the common source of misconception. Options C and D are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If matrix A = [[2, -1], [0, 3]] is multiplied by the scalar k = -2, what is the resulting matrix?",
+      "options": {
+        "A": "[[-4, 2], [0, -6]]",
+        "B": "[[-4, -2], [0, 6]]",
+        "C": "[[4, -2], [0, -6]]",
+        "D": "[[-2, 2], [0, -3]]"
+      },
+      "correct_option": "A",
+      "answer": "[[-4, 2], [0, -6]]",
+      "explanation": "Scalar multiplication multiplies every entry of the matrix by the same scalar. Multiplying each entry of A by -2 gives: 2·(-2) = -4, (-1)·(-2) = 2, 0·(-2) = 0, 3·(-2) = -6. Hence the resulting matrix is [[-4, 2], [0, -6]]. The other options contain sign or magnitude errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Let P be a 2×3 matrix and Q be a 3×2 matrix. Define R = P·Q and S = Q·P. Which statement is true?",
+      "options": {
+        "A": "Both P·Q and Q·P are defined and have the same dimensions.",
+        "B": "P·Q is defined but Q·P is not defined.",
+        "C": "Both products are defined; P·Q is 2×2 while Q·P is 3×3.",
+        "D": "Neither product is defined because the inner dimensions do not match."
+      },
+      "correct_option": "C",
+      "answer": "Both products are defined; P·Q is 2×2 while Q·P is 3×3.",
+      "explanation": "Matrix multiplication requires the number of columns of the first matrix to equal the number of rows of the second. P (2×3) and Q (3×2) satisfy this in both orders: P·Q results in a 2×2 matrix, and Q·P results in a 3×3 matrix. Option A is wrong because dimensions differ; B and D are false because both products are indeed defined.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "In a JEE Main style question, let A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]]. Which of the following statements is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB ≠ BA",
+        "C": "Both AB and BA are equal to the identity matrix",
+        "D": "AB is undefined"
+      },
+      "correct_option": "B",
+      "answer": "AB ≠ BA",
+      "explanation": "Matrix multiplication is generally non‑commutative. Computing AB gives [[2, 1], [4, 3]] while BA gives [[3, 4], [1, 2]]. Since the two products are different, AB ≠ BA. Option A is false, C is false because neither product is the identity, and D is false because the dimensions allow multiplication.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Find A + B where A = [[5, -2], [0, 3]] and B = [[1, 4], [-1, 2]].",
+      "options": {
+        "A": "[[6, 2], [-1, 5]]",
+        "B": "[[4, -6], [1, 1]]",
+        "C": "[[5, 2], [-1, 5]]",
+        "D": "[[6, -6], [-1, 5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[6, 2], [-1, 5]]",
+      "explanation": "Matrix addition is performed entry‑wise: (5+1)=6, (-2+4)=2, (0+(-1))=-1, (3+2)=5. Hence the sum is [[6, 2], [-1, 5]]. The other options contain incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Given C = [[7, 0], [-3, 4]] and D = [[2, 5], [1, -1]], what is C – D?",
+      "options": {
+        "A": "[[5, -5], [-4, 5]]",
+        "B": "[[9, 5], [-2, 3]]",
+        "C": "[[5, 5], [-4, 3]]",
+        "D": "[[9, -5], [-2, 5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[5, -5], [-4, 5]]",
+      "explanation": "Subtract corresponding entries: 7‑2=5, 0‑5=‑5, -3‑1=‑4, 4‑(-1)=5. Thus C – D = [[5, -5], [-4, 5]]. The other options misplace signs or values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which statement best describes scalar multiplication of a matrix?",
+      "options": {
+        "A": "Adding a constant to each entry of the matrix.",
+        "B": "Multiplying each entry of the matrix by the same number.",
+        "C": "Multiplying each row by a different number.",
+        "D": "Replacing each entry with its reciprocal."
+      },
+      "correct_option": "B",
+      "answer": "Multiplying each entry of the matrix by the same number.",
+      "explanation": "Scalar multiplication means a single scalar (real number) multiplies every element of the matrix uniformly. Option A describes addition, C describes row scaling (not scalar multiplication of the whole matrix), and D describes taking reciprocals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "If X = [[1, 2, 3], [4, 5, 6]] (2×3) and Y = [[1, 0], [0, 1], [1, 1]] (3×2), what is the product XY?",
+      "options": {
+        "A": "[[4, 5], [10, 11]]",
+        "B": "[[5, 4], [11, 10]]",
+        "C": "[[3, 6], [9, 12]]",
+        "D": "[[4, 4], [10, 10]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, 5], [10, 11]]",
+      "explanation": "Compute XY: first row = [1·1+2·0+3·1, 1·0+2·1+3·1] = [4, 5]; second row = [4·1+5·0+6·1, 4·0+5·1+6·1] = [10, 11]. Hence XY = [[4,5],[10,11]]. The other options contain arithmetic errors.",
+      "difficulty": "easy"
+    }
+  ]
+}
