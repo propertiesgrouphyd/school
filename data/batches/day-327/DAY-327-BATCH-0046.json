@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0046",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-49",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following derivations correctly leads to the determinant formula for the area of a triangle with vertices (x₁,y₁), (x₂,y₂), (x₃,y₃)?",
+      "options": {
+        "A": "Area = \\(\\frac12 |(x_1+x_2)(y_2-y_3)+(x_2+x_3)(y_3-y_1)+(x_3+x_1)(y_1-y_2)|\\)",
+        "B": "Area = \\(\\frac12 |x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\)",
+        "C": "Area = \\(|x_1(y_2-y_3)-x_2(y_1-y_3)+x_3(y_1-y_2)|\\)",
+        "D": "Area = \\(\\frac12 \\det\\begin{bmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{bmatrix}\\) (without absolute value)"
+      },
+      "correct_option": "B",
+      "answer": "Area = \\(\\frac12 |x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\)",
+      "explanation": "Starting from the determinant \\(\\det\\begin{bmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{bmatrix}\\) and expanding, we obtain \\(x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\). The area is half the absolute value of this expression, giving option B. Options A and C are algebraically incorrect, and D omits the absolute value, which can give a negative area.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-50",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are A(2,3), B(5,7) and C(8,3).",
+      "options": {
+        "A": "6 square units",
+        "B": "9 square units",
+        "C": "12 square units",
+        "D": "15 square units"
+      },
+      "correct_option": "C",
+      "answer": "12 square units",
+      "explanation": "Using the determinant formula: \\(\\text{Area}=\\frac12|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\). Substituting \\((2,3),(5,7),(8,3)\\) gives \\(\\frac12|2(7-3)+5(3-3)+8(3-7)|=\\frac12|8+0-32|=\\frac12\\times24=12\\). Hence option C is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-51",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Which condition using determinants correctly tests whether three points P₁(x₁,y₁), P₂(x₂,y₂), P₃(x₃,y₃) are collinear?",
+      "options": {
+        "A": "x₁ + x₂ + x₃ = y₁ + y₂ + y₃",
+        "B": "The determinant \\(\\det\\begin{bmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{bmatrix}=0\\)",
+        "C": "The slopes of P₁P₂ and P₂P₃ are equal",
+        "D": "The product of distances P₁P₂·P₂P₃ equals P₁P₃"
+      },
+      "correct_option": "B",
+      "answer": "The determinant \\(\\det\\begin{bmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{bmatrix}=0\\)",
+      "explanation": "Three points are collinear iff the area of the triangle they would form is zero. The area is half the absolute value of the determinant shown. Therefore the determinant must be zero. Option B states this condition. Options A, C, and D are not determinant‑based criteria; while equal slopes also indicate collinearity, the question asks for the determinant condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-52",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "When solving a coordinate‑geometry problem that requires the area of a triangle, which of the following is the first essential step?",
+      "options": {
+        "A": "Write the coordinates of the three vertices in homogeneous form and set up the 3×3 determinant.",
+        "B": "Calculate the slopes of all three sides of the triangle.",
+        "C": "Find the mid‑points of each side and use them to form a smaller triangle.",
+        "D": "Apply the Pythagorean theorem to obtain side lengths."
+      },
+      "correct_option": "A",
+      "answer": "Write the coordinates of the three vertices in homogeneous form and set up the 3×3 determinant.",
+      "explanation": "The determinant method starts by expressing each vertex as (x, y, 1) and forming the determinant \\(\\det\\begin{bmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{bmatrix}\\). Evaluating this determinant (and taking half its absolute value) yields the area. The other options are unrelated to the determinant approach.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-53",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which statement correctly distinguishes the determinant‑based area formula from the traditional base‑height formula for a triangle?",
+      "options": {
+        "A": "The determinant formula gives a signed area, while the base‑height formula always yields a positive value.",
+        "B": "The determinant formula uses the coordinates of the vertices directly, whereas the base‑height formula requires the length of a base and its corresponding altitude.",
+        "C": "The determinant formula can be applied only to right‑angled triangles, unlike the base‑height formula.",
+        "D": "The base‑height formula cannot be used when the triangle is placed on a coordinate plane."
+      },
+      "correct_option": "B",
+      "answer": "The determinant formula uses the coordinates of the vertices directly, whereas the base‑height formula requires the length of a base and its corresponding altitude.",
+      "explanation": "The determinant method computes area directly from vertex coordinates without needing to find a specific base or height, making it especially useful in coordinate geometry. Option A is partially true about sign but does not capture the main distinction. Options C and D are false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-54",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle with vertices O(0,0), A(4,0) and B(0,3).",
+      "options": {
+        "A": "6 square units",
+        "B": "12 square units",
+        "C": "5 square units",
+        "D": "7 square units"
+      },
+      "correct_option": "A",
+      "answer": "6 square units",
+      "explanation": "Using the determinant formula: \\(\\frac12|0(0-3)+4(3-0)+0(0-0)|=\\frac12|0+12+0|=6\\). Hence the area is 6 square units.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-55",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Are the points P(2,4), Q(4,8) and R(6,12) collinear?",
+      "options": {
+        "A": "Yes, they are collinear.",
+        "B": "No, they are not collinear.",
+        "C": "Cannot be determined without additional information.",
+        "D": "Only if they also lie on a circle."
+      },
+      "correct_option": "A",
+      "answer": "Yes, they are collinear.",
+      "explanation": "The slope of PQ is (8‑4)/(4‑2)=4/2=2, and the slope of QR is (12‑8)/(6‑4)=4/2=2. Equal slopes mean the three points lie on the same straight line, confirming collinearity. The determinant \\(\\det\\begin{bmatrix}2&4&1\\\\4&8&1\\\\6&12&1\\end{bmatrix}=0\\) also verifies this.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-56",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "A triangle has vertices A(1,2), B(4,6) and C(7,2). Using the determinant method, what is its area?",
+      "options": {
+        "A": "12 square units",
+        "B": "6 square units",
+        "C": "9 square units",
+        "D": "15 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Apply the formula: \\(\\frac12|1(6-2)+4(2-2)+7(2-6)|=\\frac12|4+0-28|=\\frac12\\times24=12\\). Therefore the area is 12 square units. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    }
+  ]
+}

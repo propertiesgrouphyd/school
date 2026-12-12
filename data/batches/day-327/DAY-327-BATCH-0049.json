@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-73",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following expressions correctly gives the area of a triangle with vertices \\((x_1,y_1),(x_2,y_2),(x_3,y_3)\\) using determinants?",
+      "options": {
+        "A": "\\(\\frac12\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\)",
+        "B": "\\(\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\)",
+        "C": "\\(\\frac12\\big[x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big]\\)",
+        "D": "\\(x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac12\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\)",
+      "explanation": "The area of a triangle in the plane is half the absolute value of the determinant formed by the coordinates. Option A includes both the factor 1/2 and the absolute value, which is required. Options B and C miss either the 1/2 or the absolute value, and D omits both, leading to a signed area, not the actual geometric area.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-74",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are \\((2,3), (5,7), (8,3)\\).",
+      "options": {
+        "A": "12",
+        "B": "9",
+        "C": "15",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "12",
+      "explanation": "Using the determinant formula: \\(\\text{Area}=\\frac12|2(7-3)+5(3-3)+8(3-7)|=\\frac12|8+0-32|=\\frac12\\times24=12\\). Hence option A is correct. The other numbers arise from arithmetic errors such as forgetting the absolute value or the factor 1/2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-75",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Given points \\((1,2), (3,6), (5,10)\\), which statement is true?",
+      "options": {
+        "A": "The three points are collinear.",
+        "B": "They form a right‑angled triangle.",
+        "C": "They form an isosceles triangle.",
+        "D": "They are vertices of a rectangle."
+      },
+      "correct_option": "A",
+      "answer": "The three points are collinear.",
+      "explanation": "The determinant \\(|x_i\\ y_i\\ 1|\\) equals \\(1(6-10)+3(10-2)+5(2-6)=0\\). A zero determinant means the points lie on a straight line, i.e., they are collinear. The other options describe shapes that require non‑collinear points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-76",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Lines \\(x+y=2\\), \\(x-y=0\\) and \\(x=4\\) intersect to form a triangle. What is its area?",
+      "options": {
+        "A": "9",
+        "B": "6",
+        "C": "12",
+        "D": "15"
+      },
+      "correct_option": "A",
+      "answer": "9",
+      "explanation": "Intersection points are: \\((1,1)\\) from the first two lines, \\((4,-2)\\) from \\(x+y=2\\) and \\(x=4\\), and \\((4,4)\\) from \\(x-y=0\\) and \\(x=4\\). Using the determinant area formula gives \\(\\frac12|1(-2-4)+4(4-1)+4(1+2)|=9\\). Hence option A is correct. Other options result from omitting the absolute value or the 1/2 factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-77",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following statements about the area formula for a triangle is a common misconception?",
+      "options": {
+        "A": "Area = \\(\\frac12\\) determinant of the coordinate matrix (without absolute value).",
+        "B": "Area = \\(\\frac12\\) absolute value of the determinant of the coordinate matrix.",
+        "C": "Area = \\(\\frac12\\) times the base times the height derived from coordinates.",
+        "D": "Area = \\(\\frac12\\) times the sum of the three coordinate determinants."
+      },
+      "correct_option": "A",
+      "answer": "Area = \\(\\frac12\\) determinant of the coordinate matrix (without absolute value).",
+      "explanation": "The determinant can be negative depending on the order of points; the geometric area must be non‑negative, so the absolute value is essential. Option A omits this and is therefore a misconception. Options B, C, and D correctly incorporate the absolute value or equivalent reasoning.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-78",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "If the area of a triangle with vertices \\((0,0), (a,0), (0,b)\\) is 10 square units, what is the product \\(ab\\)?",
+      "options": {
+        "A": "10",
+        "B": "20",
+        "C": "30",
+        "D": "40"
+      },
+      "correct_option": "B",
+      "answer": "20",
+      "explanation": "For a right‑angled triangle with legs \\(a\\) and \\(b\\), area = \\(\\frac12 ab\\). Setting \\(\\frac12 ab = 10\\) gives \\(ab = 20\\). Hence option B is correct. The other choices correspond to incorrect multiplication of the factor 1/2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-79",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Which of the following sets of three points are collinear?",
+      "options": {
+        "A": "\\((2,3), (4,7), (6,11)\\)",
+        "B": "\\((1,1), (2,4), (3,5)\\)",
+        "C": "\\((0,0), (1,2), (2,5)\\)",
+        "D": "\\((5,5), (6,5), (7,6)\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\((2,3), (4,7), (6,11)\\)",
+      "explanation": "For set A, the slope between the first two points is \\((7-3)/(4-2)=2\\) and between the last two points is \\((11-7)/(6-4)=2\\); equal slopes mean collinearity. Sets B, C, and D have differing slopes, so they are not collinear.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-80",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Find the area of the triangle formed by the lines \\(2x+y=5\\), \\(x-2y=1\\) and \\(x+y=3\\).",
+      "options": {
+        "A": "\\(\\frac{1}{30}\\)",
+        "B": "\\(\\frac{1}{15}\\)",
+        "C": "\\(\\frac{1}{6}\\)",
+        "D": "\\(\\frac{1}{12}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{30}\\)",
+      "explanation": "The intersection points are \\((\\frac{11}{5},\\frac{3}{5})\\), \\((2,1)\\) and \\((\\frac{7}{3},\\frac{2}{3})\\). Applying the determinant area formula gives \\(\\text{Area}=\\frac12\\big|\\frac{11}{5}(1-\\frac{2}{3})+2(\\frac{2}{3}-\\frac{3}{5})+\\frac{7}{3}(\\frac{3}{5}-1)\\big|=\\frac{1}{30}\\). Hence option A is correct; the other options arise from missing the absolute value or the factor 1/2.",
+      "difficulty": "hard"
+    }
+  ]
+}

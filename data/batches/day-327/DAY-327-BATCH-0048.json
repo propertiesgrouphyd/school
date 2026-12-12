@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-65",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following expressions correctly represents the area of a triangle with vertices \\((x_1,y_1), (x_2,y_2), (x_3,y_3)\\) as derived using determinants?",
+      "options": {
+        "A": "\\(\\frac{1}{2}\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|\\)",
+        "B": "\\(\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|\\)",
+        "C": "\\(\\frac{1}{2}\\left|x_1y_2+x_2y_3+x_3y_1-x_2y_1-x_3y_2-x_1y_3\\right|\\)",
+        "D": "\\(\\frac{1}{2}\\left|x_1y_2-x_2y_1+x_2y_3-x_3y_2+x_3y_1-x_1y_3\\right|\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{1}{2}\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|\\)",
+      "explanation": "Starting from the determinant \\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\), its absolute value equals twice the area of the triangle. Dividing by 2 gives the area formula \\(\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\). Options B, C and D either miss the factor 1/2 or rearrange terms incorrectly, leading to a value that is not the area.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-66",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are \\((2,3), (5,7)\\) and \\((8,3)\\) using the determinant method.",
+      "options": {
+        "A": "12 square units",
+        "B": "9 square units",
+        "C": "15 square units",
+        "D": "6 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Using the formula \\(\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\):\\n\\(x_1=2, y_1=3; x_2=5, y_2=7; x_3=8, y_3=3\\).\\nCompute: \\(2(7-3)+5(3-3)+8(3-7)=2\\times4+5\\times0+8\\times(-4)=8+0-32=-24\\).\\nAbsolute value = 24; half = 12. Hence the area is 12 square units. The other options are incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-67",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Three points \\(A(x_1,y_1), B(x_2,y_2), C(x_3,y_3)\\) are collinear if which of the following conditions holds?",
+      "options": {
+        "A": "The determinant \\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0\\)",
+        "B": "The determinant equals 1",
+        "C": "The sum of the x‑coordinates equals the sum of the y‑coordinates",
+        "D": "The area computed from the determinant equals \\(\\frac{1}{2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "The determinant \\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0\\)",
+      "explanation": "If the three points are collinear, the triangle they would form has zero area. The determinant of the 3×3 matrix with a column of ones equals twice the area; therefore it must be zero for collinearity. Options B, C, and D describe unrelated conditions and do not guarantee collinearity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-68",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "If the points \\(P(1,2), Q(4,k)\\) and \\(R(7,8)\\) are collinear, what is the value of \\(k\\)?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "4",
+        "D": "7"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "Collinearity implies the determinant \\(\\begin{vmatrix}1&2&1\\\\4&k&1\\\\7&8&1\\end{vmatrix}=0\\). Expanding gives \\((k-8)-2(4-7)+(32-7k)=0\\) → \\(k-8+6+32-7k=0\\) → \\(-6k+30=0\\) → \\(k=5\\). Hence option A is correct; the other values do not satisfy the zero‑determinant condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-69",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "Which of the following derivations correctly leads to the area formula \\(A=\\frac{1}{2}\\big|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\big|\\) for a triangle with vertices \\((x_1,y_1), (x_2,y_2), (x_3,y_3)\\)?",
+      "options": {
+        "A": "Start with vectors \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\), form a 2×2 determinant, and take half of its absolute value.",
+        "B": "Use the base‑height formula directly without any determinant, assuming the base is \\(x_2-x_1\\).",
+        "C": "Add the three coordinates of each vertex and divide by three.",
+        "D": "Multiply the slopes of the sides and take the absolute value."
+      },
+      "correct_option": "A",
+      "answer": "Start with vectors \\(\\overrightarrow{AB}\\) and \\(\\overrightarrow{AC}\\), form a 2×2 determinant, and take half of its absolute value.",
+      "explanation": "The correct derivation treats two sides of the triangle as vectors, computes the magnitude of their cross‑product via the 2×2 determinant \\(\\begin{vmatrix}x_2-x_1 & y_2-y_1\\\\x_3-x_1 & y_3-y_1\\end{vmatrix}\\), and then halves it, yielding the stated formula. Options B, C, and D either ignore the determinant or use unrelated operations, so they do not produce the correct area expression.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-70",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "In a competitive exam, you are asked to find the area of the triangle with vertices \\((-1,2), (3,-4), (5,6)\\). What is the area?",
+      "options": {
+        "A": "26 square units",
+        "B": "24 square units",
+        "C": "28 square units",
+        "D": "22 square units"
+      },
+      "correct_option": "A",
+      "answer": "26 square units",
+      "explanation": "Apply the determinant‑based formula: \\(\\frac{1}{2}|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)|\\). Substituting \\((-1,2), (3,-4), (5,6)\\) gives \\((-1)(-4-6)+3(6-2)+5(2-(-4)) = (-1)(-10)+3(4)+5(6) = 10+12+30 = 52\\). Half of 52 is 26, so the area is 26 square units. The other options result from arithmetic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-71",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Three points are collinear if the area of the triangle formed by them is",
+      "options": {
+        "A": "Zero",
+        "B": "Non‑zero",
+        "C": "One half",
+        "D": "Equal to the length of the base"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "When three points lie on a straight line, they cannot enclose any region, so the triangle’s area is zero. Any non‑zero area indicates the points are not collinear. Options B, C, and D describe incorrect conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-72",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Which determinant gives twice the area of the triangle with vertices \\((x_1,y_1), (x_2,y_2), (x_3,y_3)\\)?",
+      "options": {
+        "A": "\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\)",
+        "B": "\\(\\begin{vmatrix}x_1&x_2&x_3\\\\y_1&y_2&y_3\\end{vmatrix}\\)",
+        "C": "\\(\\begin{vmatrix}x_1&y_1\\\\x_2&y_2\\end{vmatrix}\\)",
+        "D": "\\(\\begin{vmatrix}1&1&1\\\\x_1&x_2&x_3\\\\y_1&y_2&y_3\\end{vmatrix}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}\\)",
+      "explanation": "The 3×3 determinant with a column of ones equals twice the signed area of the triangle. Taking its absolute value and halving yields the area. Options B and C are not dimensionally consistent for area, and option D is a rearranged version that changes sign but still represents the same value; however, the standard form is option A.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-81",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "The area of a triangle with vertices (x1, y1), (x2, y2), (x3, y3) can be expressed using a determinant. Which of the following formulas is correct?",
+      "options": {
+        "A": "(1/2) * | x1 y1 1; x2 y2 1; x3 y3 1 |",
+        "B": "(1/2) * | x1 y1; x2 y2; x3 y3 |",
+        "C": "| x1 y1 1; x2 y2 1; x3 y3 1 |",
+        "D": "(1/2) * | x1 y1; x2 y2 |"
+      },
+      "correct_option": "A",
+      "answer": "(1/2) * | x1 y1 1; x2 y2 1; x3 y3 1 |",
+      "explanation": "The area of a triangle is half the absolute value of the determinant of the 3×3 matrix formed by the coordinates of its vertices with a column of 1’s. Hence option A is the correct formula; the other options either miss the factor 1/2, the column of 1’s, or use an incorrect matrix size.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-82",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "Find the area of the triangle whose vertices are A(1,2), B(4,6) and C(7,2) using the determinant method.",
+      "options": {
+        "A": "12 square units",
+        "B": "24 square units",
+        "C": "6 square units",
+        "D": "8 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Using the determinant formula: Area = ½| x1(y2‑y3) + x2(y3‑y1) + x3(y1‑y2) | = ½|1(6‑2) + 4(2‑2) + 7(2‑6)| = ½|4 + 0 – 28| = ½·24 = 12. Hence option A is correct; the other values arise from arithmetic errors or omitting the ½ factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-83",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "Three points P(2,3), Q(5,7) and R(k,11) are collinear if and only if which condition on a determinant holds?",
+      "options": {
+        "A": "The determinant |2 3 1; 5 7 1; k 11 1| equals zero.",
+        "B": "The determinant |2 3; 5 7| equals zero.",
+        "C": "The sum of the x‑coordinates equals the sum of the y‑coordinates.",
+        "D": "The slopes of PQ and PR are both equal to 1."
+      },
+      "correct_option": "A",
+      "answer": "The determinant |2 3 1; 5 7 1; k 11 1| equals zero.",
+      "explanation": "Collinearity of three points in the plane is characterized by the 3×3 determinant formed with their coordinates and a column of 1’s being zero. Options B, C, and D are unrelated or insufficient conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-84",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Using determinants, what is the area of the triangle with vertices O(0,0), A(a,0) and B(0,b)?",
+      "options": {
+        "A": "(ab)/2",
+        "B": "ab",
+        "C": "(a+b)/2",
+        "D": "(a^2 + b^2)/2"
+      },
+      "correct_option": "A",
+      "answer": "(ab)/2",
+      "explanation": "Form the determinant |0 0 1; a 0 1; 0 b 1|. Its value is a·b. Area = ½|ab| = (ab)/2. Options B, C, and D do not incorporate the required ½ factor or use incorrect expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-85",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Derive area formula",
+      "question": "In deriving the determinant formula for the area of a triangle with vertices (x1,y1), (x2,y2), (x3,y3), which of the following row operations is used to simplify the determinant?",
+      "options": {
+        "A": "Subtract the first row from the second and third rows.",
+        "B": "Add the second column to the first column.",
+        "C": "Multiply the third column by 2.",
+        "D": "Replace the first row with the sum of all rows."
+      },
+      "correct_option": "A",
+      "answer": "Subtract the first row from the second and third rows.",
+      "explanation": "Subtracting the first row from the other rows creates a determinant involving the differences (x2‑x1, y2‑y1) and (x3‑x1, y3‑y1), which leads directly to the area expression. The other operations do not lead to the standard area formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-86",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Calculate area of triangle",
+      "question": "In a coordinate plane, points A(2,3), B(5,7) and C(8,3) form a triangle. What is its area?",
+      "options": {
+        "A": "12 square units",
+        "B": "24 square units",
+        "C": "6 square units",
+        "D": "8 square units"
+      },
+      "correct_option": "A",
+      "answer": "12 square units",
+      "explanation": "Using the determinant formula: Area = ½|2(7‑3) + 5(3‑3) + 8(3‑7)| = ½|8 + 0 – 32| = ½·24 = 12. Hence option A is correct; the other choices result from missing the absolute value or the ½ factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-87",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Determine collinearity of points",
+      "question": "A student claims that if the determinant |x1 y1 1; x2 y2 1; x3 y3 1| is non‑zero, then the three points are collinear. Which statement correctly identifies the misconception?",
+      "options": {
+        "A": "The determinant being non‑zero actually indicates the points are not collinear.",
+        "B": "The determinant being non‑zero indicates the points are collinear.",
+        "C": "The determinant must be zero for the points to be non‑collinear.",
+        "D": "Determinant values have no relation to collinearity."
+      },
+      "correct_option": "A",
+      "answer": "The determinant being non‑zero actually indicates the points are not collinear.",
+      "explanation": "A zero determinant signifies collinearity; a non‑zero determinant means the points form a triangle (i.e., are not collinear). Therefore option A correctly points out the misconception. Options B, C, and D are incorrect statements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-88",
+      "learning_unit_id": "LU-01401",
+      "learning_point": "Solve coordinate geometry problems using determinants",
+      "question": "Given points P(1,2), Q(4,5) and R(7,8), which expression equals twice the signed area of triangle PQR?",
+      "options": {
+        "A": "|1 2 1; 4 5 1; 7 8 1|",
+        "B": "|1 2; 4 5|",
+        "C": "(1+4+7)*(2+5+8)",
+        "D": "(1-4)*(5-8) - (2-5)*(4-7)"
+      },
+      "correct_option": "A",
+      "answer": "|1 2 1; 4 5 1; 7 8 1|",
+      "explanation": "The determinant of the 3×3 matrix with a column of 1’s gives twice the signed area of the triangle formed by the three points. Hence option A is correct. Option B is a 2×2 determinant (not applicable), option C is unrelated multiplication, and option D is an algebraic manipulation that does not equal the determinant.",
+      "difficulty": "medium"
+    }
+  ]
+}
