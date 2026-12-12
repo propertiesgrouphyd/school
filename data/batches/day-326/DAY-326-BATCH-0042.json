@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Let A and B be any two matrices of the same order. Which of the following statements is NOT always true?",
+      "options": {
+        "A": "(A + B)^T = A^T + B^T",
+        "B": "(kA)^T = k A^T for any scalar k",
+        "C": "(AB)^T = A^T B^T",
+        "D": "(A^T)^T = A"
+      },
+      "correct_option": "C",
+      "answer": "(AB)^T = A^T B^T",
+      "explanation": "The transpose of a product reverses the order: (AB)^T = B^T A^T. Hence option C is false. Options A, B and D are valid transpose properties.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Consider the matrix \\(M = \\begin{bmatrix} 2 & -3 \\\\ -3 & 5 \\end{bmatrix}\\). Which of the following is correct?",
+      "options": {
+        "A": "M is symmetric because M = M^T",
+        "B": "M is not symmetric because M \\neq M^T",
+        "C": "M is symmetric only if its determinant is zero",
+        "D": "M cannot be classified without knowing its eigenvalues"
+      },
+      "correct_option": "A",
+      "answer": "M is symmetric because M = M^T",
+      "explanation": "A matrix is symmetric when it equals its transpose. Transposing M gives the same matrix, so M is symmetric. The other options introduce unrelated conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Which of the following matrices is skew‑symmetric?",
+      "options": {
+        "A": "Both \\(\\begin{bmatrix}0&2\\\\-2&0\\end{bmatrix}\\) and \\(\\begin{bmatrix}1&3\\\\3&1\\end{bmatrix}\\) are skew‑symmetric",
+        "B": "Only \\(\\begin{bmatrix}0&2\\\\-2&0\\end{bmatrix}\\) is skew‑symmetric",
+        "C": "Only \\(\\begin{bmatrix}1&3\\\\3&1\\end{bmatrix}\\) is skew‑symmetric",
+        "D": "Neither matrix is skew‑symmetric"
+      },
+      "correct_option": "B",
+      "answer": "Only \\(\\begin{bmatrix}0&2\\\\-2&0\\end{bmatrix}\\) is skew‑symmetric",
+      "explanation": "A skew‑symmetric matrix satisfies A = -A^T and has zeros on the diagonal. The first matrix meets these conditions; the second matrix is symmetric, not skew‑symmetric.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Let \\(M = \\begin{bmatrix}4&1\\\\3&2\\end{bmatrix}\\). Write \\(M\\) as \\(S + K\\) where \\(S\\) is symmetric and \\(K\\) is skew‑symmetric. Which pair is correct?",
+      "options": {
+        "A": "\\(S = \\begin{bmatrix}4&2\\\\2&2\\end{bmatrix},\\; K = \\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}\\)",
+        "B": "\\(S = \\begin{bmatrix}4&1\\\\1&2\\end{bmatrix},\\; K = \\begin{bmatrix}0&0\\\\0&0\\end{bmatrix}\\)",
+        "C": "\\(S = \\begin{bmatrix}4&0\\\\0&2\\end{bmatrix},\\; K = \\begin{bmatrix}0&1\\\\-1&0\\end{bmatrix}\\)",
+        "D": "\\(S = \\begin{bmatrix}4&2\\\\2&2\\end{bmatrix},\\; K = \\begin{bmatrix}0&1\\\\-1&0\\end{bmatrix}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(S = \\begin{bmatrix}4&2\\\\2&2\\end{bmatrix},\\; K = \\begin{bmatrix}0&-1\\\\1&0\\end{bmatrix}\\)",
+      "explanation": "The symmetric part is (M+M^T)/2 = [[4,2],[2,2]] and the skew‑symmetric part is (M‑M^T)/2 = [[0,-1],[1,0]]. Adding them reproduces M. Options B, C, D give incorrect decompositions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "Find the transpose of the matrix \\(A = \\begin{bmatrix}7&-4&0\\\\2&5&3\\end{bmatrix}\\).",
+      "options": {
+        "A": "\\(\\begin{bmatrix}7&2\\\\-4&5\\\\0&3\\end{bmatrix}\\)",
+        "B": "\\(\\begin{bmatrix}7&-4&0\\\\2&5&3\\end{bmatrix}\\)",
+        "C": "\\(\\begin{bmatrix}7&2&-4\\\\5&0&3\\end{bmatrix}\\)",
+        "D": "\\(\\begin{bmatrix}-4&7\\\\5&2\\\\3&0\\end{bmatrix}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\begin{bmatrix}7&2\\\\-4&5\\\\0&3\\end{bmatrix}\\)",
+      "explanation": "Transposing swaps rows with columns. Row 1 (7, -4, 0) becomes column 1, and row 2 (2, 5, 3) becomes column 2, giving the matrix shown in option A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "If \\(A^T = \\begin{bmatrix}1&4\\\\2&5\\end{bmatrix}\\) and \\(B^T = \\begin{bmatrix}3&6\\\\7&8\\end{bmatrix}\\), what is \\((2A - B)^T\\)?",
+      "options": {
+        "A": "\\(\\begin{bmatrix}-1&2\\\\-3&2\\end{bmatrix}\\)",
+        "B": "\\(\\begin{bmatrix}-1&2\\\\3&-2\\end{bmatrix}\\)",
+        "C": "\\(\\begin{bmatrix}1&-2\\\\-3&2\\end{bmatrix}\\)",
+        "D": "\\(\\begin{bmatrix}-2&1\\\\3&-2\\end{bmatrix}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\begin{bmatrix}-1&2\\\\-3&2\\end{bmatrix}\\)",
+      "explanation": "Using (2A‑B)^T = 2A^T – B^T, compute 2A^T = [[2,8],[4,10]]; subtract B^T to obtain [[2‑3,8‑6],[4‑7,10‑8]] = [[‑1,2],[‑3,2]]. Option A matches this result.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Which statement correctly defines a symmetric matrix and distinguishes it from a skew‑symmetric matrix?",
+      "options": {
+        "A": "A symmetric matrix satisfies \\(A = A^T\\), while a skew‑symmetric matrix satisfies \\(A = -A^T\\).",
+        "B": "A symmetric matrix satisfies \\(A = -A^T\\), while a skew‑symmetric matrix satisfies \\(A = A^T\\).",
+        "C": "Both symmetric and skew‑symmetric matrices satisfy \\(A = A^T\\).",
+        "D": "A symmetric matrix must be square, whereas a skew‑symmetric matrix can be rectangular."
+      },
+      "correct_option": "A",
+      "answer": "A symmetric matrix satisfies \\(A = A^T\\), while a skew‑symmetric matrix satisfies \\(A = -A^T\\).",
+      "explanation": "By definition, symmetry means equality with its transpose; skew‑symmetry means equality with the negative of its transpose. Option A states both definitions correctly. Options B, C, D are inaccurate.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Determine whether the matrix \\(R = \\begin{bmatrix}0&5&-2\\\\-5&0&3\\\\2&-3&0\\end{bmatrix}\\) is skew‑symmetric.",
+      "options": {
+        "A": "Yes, because \\(R = -R^T\\) and all diagonal entries are zero.",
+        "B": "No, because the (1,2) entry does not equal the negative of the (2,1) entry.",
+        "C": "Only if its determinant is zero.",
+        "D": "Cannot be determined without computing eigenvalues."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because \\(R = -R^T\\) and all diagonal entries are zero.",
+      "explanation": "For a skew‑symmetric matrix, each off‑diagonal element a_{ij} = -a_{ji} and diagonal elements are zero. Here, 5 = -(-5), -2 = -(2), 3 = -(‑3), and all diagonal entries are 0, so R is skew‑symmetric. Options B‑D are incorrect.",
+      "difficulty": "easy"
+    }
+  ]
+}

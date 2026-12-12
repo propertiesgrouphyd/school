@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "Find the transpose of the matrix \\(\\begin{bmatrix}1 & 2 & 3\\\\ 4 & 5 & 6\\end{bmatrix}\\).",
+      "options": {
+        "A": "[[1, 4], [2, 5], [3, 6]]",
+        "B": "[[1, 2], [3, 4], [5, 6]]",
+        "C": "[[6, 5, 4], [3, 2, 1]]",
+        "D": "[[1, 2, 3], [4, 5, 6]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 4], [2, 5], [3, 6]]",
+      "explanation": "The transpose is obtained by interchanging rows and columns. Row 1 (1,2,3) becomes column 1, and row 2 (4,5,6) becomes column 2, giving \\([[1,4],[2,5],[3,6]]\\). Options B and D are not transposed, and C reverses the order incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "For any two 3×3 matrices A and B, which of the following identities is always true?",
+      "options": {
+        "A": "(A + B)^T = A^T + B^T",
+        "B": "(A + B)^T = A^T - B^T",
+        "C": "(AB)^T = A^T B^T",
+        "D": "(AB)^T = A B^T"
+      },
+      "correct_option": "A",
+      "answer": "(A + B)^T = A^T + B^T",
+      "explanation": "The transpose distributes over addition: \\((A+B)^T = A^T + B^T\\). Option B changes the sign, which is false. For products, the correct rule is \\((AB)^T = B^T A^T\\), so options C and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Which of the following matrices is symmetric?",
+      "options": {
+        "A": "[[2, -1, 0], [-1, 3, 4], [0, 4, 5]]",
+        "B": "[[1, 2, 3], [4, 5, 6], [7, 8, 9]]",
+        "C": "[[0, 1], [-1, 0]]",
+        "D": "[[5, 2], [3, 5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[2, -1, 0], [-1, 3, 4], [0, 4, 5]]",
+      "explanation": "A symmetric matrix satisfies \\(M = M^T\\). In option A the (i,j)‑entry equals the (j,i)‑entry for all i,j, so it is symmetric. Options B, C, and D violate this condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Select the matrix that is skew‑symmetric.",
+      "options": {
+        "A": "[[0, -2, 3], [2, 0, -4], [-3, 4, 0]]",
+        "B": "[[1, 0, 0], [0, 1, 0], [0, 0, 1]]",
+        "C": "[[2, 3], [3, 2]]",
+        "D": "[[0, 5], [5, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, -2, 3], [2, 0, -4], [-3, 4, 0]]",
+      "explanation": "A skew‑symmetric matrix satisfies \\(M^T = -M\\) and has zeros on the diagonal. Option A meets both criteria. Option B is the identity (symmetric), C is symmetric, and D is symmetric with non‑zero diagonal entries.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Given the matrix \\(M = \\begin{bmatrix}4 & 1 \\\\ -2 & 3\\end{bmatrix}\\), which of the following expresses M as the sum of a symmetric matrix S and a skew‑symmetric matrix K (i.e., \\(M = S + K\\))?",
+      "options": {
+        "A": "S = [[4, -0.5], [-0.5, 3]], K = [[0, 1.5], [-1.5, 0]]",
+        "B": "S = [[2, 1], [1, 2]], K = [[2, 0], [-2, 1]]",
+        "C": "S = [[4, 0], [0, 3]], K = [[0, 1], [-2, 0]]",
+        "D": "S = [[5, 1], [1, 5]], K = [[-1, 0], [0, -2]]"
+      },
+      "correct_option": "A",
+      "answer": "S = [[4, -0.5], [-0.5, 3]], K = [[0, 1.5], [-1.5, 0]]",
+      "explanation": "Any square matrix M can be written as \\(S = \\frac{M+M^T}{2}\\) (symmetric) and \\(K = \\frac{M-M^T}{2}\\) (skew‑symmetric). Computing gives \\(S = [[4, -0.5], [-0.5, 3]]\\) and \\(K = [[0, 1.5], [-1.5, 0]]\\), which sum to M. The other options either do not sum to M or give K that is not skew‑symmetric.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "A researcher records measurements in a 2×3 matrix \\(A = \\begin{bmatrix}7 & 8 & 9\\\\ 10 & 11 & 12\\end{bmatrix}\\). To analyze the data by variables (columns), she needs the transpose of A. What is \\(A^{T}\\)?",
+      "options": {
+        "A": "[[7, 10], [8, 11], [9, 12]]",
+        "B": "[[7, 8, 9], [10, 11, 12]]",
+        "C": "[[12, 11, 10], [9, 8, 7]]",
+        "D": "[[7, 8], [9, 10], [11, 12]]"
+      },
+      "correct_option": "A",
+      "answer": "[[7, 10], [8, 11], [9, 12]]",
+      "explanation": "Transposing swaps rows with columns. Row 1 (7,8,9) becomes column 1, and row 2 (10,11,12) becomes column 2, giving the 3×2 matrix shown in option A. Options B and C are not transposes, and D mixes the order incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Which of the following statements about transposes is true?",
+      "options": {
+        "A": "(AB)^{T} = A^{T}B^{T}",
+        "B": "(AB)^{T} = B^{T}A^{T}",
+        "C": "(A+B)^{T} = A^{T} - B^{T}",
+        "D": "(A^{T})^{T} = -A"
+      },
+      "correct_option": "B",
+      "answer": "(AB)^{T} = B^{T}A^{T}",
+      "explanation": "The correct product rule is \\((AB)^{T} = B^{T}A^{T}\\). Option A reverses the order, which is a common mistake. Option C incorrectly changes the sign, and option D confuses the double‑transpose property (which actually gives back A).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "If a square matrix C satisfies C = C^{T}, which of the following statements must be true about its diagonal entries?",
+      "options": {
+        "A": "All diagonal entries are zero.",
+        "B": "Diagonal entries can be any real numbers.",
+        "C": "Diagonal entries must be positive.",
+        "D": "Diagonal entries must be equal to each other."
+      },
+      "correct_option": "B",
+      "answer": "Diagonal entries can be any real numbers.",
+      "explanation": "For a symmetric matrix, the condition C = C^{T} imposes no restriction on diagonal elements; they may be any real numbers. Hence option B is correct. Options A, C, and D add unnecessary constraints that are not required by symmetry.",
+      "difficulty": "medium"
+    }
+  ]
+}

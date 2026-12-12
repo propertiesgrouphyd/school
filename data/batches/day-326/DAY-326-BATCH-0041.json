@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Consider the following matrices. Which one is skew‑symmetric?",
+      "options": {
+        "A": "[[0, 2, -3], [-2, 0, 4], [3, -4, 0]]",
+        "B": "[[1, 2, 3], [2, 1, 4], [3, 4, 1]]",
+        "C": "[[0, -5, 2], [5, 1, -1], [-2, 1, 0]]",
+        "D": "[[0, 1, 2], [-1, 0, 3], [-2, -3, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, 2, -3], [-2, 0, 4], [3, -4, 0]]",
+      "explanation": "A matrix A is skew‑symmetric if A^T = -A, which forces all diagonal entries to be zero and off‑diagonal entries to be negatives of each other. Option A satisfies these conditions, while the other options either have non‑zero diagonals or mismatched off‑diagonal signs. Hence A is the only skew‑symmetric matrix.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Given the matrix M = [[2, 3], [5, 7]], write M as the sum of a symmetric matrix S and a skew‑symmetric matrix K (i.e., M = S + K). Which of the following pairs (S, K) is correct?",
+      "options": {
+        "A": "S = [[2, 4], [4, 7]], K = [[0, -1], [1, 0]]",
+        "B": "S = [[2, 5], [5, 7]], K = [[0, -2], [2, 0]]",
+        "C": "S = [[2, 3], [3, 7]], K = [[0, 0], [2, 0]]",
+        "D": "S = [[2, 0], [0, 7]], K = [[0, 3], [5, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "S = [[2, 4], [4, 7]], K = [[0, -1], [1, 0]]",
+      "explanation": "Any square matrix M can be decomposed as M = (M+M^T)/2 + (M-M^T)/2, where the first term is symmetric and the second is skew‑symmetric. For M = [[2,3],[5,7]], (M+M^T)/2 = [[2,4],[4,7]] and (M-M^T)/2 = [[0,-1],[1,0]]. Option A matches this decomposition; the other options do not satisfy the required symmetry properties.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "Find the transpose of the matrix A = [[1, 2, 3], [4, 5, 6]].",
+      "options": {
+        "A": "[[1, 4], [2, 5], [3, 6]]",
+        "B": "[[1, 2, 3], [4, 5, 6]]",
+        "C": "[[4, 5, 6], [1, 2, 3]]",
+        "D": "[[6, 5, 4], [3, 2, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 4], [2, 5], [3, 6]]",
+      "explanation": "The transpose of a matrix is obtained by interchanging its rows and columns. Row 1 (1,2,3) becomes column 1, and row 2 (4,5,6) becomes column 2, giving [[1,4],[2,5],[3,6]]. The other options either leave the matrix unchanged or reverse the order incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "For any two matrices A and B of the same dimensions, which of the following statements is always true?",
+      "options": {
+        "A": "(A + B)^T = A^T + B^T",
+        "B": "(AB)^T = A^T B^T",
+        "C": "(A^T)^T = -A",
+        "D": "(kA)^T = -k A^T for any scalar k"
+      },
+      "correct_option": "A",
+      "answer": "(A + B)^T = A^T + B^T",
+      "explanation": "Transpose distributes over addition: (A+B)^T = A^T + B^T. Property (AB)^T = B^T A^T (order reverses), not A^T B^T, so B is false. The double transpose returns the original matrix, (A^T)^T = A, not -A, making C false. Scaling commutes with transpose without sign change, so D is false. Hence only A is universally correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Which of the following matrices is symmetric?",
+      "options": {
+        "A": "[[1, 2, 3], [2, 5, 6], [3, 6, 9]]",
+        "B": "[[0, 1, -1], [-1, 0, 2], [1, -2, 0]]",
+        "C": "[[2, -3], [4, 2]]",
+        "D": "[[4, 5, 6], [7, 8, 9], [1, 2, 3]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 2, 3], [2, 5, 6], [3, 6, 9]]",
+      "explanation": "A symmetric matrix satisfies A^T = A, meaning a_ij = a_ji for all i, j. In option A, each off‑diagonal entry mirrors its counterpart (e.g., a12 = 2 = a21). Options B and D have mismatched entries, and option C is not square symmetric because a12 = -3 while a21 = 4. Therefore, only A is symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "In physics, the angular‑velocity tensor is represented by a skew‑symmetric matrix. Which of the following matrices could represent such a tensor?",
+      "options": {
+        "A": "[[0, -2, 5], [2, 0, -3], [-5, 3, 0]]",
+        "B": "[[1, 0, 0], [0, 1, 0], [0, 0, 1]]",
+        "C": "[[0, 4, -1], [4, 0, 2], [-1, 2, 0]]",
+        "D": "[[0, -1, 2], [1, 0, 3], [-2, 4, 0]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, -2, 5], [2, 0, -3], [-5, 3, 0]]",
+      "explanation": "A skew‑symmetric matrix has zero diagonal entries and satisfies a_ij = -a_ji. Option A meets these criteria. Option B is the identity (not skew). Option C has a12 = 4 but a21 = 4 (not opposite signs). Option D violates the sign rule for a23 and a32 (3 vs 4). Hence only A can represent an angular‑velocity tensor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Let P = [[0, 2], [-2, 0]]. What is the symmetric part of P, i.e., (P + P^T)/2?",
+      "options": {
+        "A": "[[0, 0], [0, 0]]",
+        "B": "[[0, 2], [-2, 0]]",
+        "C": "[[0, 1], [-1, 0]]",
+        "D": "[[1, 0], [0, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, 0], [0, 0]]",
+      "explanation": "The symmetric part S = (P + P^T)/2. Since P^T = [[0, -2], [2, 0]], adding P and P^T gives the zero matrix, and dividing by 2 still yields [[0,0],[0,0]]. Thus the symmetric component of a purely skew‑symmetric matrix is the zero matrix. The other options correspond to incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "A data matrix records the scores of 3 students in 2 subjects as Q = [[78, 85], [92, 88], [80, 90]]. To analyse subject‑wise performance, the transpose of Q is needed. What is Q^T?",
+      "options": {
+        "A": "[[78, 92, 80], [85, 88, 90]]",
+        "B": "[[78, 85, 92], [88, 80, 90]]",
+        "C": "[[85, 78, 92], [90, 88, 80]]",
+        "D": "[[78, 92, 85], [85, 88, 90]]"
+      },
+      "correct_option": "A",
+      "answer": "[[78, 92, 80], [85, 88, 90]]",
+      "explanation": "Transposing swaps rows with columns. The first column of Q becomes the first row of Q^T: (78, 92, 80). The second column becomes the second row: (85, 88, 90). Option A reflects this correctly; the other options either mix the order of elements or place them in wrong rows.",
+      "difficulty": "medium"
+    }
+  ]
+}
