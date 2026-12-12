@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "Which of the following expressions correctly defines the derivative of a function f at x = a?",
+      "options": {
+        "A": "lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+        "B": "lim_{h\\to0}\\frac{f(a)-f(a-h)}{h}",
+        "C": "\\frac{f(a+1)-f(a)}{1}",
+        "D": "\\frac{f(b)-f(a)}{b-a} where b\\neq a"
+      },
+      "correct_option": "A",
+      "answer": "lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}",
+      "explanation": "The derivative at a point a is defined as the limit of the difference quotient \\(\\frac{f(a+h)-f(a)}{h}\\) as h approaches zero. This gives the instantaneous rate of change. Option B uses a backward difference but still requires h→0, which is not the standard definition. Option C is just a secant slope over a unit interval, not a limit. Option D is the average rate over a finite interval, not instantaneous.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative of a function f at a point x = a represents:",
+      "options": {
+        "A": "The slope of the tangent line to the curve y = f(x) at x = a",
+        "B": "The area under the curve between x = a and x = a+1",
+        "C": "The curvature of the graph at x = a",
+        "D": "The y‑intercept of the line passing through (a,f(a))"
+      },
+      "correct_option": "A",
+      "answer": "The slope of the tangent line to the curve y = f(x) at x = a",
+      "explanation": "The derivative gives the instantaneous rate of change, which is visualized as the slope of the line that just touches (is tangent to) the curve at the point of interest. The other options describe unrelated geometric quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which statement is always true for a real‑valued function f at a point x = a?",
+      "options": {
+        "A": "If f is differentiable at a, then f is continuous at a",
+        "B": "If f is differentiable at a, then f is discontinuous at a",
+        "C": "If f is continuous at a, then f is differentiable at a",
+        "D": "Differentiability and continuity are unrelated properties"
+      },
+      "correct_option": "A",
+      "answer": "If f is differentiable at a, then f is continuous at a",
+      "explanation": "Differentiability implies continuity because the limit defining the derivative requires the function values to approach f(a). However, continuity alone does not guarantee differentiability (e.g., |x| at 0). Hence only option A is universally correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "For the function f(x)=|x|, at which point does the derivative fail to exist?",
+      "options": {
+        "A": "x = 0",
+        "B": "x = 1",
+        "C": "x = -1",
+        "D": "x = 2"
+      },
+      "correct_option": "A",
+      "answer": "x = 0",
+      "explanation": "The graph of |x| has a sharp corner (cusp) at x = 0, causing the left‑hand and right‑hand slopes to be -1 and +1 respectively. Since the limit of the difference quotient does not exist, the derivative is undefined at x = 0. The function is smooth elsewhere, so the other points are differentiable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(3) for f(x)=x^{2}.",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "9",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "f'(x)=lim_{h\\to0}\\frac{(x+h)^{2}-x^{2}}{h}=lim_{h\\to0}\\frac{2xh+h^{2}}{h}=2x. Substituting x=3 gives f'(3)=2\\times3=6. Options B, C, D are results of incorrect algebra or misinterpretation of the limit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car travels a distance s(t) meters in time t seconds. Which expression gives the car's instantaneous speed at time t_{0}?",
+      "options": {
+        "A": "lim_{\\Delta t\\to0}\\frac{s(t_{0}+\\Delta t)-s(t_{0})}{\\Delta t}",
+        "B": "\\frac{s(t_{0}+1)-s(t_{0})}{1}",
+        "C": "s(t_{0})",
+        "D": "\\frac{d^{2}s}{dt^{2}}\\bigg|_{t=t_{0}}"
+      },
+      "correct_option": "A",
+      "answer": "lim_{\\Delta t\\to0}\\frac{s(t_{0}+\\Delta t)-s(t_{0})}{\\Delta t}",
+      "explanation": "Instantaneous speed is the derivative of the distance function with respect to time, defined as the limit of the average speed over an increasingly small interval. Option B is an average over one second, C is just the distance, and D is acceleration, not speed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements is FALSE about the derivative at a point?",
+      "options": {
+        "A": "It equals the slope of the tangent line to the curve at that point",
+        "B": "It gives the instantaneous rate of change of the function",
+        "C": "It is the slope of any secant line passing through the point",
+        "D": "If the tangent line exists, the derivative exists"
+      },
+      "correct_option": "C",
+      "answer": "It is the slope of any secant line passing through the point",
+      "explanation": "The derivative corresponds to the slope of the tangent line, which is the limit of secant slopes as the second point approaches the point of tangency. Not every secant line through the point has the same slope; only the limiting one does. Hence statement C is false. The other statements correctly describe the derivative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "A function f is continuous at x = 2 but not differentiable there. Which of the following is a possible reason?",
+      "options": {
+        "A": "f has a cusp (sharp corner) at x = 2",
+        "B": "f is a straight line near x = 2",
+        "C": "f is a constant function near x = 2",
+        "D": "f has a removable discontinuity at x = 2"
+      },
+      "correct_option": "A",
+      "answer": "f has a cusp (sharp corner) at x = 2",
+      "explanation": "A cusp creates a point where the left‑hand and right‑hand slopes differ, breaking differentiability while continuity remains intact. Options B and C describe smooth behavior, which would be differentiable. Option D would break continuity, contradicting the premise.",
+      "difficulty": "medium"
+    }
+  ]
+}

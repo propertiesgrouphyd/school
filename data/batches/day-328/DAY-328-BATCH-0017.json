@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(3) for the function f(x)=x^2.",
+      "options": {
+        "A": "6",
+        "B": "3",
+        "C": "9",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "The derivative from first principles is f'(a)=lim_{h→0}[f(a+h)-f(a)]/h. For f(x)=x^2, f'(3)=lim_{h→0}[(3+h)^2-9]/h = lim_{h→0}[6h+h^2]/h = lim_{h→0}[6+h] = 6. Hence option A is correct; the other numbers arise from incorrect algebra or evaluating the function itself.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car moves along a straight road and its position at time t seconds is given by s(t) metres. Which statement best defines the derivative of s(t) with respect to t?",
+      "options": {
+        "A": "The limit of the average velocity as the time interval approaches zero",
+        "B": "The total distance travelled divided by total time",
+        "C": "The area under the s‑t curve",
+        "D": "The second derivative of the position function"
+      },
+      "correct_option": "A",
+      "answer": "The limit of the average velocity as the time interval approaches zero",
+      "explanation": "The derivative ds/dt represents instantaneous velocity, obtained by taking the limit of the average velocity (Δs/Δt) as Δt → 0. Options B, C, and D describe other concepts (average speed, integral, and acceleration respectively).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements about the geometric meaning of the derivative is a common misconception?",
+      "options": {
+        "A": "The derivative at a point gives the slope of the tangent line to the curve at that point.",
+        "B": "The derivative measures the curvature of the graph at that point.",
+        "C": "If a function is smooth, its derivative exists at every point where it is defined.",
+        "D": "The derivative represents the instantaneous rate of change of the function."
+      },
+      "correct_option": "B",
+      "answer": "The derivative measures the curvature of the graph at that point.",
+      "explanation": "The derivative gives the slope of the tangent line (A) and the instantaneous rate of change (D). Smoothness ensures differentiability (C). Curvature is related to the second derivative, not the first derivative, making statement B a misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f(x) is differentiable at x = a, which of the following must be true?",
+      "options": {
+        "A": "f(x) is continuous at x = a.",
+        "B": "f(x) has a removable discontinuity at x = a.",
+        "C": "f(x) may be discontinuous at x = a.",
+        "D": "The derivative f'(a) must be zero."
+      },
+      "correct_option": "A",
+      "answer": "f(x) is continuous at x = a.",
+      "explanation": "Differentiability implies continuity; if the limit defining the derivative exists, the function cannot have a jump or hole at that point. Hence option A is mandatory. Options B and C contradict the theorem, and D is only true for specific functions, not generally.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Consider the following functions. At which point is the function NOT differentiable?",
+      "options": {
+        "A": "x = -1 for f(x) = x^3",
+        "B": "x = 0 for f(x) = |x|",
+        "C": "x = 2 for f(x) = x^2 + 3",
+        "D": "x = 5 for f(x) = sin x"
+      },
+      "correct_option": "B",
+      "answer": "x = 0 for f(x) = |x|",
+      "explanation": "The absolute value function has a sharp corner at x = 0, so the left-hand and right-hand derivatives are -1 and 1, respectively; they are not equal, making the derivative undefined there. Polynomials and sine are differentiable everywhere, so options A, C, and D are differentiable at the given points.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the limit definition of derivative, find f'(2) for f(x)=1/x.",
+      "options": {
+        "A": "-1/4",
+        "B": "1/4",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-1/4",
+      "explanation": "f'(a)=lim_{h→0}[1/(a+h)-1/a]/h = lim_{h→0}[ (a - (a+h)) / (a(a+h)h) ] = lim_{h→0}[ -h / (a(a+h)h) ] = -1 / a^2. For a=2, f'(2)= -1/4. Hence option A is correct; the other options arise from sign or algebra errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "Which of the following best defines the derivative of a function at a point?",
+      "options": {
+        "A": "The limit of the difference quotient as the increment approaches zero.",
+        "B": "The area under the curve between two points.",
+        "C": "The maximum value of the function on its domain.",
+        "D": "The second derivative of the function."
+      },
+      "correct_option": "A",
+      "answer": "The limit of the difference quotient as the increment approaches zero.",
+      "explanation": "The derivative f'(a) = lim_{h→0}[f(a+h)-f(a)]/h, which is the limit of the difference quotient. Options B, C, and D describe integration, extrema, and higher-order derivatives respectively, not the primary definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative of a function at a point represents:",
+      "options": {
+        "A": "The slope of the tangent line to the curve at that point.",
+        "B": "The area enclosed between the curve and the x‑axis.",
+        "C": "The length of the curve between two points.",
+        "D": "The y‑intercept of the function."
+      },
+      "correct_option": "A",
+      "answer": "The slope of the tangent line to the curve at that point.",
+      "explanation": "The derivative gives the instantaneous rate of change, which is visualized as the slope of the line that just touches (is tangent to) the curve at the point of interest. Options B, C, and D refer to unrelated geometric quantities.",
+      "difficulty": "easy"
+    }
+  ]
+}
