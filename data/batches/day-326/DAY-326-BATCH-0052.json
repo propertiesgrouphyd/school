@@ -1,0 +1,78 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Let A be a 2×2 matrix. Which of the following statements about the transpose is NOT true?",
+      "options": {
+        "A": "(A^T)^T = A",
+        "B": "(A + B)^T = A^T + B^T for any matrices A and B of the same order",
+        "C": "(kA)^T = k A^T for any scalar k",
+        "D": "(AB)^T = A^T B^T for any conformable matrices A and B"
+      },
+      "correct_option": "D",
+      "answer": "(AB)^T = A^T B^T for any conformable matrices A and B",
+      "explanation": "The statement (AB)^T = A^T B^T is false. The correct property is (AB)^T = B^T A^T; the order of multiplication reverses when taking the transpose. Options A, B, and C are valid transpose properties, so D is the only incorrect one.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Consider the matrix M = \\begin{bmatrix}4 & -2 & 5\\\\-2 & 3 & 1\\\\5 & 1 & 6\\end{bmatrix}. Which statement correctly describes its symmetry?",
+      "options": {
+        "A": "M is symmetric because M = M^T",
+        "B": "M is not symmetric because its (1,3) entry differs from its (3,1) entry",
+        "C": "M becomes symmetric only after transposition",
+        "D": "M is skew‑symmetric"
+      },
+      "correct_option": "A",
+      "answer": "M is symmetric because M = M^T",
+      "explanation": "A symmetric matrix satisfies A = A^T. Computing the transpose of M gives the same matrix, since the off‑diagonal entries are equal: M_{13}=5 equals M_{31}=5, and M_{23}=1 equals M_{32}=1. Hence M = M^T, making it symmetric. Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Which of the following matrices is skew‑symmetric?",
+      "options": {
+        "A": "\\begin{bmatrix}0 & 2 & -3\\\\-2 & 0 & 4\\\\3 & -4 & 0\\end{bmatrix}",
+        "B": "\\begin{bmatrix}1 & -5 & 0\\\\5 & 2 & -7\\\\0 & 7 & 3\\end{bmatrix}",
+        "C": "\\begin{bmatrix}0 & -1 & 2\\\\1 & 0 & -3\\\\2 & 3 & 0\\end{bmatrix}",
+        "D": "\\begin{bmatrix}0 & 3 & -3\\\\-3 & 0 & 2\\\\3 & -2 & 0\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}0 & 2 & -3\\\\-2 & 0 & 4\\\\3 & -4 & 0\\end{bmatrix}",
+      "explanation": "A matrix K is skew‑symmetric if K^T = -K and all diagonal entries are zero. For option A, the transpose is \\begin{bmatrix}0 & -2 & 3\\\\2 & 0 & -4\\\\-3 & 4 & 0\\end{bmatrix}, which equals -K, confirming it is skew‑symmetric. Options B, C, and D either have non‑zero diagonal elements or fail the K^T = -K condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Given the matrix P = \\begin{bmatrix}2 & 3\\\\7 & 5\\end{bmatrix}, write P as the sum of a symmetric matrix S and a skew‑symmetric matrix K (P = S + K). Which pair (S, K) is correct?",
+      "options": {
+        "A": "S = \\begin{bmatrix}2 & 5\\\\5 & 5\\end{bmatrix}, \\; K = \\begin{bmatrix}0 & -2\\\\2 & 0\\end{bmatrix}",
+        "B": "S = \\begin{bmatrix}4 & 5\\\\5 & 4\\end{bmatrix}, \\; K = \\begin{bmatrix}-2 & -2\\\\2 & 1\\end{bmatrix}",
+        "C": "S = \\begin{bmatrix}2 & 4\\\\4 & 2\\end{bmatrix}, \\; K = \\begin{bmatrix}0 & -1\\\\1 & 0\\end{bmatrix}",
+        "D": "S = \\begin{bmatrix}3 & 3\\\\3 & 3\\end{bmatrix}, \\; K = \\begin{bmatrix}-1 & 0\\\\4 & 2\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "S = \\begin{bmatrix}2 & 5\\\\5 & 5\\end{bmatrix}, \\; K = \\begin{bmatrix}0 & -2\\\\2 & 0\\end{bmatrix}",
+      "explanation": "For any matrix A, the symmetric part is (A + A^T)/2 and the skew‑symmetric part is (A - A^T)/2. Here A = P and A^T = \\begin{bmatrix}2 & 7\\\\3 & 5\\end{bmatrix}.\\nSymmetric part: (P + P^T)/2 = \\begin{bmatrix}2 & 5\\\\5 & 5\\end{bmatrix}.\\nSkew‑symmetric part: (P - P^T)/2 = \\begin{bmatrix}0 & -2\\\\2 & 0\\end{bmatrix}. Adding these gives back P. Hence option A is correct; the other options do not satisfy P = S + K.",
+      "difficulty": "hard"
+    }
+  ]
+}
