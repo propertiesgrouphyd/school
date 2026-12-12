@@ -1,0 +1,78 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-97",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "Consider a system of two linear equations in two variables. Which of the following statements about the consistency of the system based on the determinant of its coefficient matrix is correct?",
+      "options": {
+        "A": "If the determinant is non‑zero, the system is inconsistent.",
+        "B": "If the determinant is zero, the system is always inconsistent.",
+        "C": "If the determinant is non‑zero, the system is consistent and has a unique solution.",
+        "D": "If the determinant is zero, the system has a unique solution."
+      },
+      "correct_option": "C",
+      "answer": "If the determinant is non‑zero, the system is consistent and has a unique solution.",
+      "explanation": "A non‑zero determinant of the coefficient matrix guarantees that the matrix is invertible, so the linear system has a unique solution and is therefore consistent. If the determinant is zero, the system may be either inconsistent or have infinitely many solutions, not necessarily inconsistent. Hence option C is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-98",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "For the system of equations 3x + 4y = 10 and 2x – y = 1, using Cramer's rule, the value of x is:",
+      "options": {
+        "A": "14/11",
+        "B": "-14/11",
+        "C": "10/11",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "14/11",
+      "explanation": "First compute the determinant of the coefficient matrix D = 3*(-1) – 4*2 = -11 (non‑zero). Replace the x‑column with the constants: Dx = 10*(-1) – 4*1 = -14. Hence x = Dx/D = (-14)/(-11) = 14/11. Therefore option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-99",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Which statement correctly compares Cramer's rule with the matrix‑inversion method for solving a 3 × 3 system of linear equations?",
+      "options": {
+        "A": "Cramer's rule requires computing n! determinants, making it more efficient than matrix inversion.",
+        "B": "Matrix inversion provides a solution only when the determinant is zero, whereas Cramer's rule works for any determinant.",
+        "C": "Both methods need a non‑zero determinant, but Cramer's rule evaluates n+1 determinants of order n, which is generally more computationally intensive than finding the inverse matrix.",
+        "D": "Cramer's rule can be applied to non‑square systems, while matrix inversion cannot."
+      },
+      "correct_option": "C",
+      "answer": "Both methods need a non‑zero determinant, but Cramer's rule evaluates n+1 determinants of order n, which is generally more computationally intensive than finding the inverse matrix.",
+      "explanation": "For an n‑variable system, Cramer's rule requires the evaluation of the determinant of the coefficient matrix and n additional determinants where each column is replaced by the constants, i.e., n+1 determinants of order n. The matrix‑inversion method also requires the determinant to be non‑zero, but once the inverse is found, the solution is obtained by a single matrix multiplication, which is usually less computationally demanding for larger n. Hence option C accurately describes the comparison.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-100",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "For the system  x + 2y = 4 ,  2x + 4y = 8 , determine the nature of its solutions:",
+      "options": {
+        "A": "No solution (inconsistent)",
+        "B": "Infinitely many solutions (dependent)",
+        "C": "A unique solution (independent)",
+        "D": "Cannot be determined without further calculation"
+      },
+      "correct_option": "B",
+      "answer": "Infinitely many solutions (dependent)",
+      "explanation": "The coefficient matrix determinant is 1·4 – 2·2 = 0, so the matrix is singular. The second equation is exactly twice the first, making the two equations dependent. Hence the system has infinitely many solutions lying on the line x + 2y = 4. Option B is correct.",
+      "difficulty": "hard"
+    }
+  ]
+}

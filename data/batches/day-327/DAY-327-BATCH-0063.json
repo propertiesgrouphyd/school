@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Which of the following augmented matrices correctly represents the system of equations 2x + 3y = 5 and 4x – y = 2?",
+      "options": {
+        "A": "[[2,3,5],[4,-1,2]]",
+        "B": "[[2,3,2],[4,-1,5]]",
+        "C": "[[2,-3,5],[4,1,2]]",
+        "D": "[[2,3,5],[-4,1,2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[2,3,5],[4,-1,2]]",
+      "explanation": "An augmented matrix places the coefficients of the variables in the first columns and the constants in the last column. For 2x + 3y = 5 and 4x – y = 2 the correct augmented matrix is [[2,3,5],[4,-1,2]]. The other options either change a coefficient sign or swap the constant column.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "For a system of two linear equations in two variables, which statement guarantees that the system is consistent (has at least one solution)?",
+      "options": {
+        "A": "The determinant of the coefficient matrix must be non‑zero.",
+        "B": "The determinant must be zero.",
+        "C": "All constant terms must be zero.",
+        "D": "The number of equations must equal the number of variables."
+      },
+      "correct_option": "A",
+      "answer": "The determinant of the coefficient matrix must be non‑zero.",
+      "explanation": "If the determinant of the coefficient matrix (D) is non‑zero, the system has a unique solution, which is a form of consistency. When D = 0 the system may be either inconsistent or have infinitely many solutions, so D ≠ 0 is the sufficient condition for consistency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which of the following best describes Cramer's rule for solving a system of linear equations?",
+      "options": {
+        "A": "Cramer's rule solves linear systems by finding determinants of coefficient matrices and replacing columns with constants.",
+        "B": "Cramer's rule is a method for factoring polynomials.",
+        "C": "Cramer's rule applies only to nonlinear equations.",
+        "D": "Cramer's rule gives the inverse of a matrix directly."
+      },
+      "correct_option": "A",
+      "answer": "Cramer's rule solves linear systems by finding determinants of coefficient matrices and replacing columns with constants.",
+      "explanation": "Cramer's rule states that for a system Ax = B, each variable x_i = D_i / D, where D is the determinant of A and D_i is the determinant obtained by replacing the i‑th column of A with the constant vector B. The other options describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Using Cramer's rule, find the value of x for the system: \\(x + y = 3\\) and \\(2x - y = 0\\).",
+      "options": {
+        "A": "x = 1",
+        "B": "x = 2",
+        "C": "x = 3",
+        "D": "x = 4"
+      },
+      "correct_option": "A",
+      "answer": "x = 1",
+      "explanation": "The coefficient matrix is [[1,1],[2,-1]]. Its determinant D = (1)(-1) - (1)(2) = -3. Replacing the first column with constants gives D_x = [[3,1],[0,-1]] whose determinant is (3)(-1) - (1)(0) = -3. Hence x = D_x / D = (-3)/(-3) = 1. The other options are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system 2x + 4y = 6 and x + 2y = 3. What does the determinant being zero and the constants being proportional indicate about the solutions?",
+      "options": {
+        "A": "The system has no solution (inconsistent).",
+        "B": "The system has a unique solution.",
+        "C": "The system has infinitely many solutions (dependent).",
+        "D": "The system is linear but cannot be solved using determinants."
+      },
+      "correct_option": "C",
+      "answer": "The system has infinitely many solutions (dependent).",
+      "explanation": "Both equations are multiples of each other (second equation ×2 gives the first). Hence the coefficient determinant is zero, and the constant terms are also in the same ratio (6/3 = 2). This situation yields infinitely many solutions, i.e., a dependent system.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A company’s profit from two products P and Q is described by the equations 4P + 3Q = 1200 and 2P – Q = 300. Which option correctly writes this system in matrix form Ax = B?",
+      "options": {
+        "A": "A = [[4,3],[2,-1]], B = [1200,300]",
+        "B": "A = [[3,4],[1,2]], B = [1200,300]",
+        "C": "A = [[4,3],[2,-1]], B = [300,1200]",
+        "D": "A = [[4,3],[2,1]], B = [1200,300]"
+      },
+      "correct_option": "A",
+      "answer": "A = [[4,3],[2,-1]], B = [1200,300]",
+      "explanation": "The coefficient matrix A contains the coefficients of P and Q from each equation: first row (4,3), second row (2,‑1). The constant vector B holds the right‑hand side values 1200 and 300. Option A matches this arrangement; the others either swap coefficients or constants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "Identify the false statement about consistency of a linear system:",
+      "options": {
+        "A": "A determinant of zero always means the system has no solution.",
+        "B": "A non‑zero determinant guarantees a unique solution.",
+        "C": "If the determinant is zero and the constants are proportional, the system has infinitely many solutions.",
+        "D": "Consistency of a system depends on both the determinant and the constants."
+      },
+      "correct_option": "A",
+      "answer": "A determinant of zero always means the system has no solution.",
+      "explanation": "Statement A is false because a zero determinant can correspond either to an inconsistent system (no solution) or to a dependent system with infinitely many solutions, depending on the relationship of the constants. Statements B, C, and D are correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "For the system 3x + 4y = 10 and 6x + 8y = 20, what does Cramer's rule reveal about the nature of its solutions?",
+      "options": {
+        "A": "The system has a unique solution.",
+        "B": "The system is inconsistent (no solution).",
+        "C": "The system has infinitely many solutions.",
+        "D": "Determinants cannot be used because the determinant is zero."
+      },
+      "correct_option": "C",
+      "answer": "The system has infinitely many solutions.",
+      "explanation": "The coefficient determinant D = 3·8 – 4·6 = 0. Both D_x = 10·8 – 4·20 = 0 and D_y = 3·20 – 10·6 = 0, so the ratios D_x/D and D_y/D are indeterminate, indicating the equations are multiples of each other. Hence the system is dependent and possesses infinitely many solutions. Option D is incorrect because Cramer's rule still tells us the system is dependent when all determinants are zero.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system of equations 2x + 3y = 5 and 4x + 6y = 10. Using determinants, what does the zero determinant indicate about the system?",
+      "options": {
+        "A": "The system has a unique solution.",
+        "B": "The system has no solution.",
+        "C": "The system has infinitely many solutions.",
+        "D": "The system is inconsistent."
+      },
+      "correct_option": "C",
+      "answer": "The system has infinitely many solutions.",
+      "explanation": "The coefficient determinant is 2·6 – 3·4 = 12 – 12 = 0. A zero determinant means the equations are linearly dependent, leading to infinitely many solutions (the second equation is a multiple of the first). Hence option C is correct; the other options describe cases with non‑zero determinant or inconsistency, which do not apply here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A shopkeeper records the daily sales of two items with the equations 5a + 2b = 40 and 3a – b = 10. Which of the following correctly represents this system in matrix form Ax = B?",
+      "options": {
+        "A": "A = [[5, 2], [3, -1]], x = [a, b]^T, B = [40, 10]^T",
+        "B": "A = [[5, 3], [2, -1]], x = [a, b]^T, B = [40, 10]^T",
+        "C": "A = [[5, 2], [3, 1]], x = [a, b]^T, B = [40, 10]^T",
+        "D": "A = [[5, -2], [3, -1]], x = [a, b]^T, B = [40, 10]^T"
+      },
+      "correct_option": "A",
+      "answer": "A = [[5, 2], [3, -1]], x = [a, b]^T, B = [40, 10]^T",
+      "explanation": "The coefficients of a and b in the first equation are 5 and 2, and in the second equation are 3 and -1. Placing them in the coefficient matrix gives [[5,2],[3,-1]]. The variable vector is [a, b]^T and the constant vector is [40,10]^T. Option A matches this; the other options have incorrect signs or positions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "Which of the following statements is a common misconception about the consistency of a system of linear equations?",
+      "options": {
+        "A": "If the determinant of the coefficient matrix is non‑zero, the system is always consistent.",
+        "B": "If the determinant of the coefficient matrix is non‑zero, the system is always inconsistent.",
+        "C": "A system can be consistent even when the determinant is zero.",
+        "D": "Consistency depends on whether the augmented matrix has the same rank as the coefficient matrix."
+      },
+      "correct_option": "B",
+      "answer": "If the determinant of the coefficient matrix is non‑zero, the system is always inconsistent.",
+      "explanation": "A non‑zero determinant guarantees a unique solution, which means the system is consistent, not inconsistent. Therefore statement B is the misconception. Statement A is true, C is true for special cases (zero determinant may still give infinitely many solutions), and D correctly describes the rank condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Solve the system using determinants: \\(x + 2y = 5\\) and \\(3x - y = 4\\). What are the values of \\(x\\) and \\(y\\)?",
+      "options": {
+        "A": "(13/7, 11/7)",
+        "B": "(5, 2)",
+        "C": "(1, 2)",
+        "D": "The system has no solution"
+      },
+      "correct_option": "A",
+      "answer": "(13/7, 11/7)",
+      "explanation": "The coefficient determinant D = (1)(-1) – (2)(3) = -7 (non‑zero). Dx = (5)(-1) – (2)(4) = -13, Dy = (1)(4) – (5)(3) = -11. Hence x = Dx/D = (-13)/(-7) = 13/7 and y = Dy/D = (-11)/(-7) = 11/7. Options B, C, and D are incorrect because they do not satisfy both equations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "For a 3×3 system, which statement correctly compares Cramer's rule with the substitution method?",
+      "options": {
+        "A": "Cramer's rule is always computationally faster than substitution.",
+        "B": "Substitution requires evaluating fewer determinants than Cramer's rule.",
+        "C": "Cramer's rule involves evaluating three 3×3 determinants, while substitution may avoid determinants altogether.",
+        "D": "Both methods involve the same number of arithmetic operations."
+      },
+      "correct_option": "C",
+      "answer": "Cramer's rule involves evaluating three 3×3 determinants, while substitution may avoid determinants altogether.",
+      "explanation": "Cramer's rule solves for each variable by replacing the corresponding column with the constant column, requiring three separate 3×3 determinant evaluations. The substitution method solves equations step‑by‑step and often does not need determinant calculations, making option C the accurate comparison. Options A and D are false generalizations, and B misstates the role of determinants in substitution.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "For the system \\(kx + 2y = 4\\) and \\(4x + ky = 8\\), determine the values of \\(k\\) for which the system (i) has a unique solution, (ii) has infinitely many solutions, and (iii) has no solution.",
+      "options": {
+        "A": "Unique for k ≠ ±2, infinite for k = 2, no solution for k = -2.",
+        "B": "Unique for k ≠ ±2√2, infinite for none, no solution for k = ±2√2.",
+        "C": "Unique for all k, infinite for none, no solution for none.",
+        "D": "Unique for k ≠ 0, infinite for k = 0, no solution for none."
+      },
+      "correct_option": "B",
+      "answer": "Unique for k ≠ ±2√2, infinite for none, no solution for k = ±2√2.",
+      "explanation": "The determinant of the coefficient matrix is D = k·k – 8 = k² – 8. D ≠ 0 (i.e., k ≠ ±√8 = ±2√2) gives a unique solution. When D = 0 (k = ±2√2), the two equations become linearly dependent in coefficient matrix but the constant terms are not proportional, leading to inconsistency, i.e., no solution. Hence there is no value of k that yields infinitely many solutions. Option B captures this correctly; the other options misidentify the critical values.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Which of the following correctly expresses the system \\(3x - y + 2z = 7\\) and \\(-x + 4y - z = -3\\) in the form Ax = B?",
+      "options": {
+        "A": "A = [[3, -1, 2], [-1, 4, -1]], x = [x, y, z]^T, B = [7, -3]^T",
+        "B": "A = [[3, -1, 2], [-1, 4, -1]], x = [x, y, z]^T, B = [7, -3]",
+        "C": "A = [[3, -1, 2], [-1, 4, -1]], x = [x, y, z], B = [7, -3]^T",
+        "D": "A = [[3, -1, 2], [-1, 4, -1]], x = [x, y, z]^T, B = [[7], [-3]]"
+      },
+      "correct_option": "A",
+      "answer": "A = [[3, -1, 2], [-1, 4, -1]], x = [x, y, z]^T, B = [7, -3]^T",
+      "explanation": "The coefficient matrix A contains the coefficients of x, y, z from each equation: first row (3, -1, 2), second row (-1, 4, -1). The variable vector is the column vector [x, y, z]^T and the constant vector is [7, -3]^T. Option A presents this exact representation; the other options have formatting errors such as missing transposes or incorrect vector notation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "What does it mean for a system of linear equations to be consistent?",
+      "options": {
+        "A": "It has exactly one solution.",
+        "B": "It has either a unique solution or infinitely many solutions.",
+        "C": "It has no solution.",
+        "D": "Its coefficient determinant is always zero."
+      },
+      "correct_option": "B",
+      "answer": "It has either a unique solution or infinitely many solutions.",
+      "explanation": "A consistent system is one that possesses at least one solution. This includes the case of a single (unique) solution (non‑zero determinant) and the case of infinitely many solutions (zero determinant with proportional constants). Option B captures both possibilities. Option A is too restrictive, C describes inconsistency, and D is unrelated to consistency.",
+      "difficulty": "easy"
+    }
+  ]
+}
