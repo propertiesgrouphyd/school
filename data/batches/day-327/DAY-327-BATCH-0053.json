@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0053",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-01",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Which of the following augmented matrices correctly represents the system of equations \\(2x+3y=5\\) and \\(4x-y=2\\)?",
+      "options": {
+        "A": "[[2, 3, 5], [4, -1, 2]]",
+        "B": "[[4, -1, 2], [2, 3, 5]]",
+        "C": "[[2, 5, 3], [4, 2, -1]]",
+        "D": "[[2, 3], [4, -1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[2, 3, 5], [4, -1, 2]]",
+      "explanation": "An augmented matrix is formed by writing the coefficients of the variables followed by the constant term for each equation. For \\(2x+3y=5\\) and \\(4x-y=2\\) the correct augmented matrix is \\([[2,3,5],[4,-1,2]]\\). The other options either swap rows, change coefficients, or omit the constant column.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-02",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "For a system of two linear equations in two variables, which condition guarantees that the system is consistent?",
+      "options": {
+        "A": "The determinant of the coefficient matrix is non‑zero.",
+        "B": "The determinant of the coefficient matrix is zero.",
+        "C": "All coefficients are zero.",
+        "D": "The constant terms are zero."
+      },
+      "correct_option": "A",
+      "answer": "The determinant of the coefficient matrix is non‑zero.",
+      "explanation": "If the determinant of the coefficient matrix is non‑zero, the matrix is invertible and the system has a unique solution, hence it is consistent. A zero determinant may lead to either no solution or infinitely many solutions, so it does not guarantee consistency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-03",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which statement correctly describes how Cramer's rule solves a system of linear equations?",
+      "options": {
+        "A": "Cramer's rule expresses each variable as a ratio of two determinants, one obtained by replacing the corresponding column of the coefficient matrix with the constant column.",
+        "B": "Gaussian elimination solves the system by evaluating determinants of sub‑matrices.",
+        "C": "The substitution method requires computing the determinant of the coefficient matrix.",
+        "D": "The graphical method finds the solution by setting the determinant to zero."
+      },
+      "correct_option": "A",
+      "answer": "Cramer's rule expresses each variable as a ratio of two determinants, one obtained by replacing the corresponding column of the coefficient matrix with the constant column.",
+      "explanation": "Cramer's rule uses determinants: for each variable, replace its column in the coefficient matrix with the constants, compute that determinant, and divide by the determinant of the original coefficient matrix. The other methods listed do not rely on determinants in this way.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-04",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Using Cramer's rule, find the value of \\(x\\) for the system: \\(x + 2y = 5\\) and \\(3x - y = 4\\).",
+      "options": {
+        "A": "13/7",
+        "B": "5/7",
+        "C": "7/13",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "13/7",
+      "explanation": "The coefficient matrix is \\([[1,2],[3,-1]]\\) with determinant \\(D = 1\\times(-1) - 2\\times3 = -7\\). Replacing the first column with the constants gives \\([[5,2],[4,-1]]\\) whose determinant is \\(D_x = 5\\times(-1) - 2\\times4 = -13\\). Hence \\(x = D_x/D = (-13)/(-7) = 13/7\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-05",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "Consider the system \\(2x + 4y = 6\\) and \\(x + 2y = 3\\). Which description best characterises its solution set?",
+      "options": {
+        "A": "The system has no solution.",
+        "B": "The system has infinitely many solutions.",
+        "C": "The system has a unique solution.",
+        "D": "The system is inconsistent."
+      },
+      "correct_option": "B",
+      "answer": "The system has infinitely many solutions.",
+      "explanation": "Both equations are multiples of each other (the second is half of the first), so they represent the same line. The determinant of the coefficient matrix is zero, indicating dependence, and because the constants are also in the same ratio, the system has infinitely many solutions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-06",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "A manufacturer makes two gadgets. Profit per unit of type A is $3 and of type B is $5. If the total profit is $41 and the total number of gadgets produced is 11, write the system in matrix form.",
+      "options": {
+        "A": "[[3,5],[1,1]]·[x y]^T = [41 11]^T",
+        "B": "[[5,3],[1,1]]·[x y]^T = [41 11]^T",
+        "C": "[[3,5,41],[1,1,11]]",
+        "D": "[[3,5,41],[1,1,11]] (augmented matrix)"
+      },
+      "correct_option": "A",
+      "answer": "[[3,5],[1,1]]·[x y]^T = [41 11]^T",
+      "explanation": "Let \\(x\\) and \\(y\\) be the numbers of type A and B gadgets. The equations are \\(3x + 5y = 41\\) and \\(x + y = 11\\). In matrix form this is \\([[3,5],[1,1]]\\)[x y]^T = [41 11]^T. Option A matches this representation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-07",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "Statement: \"If the determinant of the coefficient matrix of a linear system is zero, the system must have no solution.\" Which option correctly identifies the status of this statement?",
+      "options": {
+        "A": "True – a zero determinant always means the system has no solution.",
+        "B": "False – a zero determinant may still allow infinitely many solutions.",
+        "C": "Not enough information – the determinant alone decides consistency.",
+        "D": "It depends on the number of variables."
+      },
+      "correct_option": "B",
+      "answer": "False – a zero determinant may still allow infinitely many solutions.",
+      "explanation": "A zero determinant indicates that the coefficient matrix is singular, which means the system could be either inconsistent (no solution) or dependent (infinitely many solutions). Therefore the blanket claim that it must have no solution is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-08",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "For the system \\(2x + y = 3\\) and \\(4x + 2y = 6\\), the determinant of the coefficient matrix is zero. Which reasoning correctly describes what can be concluded about the solutions?",
+      "options": {
+        "A": "A zero determinant guarantees infinitely many solutions.",
+        "B": "A zero determinant always indicates no solution.",
+        "C": "A non‑zero determinant implies infinitely many solutions.",
+        "D": "A zero determinant may correspond to either no solution or infinitely many solutions, depending on the constant terms."
+      },
+      "correct_option": "D",
+      "answer": "A zero determinant may correspond to either no solution or infinitely many solutions, depending on the constant terms.",
+      "explanation": "Zero determinant means the rows of the coefficient matrix are linearly dependent. The system can be consistent (infinitely many solutions) if the constant terms are in the same ratio, or inconsistent (no solution) otherwise. In this case the second equation is exactly twice the first, so the system has infinitely many solutions, illustrating that both possibilities exist.",
+      "difficulty": "medium"
+    }
+  ]
+}

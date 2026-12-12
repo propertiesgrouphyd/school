@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0055",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-17",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "Consider the system of linear equations: 2x + 3y = 5, 4x + 6y = 10. Which of the following statements about its consistency is FALSE?",
+      "options": {
+        "A": "The system is consistent because the two equations are multiples of each other.",
+        "B": "The determinant of the coefficient matrix is zero.",
+        "C": "The system has infinitely many solutions.",
+        "D": "The system is inconsistent because the determinant is zero."
+      },
+      "correct_option": "D",
+      "answer": "The system is inconsistent because the determinant is zero.",
+      "explanation": "The coefficient determinant is zero, indicating the equations are dependent. In this case the two equations represent the same line, so the system has infinitely many solutions, not no solution. Therefore statement D is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-18",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "For the system 3x + 2y = 7 and 5x - y = 1, find the value of x using determinants (Cramer's rule).",
+      "options": {
+        "A": "1",
+        "B": "17/13",
+        "C": "-17/13",
+        "D": "7/3"
+      },
+      "correct_option": "B",
+      "answer": "17/13",
+      "explanation": "Determinant D = 3*(-1) - 5*2 = -13. Dx = 7*(-1) - 5*2 = -17. Hence x = Dx/D = (-17)/(-13) = 17/13. Option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-19",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "When solving a 3×3 system of linear equations, which statement correctly compares Cramer's rule with the matrix inversion method?",
+      "options": {
+        "A": "Cramer's rule requires computing three determinants, while matrix inversion needs only one determinant.",
+        "B": "Matrix inversion provides the solution directly without computing any determinants.",
+        "C": "Cramer's rule is generally less efficient than matrix inversion for large systems because it involves evaluating multiple determinants.",
+        "D": "Both methods always give the same computational complexity for any size system."
+      },
+      "correct_option": "C",
+      "answer": "Cramer's rule is generally less efficient than matrix inversion for large systems because it involves evaluating multiple determinants.",
+      "explanation": "Cramer's rule needs n+1 determinants for an n‑variable system (four determinants for 3×3), whereas matrix inversion requires one determinant to find the inverse and then matrix multiplication. Hence for larger systems Cramer's rule is computationally heavier, making option C correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-20",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Interpret special cases",
+      "question": "For the system x + y + z = 6, 2x + 2y + 2z = 12, 3x + 3y + 3z = 18, the determinant of the coefficient matrix is zero. What can be concluded about the system?",
+      "options": {
+        "A": "No solution (inconsistent).",
+        "B": "Exactly one unique solution.",
+        "C": "Infinitely many solutions.",
+        "D": "The system is dependent and has no real solutions."
+      },
+      "correct_option": "C",
+      "answer": "Infinitely many solutions.",
+      "explanation": "All three equations are multiples of the first one, so the rank of the coefficient matrix is 1 (< number of variables). With a zero determinant and consistent right‑hand sides, the system has infinitely many solutions. Option C is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-21",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Represent equations in matrix form",
+      "question": "Write the system 4x - 2y = 8, 3x + y = 5 in matrix form Ax = B. Which of the following is the correct matrix A?",
+      "options": {
+        "A": "[[4, -2], [3, 1]]",
+        "B": "[[4, 2], [3, -1]]",
+        "C": "[[-4, 2], [-3, -1]]",
+        "D": "[[2, -4], [1, 3]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, -2], [3, 1]]",
+      "explanation": "Matrix A consists of the coefficients of x and y from each equation. The first equation gives coefficients 4 and -2, the second gives 3 and 1, forming the matrix shown in option A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-22",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Understand consistency",
+      "question": "A system of linear equations is said to be consistent if:",
+      "options": {
+        "A": "It has at least one solution.",
+        "B": "It has no solution.",
+        "C": "Its coefficient determinant is non‑zero.",
+        "D": "All equations are independent."
+      },
+      "correct_option": "A",
+      "answer": "It has at least one solution.",
+      "explanation": "Consistency means the system admits at least one set of values satisfying all equations. The determinant being non‑zero guarantees a unique solution, but a zero determinant can still give infinitely many solutions, so option A captures the definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-23",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Solve systems using determinants",
+      "question": "Which statement correctly distinguishes solving a system by substitution from solving it using determinants?",
+      "options": {
+        "A": "Substitution eliminates variables algebraically, while determinants provide a formula using the coefficients.",
+        "B": "Substitution works only for 2×2 systems, determinants work only for 3×3.",
+        "C": "Determinants give the solution without any algebraic manipulation, unlike substitution.",
+        "D": "Both methods always yield the same intermediate steps."
+      },
+      "correct_option": "A",
+      "answer": "Substitution eliminates variables algebraically, while determinants provide a formula using the coefficients.",
+      "explanation": "Substitution solves equations step‑by‑step by expressing one variable in terms of another. Determinant methods (Cramer's rule) use the coefficients to compute determinants and directly obtain variable values. Option A correctly captures this distinction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-24",
+      "learning_unit_id": "LU-01402",
+      "learning_point": "Use Cramer's rule",
+      "question": "Using Cramer's rule, find the value of x for the system 2x + 3y = 13 and 5x - y = 2.",
+      "options": {
+        "A": "28/17",
+        "B": "13/5",
+        "C": "-28/17",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "28/17",
+      "explanation": "Determinant D = 2*(-1) - 5*3 = -17. Dx = 13*(-1) - 5*3 = -28. Hence x = Dx/D = (-28)/(-17) = 28/17. Option A is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}
