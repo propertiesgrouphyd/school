@@ -1,0 +1,78 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following statements correctly defines the determinant of a square matrix?",
+      "options": {
+        "A": "It is a scalar value computed from the elements of the matrix that indicates whether the matrix is invertible.",
+        "B": "It is the matrix obtained by swapping rows of the original matrix.",
+        "C": "It is the sum of all the entries of the matrix.",
+        "D": "It is the sum of the eigenvalues of the matrix."
+      },
+      "correct_option": "A",
+      "answer": "It is a scalar value computed from the elements of the matrix that indicates whether the matrix is invertible.",
+      "explanation": "The determinant of a square matrix is a single number (scalar) derived from its entries. It tells us if the matrix is invertible (non‑zero determinant) and also gives the scaling factor for area/volume. Option B describes a row operation, not a determinant. Option C confuses determinant with the total sum of entries. Option D describes the trace, not the determinant. Hence only option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the matrix \\(\\begin{pmatrix} 2 & -1 & 3 \\\\ 0 & 4 & 5 \\\\ 1 & 2 & -2 \\end{pmatrix}\\).",
+      "options": {
+        "A": "-53",
+        "B": "53",
+        "C": "-45",
+        "D": "45"
+      },
+      "correct_option": "A",
+      "answer": "-53",
+      "explanation": "Using cofactor expansion along the first row: \\(\\det = 2\\begin{vmatrix}4&5\\\\2&-2\\end{vmatrix} - (-1)\\begin{vmatrix}0&5\\\\1&-2\\end{vmatrix} + 3\\begin{vmatrix}0&4\\\\1&2\\end{vmatrix}\\). The three 2×2 determinants are -18, -5, and -4 respectively. Hence \\(\\det = 2(-18) - (-1)(-5) + 3(-4) = -36 -5 -12 = -53\\). The other options are incorrect signs or magnitudes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "Let \\(A\\) be a 3×3 matrix with \\(\\det(A)=4\\). Matrix \\(B\\) is obtained by interchanging two rows of \\(A\\). Matrix \\(C\\) is obtained by multiplying one row of \\(A\\) by 3. What are \\(\\det(B)\\) and \\(\\det(C)\\) respectively?",
+      "options": {
+        "A": "det(B)= -4, det(C)=12",
+        "B": "det(B)= 4, det(C)=12",
+        "C": "det(B)= -4, det(C)= 4/3",
+        "D": "det(B)= 4, det(C)= -12"
+      },
+      "correct_option": "A",
+      "answer": "det(B)= -4, det(C)=12",
+      "explanation": "Swapping two rows changes the sign of the determinant, so \\(\\det(B) = -\\det(A) = -4\\). Multiplying a single row by a scalar multiplies the determinant by that scalar, therefore \\(\\det(C) = 3\\times\\det(A) = 12\\). Options B, C, and D either keep the sign unchanged or apply the scalar incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "For the matrix \\(\\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & -1 & 4 \\\\ 5 & 6 & 0 \\end{pmatrix}\\), what is the minor of the element in the second row, third column (\\(a_{23}\\))?",
+      "options": {
+        "A": "-4",
+        "B": "4",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-4",
+      "explanation": "The minor of \\(a_{23}\\) is the determinant of the sub‑matrix obtained by deleting the second row and third column: \\(\\begin{vmatrix} 1 & 2 \\\\ 5 & 6 \\end{vmatrix} = 1\\times6 - 2\\times5 = 6 - 10 = -4\\). Hence option A is correct; the other numbers arise from sign or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

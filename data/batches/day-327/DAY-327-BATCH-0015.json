@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-9",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let A = [[2,1],[3,2]] and B = [[2,-1],[-3,2]]. Which of the following statements correctly verifies that B is the inverse of A?",
+      "options": {
+        "A": "AB = I but BA ≠ I",
+        "B": "BA = I but AB ≠ I",
+        "C": "Both AB = I and BA = I",
+        "D": "Neither AB nor BA equals the identity matrix"
+      },
+      "correct_option": "C",
+      "answer": "Both AB = I and BA = I",
+      "explanation": "Multiplying A and B gives AB = [[1,0],[0,1]] and BA = [[1,0],[0,1]], both equal the 2×2 identity matrix I. Hence B satisfies the definition of the inverse of A. Options A, B, and D are false because they either claim only one product equals I or none do.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-10",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For a 3×3 matrix M, which statement is necessary and sufficient for M to be invertible?",
+      "options": {
+        "A": "det(M) = 0",
+        "B": "det(M) ≠ 0",
+        "C": "Rows of M are linearly dependent",
+        "D": "Trace of M is non‑zero"
+      },
+      "correct_option": "B",
+      "answer": "det(M) ≠ 0",
+      "explanation": "A square matrix is invertible (non‑singular) if and only if its determinant is non‑zero. A zero determinant indicates singularity. Linear dependence of rows also leads to zero determinant, but the determinant condition is the precise necessary and sufficient criterion. Trace being non‑zero is unrelated to invertibility.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-11",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A square matrix whose determinant equals zero is called a ____ matrix.",
+      "options": {
+        "A": "Singular",
+        "B": "Non‑singular",
+        "C": "Orthogonal",
+        "D": "Diagonal"
+      },
+      "correct_option": "A",
+      "answer": "Singular",
+      "explanation": "If det(A)=0, the matrix does not have an inverse and is termed singular. A non‑singular matrix has a non‑zero determinant. Orthogonal and diagonal describe other properties unrelated to the determinant condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-12",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "What is the adjoint (classical adjugate) of the 2×2 matrix [[a, b], [c, d]]?",
+      "options": {
+        "A": "[[d, -b], [-c, a]]",
+        "B": "[[d, b], [c, a]]",
+        "C": "[[a, -c], [-b, d]]",
+        "D": "[[a, b], [c, d]]"
+      },
+      "correct_option": "A",
+      "answer": "[[d, -b], [-c, a]]",
+      "explanation": "For a 2×2 matrix, the adjoint is obtained by swapping the diagonal elements and changing the signs of the off‑diagonal elements, giving [[d, -b], [-c, a]]. The other options either keep signs unchanged or do not swap the diagonals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-13",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Find the inverse of the matrix A = [[4, 2], [1, 3]] using its adjoint.",
+      "options": {
+        "A": "(1/10) * [[3, -2], [-1, 4]]",
+        "B": "(1/5) * [[3, -2], [-1, 4]]",
+        "C": "(1/10) * [[4, -2], [-1, 3]]",
+        "D": "(1/10) * [[3, 2], [1, 4]]"
+      },
+      "correct_option": "A",
+      "answer": "(1/10) * [[3, -2], [-1, 4]]",
+      "explanation": "det(A) = 4·3 – 2·1 = 10. The adjoint of A is [[3, -2], [-1, 4]]. Hence A⁻¹ = (1/det)·adjoint = (1/10)·[[3, -2], [-1, 4]]. Options B, C, and D use incorrect scaling or incorrect adjoint entries.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-14",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Given P = [[0, 1], [-1, 0]] and Q = [[0, -1], [1, 0]], which condition confirms that Q is the inverse of P?",
+      "options": {
+        "A": "PQ = I",
+        "B": "QP = I",
+        "C": "Both PQ = I and QP = I",
+        "D": "Neither product equals I"
+      },
+      "correct_option": "C",
+      "answer": "Both PQ = I and QP = I",
+      "explanation": "Multiplying P and Q in either order yields the 2×2 identity matrix: PQ = [[1,0],[0,1]] and QP = [[1,0],[0,1]]. Therefore Q satisfies the definition of the inverse of P. Options A or B alone are insufficient, and D is false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-15",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Which of the following 2×2 matrices is invertible?",
+      "options": {
+        "A": "[[2, 4], [1, 2]]",
+        "B": "[[1, 0], [0, 1]]",
+        "C": "[[0, 0], [0, 0]]",
+        "D": "[[3, 6], [2, 4]]"
+      },
+      "correct_option": "B",
+      "answer": "[[1, 0], [0, 1]]",
+      "explanation": "Matrix B is the identity matrix with determinant 1 ≠ 0, so it is invertible. Matrices A, C, and D all have determinant zero (2·2‑4·1 = 0, 0, and 3·4‑6·2 = 0 respectively) and are singular, hence not invertible.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-16",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A system of three linear equations in three variables has a unique solution. What can be said about its coefficient matrix?",
+      "options": {
+        "A": "It is singular",
+        "B": "It is non‑singular",
+        "C": "It is diagonal",
+        "D": "It is symmetric"
+      },
+      "correct_option": "B",
+      "answer": "It is non‑singular",
+      "explanation": "A unique solution exists only when the coefficient matrix is invertible, i.e., non‑singular (determinant ≠ 0). Singularity would imply either no solution or infinitely many solutions. The properties of being diagonal or symmetric are not guaranteed by uniqueness alone.",
+      "difficulty": "medium"
+    }
+  ]
+}

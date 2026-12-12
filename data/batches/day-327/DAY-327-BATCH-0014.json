@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01399-001",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following statements correctly defines a singular matrix?",
+      "options": {
+        "A": "A square matrix whose determinant is non‑zero.",
+        "B": "A square matrix whose determinant is zero.",
+        "C": "A rectangular matrix with more rows than columns.",
+        "D": "A matrix that has an inverse."
+      },
+      "correct_option": "B",
+      "answer": "A square matrix whose determinant is zero.",
+      "explanation": "A singular matrix is a square matrix whose determinant equals zero; such a matrix does not have an inverse. Option B states this definition. Option A describes a non‑singular matrix, C describes shape, and D is the opposite property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01399-002",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Given the matrix A = [[2,3],[1,4]], what is its adjoint (adjugate) matrix?",
+      "options": {
+        "A": "[[4, -3],[-1, 2]]",
+        "B": "[[4, 3],[1, 2]]",
+        "C": "[[2, -1],[-3,4]]",
+        "D": "[[2,3],[1,4]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4, -3],[-1, 2]]",
+      "explanation": "For a 2×2 matrix [[a,b],[c,d]], the adjoint is [[d,-b],[-c,a]]. Substituting a=2,b=3,c=1,d=4 gives [[4,-3],[-1,2]], which is option A. The other options either keep the original matrix or change signs incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01399-003",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Find the inverse of the matrix C = [[1,2],[3,4]] using its adjoint.",
+      "options": {
+        "A": "[[-2,1],[1.5,-0.5]]",
+        "B": "[[2,-1],[-1.5,0.5]]",
+        "C": "[[-2,1],[-1.5,0.5]]",
+        "D": "[[-2,1],[1.5,0.5]]"
+      },
+      "correct_option": "A",
+      "answer": "[[-2,1],[1.5,-0.5]]",
+      "explanation": "Determinant of C is (1·4‑2·3)=‑2. The adjoint is [[4,-2],[-3,1]]. Inverse = (1/det)·adjoint = (‑1/2)·[[4,-2],[-3,1]] = [[-2,1],[1.5,-0.5]], which matches option A. The other options have sign or magnitude errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01399-004",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Matrix D = [[2,1],[5,3]] is claimed to have inverse D⁻¹ = [[3,-1],[-5,2]]. Which of the following statements confirms that D⁻¹ is indeed the inverse of D?",
+      "options": {
+        "A": "The product D·D⁻¹ equals the identity matrix.",
+        "B": "The determinant of D is 1.",
+        "C": "The transpose of D equals D⁻¹.",
+        "D": "The trace of D equals the trace of D⁻¹."
+      },
+      "correct_option": "A",
+      "answer": "The product D·D⁻¹ equals the identity matrix.",
+      "explanation": "Two matrices are inverses iff their product (in either order) yields the identity matrix I. Checking D·D⁻¹ gives [[1,0],[0,1]], confirming the claim. Options B, C, D are unrelated to the definition of an inverse.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01399-005",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix E = [[4,2],[2,1]]. Which statement correctly describes its invertibility?",
+      "options": {
+        "A": "E is invertible because its determinant is 0.",
+        "B": "E is not invertible because its determinant is 0.",
+        "C": "E is invertible because its determinant is non‑zero.",
+        "D": "E is not invertible because it is a 2×2 matrix."
+      },
+      "correct_option": "B",
+      "answer": "E is not invertible because its determinant is 0.",
+      "explanation": "Determinant of E = 4·1‑2·2 = 0. A matrix with zero determinant is singular and therefore not invertible. Option B states this correctly. Option A contradicts the rule, C is false because determinant is zero, D is irrelevant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01399-006",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A system of linear equations is represented by the coefficient matrix F = [[1,2,3],[2,4,6],[3,6,9]]. Based on this matrix, which classification is correct?",
+      "options": {
+        "A": "F is a non‑singular matrix, so the system has a unique solution.",
+        "B": "F is a singular matrix, so the system may have infinitely many solutions or none.",
+        "C": "F is a non‑singular matrix, but the system is inconsistent.",
+        "D": "F is a singular matrix, but the system always has a unique solution."
+      },
+      "correct_option": "B",
+      "answer": "F is a singular matrix, so the system may have infinitely many solutions or none.",
+      "explanation": "Rows of F are linearly dependent (second row = 2×first, third = 3×first), giving determinant 0; thus F is singular. Singular coefficient matrices lead to either no solution or infinitely many solutions, never a unique one. Option B captures this. Options A and C incorrectly label it non‑singular; D is contradictory.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01399-007",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "A student computes the adjoint of G = [[0,5],[-2,3]] by simply swapping the diagonal elements and changing the sign of the off‑diagonal elements, obtaining [[3,5],[-2,0]]. Which statement identifies the error?",
+      "options": {
+        "A": "The student forgot to take the transpose after forming the cofactor matrix.",
+        "B": "The student used the correct method; the result is the adjoint.",
+        "C": "The student should have taken the determinant instead of the adjoint.",
+        "D": "The student should have multiplied each element by -1."
+      },
+      "correct_option": "A",
+      "answer": "The student forgot to take the transpose after forming the cofactor matrix.",
+      "explanation": "For a 2×2 matrix, the adjoint is obtained by swapping the diagonal entries and changing the sign of the off‑diagonal entries, then transposing the cofactor matrix. The student's result [[3,5],[-2,0]] missed the transpose; the correct adjoint is [[3,-5],[2,0]]. Hence the error is forgetting the transpose, option A. The other options are incorrect descriptions of the mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01399-008",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "To find the inverse of H = [[2, -1],[1, 1]] using the adjoint method, which sequence of steps is correct?",
+      "options": {
+        "A": "Compute determinant, form cofactor matrix, transpose to get adjoint, multiply adjoint by 1/det.",
+        "B": "Transpose the matrix first, then compute determinant, then multiply by cofactor matrix.",
+        "C": "Find eigenvalues, then compute adjoint, then divide by trace.",
+        "D": "Add the matrix to its transpose, then divide by determinant."
+      },
+      "correct_option": "A",
+      "answer": "Compute determinant, form cofactor matrix, transpose to get adjoint, multiply adjoint by 1/det.",
+      "explanation": "The standard adjoint method: (1) find determinant of the square matrix; (2) compute the matrix of cofactors; (3) transpose this cofactor matrix to obtain the adjoint; (4) multiply the adjoint by 1/determinant to get the inverse. Option A lists these steps in correct order. The other options describe unrelated or incorrect procedures.",
+      "difficulty": "medium"
+    }
+  ]
+}
