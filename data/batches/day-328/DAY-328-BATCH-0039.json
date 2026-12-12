@@ -1,0 +1,78 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Let f(x) = 3x^2 + 5 sin x. Which of the following is the correct derivative f'(x) using the sum rule?",
+      "options": {
+        "A": "6x + 5 cos x",
+        "B": "6x + 5 sin x",
+        "C": "3x^2 + 5 cos x",
+        "D": "3x + 5 cos x"
+      },
+      "correct_option": "A",
+      "answer": "6x + 5 cos x",
+      "explanation": "The sum rule states that (u+v)' = u' + v'. Here u = 3x^2, u' = 6x; v = 5 sin x, v' = 5 cos x. Adding gives 6x + 5 cos x. Options B, C, and D misuse the rule by either not differentiating correctly or mixing original functions with derivatives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "If g(x) = x^3 \\cdot e^x, what is g'(x) obtained by applying the product rule?",
+      "options": {
+        "A": "3x^2 e^x + x^3 e^x",
+        "B": "3x^2 e^x",
+        "C": "x^3 e^x",
+        "D": "3x^2 e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "3x^2 e^x + x^3 e^x",
+      "explanation": "The product rule: (uv)' = u'v + uv'. Here u = x^3 (u' = 3x^2) and v = e^x (v' = e^x). Substituting gives 3x^2 e^x + x^3 e^x. Options B and C omit one of the terms, and D incorrectly multiplies the exponentials.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Find the derivative of h(x) = \\frac{x^2}{\\sin x}. Which expression correctly represents h'(x) using the quotient rule?",
+      "options": {
+        "A": "(2x \\sin x - x^2 \\cos x) / \\sin^2 x",
+        "B": "(2x \\sin x + x^2 \\cos x) / \\sin^2 x",
+        "C": "(2x \\cos x - x^2 \\sin x) / \\sin^2 x",
+        "D": "(2x \\sin x - x^2 \\cos x) / \\sin x"
+      },
+      "correct_option": "A",
+      "answer": "(2x \\sin x - x^2 \\cos x) / \\sin^2 x",
+      "explanation": "Quotient rule: (u/v)' = (u'v - uv')/v^2. Here u = x^2 (u' = 2x) and v = \\sin x (v' = \\cos x). Substituting gives (2x \\sin x - x^2 \\cos x)/\\sin^2 x. Option B has the wrong sign, C uses wrong derivatives, and D misses the square on the denominator.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "If y = \\sqrt{1 + \\tan^2 x}, find dy/dx. Choose the correct simplified derivative.",
+      "options": {
+        "A": "tan x \\sec x",
+        "B": "sec^2 x",
+        "C": "\\frac{\\tan x \\sec^2 x}{\\sqrt{1 + \\tan^2 x}}",
+        "D": "\\frac{\\sec x}{\\tan x}"
+      },
+      "correct_option": "A",
+      "answer": "tan x \\sec x",
+      "explanation": "Let u = 1 + \\tan^2 x. Then y = u^{1/2}. dy/dx = (1/2)u^{-1/2} \\cdot du/dx. du/dx = 2\\tan x \\sec^2 x. Hence dy/dx = (1/2)(1/\\sqrt{u}) \\cdot 2\\tan x \\sec^2 x = (\\tan x \\sec^2 x)/\\sqrt{1+\\tan^2 x}. Using the identity 1+\\tan^2 x = \\sec^2 x, the denominator becomes \\sec x, giving dy/dx = \\tan x \\sec x. Option A matches the simplified result; C is the unsimplified form, B and D are unrelated.",
+      "difficulty": "hard"
+    }
+  ]
+}

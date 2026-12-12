@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0037",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "Find the derivative of \\(f(x)=\\frac{x^{2}+1}{x-3}\\) using the quotient rule.",
+      "options": {
+        "A": "\\frac{x^{2}-6x-1}{(x-3)^{2}}",
+        "B": "\\frac{x^{2}+6x+1}{(x-3)^{2}}",
+        "C": "\\frac{2x(x-3)-(x^{2}+1)}{x-3}",
+        "D": "\\frac{2x(x-3)+(x^{2}+1)}{(x-3)^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{x^{2}-6x-1}{(x-3)^{2}}",
+      "explanation": "Applying the quotient rule \\( (u/v)' = (u'v - uv')/v^{2} \\) with \\(u=x^{2}+1, u'=2x\\) and \\(v=x-3, v'=1\\) gives \\((2x)(x-3)-(x^{2}+1)\\) over \\((x-3)^{2}\\), which simplifies to \\((x^{2}-6x-1)/(x-3)^{2}\\). Options B, C, D either have wrong signs or omit the squared denominator.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "If \\(y=\\sin(x^{2})\\), what is \\(dy/dx\\) according to the chain rule?",
+      "options": {
+        "A": "2x\\cos(x^{2})",
+        "B": "\\cos(x^{2})",
+        "C": "2x\\sin(x^{2})",
+        "D": "-2x\\sin(x^{2})"
+      },
+      "correct_option": "A",
+      "answer": "2x\\cos(x^{2})",
+      "explanation": "Let \\(u=x^{2}\\). Then \\(y=\\sin u\\). By the chain rule, \\(dy/dx = (dy/du)(du/dx) = \\cos u \\cdot 2x = 2x\\cos(x^{2})\\). The other choices miss the factor \\(2x\\) or use the wrong trigonometric function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate standard functions",
+      "question": "Which of the following gives the correct derivative of the standard function \\(f(x)=e^{3x}\\)?",
+      "options": {
+        "A": "3e^{3x}",
+        "B": "e^{3x}",
+        "C": "3e^{x}",
+        "D": "e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "3e^{3x}",
+      "explanation": "The derivative of \\(e^{kx}\\) with respect to \\(x\\) is \\(k e^{kx}\\). Here \\(k=3\\), so \\(f'(x)=3e^{3x}\\). Options B, C, D either omit the factor 3 or apply the rule to the wrong exponent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Differentiate composite functions",
+      "question": "Find \\(dy/dx\\) for \\(y=(3x^{2}+2)^{5}\\).",
+      "options": {
+        "A": "30x(3x^{2}+2)^{4}",
+        "B": "5(3x^{2}+2)^{4}",
+        "C": "6x(3x^{2}+2)^{5}",
+        "D": "15x(3x^{2}+2)^{4}"
+      },
+      "correct_option": "A",
+      "answer": "30x(3x^{2}+2)^{4}",
+      "explanation": "Let \\(u=3x^{2}+2\\). Then \\(y=u^{5}\\). By the chain rule, \\(dy/dx =5u^{4}\\cdot du/dx =5(3x^{2}+2)^{4}\\cdot6x =30x(3x^{2}+2)^{4}\\). The other options miss either the factor 5, the derivative of \\(u\\), or both.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use sum rule",
+      "question": "Given \\(f(x)=x^{3}+4x^{2}\\), apply the sum rule to find \\(f'(x)\\).",
+      "options": {
+        "A": "3x^{2}+8x",
+        "B": "3x^{2}+4x",
+        "C": "x^{3}+8x",
+        "D": "3x^{2}+4"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}+8x",
+      "explanation": "The sum rule states \\((u+v)' = u' + v'\\). Differentiating each term: \\((x^{3})' = 3x^{2}\\) and \\((4x^{2})' = 8x\\). Adding gives \\(3x^{2}+8x\\). The other options either differentiate incorrectly or forget a term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use product rule",
+      "question": "A rectangle has length \\(L=5t^{2}\\) m and width \\(W=3t+2\\) m, where \\(t\\) is time in seconds. Using the product rule, what is the rate of change of its area \\(A=L\\cdot W\\) at any time \\(t\\)?",
+      "options": {
+        "A": "dA/dt = (10t)(3t+2) + (5t^{2})(3) = 45t^{2}+20t",
+        "B": "dA/dt = (10t)(3t+2) - (5t^{2})(3)",
+        "C": "dA/dt = (5t^{2})(3t+2)",
+        "D": "dA/dt = 10t + 3"
+      },
+      "correct_option": "A",
+      "answer": "dA/dt = (10t)(3t+2) + (5t^{2})(3) = 45t^{2}+20t",
+      "explanation": "Area \\(A = L\\cdot W\\). By the product rule, \\(dA/dt = L'W + LW'\\). Here \\(L' = 10t\\) and \\(W' = 3\\). Substituting gives \\(10t(3t+2) + 5t^{2}\\cdot3 = 45t^{2}+20t\\). Options B, C, D misuse the rule or omit terms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use quotient rule",
+      "question": "A student applied the quotient rule to \\(f(x)=\\frac{x^{2}+1}{x-3}\\) but wrote the derivative as \\(\\frac{2x(x-3)-(x^{2}+1)}{x-3}\\). Which statement correctly identifies the mistake?",
+      "options": {
+        "A": "The denominator should be squared, i.e., \\((x-3)^{2}\\).",
+        "B": "The numerator should be \\(2x(x-3)+(x^{2}+1)\\).",
+        "C": "The derivative of the denominator was omitted.",
+        "D": "The rule used is for the product, not the quotient."
+      },
+      "correct_option": "A",
+      "answer": "The denominator should be squared, i.e., \\((x-3)^{2}\\).",
+      "explanation": "The quotient rule formula is \\((u/v)' = (u'v - uv')/v^{2}\\). The student omitted the square on the denominator. Option B changes the sign incorrectly, C is false because the denominator derivative (1) was used, and D misidentifies the rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01405",
+      "learning_point": "Use chain rule",
+      "question": "Using the chain rule, determine the derivative of \\(h(x)=\\ln(\\sin x)\\). Which of the following is correct?",
+      "options": {
+        "A": "\\cot x",
+        "B": "-\\cot x",
+        "C": "\\sec x",
+        "D": "\\csc x"
+      },
+      "correct_option": "A",
+      "answer": "\\cot x",
+      "explanation": "Let \\(u=\\sin x\\). Then \\(h=\\ln u\\). By the chain rule, \\(h' = (1/u)\\cdot u' = (1/\\sin x)\\cdot \\cos x = \\cot x\\). The other options either have the wrong sign or involve unrelated trigonometric functions.",
+      "difficulty": "medium"
+    }
+  ]
+}
