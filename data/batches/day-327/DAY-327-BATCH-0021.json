@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "For the matrix \\(A = \\begin{pmatrix}2 & 3\\\\1 & 4\\end{pmatrix}\\), which of the following is the adjoint of \\(A\\)?",
+      "options": {
+        "A": "\\begin{pmatrix}4 & -1\\\\-3 & 2\\end{pmatrix}",
+        "B": "\\begin{pmatrix}4 & -3\\\\-1 & 2\\end{pmatrix}",
+        "C": "\\begin{pmatrix}2 & -3\\\\-1 & 4\\end{pmatrix}",
+        "D": "\\begin{pmatrix}4 & 3\\\\1 & 2\\end{pmatrix}"
+      },
+      "correct_option": "B",
+      "answer": "\\begin{pmatrix}4 & -3\\\\-1 & 2\\end{pmatrix}",
+      "explanation": "The adjoint of a 2×2 matrix \\(\\begin{pmatrix}a&b\\\\c&d\\end{pmatrix}\\) is \\(\\begin{pmatrix}d&-b\\\\-c&a\\end{pmatrix}\\). For \\(A\\), a=2, b=3, c=1, d=4, so the adjoint is \\(\\begin{pmatrix}4&-3\\\\-1&2\\end{pmatrix}\\). Option B matches this. The other options either swap signs incorrectly or do not follow the cofactor‑transpose rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Given \\(B = \\begin{pmatrix}1 & 2\\\\3 & 4\\end{pmatrix}\\), find \\(B^{-1}\\) using the adjoint method.",
+      "options": {
+        "A": "\\begin{pmatrix}2 & -1\\\\-1.5 & 0.5\\end{pmatrix}",
+        "B": "\\begin{pmatrix}-2 & 1\\\\1.5 & -0.5\\end{pmatrix}",
+        "C": "\\begin{pmatrix}-2 & 1\\\\1.5 & -0.5\\end{pmatrix}",
+        "D": "\\begin{pmatrix}-2 & 1\\\\1.5 & -0.5\\end{pmatrix}"
+      },
+      "correct_option": "B",
+      "answer": "\\begin{pmatrix}-2 & 1\\\\1.5 & -0.5\\end{pmatrix}",
+      "explanation": "det\\(B\\) = (1)(4) - (2)(3) = -2. The adjoint of \\(B\\) is \\(\\begin{pmatrix}4 & -2\\\\-3 & 1\\end{pmatrix}\\). Hence \\(B^{-1}=\\frac{1}{\\text{det}}\\,\\text{adj}(B)=\\frac{-1}{2}\\begin{pmatrix}4 & -2\\\\-3 & 1\\end{pmatrix}=\\begin{pmatrix}-2 & 1\\\\1.5 & -0.5\\end{pmatrix}\\). Option B is exactly this matrix; the other options have incorrect signs or values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let \\(C = \\begin{pmatrix}2 & 1\\\\5 & 3\\end{pmatrix}\\) and \\(D = \\begin{pmatrix}3 & -1\\\\-5 & 2\\end{pmatrix}\\). Which statement correctly verifies that \\(D\\) is the inverse of \\(C\\)?",
+      "options": {
+        "A": "C·D = I",
+        "B": "D·C = I",
+        "C": "Both C·D = I and D·C = I",
+        "D": "C·D = 2I"
+      },
+      "correct_option": "C",
+      "answer": "Both C·D = I and D·C = I",
+      "explanation": "Multiplying the two matrices gives \\(C D = \\begin{pmatrix}1 & 0\\\\0 & 1\\end{pmatrix}\\) and \\(D C = \\begin{pmatrix}1 & 0\\\\0 & 1\\end{pmatrix}\\). Both products equal the identity matrix, which is the required condition for \\(D\\) to be the inverse of \\(C\\). Option C states this complete verification. Options A and B are each partially correct but do not show the full two‑sided verification, and D is false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For a 3×3 square matrix \\(A\\), which of the following statements guarantees that \\(A\\) is invertible?",
+      "options": {
+        "A": "det\\(A\\) = 0",
+        "B": "det\\(A\\) \\neq 0",
+        "C": "A is symmetric",
+        "D": "A contains a zero row"
+      },
+      "correct_option": "B",
+      "answer": "det\\(A\\) \\neq 0",
+      "explanation": "A square matrix is invertible (non‑singular) if and only if its determinant is non‑zero. Hence statement B is the necessary and sufficient condition. Statement A describes a singular matrix, C is irrelevant to invertibility, and D makes the determinant zero, so the matrix would be singular.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following correctly defines a non‑singular matrix?",
+      "options": {
+        "A": "A matrix whose determinant is zero",
+        "B": "A matrix that does not have an inverse",
+        "C": "A square matrix with non‑zero determinant",
+        "D": "Any rectangular matrix"
+      },
+      "correct_option": "C",
+      "answer": "A square matrix with non‑zero determinant",
+      "explanation": "A non‑singular (invertible) matrix must be square and have a determinant different from zero. Option C captures this definition precisely. Option A describes a singular matrix, B is the opposite of the definition, and D is unrelated because invertibility is defined only for square matrices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "The adjoint of a square matrix \\(A\\) is obtained by",
+      "options": {
+        "A": "Taking the transpose of \\(A\\)",
+        "B": "Taking the matrix of cofactors of \\(A\\) and then transposing it",
+        "C": "Multiplying \\(A\\) by its determinant",
+        "D": "Replacing each entry of \\(A\\) by its minor"
+      },
+      "correct_option": "B",
+      "answer": "Taking the matrix of cofactors of \\(A\\) and then transposing it",
+      "explanation": "The adjoint (also called adjugate) of \\(A\\) is defined as the transpose of the cofactor matrix. Option B states this process. Option A describes the simple transpose, C is unrelated, and D describes the matrix of minors without sign changes and without transposition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "The inverse of a non‑singular matrix \\(A\\) can be expressed as",
+      "options": {
+        "A": "\\(A^{-1}=\\dfrac{1}{\\det A}\\,\\text{adj}(A)\\)",
+        "B": "\\(A^{-1}=\\text{adj}(A)\\,\\det A\\)",
+        "C": "\\(A^{-1}=A^{T}\\)",
+        "D": "\\(A^{-1}=\\det A\\,A\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(A^{-1}=\\dfrac{1}{\\det A}\\,\\text{adj}(A)\\)",
+      "explanation": "For a non‑singular square matrix, the inverse is given by the adjoint divided by the determinant, i.e., \\(A^{-1}=\\frac{1}{\\det A}\\,\\text{adj}(A)\\). Option A states this formula correctly. Options B, C, and D are mathematically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let \\(R = \\begin{pmatrix}0 & 1\\\\1 & 0\\end{pmatrix}\\). Which statement correctly verifies that \\(R\\) is its own inverse?",
+      "options": {
+        "A": "R·R = I",
+        "B": "R·R = R",
+        "C": "R·R = 0",
+        "D": "R·R = 2I"
+      },
+      "correct_option": "A",
+      "answer": "R·R = I",
+      "explanation": "Multiplying \\(R\\) by itself gives \\(\\begin{pmatrix}0 & 1\\\\1 & 0\\end{pmatrix}\\begin{pmatrix}0 & 1\\\\1 & 0\\end{pmatrix}=\\begin{pmatrix}1 & 0\\\\0 & 1\\end{pmatrix}=I\\). Hence \\(R\\) is its own inverse, confirming option A. The other options give incorrect products.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix \\(A = \\begin{pmatrix}2 & 1\\\\1 & 2\\end{pmatrix}\\). Which statement about its invertibility is correct?",
+      "options": {
+        "A": "A is singular and does not have an inverse.",
+        "B": "A is non‑singular and therefore has an inverse.",
+        "C": "The determinant of A is zero.",
+        "D": "The inverse of A does not exist."
+      },
+      "correct_option": "B",
+      "answer": "A is non‑singular and therefore has an inverse.",
+      "explanation": "The determinant of A is \\(2\\times2 - 1\\times1 = 3\\), which is non‑zero. A square matrix with non‑zero determinant is non‑singular and possesses an inverse. Options A and C are false because the determinant is not zero. Option D contradicts the correct property of a non‑singular matrix.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A 3\\times3 matrix has determinant equal to zero. Such a matrix is called:",
+      "options": {
+        "A": "A matrix with non‑zero determinant.",
+        "B": "A matrix whose rows are linearly independent.",
+        "C": "A matrix whose determinant is zero.",
+        "D": "A matrix that is not square."
+      },
+      "correct_option": "C",
+      "answer": "A matrix whose determinant is zero.",
+      "explanation": "When the determinant of a square matrix is zero, the matrix is singular (non‑invertible). Options A and B describe non‑singular matrices, while D is unrelated to the determinant condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "The adjoint of a matrix is obtained by simply transposing the original matrix. Is this statement true or false?",
+      "options": {
+        "A": "True – the adjoint is the transpose of the original matrix.",
+        "B": "False – the adjoint is the transpose of the cofactor matrix.",
+        "C": "True – only for symmetric matrices.",
+        "D": "False – only for diagonal matrices."
+      },
+      "correct_option": "B",
+      "answer": "False – the adjoint is the transpose of the cofactor matrix.",
+      "explanation": "The adjoint (or adjugate) of a matrix is the transpose of its cofactor matrix, not merely the transpose of the original matrix. Options A and C describe the simple transpose, which is incorrect. Option D limits the rule unnecessarily.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "Find the inverse of \\(A = \\begin{pmatrix}1 & 2\\\\3 & 4\\end{pmatrix}\\) using its adjoint.",
+      "options": {
+        "A": "[[-2, 1], [3/2, -1/2]]",
+        "B": "[[2, -1], [-3/2, 1/2]]",
+        "C": "[[-4, 2], [3, -1]]",
+        "D": "[[1, 0], [0, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[-2, 1], [3/2, -1/2]]",
+      "explanation": "Determinant of A is \\(1\\times4 - 2\\times3 = -2\\). The cofactor matrix is \\([[4, -2], [-3, 1]]\\). Transposing gives the adjoint \\([[4, -3], [-2, 1]]\\). Multiplying by \\(1/\\det = -1/2\\) yields \\([[-2, 1], [3/2, -1/2]]\\). Options B, C, and D are not the correct inverse.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Which of the following pairs of matrices are true inverses of each other?",
+      "options": {
+        "A": "A = [[1, 2], [3, 4]] and B = [[-2, 1], [3/2, -1/2]]",
+        "B": "A = [[2, 0], [0, 2]] and B = [[0.5, 0], [0, -0.5]]",
+        "C": "A = [[0, 1], [-1, 0]] and B = [[0, 1], [-1, 0]]",
+        "D": "A = [[1, 1], [1, 1]] and B = [[1, -1], [-1, 1]]"
+      },
+      "correct_option": "A",
+      "answer": "A = [[1, 2], [3, 4]] and B = [[-2, 1], [3/2, -1/2]]",
+      "explanation": "Multiplying A and B gives the identity matrix: \\([[1,2],[3,4]]\\times[[-2,1],[3/2,-1/2]] = [[1,0],[0,1]]\\). Option B is incorrect because the second matrix has a negative entry, so the product is not the identity. Option C yields \\(-I\\), not I. Option D does not satisfy \\(AB = I\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For a 3\\times3 matrix to be invertible, which condition must be satisfied?",
+      "options": {
+        "A": "Its determinant equals zero.",
+        "B": "Its determinant is non‑zero.",
+        "C": "Its trace equals zero.",
+        "D": "Its rank is less than 3."
+      },
+      "correct_option": "B",
+      "answer": "Its determinant is non‑zero.",
+      "explanation": "A square matrix is invertible (non‑singular) iff its determinant is not zero. Options A and D describe singular matrices, while C (trace) is unrelated to invertibility.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which statement correctly defines a singular matrix?",
+      "options": {
+        "A": "A singular matrix has a non‑zero determinant.",
+        "B": "A non‑singular matrix has a zero determinant.",
+        "C": "A singular matrix has a zero determinant.",
+        "D": "A non‑singular matrix is not square."
+      },
+      "correct_option": "C",
+      "answer": "A singular matrix has a zero determinant.",
+      "explanation": "Singular matrices are those whose determinant equals zero, making them non‑invertible. Options A and B invert the definitions, and D is unrelated to the determinant condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "The adjoint (adjugate) of a square matrix is:",
+      "options": {
+        "A": "The transpose of its cofactor matrix.",
+        "B": "Its inverse matrix.",
+        "C": "Its determinant.",
+        "D": "Its row‑reduced echelon form."
+      },
+      "correct_option": "A",
+      "answer": "The transpose of its cofactor matrix.",
+      "explanation": "By definition, the adjoint (or adjugate) of a matrix is obtained by taking the cofactor matrix and then transposing it. It is not the inverse, determinant, or row‑reduced form.",
+      "difficulty": "easy"
+    }
+  ]
+}

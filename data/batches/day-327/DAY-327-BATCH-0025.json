@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Given matrix A = [[1,2],[3,4]] and matrix B = [[-2,1],[1.5,-0.5]], which of the following statements correctly verifies that B is the inverse of A?",
+      "options": {
+        "A": "A · B = I",
+        "B": "A · B = 2I",
+        "C": "B · A = 0",
+        "D": "A · B = -I"
+      },
+      "correct_option": "A",
+      "answer": "A · B = I",
+      "explanation": "For B to be the inverse of A, the product A·B must equal the identity matrix I. Multiplying A and B gives [[1,2],[3,4]]·[[-2,1],[1.5,-0.5]] = [[1,0],[0,1]] = I, confirming option A. The other options give a scalar multiple of I, the zero matrix, or -I, which are incorrect for an inverse.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "For the matrix M = [[k,2],[3,4]], the matrix is invertible if and only if which condition on k holds?",
+      "options": {
+        "A": "k ≠ 1.5",
+        "B": "k ≠ 0",
+        "C": "k ≠ -2",
+        "D": "All real values of k make M invertible"
+      },
+      "correct_option": "A",
+      "answer": "k ≠ 1.5",
+      "explanation": "A square matrix is invertible when its determinant is non‑zero. det(M) = k·4 – 2·3 = 4k – 6. Setting 4k – 6 ≠ 0 gives k ≠ 6/4 = 1.5. Hence option A is correct; the other options do not reflect the determinant condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "Which of the following statements correctly defines a singular matrix?",
+      "options": {
+        "A": "A square matrix with a non‑zero determinant",
+        "B": "A square matrix whose rows are linearly independent",
+        "C": "A square matrix with zero determinant",
+        "D": "A square matrix that possesses an inverse"
+      },
+      "correct_option": "C",
+      "answer": "A square matrix with zero determinant",
+      "explanation": "A singular matrix is one whose determinant equals zero, which means it does not have an inverse. Options A, B, and D describe non‑singular matrices. Therefore, option C is the correct definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find adjoint",
+      "question": "Find the adjoint of the matrix P = [[2,3],[1,4]].",
+      "options": {
+        "A": "[[4,-3],[-1,2]]",
+        "B": "[[4,3],[1,2]]",
+        "C": "[[-4,3],[1,-2]]",
+        "D": "[[2,-1],[-3,4]]"
+      },
+      "correct_option": "A",
+      "answer": "[[4,-3],[-1,2]]",
+      "explanation": "For a 2×2 matrix [[a,b],[c,d]], the adjoint is [[d,-b],[-c,a]]. Substituting a=2, b=3, c=1, d=4 gives [[4,-3],[-1,2]], which is option A. The other options are incorrect permutations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Find inverse using adjoint",
+      "question": "The inverse of a non‑singular 2×2 matrix A can be expressed using its adjoint as:",
+      "options": {
+        "A": "A⁻¹ = (1/det A) · adj(A)",
+        "B": "A⁻¹ = adj(A) · det A",
+        "C": "A⁻¹ = det A · adj(A)",
+        "D": "A⁻¹ = adj(A) / det A"
+      },
+      "correct_option": "A",
+      "answer": "A⁻¹ = (1/det A) · adj(A)",
+      "explanation": "The correct formula for the inverse of a non‑singular matrix using its adjoint is A⁻¹ = (1/det A)·adj(A). Option A states this precisely. Options B and C multiply instead of divide, and option D, while algebraically equivalent, is not the standard notation expected here.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Verify matrix inverse",
+      "question": "Let Q = [[0,1],[-1,0]] and R = [[0,-1],[1,0]]. Which of the following confirms that R is the inverse of Q?",
+      "options": {
+        "A": "Q · R = I",
+        "B": "Q · R = -I",
+        "C": "Q · R = 0 (zero matrix)",
+        "D": "Q · R = 2I"
+      },
+      "correct_option": "A",
+      "answer": "Q · R = I",
+      "explanation": "Multiplying Q and R gives [[0,1],[-1,0]]·[[0,-1],[1,0]] = [[1,0],[0,1]] = I, confirming that R is the inverse of Q. Options B, C, and D give incorrect products, so they are not valid verifications.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Understand condition for invertibility",
+      "question": "Consider the matrix S = [[1,2],[2,4]]. Which statement about its invertibility is correct?",
+      "options": {
+        "A": "S is invertible",
+        "B": "S is not invertible",
+        "C": "S is invertible only over the complex numbers",
+        "D": "S becomes invertible if any single entry is changed"
+      },
+      "correct_option": "B",
+      "answer": "S is not invertible",
+      "explanation": "det(S) = 1·4 – 2·2 = 4 – 4 = 0, so the determinant is zero, making S singular and non‑invertible. Hence option B is correct. Changing an entry may affect invertibility, but the statement in D is not definitive, and options A and C are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01399",
+      "learning_point": "Define singular and non-singular matrices",
+      "question": "A system of equations 2x+4y=6 and 4x+8y=12 is represented by the coefficient matrix T = [[2,4],[4,8]]. What can be said about T?",
+      "options": {
+        "A": "T is non‑singular",
+        "B": "T is singular",
+        "C": "T is neither singular nor non‑singular",
+        "D": "The singularity of T cannot be determined from the given information"
+      },
+      "correct_option": "B",
+      "answer": "T is singular",
+      "explanation": "det(T) = 2·8 – 4·4 = 16 – 16 = 0, so the determinant is zero; therefore T is singular. This explains why the system has infinitely many solutions. Options A, C, and D are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}
