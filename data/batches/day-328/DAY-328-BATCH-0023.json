@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which of the following statements correctly describes the relationship between differentiability and continuity at a point?",
+      "options": {
+        "A": "If a function is differentiable at a point, then it is continuous at that point.",
+        "B": "If a function is continuous at a point, then it is differentiable at that point.",
+        "C": "Differentiability and continuity are unrelated properties.",
+        "D": "A function can be continuous everywhere but have no derivative at any point."
+      },
+      "correct_option": "A",
+      "answer": "If a function is differentiable at a point, then it is continuous at that point.",
+      "explanation": "Differentiability at a point implies the existence of the limit defining the derivative, which in turn guarantees the function’s limit equals its value there, i.e., continuity. The converse is not always true; a function may be continuous but not differentiable (e.g., |x| at 0). Hence option A is correct, while B, C and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "For the function f(x)=|x|, at which point is f not differentiable?",
+      "options": {
+        "A": "x = -2",
+        "B": "x = 0",
+        "C": "x = 1",
+        "D": "x = 2"
+      },
+      "correct_option": "B",
+      "answer": "x = 0",
+      "explanation": "The absolute value function has a sharp corner at x=0, causing the left-hand and right-hand derivatives to be -1 and +1 respectively. Since the two one‑sided limits are not equal, the derivative does not exist at x=0. At all other points the function is linear and differentiable. Therefore option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(2) for f(x)=x^2.",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "0"
+      },
+      "correct_option": "B",
+      "answer": "4",
+      "explanation": "The derivative definition gives f'(a)=lim_{h→0}[ (a+h)^2 - a^2 ]/h = lim_{h→0}[2ah + h^2]/h = lim_{h→0}[2a + h] = 2a. For a=2, f'(2)=2·2=4. Hence option B is correct; the other numbers arise from arithmetic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car’s position along a straight road is given by s(t) metres at time t seconds. The instantaneous velocity of the car at t=3 s is defined as:",
+      "options": {
+        "A": "lim_{Δt→0} [s(3+Δt)-s(3)]/Δt",
+        "B": "s(3) divided by 3",
+        "C": "Average velocity from t=0 to t=3",
+        "D": "Maximum speed reached up to t=3"
+      },
+      "correct_option": "A",
+      "answer": "lim_{Δt→0} [s(3+Δt)-s(3)]/Δt",
+      "explanation": "The derivative of the position function s(t) at a specific time gives the instantaneous velocity, which is the limit of the average velocity over an interval Δt as Δt approaches zero. Option A expresses this limit correctly; the other options describe average or unrelated quantities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements about the geometric meaning of the derivative at a point is correct?",
+      "options": {
+        "A": "It equals the slope of the tangent line to the curve at that point.",
+        "B": "It equals the y‑intercept of the tangent line at that point.",
+        "C": "It equals the curvature of the curve at that point.",
+        "D": "It equals the area under the curve up to that point."
+      },
+      "correct_option": "A",
+      "answer": "It equals the slope of the tangent line to the curve at that point.",
+      "explanation": "Geometrically, the derivative at a point is the slope of the line that just touches (is tangent to) the curve there. The y‑intercept, curvature, and area under the curve are unrelated concepts, making options B, C, and D incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f is not continuous at x = a, can f be differentiable at x = a?",
+      "options": {
+        "A": "No, because differentiability requires continuity at that point.",
+        "B": "Yes, a function can be differentiable even if it is not continuous.",
+        "C": "Differentiability and continuity are independent; one does not affect the other.",
+        "D": "Only if the function is piecewise linear at x = a."
+      },
+      "correct_option": "A",
+      "answer": "No, because differentiability requires continuity at that point.",
+      "explanation": "Differentiability at a point implies the limit defining the derivative exists, which forces the function’s limit to equal its value—i.e., continuity. Therefore a lack of continuity automatically rules out differentiability. Options B, C, and D contradict this fundamental theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Consider f(x)=|x| and g(x)=x^{1/3}. Which statement about their differentiability at x=0 is true?",
+      "options": {
+        "A": "Both f and g are differentiable at x=0.",
+        "B": "Only f is non‑differentiable at x=0.",
+        "C": "Only g is non‑differentiable at x=0.",
+        "D": "Both f and g are non‑differentiable at x=0."
+      },
+      "correct_option": "D",
+      "answer": "Both f and g are non‑differentiable at x=0.",
+      "explanation": "f(x)=|x| has a corner at 0, giving unequal one‑sided slopes, so it is not differentiable there. g(x)=x^{1/3} has derivative (1/3)x^{-2/3}, which becomes infinite at 0, so the derivative does not exist. Hence both are non‑differentiable, making option D correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the limit definition, find the derivative of f(x)=1/x at x=2.",
+      "options": {
+        "A": "-1/4",
+        "B": "-1/2",
+        "C": "1/2",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "-1/4",
+      "explanation": "f'(a)=lim_{h→0}[1/(a+h)-1/a]/h = lim_{h→0}[ -h / (a(a+h)) ] / h = -1 / a^2. For a=2, f'(2)= -1/4. Option A matches this result; the other options arise from sign or algebra errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

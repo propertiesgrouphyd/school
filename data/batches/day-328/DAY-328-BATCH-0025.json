@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Consider the following statements about differentiability. Which statement is true?",
+      "options": {
+        "A": "The function f(x)=|x| is not differentiable at x=0.",
+        "B": "The function f(x)=x^2 is not differentiable at x=2.",
+        "C": "The function f(x)=\\sin x is not differentiable at x=\\pi/2.",
+        "D": "The function f(x)=e^x is not differentiable at x=1."
+      },
+      "correct_option": "A",
+      "answer": "The function f(x)=|x| is not differentiable at x=0.",
+      "explanation": "|x| has a sharp corner at x=0, so the left‑hand and right‑hand limits of the difference quotient are not equal, making the derivative undefined there. The other functions are smooth everywhere, so they are differentiable at the indicated points.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, \\(f'(2)\\) for \\(f(x)=x^{3}\\) is:",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "16",
+        "D": "24"
+      },
+      "correct_option": "B",
+      "answer": "12",
+      "explanation": "The derivative from first principles is \\(f'(a)=\\lim_{h\\to0}\\frac{(a+h)^3-a^3}{h}=\\lim_{h\\to0}\\frac{3a^2h+3ah^2+h^3}{h}=3a^2\\). For a=2, \\(f'(2)=3\\times4=12\\). The other numbers result from incorrect algebraic manipulation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "The derivative of a function \\(f\\) at \\(x=a\\) is defined as:",
+      "options": {
+        "A": "\\(\\displaystyle\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)",
+        "B": "\\(\\displaystyle\\lim_{h\\to0}\\frac{f(a)-f(a-h)}{h}\\)",
+        "C": "\\(\\displaystyle\\frac{f(a)}{a}\\)",
+        "D": "The slope of the line joining \\((a,f(a))\\) and \\((a+1,f(a+1))\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\)",
+      "explanation": "The limit \\(\\lim_{h\\to0}\\frac{f(a+h)-f(a)}{h}\\) captures the instantaneous rate of change of \\(f\\) at \\(a\\). Option B uses a backward difference but still requires the same limit; the standard definition is the forward difference shown in A. Options C and D are unrelated to the derivative definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative \\(f'(a)\\) represents:",
+      "options": {
+        "A": "The y‑intercept of the tangent line at \\((a,f(a))\\)",
+        "B": "The slope of the tangent line to the curve at \\((a,f(a))\\)",
+        "C": "The area under the curve from 0 to a",
+        "D": "The curvature of the graph at \\(a\\)"
+      },
+      "correct_option": "B",
+      "answer": "The slope of the tangent line to the curve at \\((a,f(a))\\)",
+      "explanation": "The derivative at a point is the slope of the line that just touches the curve without crossing it – the tangent. The y‑intercept (A) is a different quantity, area (C) relates to integration, and curvature (D) involves second derivatives.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which of the following statements correctly relates differentiability and continuity at a point \\(a\\)?",
+      "options": {
+        "A": "If \\(f\\) is differentiable at \\(a\\), then \\(f\\) is continuous at \\(a\\).",
+        "B": "If \\(f\\) is continuous at \\(a\\), then \\(f\\) is differentiable at \\(a\\).",
+        "C": "Differentiability and continuity are unrelated properties.",
+        "D": "Continuity of \\(f\\) guarantees that \\(f'\\) exists everywhere."
+      },
+      "correct_option": "A",
+      "answer": "If \\(f\\) is differentiable at \\(a\\), then \\(f\\) is continuous at \\(a\\).",
+      "explanation": "Differentiability implies the limit defining the derivative exists, which forces the function values to approach \\(f(a)\\); hence the function is continuous. The converse is false (e.g., \\(|x|\\) is continuous at 0 but not differentiable). Options C and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Let \\(f(x)=\\begin{cases}|x|,&x\\le0\\\\ x,&x>0\\end{cases}.\\) At which point is \\(f\\) not differentiable?",
+      "options": {
+        "A": "x=-1",
+        "B": "x=0",
+        "C": "x=1",
+        "D": "f is differentiable everywhere"
+      },
+      "correct_option": "B",
+      "answer": "x=0",
+      "explanation": "At \\(x=0\\) the left‑hand derivative is \\(-1\\) (from \\(|x|\\)) and the right‑hand derivative is \\(+1\\) (from \\(x\\)), so the derivatives do not match. Hence \\(f\\) is not differentiable at 0. At other points the function is linear, so it is differentiable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the limit definition, find \\(\\displaystyle\\frac{d}{dx}\\left(\\frac{1}{x}\\right)\\) at \\(x=2\\).",
+      "options": {
+        "A": "-\\frac{1}{2}",
+        "B": "-\\frac{1}{4}",
+        "C": "\\frac{1}{4}",
+        "D": "\\frac{1}{2}"
+      },
+      "correct_option": "B",
+      "answer": "-\\frac{1}{4}",
+      "explanation": "\\(\\frac{d}{dx}\\left(\\frac{1}{x}\\right)=\\lim_{h\\to0}\\frac{\\frac{1}{x+h}-\\frac{1}{x}}{h}=\\lim_{h\\to0}\\frac{-h}{x(x+h)h}= -\\frac{1}{x^{2}}.\\) At \\(x=2\\) this equals \\(-1/4\\). The other options arise from sign or algebra errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car travels according to \\(s(t)=5t^{2}+3t\\) metres, where \\(t\\) is in seconds. According to the definition of derivative, the instantaneous speed of the car at \\(t=4\\) s is:",
+      "options": {
+        "A": "43 \\text{ m/s}",
+        "B": "40 \\text{ m/s}",
+        "C": "45 \\text{ m/s}",
+        "D": "38 \\text{ m/s}"
+      },
+      "correct_option": "A",
+      "answer": "43 \\text{ m/s}",
+      "explanation": "The instantaneous speed is the derivative \\(s'(t)=10t+3\\). Substituting \\(t=4\\) gives \\(10\\times4+3=43\\) m/s. Options B, C, D result from arithmetic mistakes.",
+      "difficulty": "medium"
+    }
+  ]
+}

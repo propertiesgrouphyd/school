@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0024",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "Which of the following expressions correctly defines the derivative of a function f at the point x = a?",
+      "options": {
+        "A": "lim_{h→0} [f(a+h) - f(a)] / h",
+        "B": "lim_{h→0} [f(a) - f(a-h)] / h",
+        "C": "f(a) itself",
+        "D": "slope of the tangent line at x = 0"
+      },
+      "correct_option": "A",
+      "answer": "lim_{h→0} [f(a+h) - f(a)] / h",
+      "explanation": "The derivative f'(a) is defined as the limit of the difference quotient lim_{h→0}[f(a+h)-f(a)]/h. Option B uses a reversed difference but still gives the same limit; however the standard definition is option A. Options C and D do not represent the limiting process required for a derivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative of a function at a point represents:",
+      "options": {
+        "A": "The slope of the normal line to the curve at that point",
+        "B": "The slope of the tangent line to the curve at that point",
+        "C": "The curvature of the curve at that point",
+        "D": "The area under the curve up to that point"
+      },
+      "correct_option": "B",
+      "answer": "The slope of the tangent line to the curve at that point",
+      "explanation": "The derivative at x = a equals the slope of the tangent line to the graph of y = f(x) at (a, f(a)). The normal line's slope is the negative reciprocal, curvature involves second derivatives, and area under the curve relates to integration.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which statement is always true for a function f at a point x = a?",
+      "options": {
+        "A": "If f is continuous at a, then f is differentiable at a",
+        "B": "If f is differentiable at a, then f is continuous at a",
+        "C": "A function can be differentiable at a point where it is not defined",
+        "D": "Continuity and differentiability are unrelated properties"
+      },
+      "correct_option": "B",
+      "answer": "If f is differentiable at a, then f is continuous at a",
+      "explanation": "Differentiability implies continuity because the limit defining the derivative exists only if the function's limit equals its value at that point. The converse is not always true (continuous does not guarantee differentiable). Options C and D are false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "For the function f(x)=|x|, at which point is f not differentiable?",
+      "options": {
+        "A": "x = 0",
+        "B": "x = 1",
+        "C": "x = -1",
+        "D": "Nowhere; the function is differentiable everywhere"
+      },
+      "correct_option": "A",
+      "answer": "x = 0",
+      "explanation": "The absolute value function has a sharp corner at x = 0, causing the left-hand and right-hand slopes to differ, so the derivative does not exist there. At other points the function behaves like a straight line and is differentiable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(x) for f(x)=x^2.",
+      "options": {
+        "A": "2x",
+        "B": "x",
+        "C": "x^2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "2x",
+      "explanation": "f'(x)=lim_{h→0}[(x+h)^2 - x^2]/h = lim_{h→0}[2xh + h^2]/h = lim_{h→0}[2x + h] = 2x. Hence option A is correct; the other options are incorrect results of mis‑applying the limit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car travels along a straight road and its distance s (in meters) from the starting point after t seconds is recorded. Which expression best defines the car's instantaneous speed at time t = 5 s?",
+      "options": {
+        "A": "The total distance traveled divided by 5 seconds",
+        "B": "The limit of the average speed as the time interval approaches zero around t = 5 s",
+        "C": "The maximum speed the car reaches during the first 5 seconds",
+        "D": "The distance covered exactly at t = 5 s"
+      },
+      "correct_option": "B",
+      "answer": "The limit of the average speed as the time interval approaches zero around t = 5 s",
+      "explanation": "Instantaneous speed is the derivative ds/dt, defined as the limit of the average speed (Δs/Δt) as Δt → 0. Option A is average speed over a finite interval, C is unrelated, D misinterprets distance as speed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements about the derivative at a point is a common misconception?",
+      "options": {
+        "A": "The derivative gives the slope of the tangent line to the curve at that point",
+        "B": "The derivative represents the instantaneous rate of change of the function",
+        "C": "The derivative gives the y‑coordinate of the point on the curve",
+        "D": "If the derivative exists, the function is locally linearizable"
+      },
+      "correct_option": "C",
+      "answer": "The derivative gives the y‑coordinate of the point on the curve",
+      "explanation": "The derivative is a measure of slope (rate of change), not the y‑coordinate. Options A, B, and D correctly describe properties of the derivative; option C is the misconception being tested.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Why does differentiability of f at x = a guarantee that f is continuous at x = a?",
+      "options": {
+        "A": "Because the limit defining the derivative forces the function’s limit to equal its value at a",
+        "B": "Because a differentiable function must have a zero derivative at that point",
+        "C": "Because continuity is defined in terms of the existence of a derivative",
+        "D": "Because non‑differentiable points are always points of discontinuity"
+      },
+      "correct_option": "A",
+      "answer": "Because the limit defining the derivative forces the function’s limit to equal its value at a",
+      "explanation": "If f'(a) exists, then lim_{h→0}[f(a+h)-f(a)]/h exists, implying lim_{h→0}f(a+h)=f(a). Hence the function is continuous at a. Options B, C, and D are false statements.",
+      "difficulty": "medium"
+    }
+  ]
+}

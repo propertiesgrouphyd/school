@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-328-65",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Given the function f(x)=x^2+3x, find f'(2) using the definition of derivative (first principles).",
+      "options": {
+        "A": "5",
+        "B": "7",
+        "C": "9",
+        "D": "11"
+      },
+      "correct_option": "B",
+      "answer": "7",
+      "explanation": "Using the definition, f'(x)=lim_{h→0}[f(x+h)-f(x)]/h = lim_{h→0}[(x+h)^2+3(x+h)- (x^2+3x)]/h = lim_{h→0}[2xh+h^2+3h]/h = 2x+3. Substituting x=2 gives f'(2)=2·2+3=7. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-328-66",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "A car’s position along a straight road is given by s(t)=5t^2-3t+2 (meters). Which statement correctly defines the derivative of s at time t?",
+      "options": {
+        "A": "The instantaneous velocity of the car at time t.",
+        "B": "The average velocity of the car over a time interval.",
+        "C": "The limit of [s(t+h)-s(t)]/h as h approaches zero.",
+        "D": "The slope of the secant line joining (t, s(t)) and (t+1, s(t+1))."
+      },
+      "correct_option": "C",
+      "answer": "The limit of [s(t+h)-s(t)]/h as h approaches zero.",
+      "explanation": "The derivative of a function at a point is defined as the limit of the difference quotient: f'(t)=lim_{h→0}[f(t+h)-f(t)]/h. Option C states this definition exactly. Option A describes the physical interpretation (instantaneous velocity) but is not the formal definition. Options B and D describe average or secant concepts, not the limit definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-328-67",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements about the derivative of y=f(x) at x=a is correct?",
+      "options": {
+        "A": "It equals the slope of the tangent line to the curve at (a, f(a)).",
+        "B": "It equals the y‑coordinate of the point (a, f(a)).",
+        "C": "It equals the x‑coordinate a.",
+        "D": "It equals the area under the curve from 0 to a."
+      },
+      "correct_option": "A",
+      "answer": "It equals the slope of the tangent line to the curve at (a, f(a)).",
+      "explanation": "Geometrically, the derivative at a point is the slope of the tangent line to the graph at that point. The other options confuse the derivative with the function’s value, the x‑coordinate, or an integral concept, which are common misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-328-68",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f is differentiable at x = a, which of the following must be true?",
+      "options": {
+        "A": "f is continuous at x = a.",
+        "B": "f has a limit at x = a but may be discontinuous there.",
+        "C": "f is not continuous at x = a.",
+        "D": "None of the above."
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at x = a.",
+      "explanation": "Differentiability implies continuity. The limit defining the derivative exists only if the function does not jump at that point, guaranteeing continuity. Options B and C contradict this theorem, and D is therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-328-69",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Which of the following functions is NOT differentiable at x = 0?",
+      "options": {
+        "A": "f(x) = x^3",
+        "B": "f(x) = |x|",
+        "C": "f(x) = sin x",
+        "D": "f(x) = x^2 + 1"
+      },
+      "correct_option": "B",
+      "answer": "f(x) = |x|",
+      "explanation": "The absolute value function has a cusp at x = 0, causing the left‑hand and right‑hand derivatives to differ, so it is not differentiable there. The other functions are smooth polynomials or trigonometric functions, all differentiable at 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-328-70",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(2) for f(x)=1/x.",
+      "options": {
+        "A": "-0.5",
+        "B": "-0.25",
+        "C": "0.25",
+        "D": "0.5"
+      },
+      "correct_option": "B",
+      "answer": "-0.25",
+      "explanation": "f'(x)=lim_{h→0}[1/(x+h)-1/x]/h = lim_{h→0}[ -h / (x(x+h)h) ] = -1/x^2. Substituting x=2 gives -1/4 = -0.25. Option B matches this value; the other options arise from sign or arithmetic mistakes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-328-71",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "The derivative of a function f at a point x = a is defined as:",
+      "options": {
+        "A": "The limit of [f(a+h)-f(a)]/h as h approaches zero.",
+        "B": "The integral of f from 0 to a.",
+        "C": "The area under the curve of f between a and a+1.",
+        "D": "The second derivative of f at a."
+      },
+      "correct_option": "A",
+      "answer": "The limit of [f(a+h)-f(a)]/h as h approaches zero.",
+      "explanation": "The formal definition of the derivative is the limit of the difference quotient as the increment h tends to zero. Options B, C, and D describe unrelated concepts (integration, area, second derivative).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-328-72",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Geometrically, the derivative of y = f(x) at x = a represents:",
+      "options": {
+        "A": "The slope of the tangent line to the curve at (a, f(a)).",
+        "B": "The y‑intercept of the curve.",
+        "C": "The curvature of the curve at that point.",
+        "D": "The x‑intercept of the tangent line."
+      },
+      "correct_option": "A",
+      "answer": "The slope of the tangent line to the curve at (a, f(a)).",
+      "explanation": "The derivative gives the instantaneous rate of change, which is visualized as the slope of the tangent line at the point of contact. The other options describe different geometric features that are not represented by the derivative.",
+      "difficulty": "easy"
+    }
+  ]
+}

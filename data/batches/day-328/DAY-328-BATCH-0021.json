@@ -1,0 +1,150 @@
+{
+  "day": 328,
+  "batch_id": "DAY-328-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "Which of the following statements correctly describes the geometric meaning of the derivative f'(a)?",
+      "options": {
+        "A": "It equals the slope of the tangent line to the curve y = f(x) at x = a.",
+        "B": "It gives the y‑intercept of the tangent line at x = a.",
+        "C": "It represents the area under the curve in a small neighbourhood of a.",
+        "D": "It measures the curvature of the curve at x = a."
+      },
+      "correct_option": "A",
+      "answer": "It equals the slope of the tangent line to the curve y = f(x) at x = a.",
+      "explanation": "The derivative at a point is defined as the limit of the difference quotient, which geometrically is the slope of the tangent line to the graph at that point. The other options describe unrelated concepts: the y‑intercept is not given by the derivative, area under the curve relates to integration, and curvature involves second derivatives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "If a function f is differentiable at x = c, which statement must always be true?",
+      "options": {
+        "A": "f is continuous at x = c.",
+        "B": "f attains a local maximum at x = c.",
+        "C": "f is increasing in a neighbourhood of x = c.",
+        "D": "The second derivative f''(c) exists."
+      },
+      "correct_option": "A",
+      "answer": "f is continuous at x = c.",
+      "explanation": "Differentiability implies continuity because the limit defining the derivative exists only if the function does not jump at that point. The other statements are not necessary: a differentiable function may have neither a maximum nor be monotonic there, and the second derivative may fail to exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "Which of the following functions is NOT differentiable at the point indicated?",
+      "options": {
+        "A": "f(x) = x^2 at x = 2",
+        "B": "g(x) = |x| at x = 0",
+        "C": "h(x) = sin x at x = π",
+        "D": "k(x) = x^{1/3} at x = 0"
+      },
+      "correct_option": "B",
+      "answer": "g(x) = |x| at x = 0",
+      "explanation": "The absolute value function has a sharp corner at x = 0, so the left‑hand and right‑hand slopes are -1 and +1, making the derivative undefined there. The other functions are smooth everywhere, including the points mentioned.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Calculate derivatives from first principles",
+      "question": "Using the definition of derivative, find f'(x) for f(x) = 3x^2 + 2.",
+      "options": {
+        "A": "3x",
+        "B": "6x",
+        "C": "9x^2",
+        "D": "6x^2 + 2"
+      },
+      "correct_option": "B",
+      "answer": "6x",
+      "explanation": "f'(x) = lim_{h→0} [(3(x+h)^2 + 2) - (3x^2 + 2)]/h = lim_{h→0} [3(2xh + h^2)]/h = lim_{h→0} (6x + 3h) = 6x. Options A, C, and D are incorrect algebraic results.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Define derivative",
+      "question": "What is the formal definition of the derivative of a function f at a point a?",
+      "options": {
+        "A": "f'(a) = lim_{h→0} [f(a+h) - f(a)] / h, provided the limit exists.",
+        "B": "f'(a) = f(a) / a, for a ≠ 0.",
+        "C": "f'(a) = the area under the curve from 0 to a.",
+        "D": "f'(a) = the second derivative of f at a."
+      },
+      "correct_option": "A",
+      "answer": "f'(a) = lim_{h→0} [f(a+h) - f(a)] / h, provided the limit exists.",
+      "explanation": "The derivative is defined as the limit of the difference quotient as the increment h approaches zero. Options B, C, and D describe unrelated concepts (average rate, integration, and second derivative).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Understand derivative geometrically",
+      "question": "On the graph of y = f(x), the derivative f'(c) at x = c represents:",
+      "options": {
+        "A": "The y‑coordinate of the point on the curve at x = c.",
+        "B": "The slope of the tangent line to the curve at x = c.",
+        "C": "The distance from the origin to the point (c, f(c)).",
+        "D": "The curvature of the curve at x = c."
+      },
+      "correct_option": "B",
+      "answer": "The slope of the tangent line to the curve at x = c.",
+      "explanation": "Geometrically, the derivative gives the instantaneous rate of change, which is visualized as the slope of the tangent line at the point of contact. The other options describe different geometric quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Relate differentiability to continuity",
+      "question": "Which statement correctly distinguishes continuity from differentiability?",
+      "options": {
+        "A": "Every continuous function is differentiable, but not every differentiable function is continuous.",
+        "B": "Every differentiable function is continuous, but a continuous function need not be differentiable.",
+        "C": "Continuity and differentiability are equivalent properties for all functions.",
+        "D": "A function can be differentiable at a point where it is not defined."
+      },
+      "correct_option": "B",
+      "answer": "Every differentiable function is continuous, but a continuous function need not be differentiable.",
+      "explanation": "Differentiability implies continuity because the limit defining the derivative requires the function to be continuous. However, a function can be continuous yet have points (like cusps or corners) where it is not differentiable. Options A and C are false, and D is impossible because differentiability requires the function to be defined at the point.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01404",
+      "learning_point": "Identify non-differentiable points",
+      "question": "For the function f(x) = |x|, at which point is f not differentiable?",
+      "options": {
+        "A": "x = -1",
+        "B": "x = 0",
+        "C": "x = 2",
+        "D": "f is differentiable everywhere"
+      },
+      "correct_option": "B",
+      "answer": "x = 0",
+      "explanation": "The absolute value function has a sharp corner at x = 0, causing the left‑hand derivative (-1) and right‑hand derivative (+1) to differ, so the derivative does not exist there. At all other points the function behaves like a straight line and is differentiable.",
+      "difficulty": "easy"
+    }
+  ]
+}
