@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-73",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following statements correctly defines the determinant of a square matrix?",
+      "options": {
+        "A": "A scalar value that is computed from the elements of a square matrix and indicates whether the matrix is invertible.",
+        "B": "A vector that represents the rows of a matrix.",
+        "C": "The sum of the diagonal elements of a matrix.",
+        "D": "The product of the eigenvalues of a non‑square matrix."
+      },
+      "correct_option": "A",
+      "answer": "A scalar value that is computed from the elements of a square matrix and indicates whether the matrix is invertible.",
+      "explanation": "The determinant is a single number (scalar) obtained from a square matrix; it tells us if the matrix has an inverse (non‑zero determinant). Option B describes a vector, not a scalar. Option C is the trace, not the determinant. Option D mentions eigenvalues of a non‑square matrix, which is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-74",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the matrix \\(\\begin{bmatrix}1&2&3\\\\0&4&5\\\\1&0&6\\end{bmatrix}\\).",
+      "options": {
+        "A": "22",
+        "B": "24",
+        "C": "20",
+        "D": "26"
+      },
+      "correct_option": "A",
+      "answer": "22",
+      "explanation": "Using cofactor expansion along the first row: \\(1(4\\cdot6-5\\cdot0)-2(0\\cdot6-5\\cdot1)+3(0\\cdot0-4\\cdot1)=24+10-12=22\\). Hence the determinant is 22. The other options are common arithmetic mistakes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-75",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "The determinant of \\(A=\\begin{bmatrix}0&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix}\\) is 3. If the second and third rows of \\(A\\) are interchanged, what is the determinant of the new matrix?",
+      "options": {
+        "A": "-3",
+        "B": "3",
+        "C": "6",
+        "D": "-6"
+      },
+      "correct_option": "A",
+      "answer": "-3",
+      "explanation": "Swapping two rows changes the sign of the determinant while keeping its magnitude unchanged. Original determinant = 3, so after swapping rows it becomes -3. Options B, C, D ignore the sign change or double the magnitude.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-76",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "For the matrix \\(B=\\begin{bmatrix}2&1&3\\\\0&4&5\\\\6&7&8\\end{bmatrix}\\), what is the minor of the element \\(b_{2,3}\\) (second row, third column)?",
+      "options": {
+        "A": "8",
+        "B": "-8",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "8",
+      "explanation": "Delete row 2 and column 3 to obtain \\(\\begin{bmatrix}2&1\\\\6&7\\end{bmatrix}\\). Its determinant is \\(2\\times7-1\\times6=14-6=8\\). The other options arise from sign errors or mis‑selecting rows/columns.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-77",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate cofactors",
+      "question": "Given \\(C=\\begin{bmatrix}1&2&3\\\\0&4&5\\\\6&7&8\\end{bmatrix}\\), what is the cofactor of the element \\(c_{1,2}\\) (first row, second column)?",
+      "options": {
+        "A": "-30",
+        "B": "30",
+        "C": "-15",
+        "D": "15"
+      },
+      "correct_option": "B",
+      "answer": "30",
+      "explanation": "Minor of \\(c_{1,2}\\) is det\\(\\begin{bmatrix}0&5\\\\6&8\\end{bmatrix}=0\\times8-5\\times6=-30\\). Cofactor = \\((-1)^{1+2}\\)·minor = \\(-1\\)·(-30)=30. Many forget the sign factor, leading to option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-78",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Expand determinants",
+      "question": "If \\(D=\\begin{bmatrix}a&b&c\\\\d&e&f\\\\g&h&i\\end{bmatrix}\\), which expression correctly represents \\(\\det D\\) when expanded along the first column?",
+      "options": {
+        "A": "a(ei-fh) - d(bi-ch) + g(bh-ce)",
+        "B": "a(ei-fh) + d(bi-ch) + g(bh-ce)",
+        "C": "-a(ei-fh) + d(bi-ch) - g(bh-ce)",
+        "D": "a(ei-fh) - d(bi-ch) - g(bh-ce)"
+      },
+      "correct_option": "A",
+      "answer": "a(ei-fh) - d(bi-ch) + g(bh-ce)",
+      "explanation": "Cofactor expansion along the first column uses signs \\((+,-,+)\\) for rows 1,2,3 respectively. Hence the expression is \\(aC_{11} - dC_{21} + gC_{31}\\) where \\(C_{ij}\\) are the corresponding minors, giving option A. Options B, C, D have incorrect sign patterns.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-327-79",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Consider the following statements:\nI. The determinant of a matrix gives the scaling factor of area (or volume) when the linear transformation represented by the matrix is applied.\nII. The determinant of a matrix is always equal to the sum of its diagonal entries.\nWhich of the above statements is correct?",
+      "options": {
+        "A": "Both I and II are correct.",
+        "B": "Only I is correct.",
+        "C": "Only II is correct.",
+        "D": "Neither I nor II is correct."
+      },
+      "correct_option": "B",
+      "answer": "Only I is correct.",
+      "explanation": "Statement I is true: the absolute value of the determinant measures how a linear transformation scales area (2‑D) or volume (3‑D). Statement II confuses determinant with trace; they are generally different. Therefore only statement I is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-327-80",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the matrix \\(\\begin{bmatrix}2&-1&3\\\\4&0&5\\\\-2&1&6\\end{bmatrix}\\).",
+      "options": {
+        "A": "36",
+        "B": "-36",
+        "C": "30",
+        "D": "42"
+      },
+      "correct_option": "A",
+      "answer": "36",
+      "explanation": "Expanding along the first row:\n\\(2\\cdot\\det\\begin{bmatrix}0&5\\\\1&6\\end{bmatrix} - (-1)\\cdot\\det\\begin{bmatrix}4&5\\\\-2&6\\end{bmatrix} + 3\\cdot\\det\\begin{bmatrix}4&0\\\\-2&1\\end{bmatrix}\\)\n= \\(2(0\\cdot6-5\\cdot1) + 1(4\\cdot6-5\\cdot(-2)) + 3(4\\cdot1-0\\cdot(-2))\\)\n= \\(2(-5) + 1(24+10) + 3(4)\\) = \\(-10 + 34 + 12\\) = 36.\nThus the determinant is 36. The other options result from sign or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

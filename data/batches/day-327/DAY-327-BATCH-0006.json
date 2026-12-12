@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate cofactors",
+      "question": "For the matrix \\[ \\begin{pmatrix} 2 & -1 & 3 \\\\ 0 & 4 & 5 \\\\ -2 & 1 & 0 \\end{pmatrix} \\], what is the cofactor C_{12} of the element a_{12}?",
+      "options": {
+        "A": "-10",
+        "B": "10",
+        "C": "-5",
+        "D": "5"
+      },
+      "correct_option": "A",
+      "answer": "-10",
+      "explanation": "The minor M_{12} is the determinant of \\[ \\begin{pmatrix} 0 & 5 \\\\ -2 & 0 \\end{pmatrix} \\] = 0·0 - 5·(-2) = 10. The cofactor C_{12}=(-1)^{1+2}·M_{12}= -1·10 = -10. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Expand determinants",
+      "question": "Given the matrix \\[ \\begin{pmatrix} 2 & -1 & 3 \\\\ 0 & 4 & 5 \\\\ -2 & 1 & 0 \\end{pmatrix} \\], when expanding its determinant along the first row, what is the term corresponding to the element a_{13}?",
+      "options": {
+        "A": "24",
+        "B": "-24",
+        "C": "8",
+        "D": "-8"
+      },
+      "correct_option": "A",
+      "answer": "24",
+      "explanation": "The cofactor C_{13}=(-1)^{1+3}·det\\[ \\begin{pmatrix} 0 & 4 \\\\ -2 & 1 \\end{pmatrix} \\]=1·(0·1-4·(-2))=8. The term is a_{13}·C_{13}=3·8=24, so option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following best defines the determinant of a square matrix?",
+      "options": {
+        "A": "A scalar value computed from a square matrix that indicates whether the matrix is invertible and represents the scaling factor for area or volume.",
+        "B": "A vector obtained by adding all the entries of a square matrix.",
+        "C": "The sum of the diagonal elements of a square matrix.",
+        "D": "A matrix obtained by transposing the original matrix."
+      },
+      "correct_option": "A",
+      "answer": "A scalar value computed from a square matrix that indicates whether the matrix is invertible and represents the scaling factor for area or volume.",
+      "explanation": "The determinant is a single number (scalar) associated with a square matrix. It tells us if the matrix is invertible (non‑zero determinant) and measures how the linear transformation scales area (in 2‑D) or volume (in higher dimensions). Options B, C, and D describe different concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the 3×3 matrix \\[ \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & 1 & 4 \\\\ 5 & 6 & 0 \\end{pmatrix} \\].",
+      "options": {
+        "A": "1",
+        "B": "-1",
+        "C": "0",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "Using cofactor expansion along the first row: \\(1·(1·0-4·6) - 2·(0·0-4·5) + 3·(0·6-1·5) = 1·(-24) - 2·(-20) + 3·(-5) = -24 + 40 - 15 = 1\\). Hence the determinant is 1, option A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "If det(A)=4 and det(B)= -3, what is det(AB^{T})?",
+      "options": {
+        "A": "-12",
+        "B": "12",
+        "C": "-7",
+        "D": "7"
+      },
+      "correct_option": "A",
+      "answer": "-12",
+      "explanation": "Property: det(AB^{T}) = det(A)·det(B^{T}). Since det(B^{T}) = det(B), we have det(AB^{T}) = 4·(-3) = -12. Option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "For the matrix \\[ \\begin{pmatrix} 1 & 2 & 3 \\\\ 0 & -1 & 4 \\\\ 5 & 6 & 0 \\end{pmatrix} \\], what is the minor of the element a_{23} (row 2, column 3)?",
+      "options": {
+        "A": "-4",
+        "B": "4",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-4",
+      "explanation": "Delete row 2 and column 3; the remaining 2×2 matrix is \\[ \\begin{pmatrix} 1 & 2 \\\\ 5 & 6 \\end{pmatrix} \\]. Its determinant is 1·6 - 2·5 = 6 - 10 = -4. Hence the minor is -4, option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate cofactors",
+      "question": "True or false: The cofactor of an element in a matrix is always equal to its minor.",
+      "options": {
+        "A": "True",
+        "B": "False, because a cofactor includes a sign factor (‑1)^{i+j} multiplied by the minor.",
+        "C": "False, because cofactors are only defined for diagonal elements.",
+        "D": "False, because minors are only defined for square matrices."
+      },
+      "correct_option": "B",
+      "answer": "False, because a cofactor includes a sign factor (‑1)^{i+j} multiplied by the minor.",
+      "explanation": "A cofactor C_{ij}=(-1)^{i+j}·M_{ij}, where M_{ij} is the minor. The extra sign factor makes the cofactor differ from the minor when i+j is odd. Therefore the statement is false; option B explains the reason.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Expand determinants",
+      "question": "For the matrix \\[ \\begin{pmatrix} 2 & -1 & 3 \\\\ 0 & 4 & 5 \\\\ -2 & 1 & 0 \\end{pmatrix} \\], which of the following expressions correctly represents the expansion of its determinant along the third column?",
+      "options": {
+        "A": "a_{13}C_{13} + a_{23}C_{23} + a_{33}C_{33}",
+        "B": "3·8 + 5·0 + 0·8",
+        "C": "3·8 + 5·8 + 0·8",
+        "D": "3·8 – 5·0 + 0·8"
+      },
+      "correct_option": "B",
+      "answer": "3·8 + 5·0 + 0·8",
+      "explanation": "Cofactors for the third column are: C_{13}=8, C_{23}=0, C_{33}=8 (computed from the corresponding minors with sign factors). The expansion is a_{13}C_{13}+a_{23}C_{23}+a_{33}C_{33}=3·8 + 5·0 + 0·8. Option B gives this exact expression.",
+      "difficulty": "medium"
+    }
+  ]
+}
