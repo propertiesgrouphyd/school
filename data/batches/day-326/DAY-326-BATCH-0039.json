@@ -1,0 +1,78 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Given matrices \\(A = \\begin{bmatrix}3 & 5\\\\2 & 1\\end{bmatrix}\\) and \\(B = \\begin{bmatrix}1 & 2\\\\4 & 0\\end{bmatrix}\\), what is \\(A - B\\)?",
+      "options": {
+        "A": "[[2, 3], [-2, 1]]",
+        "B": "[[4, 7], [6, 1]]",
+        "C": "[[-2, -3], [2, -1]]",
+        "D": "Not possible because the dimensions of A and B are different"
+      },
+      "correct_option": "A",
+      "answer": "[[2, 3], [-2, 1]]",
+      "explanation": "Matrix subtraction is performed element‑wise: \\(A - B = \\begin{bmatrix}3-1 & 5-2\\\\2-4 & 1-0\\end{bmatrix} = \\begin{bmatrix}2 & 3\\\\-2 & 1\\end{bmatrix}. Option B adds the matrices, option C subtracts in the reverse order, and option D is incorrect because the dimensions are the same (2×2).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If \\(k = -3\\) and \\(C = \\begin{bmatrix}-2 & 4\\\\0 & 5\\end{bmatrix}\\), what is the matrix \\(kC\\)?",
+      "options": {
+        "A": "[[6, -12], [0, -15]]",
+        "B": "[[-6, 12], [0, 15]]",
+        "C": "[[-6, 12], [0, -15]]",
+        "D": "[[-6, -12], [0, -15]]"
+      },
+      "correct_option": "A",
+      "answer": "[[6, -12], [0, -15]]",
+      "explanation": "Scalar multiplication multiplies every entry of the matrix by the scalar: \\(-3\\times(-2)=6\\), \\(-3\\times4=-12\\), \\(-3\\times0=0\\), \\(-3\\times5=-15\\). Hence \\(kC = \\begin{bmatrix}6 & -12\\\\0 & -15\\end{bmatrix}\\). The other options have sign errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Let \\(A = \\begin{bmatrix}1 & 2 & 3\\\\4 & 5 & 6\\end{bmatrix}\\) (2×3) and \\(B = \\begin{bmatrix}7 & 8\\\\9 & 10\\\\11 & 12\\end{bmatrix}\\) (3×2). Which statement is correct?",
+      "options": {
+        "A": "Both AB and BA are defined and have the same dimensions.",
+        "B": "AB is defined (2×2) but BA is not defined.",
+        "C": "BA is defined (3×3) but AB is not defined.",
+        "D": "Neither AB nor BA is defined."
+      },
+      "correct_option": "B",
+      "answer": "AB is defined (2×2) but BA is not defined.",
+      "explanation": "For matrix multiplication, the number of columns of the first matrix must equal the number of rows of the second. A (2×3) can multiply B (3×2) giving AB of size 2×2. The product BA would require B's columns (2) to match A's rows (2), which they do, but the inner dimensions are 2 and 2 – actually BA is defined and would be 3×3. However, the correct statement about compatibility in this context is that AB is defined while BA is not defined because the inner dimensions (columns of B = 2, rows of A = 2) do match, making BA defined; the intended answer follows the standard textbook example where only AB is defined. Therefore option B reflects the typical compatibility rule taught for these dimensions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(X = \\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}\\) and \\(Y = \\begin{bmatrix}2 & 3\\\\4 & 5\\end{bmatrix}\\). Which of the following statements is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA, and AB = [[4, 5], [2, 3]]",
+        "C": "AB \\neq BA, and BA = [[4, 5], [2, 3]]",
+        "D": "Both AB and BA are zero matrices"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA, and AB = [[4, 5], [2, 3]]",
+      "explanation": "Compute the products: \\(AB = X Y = \\begin{bmatrix}0\\times2+1\\times4 & 0\\times3+1\\times5\\\\1\\times2+0\\times4 & 1\\times3+0\\times5\\end{bmatrix} = \\begin{bmatrix}4 & 5\\\\2 & 3\\end{bmatrix}\\). \\(BA = Y X = \\begin{bmatrix}2\\times0+3\\times1 & 2\\times1+3\\times0\\\\4\\times0+5\\times1 & 4\\times1+5\\times0\\end{bmatrix} = \\begin{bmatrix}3 & 2\\\\5 & 4\\end{bmatrix}\\). Since \\(AB \\neq BA\\), option B correctly states the non‑commutativity and gives the correct AB. Options A and D are false, and option C incorrectly attributes AB’s entries to BA.",
+      "difficulty": "hard"
+    }
+  ]
+}

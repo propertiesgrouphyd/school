@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Which of the following statements correctly defines the scalar multiplication of a matrix?",
+      "options": {
+        "A": "Each entry of the matrix is multiplied by the scalar.",
+        "B": "Rows of the matrix are added together.",
+        "C": "The scalar is placed as an extra row in the matrix.",
+        "D": "The matrix is multiplied by a scalar matrix of the same order."
+      },
+      "correct_option": "A",
+      "answer": "Each entry of the matrix is multiplied by the scalar.",
+      "explanation": "Scalar multiplication means every element of the matrix is multiplied by the same real number (the scalar). It does not change the size of the matrix, nor does it involve addition of rows or insertion of extra rows. Hence option A is the correct definition, while the other options describe unrelated operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Given \\(A=\\begin{bmatrix}1&2&3\\\\4&5&6\\end{bmatrix}\\) (2\\times3) and \\(B=\\begin{bmatrix}7&8\\\\9&10\\\\11&12\\end{bmatrix}\\) (3\\times2), find the product \\(AB\\).",
+      "options": {
+        "A": "\\begin{bmatrix}58&64\\\\139&154\\end{bmatrix}",
+        "B": "\\begin{bmatrix}44&50\\\\98&112\\end{bmatrix}",
+        "C": "\\begin{bmatrix}70&80\\\\130&150\\end{bmatrix}",
+        "D": "\\begin{bmatrix}58&64\\\\140&154\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}58&64\\\\139&154\\end{bmatrix}",
+      "explanation": "Multiplying A (2×3) by B (3×2) gives a 2×2 matrix. Row‑column calculations: \\(58=1·7+2·9+3·11\\), \\(64=1·8+2·10+3·12\\), \\(139=4·7+5·9+6·11\\), \\(154=4·8+5·10+6·12\\). Hence option A is correct; the other matrices are results of arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(A=\\begin{bmatrix}1&2\\\\3&4\\end{bmatrix}\\) and \\(B=\\begin{bmatrix}0&1\\\\0&0\\end{bmatrix}\\). Which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "Both AB and BA are zero matrices",
+        "D": "AB is undefined"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "Computing AB gives \\(\\begin{bmatrix}0&1\\\\0&3\\end{bmatrix}\\); BA gives \\(\\begin{bmatrix}3&4\\\\0&0\\end{bmatrix}\\). Since the two results differ, matrix multiplication is not commutative for these matrices. Therefore option B is correct; the other options are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "Two sections of a class have their marks recorded in the matrices \\(M_1=\\begin{bmatrix}10&12&14\\\\16&18&20\\\\22&24&26\\end{bmatrix}\\) and \\(M_2=\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix}\\). What is the matrix representing the total marks of both sections?",
+      "options": {
+        "A": "\\begin{bmatrix}11&14&17\\\\20&23&26\\\\29&32&35\\end{bmatrix}",
+        "B": "\\begin{bmatrix}9&10&11\\\\12&13&14\\\\15&16&17\\end{bmatrix}",
+        "C": "\\begin{bmatrix}10&12&14\\\\16&18&20\\\\22&24&26\\end{bmatrix}",
+        "D": "\\begin{bmatrix}1&2&3\\\\4&5&6\\\\7&8&9\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}11&14&17\\\\20&23&26\\\\29&32&35\\end{bmatrix}",
+      "explanation": "Matrix addition is performed element‑wise: each entry of \\(M_1\\) is added to the corresponding entry of \\(M_2\\). For example, the (1,1) entry becomes 10+1=11, the (2,3) entry becomes 20+6=26, etc. Option A reflects these sums; the other options either omit addition or give unrelated matrices.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "If \\(C=\\begin{bmatrix}5&7\\\\9&11\\end{bmatrix}\\) and \\(D=\\begin{bmatrix}2&3\\\\4&5\\end{bmatrix}\\), what is \\(C-D\\)?",
+      "options": {
+        "A": "\\begin{bmatrix}7&10\\\\13&16\\end{bmatrix}",
+        "B": "\\begin{bmatrix}3&4\\\\5&6\\end{bmatrix}",
+        "C": "\\begin{bmatrix}-3&-4\\\\-5&-6\\end{bmatrix}",
+        "D": "Subtraction is not defined for these matrices"
+      },
+      "correct_option": "B",
+      "answer": "\\begin{bmatrix}3&4\\\\5&6\\end{bmatrix}",
+      "explanation": "Subtraction is also element‑wise: 5‑2=3, 7‑3=4, 9‑4=5, 11‑5=6, giving the matrix in option B. Option A mistakenly adds the matrices, option C subtracts in the wrong direction, and option D is incorrect because subtraction is defined for same‑size matrices.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "If \\(E=\\begin{bmatrix}2&-1\\\\4&3\\end{bmatrix}\\) and we multiply it by the scalar \\(-3\\), what is the resulting matrix?",
+      "options": {
+        "A": "\\begin{bmatrix}-6&3\\\\-12&-9\\end{bmatrix}",
+        "B": "\\begin{bmatrix}-6&-1\\\\-12&3\\end{bmatrix}",
+        "C": "\\begin{bmatrix}6&-3\\\\12&9\\end{bmatrix}",
+        "D": "\\begin{bmatrix}-6&-3\\\\-12&-9\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}-6&3\\\\-12&-9\\end{bmatrix}",
+      "explanation": "Scalar multiplication multiplies every entry by \\(-3\\): 2·(-3)=-6, (-1)·(-3)=3, 4·(-3)=-12, 3·(-3)=-9. Hence option A is correct; the other options contain sign or placement errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Which pair of matrices can be multiplied in both orders (AB and BA) and yields products of different dimensions?",
+      "options": {
+        "A": "A 2\\times3 matrix with a 3\\times2 matrix",
+        "B": "A 4\\times4 matrix with a 4\\times2 matrix",
+        "C": "A 1\\times3 matrix with a 2\\times1 matrix",
+        "D": "Two 3\\times3 matrices"
+      },
+      "correct_option": "A",
+      "answer": "A 2\\times3 matrix with a 3\\times2 matrix",
+      "explanation": "For a 2×3 matrix (say X) and a 3×2 matrix (Y): XY is defined and is 2×2; YX is also defined and is 3×3, so both products exist and have different orders. Option B allows only XY, not YX; option C allows neither; option D allows both but the resulting dimensions are the same (3×3). Hence A is the correct choice.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Let \\(A\\) be a 2\\times2 matrix that is a scalar multiple of the identity, i.e., \\(A=kI\\) for some real \\(k\\). Let \\(B\\) be any 2\\times2 matrix. Which of the following statements is always true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA unless \\(k=0\\)",
+        "C": "AB is always the zero matrix",
+        "D": "AB is undefined when \\(k\\neq1\\)"
+      },
+      "correct_option": "A",
+      "answer": "AB = BA",
+      "explanation": "A scalar multiple of the identity commutes with every matrix of the same order because \\(kI\\cdot B = kB = B\\cdot kI\\). Therefore AB = BA for any B, making option A universally correct. Options B, C, and D are false: the product is defined for all real \\(k\\) and is not necessarily zero unless \\(k=0\\).",
+      "difficulty": "hard"
+    }
+  ]
+}

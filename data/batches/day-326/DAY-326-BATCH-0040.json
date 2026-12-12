@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-326-001",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "What is the transpose of the matrix \\(\\begin{bmatrix}1 & 2 & 3\\\\4 & 5 & 6\\end{bmatrix}\\)?",
+      "options": {
+        "A": "[[1,4],[2,5],[3,6]]",
+        "B": "[[1,2,3],[4,5,6]]",
+        "C": "[[4,5,6],[1,2,3]]",
+        "D": "[[6,5,4],[3,2,1]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1,4],[2,5],[3,6]]",
+      "explanation": "The transpose of a matrix is obtained by interchanging its rows and columns. The first row (1,2,3) becomes the first column, and the second row (4,5,6) becomes the second column, giving \\([[1,4],[2,5],[3,6]]\\). The other options either keep the matrix unchanged or rearrange elements incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-326-002",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "For any two matrices \\(A\\) and \\(B\\) of the same order, which of the following statements is always true?",
+      "options": {
+        "A": "(A+B)^T = A^T + B^T",
+        "B": "(A+B)^T = A^T - B^T",
+        "C": "(AB)^T = A^T B^T",
+        "D": "(kA)^T = -kA^T for any scalar k"
+      },
+      "correct_option": "A",
+      "answer": "(A+B)^T = A^T + B^T",
+      "explanation": "Transpose distributes over addition: \\((A+B)^T = A^T + B^T\\). Option B changes the sign incorrectly. Option C reverses the order of multiplication; the correct rule is \\((AB)^T = B^T A^T\\). Option D incorrectly adds a minus sign; the correct rule is \\((kA)^T = kA^T\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-326-003",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Consider the matrix \\(S = \\begin{bmatrix}2 & -1\\\\-1 & 3\\end{bmatrix}\\). Is \\(S\\) symmetric?",
+      "options": {
+        "A": "Yes, it is symmetric.",
+        "B": "No, because it is not a square matrix.",
+        "C": "No, because its transpose is different from the original matrix.",
+        "D": "Yes, because it is a diagonal matrix."
+      },
+      "correct_option": "A",
+      "answer": "Yes, it is symmetric.",
+      "explanation": "A matrix is symmetric if it equals its transpose. \\(S^T = \\begin{bmatrix}2 & -1\\\\-1 & 3\\end{bmatrix} = S\\), so it is symmetric. Option B is wrong because \\(S\\) is square. Option C contradicts the calculation, and Option D is irrelevant; the matrix is not diagonal.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-326-004",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify skew-symmetric matrices",
+      "question": "Which of the following matrices is skew‑symmetric?",
+      "options": {
+        "A": "[[0, 2], [-2, 0]]",
+        "B": "[[1, 0], [0, -1]]",
+        "C": "[[3, 4], [4, 3]]",
+        "D": "[[2, 2], [2, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[0, 2], [-2, 0]]",
+      "explanation": "A matrix \\(K\\) is skew‑symmetric if \\(K^T = -K\\). For option A, the transpose is \\([[0,-2],[2,0]]\\) which equals \\(-[[0,2],[-2,0]]\\). Options B, C, and D either are symmetric or have non‑zero diagonal entries, which disqualify them from being skew‑symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-326-005",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Express matrices using symmetric and skew-symmetric parts",
+      "question": "Write the matrix \\(A = \\begin{bmatrix}3 & 4\\\\5 & 6\\end{bmatrix}\\) as the sum of a symmetric matrix \\(S\\) and a skew‑symmetric matrix \\(K\\). Which pair is correct?",
+      "options": {
+        "A": "S = [[3, 4.5], [4.5, 6]], K = [[0, -0.5], [0.5, 0]]",
+        "B": "S = [[3, 4], [5, 6]], K = [[0, 0], [0, 0]]",
+        "C": "S = [[3, 5], [5, 3]], K = [[0, -1], [1, 0]]",
+        "D": "S = [[0, 0], [0, 0]], K = [[3, 4], [5, 6]]"
+      },
+      "correct_option": "A",
+      "answer": "S = [[3, 4.5], [4.5, 6]], K = [[0, -0.5], [0.5, 0]]",
+      "explanation": "The symmetric part is \\(S = \\frac{A + A^T}{2}\\). \\(A^T = [[3,5],[4,6]]\\); adding gives [[6,9],[9,12]]; dividing by 2 yields [[3,4.5],[4.5,6]]. The skew‑symmetric part is \\(K = \\frac{A - A^T}{2}\\) = [[0,-0.5],[0.5,0]]. Option A matches these calculations. The other options either ignore the decomposition or give incorrect values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-326-006",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Find transpose",
+      "question": "A researcher records data in the matrix \\(M = \\begin{bmatrix}7 & 8 & 9\\\\10 & 11 & 12\\end{bmatrix}\\). After transposing the data, which matrix represents the new arrangement?",
+      "options": {
+        "A": "[[7, 10], [8, 11], [9, 12]]",
+        "B": "[[7, 8, 9], [10, 11, 12]]",
+        "C": "[[10, 11, 12], [7, 8, 9]]",
+        "D": "[[12, 11, 10], [9, 8, 7]]"
+      },
+      "correct_option": "A",
+      "answer": "[[7, 10], [8, 11], [9, 12]]",
+      "explanation": "Transposing swaps rows with columns. The first row (7,8,9) becomes the first column, and the second row (10,11,12) becomes the second column, giving the 3×2 matrix shown in option A. Options B and C keep the original orientation, while D reverses the order of elements incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-326-007",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Use transpose properties",
+      "question": "Which of the following statements about the transpose of a product of two matrices is correct?",
+      "options": {
+        "A": "(AB)^T = B^T A^T",
+        "B": "(AB)^T = A^T B^T",
+        "C": "(AB)^T = A^T B",
+        "D": "(AB)^T = A B^T"
+      },
+      "correct_option": "A",
+      "answer": "(AB)^T = B^T A^T",
+      "explanation": "The correct property is that the transpose of a product reverses the order: \\((AB)^T = B^T A^T\\). Option B keeps the original order, which is a common mistake. Options C and D mix transposes with non‑transposed factors, which are not valid rules.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-326-008",
+      "learning_unit_id": "LU-01397",
+      "learning_point": "Identify symmetric matrices",
+      "question": "Which of the following matrices is both symmetric and satisfies \\(A^2 = I\\) (the identity matrix)?",
+      "options": {
+        "A": "[[1, 0], [0, 1]]",
+        "B": "[[0, 1], [-1, 0]]",
+        "C": "[[2, 0], [0, 0.5]]",
+        "D": "[[-1, 0], [0, 2]]"
+      },
+      "correct_option": "A",
+      "answer": "[[1, 0], [0, 1]]",
+      "explanation": "The identity matrix is symmetric (it equals its transpose) and squares to itself, \\(I^2 = I\\). Option B is skew‑symmetric and its square is \\(-I\\). Option C is symmetric but \\(C^2 \\neq I\\). Option D is symmetric but \\(D^2 = [[1,0],[0,4]] \\neq I\\). Hence only option A meets both conditions.",
+      "difficulty": "medium"
+    }
+  ]
+}

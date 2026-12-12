@@ -1,0 +1,150 @@
+{
+  "day": 326,
+  "batch_id": "DAY-326-BATCH-0038",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Let A = \\begin{bmatrix}1 & 2\\\\3 & 4\\end{bmatrix} and B = \\begin{bmatrix}0 & 1\\\\1 & 0\\end{bmatrix}. Which statement about the products AB and BA is correct?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "Both AB and BA are zero matrices",
+        "D": "Both AB and BA are identity matrices"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "AB = \\begin{bmatrix}1*0+2*1 & 1*1+2*0\\\\3*0+4*1 & 3*1+4*0\\end{bmatrix}=\\begin{bmatrix}2 & 1\\\\4 & 3\\end{bmatrix}. BA = \\begin{bmatrix}0*1+1*3 & 0*2+1*4\\\\1*1+0*3 & 1*2+0*4\\end{bmatrix}=\\begin{bmatrix}3 & 4\\\\1 & 2\\end{bmatrix}. Since the two results are different, AB \\neq BA. Options A, C and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Matrix A is of order 2\\times3 and matrix B is of order 3\\times2. Which of the following statements is true?",
+      "options": {
+        "A": "Both AB and BA are defined",
+        "B": "AB is defined but BA is not defined",
+        "C": "BA is defined but AB is not defined",
+        "D": "Neither AB nor BA is defined"
+      },
+      "correct_option": "B",
+      "answer": "AB is defined but BA is not defined",
+      "explanation": "For AB to be defined, the number of columns of A (3) must equal the number of rows of B (3), which holds, giving AB a 2\\times2 matrix. For BA, the columns of B (2) must equal the rows of A (2); however B has 2 rows, not 3, so the inner dimensions do not match. Hence BA is not defined. Only option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "If \\(A = \\begin{bmatrix}2 & -1\\\\0 & 3\\end{bmatrix}\\) and \\(B = \\begin{bmatrix}1 & 4\\\\5 & -2\\end{bmatrix}\\), what is \\(A + B\\)?",
+      "options": {
+        "A": "\\begin{bmatrix}3 & 3\\\\5 & 1\\end{bmatrix}",
+        "B": "\\begin{bmatrix}1 & 3\\\\5 & 5\\end{bmatrix}",
+        "C": "\\begin{bmatrix}2 & 3\\\\5 & 1\\end{bmatrix}",
+        "D": "\\begin{bmatrix}3 & 5\\\\5 & 1\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}3 & 3\\\\5 & 1\\end{bmatrix}",
+      "explanation": "Matrix addition is performed element‑wise: \\(2+1=3\\), \\(-1+4=3\\), \\(0+5=5\\), \\(3+(-2)=1\\). Thus \\(A+B = \\begin{bmatrix}3 & 3\\\\5 & 1\\end{bmatrix}\\). The other options contain incorrect element combinations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Subtract matrices",
+      "question": "Given the same matrices \\(A\\) and \\(B\\) as in the previous question, what is \\(A - B\\)?",
+      "options": {
+        "A": "\\begin{bmatrix}1 & -5\\\\-5 & 5\\end{bmatrix}",
+        "B": "\\begin{bmatrix}-1 & 5\\\\5 & -5\\end{bmatrix}",
+        "C": "\\begin{bmatrix}3 & 3\\\\5 & 1\\end{bmatrix}",
+        "D": "\\begin{bmatrix}2 & -1\\\\0 & 3\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}1 & -5\\\\-5 & 5\\end{bmatrix}",
+      "explanation": "Subtraction is also element‑wise: \\(2-1=1\\), \\(-1-4=-5\\), \\(0-5=-5\\), \\(3-(-2)=5\\). Hence \\(A-B = \\begin{bmatrix}1 & -5\\\\-5 & 5\\end{bmatrix}\\). Options B, C, and D do not follow the correct subtraction rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply a matrix by a scalar",
+      "question": "Multiplying a matrix by a scalar \\(k\\) means:",
+      "options": {
+        "A": "Adding \\(k\\) to each entry of the matrix",
+        "B": "Multiplying each entry of the matrix by \\(k\\)",
+        "C": "Replacing every entry of the matrix with \\(k\\)",
+        "D": "Taking the determinant of the matrix and then multiplying by \\(k\\)"
+      },
+      "correct_option": "B",
+      "answer": "Multiplying each entry of the matrix by \\(k\\)",
+      "explanation": "Scalar multiplication scales every element of the matrix by the same factor \\(k\\). It is not addition, replacement, or a determinant operation. Therefore option B correctly defines scalar multiplication.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Multiply compatible matrices",
+      "question": "Let \\(A = \\begin{bmatrix}1 & 2 & 3\\\\4 & 5 & 6\\end{bmatrix}\\) (2\\times3) and \\(B = \\begin{bmatrix}7 & 8\\\\9 & 10\\\\11 & 12\\end{bmatrix}\\) (3\\times2). Find \\(AB\\).",
+      "options": {
+        "A": "\\begin{bmatrix}58 & 64\\\\139 & 154\\end{bmatrix}",
+        "B": "\\begin{bmatrix}58 & 64\\\\139 & 155\\end{bmatrix}",
+        "C": "\\begin{bmatrix}57 & 63\\\\138 & 153\\end{bmatrix}",
+        "D": "\\begin{bmatrix}58 & 65\\\\139 & 154\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}58 & 64\\\\139 & 154\\end{bmatrix}",
+      "explanation": "Compute each entry: \\(C_{11}=1·7+2·9+3·11=58\\), \\(C_{12}=1·8+2·10+3·12=64\\), \\(C_{21}=4·7+5·9+6·11=139\\), \\(C_{22}=4·8+5·10+6·12=154\\). Hence \\(AB = \\begin{bmatrix}58 & 64\\\\139 & 154\\end{bmatrix}\\). The other options contain arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Understand non-commutativity of matrix multiplication",
+      "question": "Given \\(A = \\begin{bmatrix}0 & 1\\\\0 & 0\\end{bmatrix}\\) and \\(B = \\begin{bmatrix}0 & 0\\\\1 & 0\\end{bmatrix}\\), which statement is true?",
+      "options": {
+        "A": "AB = BA",
+        "B": "AB \\neq BA",
+        "C": "Both AB and BA are zero matrices",
+        "D": "Both AB and BA are identity matrices"
+      },
+      "correct_option": "B",
+      "answer": "AB \\neq BA",
+      "explanation": "AB = \\begin{bmatrix}1 & 0\\\\0 & 0\\end{bmatrix}, while BA = \\begin{bmatrix}0 & 0\\\\0 & 1\\end{bmatrix}. The two products are different, demonstrating non‑commutativity. Options A, C, and D are therefore false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01396",
+      "learning_point": "Add matrices",
+      "question": "In a graphics program, matrix M1 = \\begin{bmatrix}2 & 0\\\\0 & 2\\end{bmatrix} (uniform scaling) and matrix M2 = \\begin{bmatrix}0 & 1\\\\-1 & 0\\end{bmatrix} (90° rotation) are added to produce a combined transformation. What is the resulting matrix?",
+      "options": {
+        "A": "\\begin{bmatrix}2 & 1\\\\-1 & 2\\end{bmatrix}",
+        "B": "\\begin{bmatrix}2 & -1\\\\1 & 2\\end{bmatrix}",
+        "C": "\\begin{bmatrix}2 & 0\\\\0 & 2\\end{bmatrix}",
+        "D": "\\begin{bmatrix}0 & 1\\\\-1 & 0\\end{bmatrix}"
+      },
+      "correct_option": "A",
+      "answer": "\\begin{bmatrix}2 & 1\\\\-1 & 2\\end{bmatrix}",
+      "explanation": "Matrix addition is element‑wise: \\(2+0=2\\), \\(0+1=1\\), \\(0+(-1)=-1\\), \\(2+0=2\\). Thus the sum is \\(\\begin{bmatrix}2 & 1\\\\-1 & 2\\end{bmatrix}\\). Options B, C, and D do not reflect correct addition.",
+      "difficulty": "medium"
+    }
+  ]
+}
