@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-327-01",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following best defines the determinant of a square matrix?",
+      "options": {
+        "A": "A scalar associated with a square matrix that indicates how the matrix scales area (in 2‑D) or volume (in 3‑D) and determines invertibility.",
+        "B": "A vector that gives the direction of the matrix transformation.",
+        "C": "The sum of all the entries of the matrix.",
+        "D": "The number of rows of the matrix."
+      },
+      "correct_option": "A",
+      "answer": "A scalar associated with a square matrix that indicates how the matrix scales area (in 2‑D) or volume (in 3‑D) and determines invertibility.",
+      "explanation": "The determinant is a single number (scalar) attached to a square matrix. It tells how the linear transformation changes area or volume and whether the matrix is invertible (non‑zero determinant). The other options describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-327-02",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the 2×2 matrix \\(\\begin{pmatrix}2 & 3\\\\1 & 4\\end{pmatrix}\\).",
+      "options": {
+        "A": "5",
+        "B": "-5",
+        "C": "7",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "For a 2×2 matrix \\(\\begin{pmatrix}a & b\\\\c & d\\end{pmatrix}\\), det = ad – bc. Here, 2·4 – 3·1 = 8 – 3 = 5. The other numbers are results of common sign or arithmetic mistakes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-327-03",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "Which property of determinants is correct?",
+      "options": {
+        "A": "Interchanging two rows changes the sign of the determinant.",
+        "B": "Interchanging two rows leaves the determinant unchanged.",
+        "C": "Interchanging two rows makes the determinant zero.",
+        "D": "Interchanging two rows doubles the determinant."
+      },
+      "correct_option": "A",
+      "answer": "Interchanging two rows changes the sign of the determinant.",
+      "explanation": "A fundamental property: swapping any two rows (or columns) multiplies the determinant by –1, i.e., changes its sign. The other statements contradict this property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-327-04",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "For the matrix \\(A=\\begin{pmatrix}1 & 2 & 3\\\\0 & 4 & 5\\\\6 & 7 & 8\\end{pmatrix}\\), what is the minor of the element \\(a_{23}\\) (row 2, column 3)?",
+      "options": {
+        "A": "-5",
+        "B": "5",
+        "C": "0",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "-5",
+      "explanation": "Delete row 2 and column 3 to obtain \\(\\begin{pmatrix}1 & 2\\\\6 & 7\\end{pmatrix}\\). Its determinant is 1·7 – 2·6 = 7 – 12 = -5. That value is the minor. The other options arise from sign errors or using the wrong sub‑matrix.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-327-05",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate cofactors",
+      "question": "Using the same matrix \\(A\\) as in the previous question, what is the cofactor \\(C_{23}\\) of the element \\(a_{23}\\)?",
+      "options": {
+        "A": "5",
+        "B": "-5",
+        "C": "0",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "Cofactor \\(C_{ij}=(-1)^{i+j}\\times\\text{minor}_{ij}\\). Here, minor \\(M_{23}=-5\\) and \\((-1)^{2+3}= -1\\). Thus \\(C_{23}= -1\\times(-5)=5\\). The other options ignore the sign factor or mix up minor and cofactor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-327-06",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Expand determinants",
+      "question": "Expand the determinant of \\(A=\\begin{pmatrix}1 & 2 & 3\\\\0 & 4 & 5\\\\6 & 7 & 8\\end{pmatrix}\\) along the first row and find its value.",
+      "options": {
+        "A": "-15",
+        "B": "15",
+        "C": "0",
+        "D": "-5"
+      },
+      "correct_option": "A",
+      "answer": "-15",
+      "explanation": "Cofactors of the first row: \\(C_{11}=-3\\), \\(C_{12}=30\\), \\(C_{13}=-24\\). Determinant = 1·(-3) + 2·30 + 3·(-24) = -3 + 60 - 72 = -15. The other numbers result from sign or arithmetic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-327-07",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following statements about determinants is a common misconception?",
+      "options": {
+        "A": "The determinant of any matrix is always positive.",
+        "B": "Swapping two rows changes the sign of the determinant.",
+        "C": "The determinant of the identity matrix equals 1.",
+        "D": "A zero determinant indicates that the matrix is singular."
+      },
+      "correct_option": "A",
+      "answer": "The determinant of any matrix is always positive.",
+      "explanation": "Determinants can be positive, negative, or zero depending on the matrix. Statement A is false and often believed incorrectly. Statements B, C, and D are true properties of determinants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-327-08",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "For the matrix \\(B=\\begin{pmatrix}a & 2 & 3\\\\4 & 5 & 6\\\\7 & 8 & 9\\end{pmatrix}\\), the determinant equals zero. What is the value of \\(a\\)?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "3",
+        "D": "-1"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "Compute det(B): \\( -3a +12 -9 = -3a +3 = 3(1-a)\\). Setting this to zero gives \\(1-a = 0\\) → \\(a = 1\\). The other options do not satisfy the zero‑determinant condition.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 327,
+  "batch_id": "DAY-327-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "Consider the following statements about determinants of square matrices of order n. Which statement is always true?",
+      "options": {
+        "A": "det(A + B) = det(A) + det(B) for any two n×n matrices A and B.",
+        "B": "det(kA) = k^n · det(A) for any scalar k.",
+        "C": "det(A^T) = –det(A) for any n×n matrix A.",
+        "D": "det(AB) = det(A) + det(B) for any two n×n matrices A and B."
+      },
+      "correct_option": "B",
+      "answer": "det(kA) = k^n · det(A) for any scalar k.",
+      "explanation": "The determinant of a scalar multiple of a matrix scales by the scalar raised to the power of the order of the matrix: det(kA)=k^n·det(A). This holds for any scalar k and any n×n matrix A. The other statements are false: determinants are not linear (A), the determinant of a transpose equals the original determinant (not its negative) (C), and determinants multiply, not add, for matrix products (D).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "For the matrix \\(A = \\begin{pmatrix}2 & -1 & 3\\\\ 0 & 4 & 5\\\\ 1 & 2 & 0\\end{pmatrix}\\), what is the minor corresponding to the element in the second row and third column?",
+      "options": {
+        "A": "5",
+        "B": "-5",
+        "C": "4",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "The element in the second row, third column is 5. Deleting its row and column leaves the 2×2 matrix \\(\\begin{pmatrix}2 & -1\\\\ 1 & 2\\end{pmatrix}\\). Its determinant is 2·2 – (‑1)·1 = 4 + 1 = 5. Hence the minor is 5. The other options are incorrect calculations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate cofactors",
+      "question": "In a square matrix, the cofactor C_{ij} of the element a_{ij} is defined as:",
+      "options": {
+        "A": "(-1)^{i+j} times the determinant of the matrix obtained by deleting the i‑th row and j‑th column.",
+        "B": "The determinant of the matrix obtained by deleting the i‑th row and j‑th column.",
+        "C": "(-1)^{i+j} times the element a_{ij} itself.",
+        "D": "The transpose of the minor M_{ij}."
+      },
+      "correct_option": "A",
+      "answer": "(-1)^{i+j} times the determinant of the matrix obtained by deleting the i‑th row and j‑th column.",
+      "explanation": "A cofactor combines the minor (the determinant after removing the i‑th row and j‑th column) with a sign factor (‑1)^{i+j}. Option B omits the sign, C confuses cofactor with the element, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Expand determinants",
+      "question": "Expanding a determinant along a chosen row or column is known as:",
+      "options": {
+        "A": "Laplace expansion",
+        "B": "Gaussian elimination",
+        "C": "Row reduction",
+        "D": "Cofactor expansion"
+      },
+      "correct_option": "A",
+      "answer": "Laplace expansion",
+      "explanation": "The method of expanding a determinant by a row or column using minors and cofactors is called Laplace expansion (also referred to as cofactor expansion, but the term asked for is Laplace expansion). Gaussian elimination and row reduction are techniques for solving systems, not for expanding determinants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Define determinant",
+      "question": "Which of the following best defines a determinant of a square matrix?",
+      "options": {
+        "A": "A scalar value associated with a square matrix that encodes volume scaling and invertibility.",
+        "B": "A matrix of the same order obtained by swapping rows.",
+        "C": "A vector formed by the diagonal entries.",
+        "D": "The set of eigenvalues of the matrix."
+      },
+      "correct_option": "A",
+      "answer": "A scalar value associated with a square matrix that encodes volume scaling and invertibility.",
+      "explanation": "A determinant is a single number (scalar) computed from a square matrix. It indicates whether the matrix is invertible (non‑zero) and how it scales area (2‑D) or volume (3‑D). The other options describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Evaluate determinants of order two and three",
+      "question": "Find the determinant of the matrix \\(B = \\begin{pmatrix}1 & 2 & 3\\\\ 0 & 1 & 4\\\\ 5 & 6 & 0\\end{pmatrix}\\).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "-1"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "Using expansion along the first row: \\(\\det B = 1\\cdot\\det\\begin{pmatrix}1 & 4\\\\ 6 & 0\\end{pmatrix} - 2\\cdot\\det\\begin{pmatrix}0 & 4\\\\ 5 & 0\\end{pmatrix} + 3\\cdot\\det\\begin{pmatrix}0 & 1\\\\ 5 & 6\\end{pmatrix}\\). This gives \\(1(1·0-4·6) - 2(0·0-4·5) + 3(0·6-1·5) = 1(-24) - 2(-20) + 3(-5) = -24 + 40 - 15 = 1\\). Hence the determinant is 1.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Use determinant properties",
+      "question": "If \\(\\det(A) = 4\\) for a 3×3 matrix A, what is \\(\\det(2A)\\)?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "24",
+        "D": "32"
+      },
+      "correct_option": "D",
+      "answer": "32",
+      "explanation": "For an n×n matrix, \\(\\det(kA) = k^{n}\\det(A)\\). Here n = 3 and k = 2, so \\(\\det(2A) = 2^{3}·4 = 8·4 = 32\\). The other options result from incorrect exponent handling.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01398",
+      "learning_point": "Calculate minors",
+      "question": "In applying Cramer's rule to the system with coefficient matrix \\(C = \\begin{pmatrix}1 & 2 & 3\\\\ 4 & 5 & 6\\\\ 7 & 8 & 9\\end{pmatrix}\\), the minor of the element in the third row, first column (value 7) is needed. What is this minor?",
+      "options": {
+        "A": "-3",
+        "B": "3",
+        "C": "0",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "-3",
+      "explanation": "Delete the third row and first column to obtain the 2×2 matrix \\(\\begin{pmatrix}2 & 3\\\\ 5 & 6\\end{pmatrix}\\). Its determinant is 2·6 – 3·5 = 12 – 15 = -3. Hence the minor is -3. The other options are miscalculations of the determinant.",
+      "difficulty": "medium"
+    }
+  ]
+}
