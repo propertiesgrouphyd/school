@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-01",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "In the context of related rates, what does the derivative dy/dx represent?",
+      "options": {
+        "A": "The instantaneous rate at which y changes with respect to x.",
+        "B": "The average change of y over a finite interval of x.",
+        "C": "The second derivative of y with respect to x.",
+        "D": "The slope of the tangent line to the x‑axis."
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous rate at which y changes with respect to x.",
+      "explanation": "The derivative dy/dx gives the instantaneous rate of change of y with respect to x at a particular point, which is the core idea behind related‑rate problems. It is not an average change (option B), a second derivative (option C), nor the slope of the x‑axis (option D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-02",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which of the following steps is essential when solving a related‑rate problem?",
+      "options": {
+        "A": "Identify the variables that change with time and relate them with an equation.",
+        "B": "Differentiate the equation with respect to x.",
+        "C": "Substitute numerical values before differentiating.",
+        "D": "Assume all rates are constant throughout the motion."
+      },
+      "correct_option": "A",
+      "answer": "Identify the variables that change with time and relate them with an equation.",
+      "explanation": "The first step in any related‑rate problem is to list all quantities that vary with time and write a relationship among them (often using geometry or physics). Differentiation is then performed with respect to time, not x (option B). Substituting numbers before differentiating (option C) can lead to errors, and rates are generally not constant unless the problem states so (option D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-03",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which statement correctly distinguishes the use of derivatives in physical versus geometric contexts?",
+      "options": {
+        "A": "In physics, derivatives give rates like velocity; in geometry, they give slopes of curves.",
+        "B": "In physics, derivatives measure area; in geometry, they measure volume.",
+        "C": "Both contexts use derivatives only to find maximum values.",
+        "D": "Derivatives are not used in geometry."
+      },
+      "correct_option": "A",
+      "answer": "In physics, derivatives give rates like velocity; in geometry, they give slopes of curves.",
+      "explanation": "Derivatives express instantaneous rates of change in physics (e.g., velocity = dh/dt) and provide the slope of a curve in geometry, which is the same mathematical concept applied to different quantities. Options B, C, and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-04",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A balloon rises vertically so that its height h (in meters) after t seconds is given by h = 5t². What does the derivative dh/dt represent at t = 3 s?",
+      "options": {
+        "A": "The instantaneous upward speed of the balloon at 3 s.",
+        "B": "The total distance traveled by the balloon in the first 3 seconds.",
+        "C": "The acceleration of the balloon at 3 s.",
+        "D": "The height of the balloon at 3 s."
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous upward speed of the balloon at 3 s.",
+      "explanation": "dh/dt = d(5t²)/dt = 10t, so at t = 3 s, dh/dt = 30 m/s, which is the instantaneous speed (rate of change of height). It is not the total distance (option B), acceleration (option C), nor the height itself (option D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-05",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Water is leaking from a cylindrical tank of radius 2 m at a rate of 3 m³/min. At the instant when the water depth is 5 m, how fast is the water level falling? (Assume the tank stands upright.)",
+      "options": {
+        "A": "-0.119 m/min",
+        "B": "-0.238 m/min",
+        "C": "-0.060 m/min",
+        "D": "-0.150 m/min"
+      },
+      "correct_option": "B",
+      "answer": "-0.238 m/min",
+      "explanation": "Volume V = πr²h = 4πh. Differentiating with respect to time: dV/dt = 4π dh/dt. Given dV/dt = -3 m³/min (leaking), dh/dt = -3/(4π) ≈ -0.238 m/min. Option B matches this value; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-06",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A 10‑m ladder rests against a vertical wall. The foot of the ladder slides away from the wall at 4/3 m/s. How fast is the top of the ladder sliding down the wall when the foot is 6 m from the wall?",
+      "options": {
+        "A": "1.25 m/s downwards",
+        "B": "2.0 m/s downwards",
+        "C": "1.0 m/s downwards",
+        "D": "0.75 m/s downwards"
+      },
+      "correct_option": "C",
+      "answer": "1.0 m/s downwards",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x² + y² = 10². Differentiating: 2x·dx/dt + 2y·dy/dt = 0 ⇒ dy/dt = -(x/y)·dx/dt. When x = 6 m, y = √(100‑36) = 8 m, and dx/dt = 4/3 m/s. Thus dy/dt = -(6/8)*(4/3) = -1 m/s. The negative sign indicates downward motion, so the speed is 1.0 m/s downwards (option C).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-07",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A student claims that the derivative dy/dx at a point gives the average change of y over the entire interval of the function. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The derivative gives the instantaneous rate of change at that specific point, not the average over an interval.",
+        "B": "The derivative is always zero at any point.",
+        "C": "The derivative equals the total change divided by the interval length.",
+        "D": "The derivative only applies to linear functions."
+      },
+      "correct_option": "A",
+      "answer": "The derivative gives the instantaneous rate of change at that specific point, not the average over an interval.",
+      "explanation": "A derivative measures how a function changes at an infinitesimally small neighborhood of a point, i.e., the instantaneous rate. It is not an average change (option C), it is not always zero (option B), and it applies to all differentiable functions, not just linear ones (option D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-08",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "In a related‑rate problem, why is it necessary to express all variable quantities in terms of a single independent variable (usually time) before differentiating?",
+      "options": {
+        "A": "Because differentiation rules apply only to functions of one variable, allowing us to relate rates correctly.",
+        "B": "Because it eliminates the need for calculus.",
+        "C": "Because it makes the problem independent of units.",
+        "D": "Because it converts the problem into an algebraic equation."
+      },
+      "correct_option": "A",
+      "answer": "Because differentiation rules apply only to functions of one variable, allowing us to relate rates correctly.",
+      "explanation": "Derivatives are defined for functions of a single independent variable. By writing every changing quantity as a function of time, we can differentiate each relation with respect to time and directly relate the various rates. Options B, C, and D misstate the purpose of this step.",
+      "difficulty": "medium"
+    }
+  ]
+}

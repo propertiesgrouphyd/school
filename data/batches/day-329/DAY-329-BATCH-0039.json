@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "Given f(x)=x^3 - 6x^2 + 12x - 8, what is the second derivative f''(x)?",
+      "options": {
+        "A": "6x - 12",
+        "B": "3x^2 - 12x + 12",
+        "C": "6x^2 - 12x",
+        "D": "6x + 12"
+      },
+      "correct_option": "A",
+      "answer": "6x - 12",
+      "explanation": "First differentiate: f'(x)=3x^2-12x+12. Differentiating again gives f''(x)=6x-12, which is option A. Option B is the first derivative, C and D are incorrect algebraic manipulations. This tests the common mistake of confusing first and second derivatives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "For the function f(x)=x^3 - 3x^2 + 2x, find the third derivative f'''(x).",
+      "options": {
+        "A": "6",
+        "B": "0",
+        "C": "6x - 6",
+        "D": "3x^2 - 6x + 2"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "Compute successive derivatives: f'(x)=3x^2-6x+2, f''(x)=6x-6, and f'''(x)=6, a constant. Hence option A is correct. Option B would be the fourth derivative, C is the second derivative, and D is the first derivative. The question checks the ability to continue differentiation beyond the second order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "A particle moves along a line with position s(t)=t^3 - 6t^2 + 9t (t in seconds). What does the sign of the second derivative s''(t) at t = 2 s indicate about the particle's motion?",
+      "options": {
+        "A": "The particle has zero instantaneous acceleration at t=2.",
+        "B": "The particle is accelerating positively at t=2.",
+        "C": "The particle is accelerating negatively at t=2.",
+        "D": "The particle's speed is at a maximum at t=2."
+      },
+      "correct_option": "A",
+      "answer": "The particle has zero instantaneous acceleration at t=2.",
+      "explanation": "s'(t)=3t^2-12t+9, s''(t)=6t-12. At t=2, s''(2)=0, meaning the instantaneous acceleration is zero; the motion changes from deceleration to acceleration (inflection point). Therefore option A is correct. Options B and C incorrectly assign a sign, and D confuses acceleration with speed maximum, which depends on the first derivative, not the second.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "If f(x)=ln(x^2+1), what is the second derivative f''(x)?",
+      "options": {
+        "A": "2(1 - x^2)/(x^2+1)^2",
+        "B": "2(1 + x^2)/(x^2+1)^2",
+        "C": "-2(1 - x^2)/(x^2+1)^2",
+        "D": "2x/(x^2+1)"
+      },
+      "correct_option": "A",
+      "answer": "2(1 - x^2)/(x^2+1)^2",
+      "explanation": "First derivative: f'(x)=2x/(x^2+1). Differentiate again using the quotient rule: f''(x)=[2(x^2+1)-2x(2x)]/(x^2+1)^2 = [2x^2+2-4x^2]/(x^2+1)^2 = 2(1 - x^2)/(x^2+1)^2, which is option A. Option B has the wrong sign inside the numerator, C adds an unnecessary negative sign, and D is the first derivative. This question reflects the level of algebraic manipulation expected in competitive exams.",
+      "difficulty": "hard"
+    }
+  ]
+}
