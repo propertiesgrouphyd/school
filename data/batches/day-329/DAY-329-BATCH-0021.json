@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "For the curve defined by \\(x^{2}+y^{2}=25\\), which of the following steps is a common misconception when finding \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "Differentiating \\(x^{2}\\) as \\(2x\\) and \\(y^{2}\\) as \\(2y\\).",
+        "B": "Treating \\(y^{2}\\) as a constant and differentiating it as \\(0\\).",
+        "C": "Differentiating \\(y^{2}\\) as \\(2y\\) without multiplying by \\(\\dfrac{dy}{dx}\\).",
+        "D": "Writing the derivative as \\(\\dfrac{dy}{dx}= -\\dfrac{x}{y}\\) after correct differentiation."
+      },
+      "correct_option": "C",
+      "answer": "Differentiating \\(y^{2}\\) as \\(2y\\) without multiplying by \\(\\dfrac{dy}{dx}\\).",
+      "explanation": "When differentiating an implicit equation, every term containing \\(y\\) must be differentiated using the chain rule. The derivative of \\(y^{2}\\) is \\(2y\\,\\dfrac{dy}{dx}\\), not just \\(2y\\). Option C describes the misconception of omitting the factor \\(\\dfrac{dy}{dx}\\). Options A and D are correct steps, and option B is a different mistake (treating \\(y\\) as constant), which is not the most typical error for this problem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Differentiate the implicit equation \\(x^{3}+y^{3}=6xy\\) with respect to \\(x\\) and simplify \\(\\dfrac{dy}{dx}\\).",
+      "options": {
+        "A": "\\(\\dfrac{dy}{dx}=\\dfrac{3x^{2}-6y}{6x-3y^{2}}\\)",
+        "B": "\\(\\dfrac{dy}{dx}=\\dfrac{2y-x^{2}}{y^{2}-2x}\\)",
+        "C": "\\(\\dfrac{dy}{dx}=\\dfrac{6y-3x^{2}}{3y^{2}-6x}\\)",
+        "D": "\\(\\dfrac{dy}{dx}=\\dfrac{x^{2}+y^{2}}{2xy}\\)"
+      },
+      "correct_option": "C",
+      "answer": "\\(\\dfrac{dy}{dx}=\\dfrac{6y-3x^{2}}{3y^{2}-6x}\\)",
+      "explanation": "Differentiating both sides: \\(3x^{2}+3y^{2}\\dfrac{dy}{dx}=6y+6x\\dfrac{dy}{dx}\\). Rearranging gives \\(3y^{2}\\dfrac{dy}{dx}-6x\\dfrac{dy}{dx}=6y-3x^{2}\\). Factoring \\(\\dfrac{dy}{dx}\\) yields \\(\\dfrac{dy}{dx}(3y^{2}-6x)=6y-3x^{2}\\), so \\(\\dfrac{dy}{dx}=\\dfrac{6y-3x^{2}}{3y^{2}-6x}\\). Option C matches this result. The other options are algebraic rearrangements that are not equivalent to the correct derivative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the curve \\(x^{2}y + y^{3}=7\\), which of the following expressions correctly represents \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{x^{2}+3y^{2}}\\)",
+        "B": "\\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{3y^{2}+x^{2}}\\)",
+        "C": "\\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{x^{2}+y^{2}}\\)",
+        "D": "\\(\\dfrac{dy}{dx}= -\\dfrac{x^{2}+3y^{2}}{2xy}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{x^{2}+3y^{2}}\\)",
+      "explanation": "Differentiating: \\(2xy + x^{2}\\dfrac{dy}{dx} + 3y^{2}\\dfrac{dy}{dx}=0\\). Collecting \\(\\dfrac{dy}{dx}\\) terms gives \\(\\dfrac{dy}{dx}(x^{2}+3y^{2}) = -2xy\\). Hence \\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{x^{2}+3y^{2}}\\). Option A matches this derivation. Options B and C have incorrect denominators, and option D inverts the fraction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Given \\((x^{2}+y^{2})^{2}=2a^{2}(x^{2}-y^{2})\\), find \\(\\dfrac{dy}{dx}\\) at the point \\((a, a)\\).",
+      "options": {
+        "A": "\\(-\\dfrac{1}{3}\\)",
+        "B": "\\(-3\\)",
+        "C": "\\(\\dfrac{1}{3}\\)",
+        "D": "\\(3\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(-\\dfrac{1}{3}\\)",
+      "explanation": "Differentiating implicitly: \\(4(x^{2}+y^{2})(x + y\\dfrac{dy}{dx}) -4a^{2}(x - y\\dfrac{dy}{dx})=0\\). Simplifying leads to \\(\\dfrac{dy}{dx}= -\\dfrac{x(x^{2}+y^{2}-a^{2})}{y(x^{2}+y^{2}+a^{2})}\\). Substituting \\(x=a, y=a\\) gives \\(\\dfrac{dy}{dx}= -\\dfrac{a(a^{2}+a^{2}-a^{2})}{a(a^{2}+a^{2}+a^{2})}= -\\dfrac{a^{3}}{3a^{3}}= -\\dfrac{1}{3}\\). Option A is correct. The other options are common sign or magnitude errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "What is \\(\\dfrac{dy}{dx}\\) for the implicit equation \\(x^{2}+y^{2}=25\\)?",
+      "options": {
+        "A": "\\(\\dfrac{dy}{dx}= \\dfrac{x}{y}\\)",
+        "B": "\\(\\dfrac{dy}{dx}= -\\dfrac{x}{y}\\)",
+        "C": "\\(\\dfrac{dy}{dx}= \\dfrac{y}{x}\\)",
+        "D": "\\(\\dfrac{dy}{dx}= -\\dfrac{y}{x}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\dfrac{dy}{dx}= -\\dfrac{x}{y}\\)",
+      "explanation": "Differentiating both sides: \\(2x + 2y\\dfrac{dy}{dx}=0\\). Solving for \\(\\dfrac{dy}{dx}\\) gives \\(\\dfrac{dy}{dx}= -\\dfrac{x}{y}\\). Option B is the correct result. Options A, C, and D either miss the negative sign or invert the ratio.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "Which statement about \\(\\dfrac{dy}{dx}\\) obtained from an implicit function is always true?",
+      "options": {
+        "A": "It gives the slope of the tangent line only at points where \\(y\\neq 0\\).",
+        "B": "It can be found without using the chain rule.",
+        "C": "It represents the rate of change of \\(y\\) with respect to \\(x\\) even when \\(y\\) is not expressed explicitly as a function of \\(x\\).",
+        "D": "It is equal to \\(\\dfrac{dx}{dy}\\)."
+      },
+      "correct_option": "C",
+      "answer": "It represents the rate of change of \\(y\\) with respect to \\(x\\) even when \\(y\\) is not expressed explicitly as a function of \\(x\\).",
+      "explanation": "Implicit differentiation yields \\(\\dfrac{dy}{dx}\\) that quantifies how \\(y\\) changes with \\(x\\) even when the relationship is not solved for \\(y\\). Option C captures this. Option A is false because the derivative can exist at points where \\(y=0\\) provided the denominator does not vanish. Option B is false; the chain rule is essential. Option D confuses the reciprocal relationship, which holds only when both derivatives exist and are non‑zero.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Which of the following best distinguishes implicit differentiation from explicit differentiation?",
+      "options": {
+        "A": "Implicit differentiation does not require the chain rule, while explicit differentiation does.",
+        "B": "In implicit differentiation, the dependent variable is treated as a constant.",
+        "C": "Implicit differentiation involves differentiating both \\(x\\) and \\(y\\) terms and applying the chain rule to \\(y\\).",
+        "D": "Explicit differentiation can only be used for linear equations."
+      },
+      "correct_option": "C",
+      "answer": "Implicit differentiation involves differentiating both \\(x\\) and \\(y\\) terms and applying the chain rule to \\(y\\).",
+      "explanation": "When a relation between \\(x\\) and \\(y\\) is not solved for \\(y\\), we differentiate each term, treating \\(y\\) as a function of \\(x\\) and using the chain rule (multiplying by \\(\\dfrac{dy}{dx}\\)). This is the key distinction, captured in option C. Options A and B are incorrect statements about the chain rule and treatment of \\(y\\). Option D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "If the curve is defined by \\(xy=6\\), what is the slope of the tangent line at the point \\((2,3)\\)?",
+      "options": {
+        "A": "\\(-\\dfrac{3}{2}\\)",
+        "B": "\\(\\dfrac{3}{2}\\)",
+        "C": "\\(-\\dfrac{2}{3}\\)",
+        "D": "\\(\\dfrac{2}{3}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(-\\dfrac{3}{2}\\)",
+      "explanation": "Differentiating \\(xy=6\\) implicitly: \\(x\\dfrac{dy}{dx}+y=0\\). Solving for \\(\\dfrac{dy}{dx}\\) gives \\(\\dfrac{dy}{dx}= -\\dfrac{y}{x}\\). At \\((2,3)\\), \\(\\dfrac{dy}{dx}= -\\dfrac{3}{2}\\). Option A is correct; the other options have incorrect signs or inverted ratios.",
+      "difficulty": "easy"
+    }
+  ]
+}

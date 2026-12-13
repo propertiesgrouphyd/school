@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Which of the following best describes the procedure for differentiating an implicit equation with respect to x?",
+      "options": {
+        "A": "Solve the equation for y explicitly and then differentiate.",
+        "B": "Differentiate both sides with respect to x, treating y as a function of x and applying the chain rule.",
+        "C": "Differentiate only the terms containing x, ignoring y.",
+        "D": "Replace y by a constant and differentiate."
+      },
+      "correct_option": "B",
+      "answer": "Differentiate both sides with respect to x, treating y as a function of x and applying the chain rule.",
+      "explanation": "In implicit differentiation we differentiate every term of the equation with respect to x. Since y is a function of x, each occurrence of y is differentiated using the chain rule, giving a factor dy/dx. Option B captures this process. Option A is unnecessary when an explicit form is hard to obtain, Option C ignores the dependence of y on x, and Option D is incorrect because y is not constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the circle defined by \\(x^{2}+y^{2}=25\\), what is \\(\\dfrac{dy}{dx}\\) at the point \\((3,4)\\)?",
+      "options": {
+        "A": "-3/4",
+        "B": "3/4",
+        "C": "-4/3",
+        "D": "4/3"
+      },
+      "correct_option": "A",
+      "answer": "-3/4",
+      "explanation": "Differentiating \\(x^{2}+y^{2}=25\\) gives \\(2x+2y\\dfrac{dy}{dx}=0\\). Hence \\(\\dfrac{dy}{dx}= -\\dfrac{x}{y}\\). Substituting \\(x=3, y=4\\) yields \\(-3/4\\). The other options arise from sign or reciprocal errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Given the relation \\(x^{3}y + y^{2}=7\\), what is \\(\\dfrac{dy}{dx}\\) expressed in terms of \\(x\\) and \\(y\\)?",
+      "options": {
+        "A": "-\\dfrac{3x^{2}y}{x^{3}+2y}",
+        "B": "-\\dfrac{3xy}{x^{2}+2y}",
+        "C": "\\dfrac{3x^{2}y}{x^{3}+2y}",
+        "D": "-\\dfrac{x^{3}+2y}{3x^{2}y}"
+      },
+      "correct_option": "A",
+      "answer": "-\\dfrac{3x^{2}y}{x^{3}+2y}",
+      "explanation": "Differentiating gives \\(3x^{2}y + x^{3}\\dfrac{dy}{dx} + 2y\\dfrac{dy}{dx}=0\\). Collecting \\(dy/dx\\) terms: \\((x^{3}+2y)\\dfrac{dy}{dx}= -3x^{2}y\\). Hence \\(\\dfrac{dy}{dx}= -\\dfrac{3x^{2}y}{x^{3}+2y}\\). Options B, C, D are algebraic mis‑arrangements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "A curve is defined by the relation \\(x^{2}y - 4y + 5 = 0\\). Find \\(\\dfrac{dy}{dx}\\) in terms of \\(x\\) and \\(y\\).",
+      "options": {
+        "A": "-\\dfrac{2xy}{x^{2}-4}",
+        "B": "\\dfrac{2xy}{x^{2}-4}",
+        "C": "-\\dfrac{2x}{y(x^{2}-4)}",
+        "D": "\\dfrac{x^{2}-4}{2xy}"
+      },
+      "correct_option": "A",
+      "answer": "-\\dfrac{2xy}{x^{2}-4}",
+      "explanation": "Differentiating: \\(2xy + x^{2}\\dfrac{dy}{dx} -4\\dfrac{dy}{dx}=0\\). Rearranging, \\((x^{2}-4)\\dfrac{dy}{dx}= -2xy\\). Thus \\(\\dfrac{dy}{dx}= -\\dfrac{2xy}{x^{2}-4}\\). Option B has the wrong sign, C and D are algebraic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "When differentiating an implicit equation, the derivative \\(dy/dx\\) can be obtained by directly differentiating the y‑terms without multiplying by \\(dy/dx\\). Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Both true and false depending on the equation",
+        "D": "Cannot be determined without the specific equation"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "In implicit differentiation every occurrence of y is a function of x, so differentiating a y‑term always produces a factor \\(dy/dx\\) via the chain rule. Ignoring this factor leads to an incorrect derivative. Hence the statement is false. Options A, C, D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "For the relation \\(x e^{y} + y = 0\\), which of the following correctly gives \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "-\\dfrac{e^{y}}{x e^{y}+1}",
+        "B": "-\\dfrac{e^{y}}{x e^{y}-1}",
+        "C": "\\dfrac{e^{y}}{x e^{y}+1}",
+        "D": "-\\dfrac{1}{x+e^{y}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\dfrac{e^{y}}{x e^{y}+1}",
+      "explanation": "Differentiating gives \\(e^{y} + x e^{y}\\dfrac{dy}{dx} + \\dfrac{dy}{dx}=0\\). Collect \\(dy/dx\\): \\((x e^{y}+1)\\dfrac{dy}{dx}= -e^{y}\\). Hence \\(\\dfrac{dy}{dx}= -\\dfrac{e^{y}}{x e^{y}+1}\\). Options B, C, D arise from sign or denominator mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Consider the curve \\(x^{2}+xy+y^{2}=7\\). Which statement correctly compares the explicit‑differentiation method with the implicit‑differentiation method?",
+      "options": {
+        "A": "Both methods yield the same expression for \\(dy/dx\\), but implicit differentiation avoids solving a quadratic for y and is therefore simpler.",
+        "B": "The explicit method always gives a different derivative because solving for y changes the function.",
+        "C": "Implicit differentiation cannot be applied to this curve because it contains a product term xy.",
+        "D": "The explicit method eliminates the need for the chain rule, making it superior in all cases."
+      },
+      "correct_option": "A",
+      "answer": "Both methods yield the same expression for \\(dy/dx\\), but implicit differentiation avoids solving a quadratic for y and is therefore simpler.",
+      "explanation": "Differentiating implicitly gives \\(2x + y + x\\dfrac{dy}{dx} + 2y\\dfrac{dy}{dx}=0\\) → \\((x+2y)\\dfrac{dy}{dx}= - (2x + y)\\). Solving the original equation for y leads to a quadratic; differentiating the explicit branches eventually produces the same derivative after simplification. Hence A is correct. B, C, D are false statements about the methods.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "If \\(x^{2} y^{3}=8\\), what is the value of \\(\\dfrac{dy}{dx}\\) at the point \\((2,1)\\)?",
+      "options": {
+        "A": "-1/3",
+        "B": "-2/3",
+        "C": "-1/6",
+        "D": "1/3"
+      },
+      "correct_option": "A",
+      "answer": "-1/3",
+      "explanation": "Differentiating: \\(2x y^{3} + x^{2} \\cdot 3 y^{2} \\dfrac{dy}{dx}=0\\). Solve for \\(dy/dx\\): \\(\\dfrac{dy}{dx}= -\\dfrac{2x y^{3}}{3 x^{2} y^{2}} = -\\dfrac{2 y}{3 x}\\). Substituting \\(x=2, y=1\\) gives \\(-2/(3\\cdot2)= -1/3\\). Options B, C, D result from algebraic slip-ups.",
+      "difficulty": "hard"
+    }
+  ]
+}
