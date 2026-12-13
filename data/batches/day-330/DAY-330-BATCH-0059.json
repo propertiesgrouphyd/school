@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Let I₁=∫_{-a}^{a} f(x)dx where f is an odd function and I₂=∫_{-a}^{a} g(x)dx where g is an even function. Which statement is true?",
+      "options": {
+        "A": "I₁=0 and I₂=2∫_{0}^{a} g(x)dx",
+        "B": "I₁=2∫_{0}^{a} f(x)dx and I₂=0",
+        "C": "Both I₁ and I₂ are zero",
+        "D": "Both I₁ and I₂ equal ∫_{0}^{a} f(x)dx"
+      },
+      "correct_option": "A",
+      "answer": "I₁=0 and I₂=2∫_{0}^{a} g(x)dx",
+      "explanation": "For an odd function f, f(-x)=-f(x) so the areas on symmetric intervals cancel, giving ∫_{-a}^{a} f(x)dx=0. For an even function g, g(-x)=g(x) so the integral over [-a,a] is twice the integral from 0 to a, i.e., ∫_{-a}^{a} g(x)dx=2∫_{0}^{a} g(x)dx. Hence option A is correct, while the other options misuse these symmetry properties.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral ∫_{0}^{π} sin x\\,dx represents which geometric quantity?",
+      "options": {
+        "A": "The net signed area between y=sin x and the x‑axis from 0 to π, which equals 2",
+        "B": "The length of the curve y=sin x from 0 to π",
+        "C": "The volume of the solid obtained by rotating y=sin x about the x‑axis over [0,π]",
+        "D": "The average value of sin x on [0,π]"
+      },
+      "correct_option": "A",
+      "answer": "The net signed area between y=sin x and the x‑axis from 0 to π, which equals 2",
+      "explanation": "∫_{0}^{π} sin x dx computes the signed area under the curve y=sin x above the x‑axis on [0,π]. Since sin x≥0 on this interval, the signed area equals the ordinary area and evaluates to [-cos x]_{0}^{π}=(-(-1))-(-1)=2. Options B, C and D describe different concepts (arc length, volume of revolution, average value) and are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "Which of the following correctly defines the definite integral of a continuous function f(x) over [a,b]?",
+      "options": {
+        "A": "It is the limit of Riemann sums as the maximum subinterval length approaches zero, denoted ∫_{a}^{b} f(x)dx",
+        "B": "It is the antiderivative F(x) evaluated at the endpoints, i.e., F(b)-F(a)",
+        "C": "It is the area under the curve only when f(x)≥0 on [a,b]",
+        "D": "It is the average value of f(x) on [a,b]"
+      },
+      "correct_option": "A",
+      "answer": "It is the limit of Riemann sums as the maximum subinterval length approaches zero, denoted ∫_{a}^{b} f(x)dx",
+      "explanation": "The rigorous definition of a definite integral is the limit of Riemann sums as the partition gets arbitrarily fine. While the Fundamental Theorem of Calculus links this limit to antiderivatives (option B), the definition itself is the Riemann‑sum limit. Options C and D describe special interpretations, not the definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Evaluate the integral ∫_{1}^{3} (2x+1)\\,dx.",
+      "options": {
+        "A": "10",
+        "B": "8",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_option": "A",
+      "answer": "10",
+      "explanation": "An antiderivative of 2x+1 is x^2 + x. Evaluating from 1 to 3 gives (3^2+3) - (1^2+1) = (9+3) - (1+1) = 12 - 2 = 10. Hence option A is correct; the other numbers result from arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Which statement correctly states a property of definite integrals?",
+      "options": {
+        "A": "∫_{a}^{b} f(x)dx = -∫_{b}^{a} f(x)dx",
+        "B": "∫_{a}^{b} f(x)dx = ∫_{b}^{a} f(x)dx",
+        "C": "∫_{a}^{b} f(x)dx = ∫_{a}^{c} f(x)dx - ∫_{c}^{b} f(x)dx for any c",
+        "D": "∫_{a}^{b} f(x)dx is always non‑negative"
+      },
+      "correct_option": "A",
+      "answer": "∫_{a}^{b} f(x)dx = -∫_{b}^{a} f(x)dx",
+      "explanation": "Reversing the limits of integration changes the sign of the integral, giving property A. Property B is false because the sign flips. Property C is incorrect; the correct additive property is ∫_{a}^{b}=∫_{a}^{c}+∫_{c}^{b} when a<c<b. Property D is false because the integral can be negative if the function is below the x‑axis.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Using symmetry, evaluate ∫_{-2}^{2} x^{3}\\,dx.",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "-8",
+        "D": "16"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "x^3 is an odd function: f(-x) = -f(x). The integral of an odd function over a symmetric interval [-a,a] cancels out, giving zero. Therefore option A is correct; the other values would arise from ignoring the odd symmetry.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral ∫_{0}^{2} x^{2}\\,dx represents which geometric quantity?",
+      "options": {
+        "A": "The area under the curve y=x^{2} from x=0 to x=2, equal to 8/3",
+        "B": "The length of the curve y=x^{2} from x=0 to x=2",
+        "C": "The volume of the solid obtained by rotating y=x^{2} about the x‑axis on [0,2]",
+        "D": "The average value of x^{2} on [0,2]"
+      },
+      "correct_option": "A",
+      "answer": "The area under the curve y=x^{2} from x=0 to x=2, equal to 8/3",
+      "explanation": "∫_{0}^{2} x^{2}dx computes the area between the graph of y=x^{2} and the x‑axis from 0 to 2. Evaluating gives [x^{3}/3]_{0}^{2}=8/3. Options B, C, and D refer to arc length, volume of revolution, and average value respectively, which are different concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "A tank is filled at a rate r(t)=3t^{2} litres per minute for t ranging from 0 to 2 minutes. The total volume of water added to the tank is given by which definite integral?",
+      "options": {
+        "A": "∫_{0}^{2} 3t^{2}\\,dt",
+        "B": "∫_{2}^{0} 3t^{2}\\,dt",
+        "C": "∫_{0}^{2} (3t^{2}+1)\\,dt",
+        "D": "∫_{0}^{2} 3t\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{2} 3t^{2}\\,dt",
+      "explanation": "The total accumulated quantity is the integral of the rate function over the time interval. Hence the correct expression is ∫_{0}^{2} 3t^{2} dt. Option B reverses limits giving a negative value, C adds an extra term not present in the rate, and D uses an incorrect rate function.",
+      "difficulty": "medium"
+    }
+  ]
+}

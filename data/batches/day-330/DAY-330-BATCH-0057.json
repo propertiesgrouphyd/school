@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Which of the following statements correctly expresses the additive property of definite integrals over adjacent intervals?",
+      "options": {
+        "A": "∫_a^c f(x)dx = ∫_a^b f(x)dx + ∫_b^c f(x)dx",
+        "B": "∫_a^c f(x)dx = ∫_a^b f(x)dx – ∫_b^c f(x)dx",
+        "C": "∫_a^c f(x)dx = ∫_b^a f(x)dx + ∫_c^b f(x)dx",
+        "D": "∫_a^c f(x)dx = ∫_a^b f(x)dx × ∫_b^c f(x)dx"
+      },
+      "correct_option": "A",
+      "answer": "∫_a^c f(x)dx = ∫_a^b f(x)dx + ∫_b^c f(x)dx",
+      "explanation": "The additive (or interval‑splitting) property states that if a<b<c, then the integral over the whole interval equals the sum of the integrals over the sub‑intervals: ∫_a^c f(x)dx = ∫_a^b f(x)dx + ∫_b^c f(x)dx. Option B subtracts instead of adds, C uses reversed limits, and D multiplies the integrals, all of which are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Using symmetry, evaluate the definite integral ∫_{-2}^{2} x^3 \\;dx.",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "-8",
+        "D": "16"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The integrand x^3 is an odd function (f(‑x)=‑f(x)). For any odd function, the integral over a symmetric interval [‑a, a] is zero because the areas cancel. Hence ∫_{-2}^{2} x^3 dx = 0. The other options correspond to treating the function as even or ignoring symmetry.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral ∫_{0}^{3} (4 - x) \\;dx represents which geometric quantity?",
+      "options": {
+        "A": "The area of a triangle",
+        "B": "The area of a rectangle",
+        "C": "The volume of a solid of revolution",
+        "D": "The length of a curve"
+      },
+      "correct_option": "A",
+      "answer": "The area of a triangle",
+      "explanation": "The graph of y = 4 – x is a straight line decreasing from (0,4) to (3,1). The region under the curve between x = 0 and x = 3 is a right‑angled triangle with base 3 and height 4. Its area is (1/2)·base·height = (1/2)·3·4 = 6, which equals the value of the integral. Hence the integral gives the area of that triangle. The other options describe different geometric interpretations not applicable here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "The total volume of water that enters a tank from time t = 0 to t = 5 hours is given by V = ∫_{0}^{5} r(t)\\;dt, where r(t) is the instantaneous rate of flow (in litres per hour). Which statement correctly defines this definite integral?",
+      "options": {
+        "A": "It is the limit of Riemann sums of r(t) over [0,5].",
+        "B": "It is the antiderivative of r(t) evaluated from 0 to 5.",
+        "C": "It is the average value of r(t) on the interval [0,5].",
+        "D": "It is an indefinite integral of r(t)."
+      },
+      "correct_option": "A",
+      "answer": "It is the limit of Riemann sums of r(t) over [0,5].",
+      "explanation": "A definite integral is defined as the limit of the sum of products f(x_i)Δx as the partition gets finer – i.e., the limit of Riemann sums. Option B describes the Fundamental Theorem of Calculus but does not define the integral itself. Option C is about average value, and D refers to an indefinite integral, both incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Evaluate the integral ∫_{0}^{π} sin x \\;dx. Many students mistakenly think the answer is 0 because sin x is symmetric about the y‑axis. What is the correct value?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "1"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "∫ sin x dx = –cos x + C. Applying the limits: [–cos x]_{0}^{π} = (‑cos π) – (‑cos 0) = (‑(‑1)) – (‑1) = 1 + 1 = 2. The mistake arises from treating sin x as an odd function over [‑π, π]; over [0, π] it is not symmetric about the y‑axis, so the integral is not zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "If ∫_{1}^{4} f(x)\\;dx = 7, what is the value of ∫_{4}^{1} f(x)\\;dx?",
+      "options": {
+        "A": "-7",
+        "B": "7",
+        "C": "0",
+        "D": "14"
+      },
+      "correct_option": "A",
+      "answer": "-7",
+      "explanation": "Reversing the limits of integration changes the sign of the integral: ∫_{b}^{a} f(x)dx = –∫_{a}^{b} f(x)dx. Hence ∫_{4}^{1} f(x)dx = –7. Options B, C, and D ignore this sign change.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Let f be an even function continuous on [-a, a]. Which of the following statements is always true?",
+      "options": {
+        "A": "∫_{-a}^{a} f(x)dx = 2∫_{0}^{a} f(x)dx",
+        "B": "∫_{-a}^{a} f(x)dx = 0",
+        "C": "∫_{-a}^{a} f(x)dx = ∫_{0}^{a} f(x)dx",
+        "D": "∫_{-a}^{a} f(x)dx = -2∫_{0}^{a} f(x)dx"
+      },
+      "correct_option": "A",
+      "answer": "∫_{-a}^{a} f(x)dx = 2∫_{0}^{a} f(x)dx",
+      "explanation": "For an even function, f(‑x)=f(x). The area from –a to 0 mirrors the area from 0 to a, so the total integral equals twice the integral over the positive half‑interval. Hence statement A is always true. Statement B would be true for odd functions, not even ones. Statements C and D are incorrect because they either omit the factor of 2 or introduce an incorrect negative sign.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "Find the area enclosed between the curves y = x^2 and y = 2x - x^2. Which value below equals this area?",
+      "options": {
+        "A": "1/3",
+        "B": "1/2",
+        "C": "2/3",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "1/3",
+      "explanation": "First find points of intersection: x^2 = 2x - x^2 ⇒ 2x^2 - 2x = 0 ⇒ x( x - 1 ) = 0, so x = 0 and x = 1. Between 0 and 1, the upper curve is y = 2x - x^2 and the lower is y = x^2. Area = ∫_{0}^{1} [(2x - x^2) - x^2] dx = ∫_{0}^{1} (2x - 2x^2) dx = [x^2 - (2/3)x^3]_{0}^{1} = 1 - 2/3 = 1/3. Hence option A is correct; the other options are common mis‑calculations (e.g., forgetting the factor 2 or mis‑evaluating the antiderivative).",
+      "difficulty": "hard"
+    }
+  ]
+}
