@@ -1,0 +1,78 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-97",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Define antiderivative",
+      "question": "Which of the following statements is NOT a correct definition of an antiderivative of a function f(x)?",
+      "options": {
+        "A": "A function F(x) such that F'(x)=f(x) for every x in the domain of f.",
+        "B": "A function whose integral equals f(x).",
+        "C": "A function that differs from another antiderivative of f(x) by a constant.",
+        "D": "A function that, when differentiated, yields the original function f(x)."
+      },
+      "correct_option": "B",
+      "answer": "A function whose integral equals f(x).",
+      "explanation": "An antiderivative F(x) of f(x) satisfies F'(x)=f(x). Therefore statements A, C and D correctly describe this relationship (C refers to the fact that any two antiderivatives differ by a constant). Statement B is incorrect because the integral of a function gives a family of antiderivatives, not the original function itself. Hence B is the only wrong definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-98",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand indefinite integral",
+      "question": "If F(x) is an antiderivative of f(x), which of the following statements about the indefinite integral \\(\\int f(x)\\,dx\\) is true?",
+      "options": {
+        "A": "\\(\\int f(x)\\,dx = F(x) + C\\), where C is an arbitrary constant.",
+        "B": "\\(\\int f(x)\\,dx = F'(x) + C\\).",
+        "C": "\\(\\int f(x)\\,dx\\) equals the definite integral from 0 to x of f(t) dt.",
+        "D": "\\(\\int f(x)\\,dx\\) is always zero."
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int f(x)\\,dx = F(x) + C\\), where C is an arbitrary constant.",
+      "explanation": "By definition, the indefinite integral of f(x) is the set of all its antiderivatives, which can be written as a particular antiderivative F(x) plus an arbitrary constant C. Option A captures this precisely. Option B confuses derivative with integral, option C describes a definite integral, and option D is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-99",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Use standard integration formulae",
+      "question": "Which of the following is NOT a correct application of a standard integration formula?",
+      "options": {
+        "A": "\\(\\int x^5\\,dx = \\frac{x^6}{6} + C\\)",
+        "B": "\\(\\int x^2\\,dx = \\frac{x^3}{2} + C\\)",
+        "C": "\\(\\int e^{2x}\\,dx = \\frac{1}{2}e^{2x} + C\\)",
+        "D": "\\(\\int \\sin x\\,dx = -\\cos x + C\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int x^2\\,dx = \\frac{x^3}{2} + C\\)",
+      "explanation": "The power rule for integration states \\(\\int x^n\\,dx = \\frac{x^{n+1}}{n+1} + C\\) for \\(n \\neq -1\\). Applying it with \\(n=2\\) gives \\(\\int x^2\\,dx = \\frac{x^3}{3} + C\\), not \\(\\frac{x^3}{2}\\). Therefore option B is the incorrect application. Options A, C, and D correctly apply the respective formulas.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-100",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand constant of integration",
+      "question": "Given that \\(\\int 3x^2\\,dx = x^3 + C\\) and the antiderivative satisfies \\(F(1)=5\\), what is the value of the constant of integration C?",
+      "options": {
+        "A": "4",
+        "B": "2",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "4",
+      "explanation": "From the integration, \\(F(x) = x^3 + C\\). Substituting the condition \\(F(1)=5\\) gives \\(1^3 + C = 5\\) ⇒ \\(C = 4\\). Hence the constant of integration is 4. Options B, C, and D do not satisfy the given condition.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-001",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Which of the following integrals can be most conveniently evaluated by the substitution method?",
+      "options": {
+        "A": "∫ 2x e^{x^2} dx",
+        "B": "∫ x cos x dx",
+        "C": "∫ 1/(x^2+1) dx",
+        "D": "∫ sin^2 x dx"
+      },
+      "correct_option": "A",
+      "answer": "∫ 2x e^{x^2} dx",
+      "explanation": "Let u = x^2, then du = 2x dx and the integral becomes ∫ e^{u} du = e^{u}+C = e^{x^2}+C. The other integrals require different techniques such as integration by parts, arctangent formula, or trigonometric identities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-002",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "For the integral ∫ x e^{x} dx, which choice of u and dv is most appropriate for applying integration by parts?",
+      "options": {
+        "A": "u = e^{x}, dv = x dx",
+        "B": "u = x, dv = e^{x} dx",
+        "C": "u = x e^{x}, dv = dx",
+        "D": "u = dx, dv = x e^{x}"
+      },
+      "correct_option": "B",
+      "answer": "u = x, dv = e^{x} dx",
+      "explanation": "Choosing u = x (algebraic) and dv = e^{x}dx (exponential) gives du = dx and v = e^{x}. This leads to ∫ x e^{x} dx = x e^{x} - ∫ e^{x} dx = x e^{x} - e^{x} + C. Other choices do not simplify the integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-003",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which statement correctly describes the method of partial fractions?",
+      "options": {
+        "A": "It is used to integrate any polynomial function directly.",
+        "B": "It expresses a rational function as a sum of simpler fractions whose denominators are powers of irreducible polynomials.",
+        "C": "It converts trigonometric integrals into algebraic ones.",
+        "D": "It is applicable only when the numerator degree is higher than the denominator."
+      },
+      "correct_option": "B",
+      "answer": "It expresses a rational function as a sum of simpler fractions whose denominators are powers of irreducible polynomials.",
+      "explanation": "Partial fractions decompose a rational expression into a sum of simpler fractions, each with a denominator that is a linear factor or an irreducible quadratic (or its powers). This makes integration straightforward. The other options misstate the purpose or applicability of the method.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-004",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate the integral ∫ sec^2 x dx.",
+      "options": {
+        "A": "tan x + C",
+        "B": "-cot x + C",
+        "C": "sin x + C",
+        "D": "-cos x + C"
+      },
+      "correct_option": "A",
+      "answer": "tan x + C",
+      "explanation": "The derivative of tan x is sec^2 x, therefore ∫ sec^2 x dx = tan x + C. The other options are antiderivatives of different trigonometric functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-330-005",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "Which integration technique is most suitable for ∫ (3x^2+4)/(x^3+4x-5) dx ?",
+      "options": {
+        "A": "Substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "A",
+      "answer": "Substitution",
+      "explanation": "The denominator's derivative is 3x^2+4, which matches the numerator. Setting u = x^3+4x-5 gives du = (3x^2+4)dx, turning the integral into ∫ du/u = ln|u|+C. Other methods are unnecessary.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-330-006",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "To evaluate ∫ (3x^2+2)(x^3+2x+1)^5 dx, which substitution should be chosen?",
+      "options": {
+        "A": "u = 3x^2+2",
+        "B": "u = x^3+2x+1",
+        "C": "u = (x^3+2x+1)^5",
+        "D": "u = x"
+      },
+      "correct_option": "B",
+      "answer": "u = x^3+2x+1",
+      "explanation": "Differentiating u = x^3+2x+1 gives du = (3x^2+2)dx, which exactly matches the factor outside the power. The integral becomes ∫ u^5 du = u^6/6 + C. The other choices do not produce a direct du.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-007",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Identify the misconception in the following statement: \"In integration by parts, the derivative of u must always be simpler than u itself.\"",
+      "options": {
+        "A": "The statement is true for all integrals.",
+        "B": "The statement is false; sometimes du can be more complicated but the overall process still simplifies the integral.",
+        "C": "The statement is true only when v is a polynomial.",
+        "D": "The statement is false because integration by parts does not involve derivatives."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false; sometimes du can be more complicated but the overall process still simplifies the integral.",
+      "explanation": "Choosing u so that du is simpler is a helpful guideline, not a strict rule. In some cases a more complex du leads to a simpler remaining integral after applying the formula. Options A and C are incorrect generalizations, and D misstates the method (derivatives are essential).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-008",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "For the rational function ∫ (2x+3)/(x^2+4x+5) dx, which form of partial fraction decomposition is appropriate?",
+      "options": {
+        "A": "(A)/(x+2) + (B)/(x+2)^2",
+        "B": "(Ax+B)/(x^2+4x+5)",
+        "C": "(A)/(x+2) + (B)/(x+2) + (C)/(x+2)",
+        "D": "(A)/(x^2+4x+5) + (B)/(x^2+4x+5)^2"
+      },
+      "correct_option": "B",
+      "answer": "(Ax+B)/(x^2+4x+5)",
+      "explanation": "The denominator is an irreducible quadratic (its discriminant 4^2-4·1·5 = -4 < 0). Hence the partial fraction form uses a linear numerator Ax+B over the quadratic denominator. Options A and C assume linear factors, while D includes a repeated quadratic factor which is not present.",
+      "difficulty": "medium"
+    }
+  ]
+}

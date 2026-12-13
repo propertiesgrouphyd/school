@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Define antiderivative",
+      "question": "An antiderivative of a function f(x) is:",
+      "options": {
+        "A": "A function F(x) such that F'(x)=f(x) for all x in the domain of f.",
+        "B": "A function whose derivative equals zero.",
+        "C": "The definite integral of f(x) from 0 to x.",
+        "D": "The limit of f(x) as x approaches infinity."
+      },
+      "correct_option": "A",
+      "answer": "A function F(x) such that F'(x)=f(x) for all x in the domain of f.",
+      "explanation": "By definition, an antiderivative (or primitive) of f(x) is a function F(x) whose derivative equals f(x). Options B, C, and D describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand indefinite integral",
+      "question": "Find the indefinite integral \\(\\int (3x^{2}-4)\\,dx\\). Which expression below is correct?",
+      "options": {
+        "A": "x^{3}-4x+C",
+        "B": "3x^{2}-4x+C",
+        "C": "x^{3}+4x+C",
+        "D": "3x^{3}-4x+C"
+      },
+      "correct_option": "A",
+      "answer": "x^{3}-4x+C",
+      "explanation": "Integrating term‑wise: \\(\\int 3x^{2}dx = x^{3}\\) and \\(\\int -4dx = -4x\\). Adding the constant of integration gives \\(x^{3}-4x+C\\). The other options either miss the correct powers or coefficients.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Use standard integration formulae",
+      "question": "Using the standard formula \\(\\int e^{ax}\\,dx = \\frac{1}{a}e^{ax}+C\\), evaluate \\(\\int e^{2x}\\,dx\\).",
+      "options": {
+        "A": "(1/2)\\,e^{2x}+C",
+        "B": "2\\,e^{2x}+C",
+        "C": "e^{2x}+C",
+        "D": "\\ln|e^{2x}|+C"
+      },
+      "correct_option": "A",
+      "answer": "(1/2)\\,e^{2x}+C",
+      "explanation": "Here a = 2, so \\(\\int e^{2x}dx = \\frac{1}{2}e^{2x}+C\\). Option B multiplies instead of divides, C omits the factor 1/2, and D is the integral of \\(e^{2x}\\) expressed incorrectly as a logarithm.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand constant of integration",
+      "question": "Student A finds an antiderivative of \\(f(x)=2x\\) as \\(F_A(x)=x^{2}\\). Student B writes \\(F_B(x)=x^{2}+5\\). Which statement is correct?",
+      "options": {
+        "A": "Both are correct because they differ only by a constant.",
+        "B": "Only Student A is correct because the constant of integration must be zero.",
+        "C": "Only Student B is correct because the constant of integration must be positive.",
+        "D": "Neither is correct because an antiderivative must be unique."
+      },
+      "correct_option": "A",
+      "answer": "Both are correct because they differ only by a constant.",
+      "explanation": "Antiderivatives are determined up to an additive constant. Adding any constant (here 5) still yields a valid antiderivative, so both expressions are correct. Options B, C, and D misunderstand the role of the constant of integration.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Define antiderivative",
+      "question": "The statement \"The antiderivative of \\(\\sin x\\) is \\(-\\cos x\\)\" is:",
+      "options": {
+        "A": "True, because differentiating \\(-\\cos x\\) gives \\(\\sin x\\).",
+        "B": "False, because the derivative of \\(\\cos x\\) is \\(-\\sin x\\).",
+        "C": "False, because the antiderivative should be written as \\(-\\cos x + C\\).",
+        "D": "False, because the antiderivative of \\(\\sin x\\) is \\(\\cos x\\)."
+      },
+      "correct_option": "C",
+      "answer": "False, because the antiderivative should be written as \\(-\\cos x + C\\).",
+      "explanation": "While \\(-\\cos x\\) differentiates to \\(\\sin x\\), the complete antiderivative must include the constant of integration \\(C\\). Hence the correct statement is that the antiderivative is \\(-\\cos x + C\\). Options A omits the constant, B misstates the derivative, and D gives the wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand indefinite integral",
+      "question": "Why does the indefinite integral \\(\\int f(x)\\,dx\\) represent a family of functions rather than a single function?",
+      "options": {
+        "A": "Because integration introduces an arbitrary constant of integration.",
+        "B": "Because the derivative of any function is zero.",
+        "C": "Because the limits of integration are not specified.",
+        "D": "Because \\(f(x)\\) may be discontinuous."
+      },
+      "correct_option": "A",
+      "answer": "Because integration introduces an arbitrary constant of integration.",
+      "explanation": "When we integrate, we reverse differentiation, which loses any constant term. To account for all possible original functions, we add an arbitrary constant \\(C\\), yielding a whole family of antiderivatives. Options B, C, and D do not explain the presence of the constant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Use standard integration formulae",
+      "question": "Consider the two integrals:\nI₁ = \\(\\int \\frac{1}{x}\\,dx\\)\nI₂ = \\(\\int \\frac{1}{x^{2}}\\,dx\\)\nWhich of the following statements is correct?",
+      "options": {
+        "A": "I₁ = \\ln|x| + C,   I₂ = -\\frac{1}{x} + C",
+        "B": "I₁ = \\ln|x| + C,   I₂ = \\frac{1}{x} + C",
+        "C": "I₁ = \\frac{1}{x} + C,   I₂ = -\\frac{1}{x} + C",
+        "D": "I₁ = \\ln|x| + C,   I₂ = \\ln|x| + C"
+      },
+      "correct_option": "A",
+      "answer": "I₁ = \\ln|x| + C,   I₂ = -\\frac{1}{x} + C",
+      "explanation": "Using the standard formulas: \\(\\int \\frac{1}{x}dx = \\ln|x|+C\\). For \\(\\int x^{-2}dx = \\frac{x^{-1}}{-1}+C = -\\frac{1}{x}+C\\). Option A correctly applies both formulas. The other options contain sign errors or misuse the same formula for both integrals.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand constant of integration",
+      "question": "If \\(\\int (2x+3)\\,dx = x^{2}+3x+C\\) and the antiderivative passes through the point (1,5), what is the value of \\(C\\)?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "-1"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "Substitute x = 1, y = 5 into the antiderivative: \\(1^{2}+3(1)+C = 5\\) → \\(1+3+C = 5\\) → \\(C = 1\\). Hence option B is correct. The other options do not satisfy the given point.",
+      "difficulty": "hard"
+    }
+  ]
+}
