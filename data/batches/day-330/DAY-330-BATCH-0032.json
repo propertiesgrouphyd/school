@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Define antiderivative",
+      "question": "What is the antiderivative of a function f(x)?",
+      "options": {
+        "A": "A function F(x) such that F'(x)=f(x)",
+        "B": "A function whose integral equals zero",
+        "C": "The derivative of f(x)",
+        "D": "The limit of f(x) as x approaches infinity"
+      },
+      "correct_option": "A",
+      "answer": "A function F(x) such that F'(x)=f(x)",
+      "explanation": "An antiderivative F(x) of f(x) satisfies F'(x)=f(x). It is the reverse process of differentiation. Options B, C, and D describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand indefinite integral",
+      "question": "Which statement best describes an indefinite integral of f(x)?",
+      "options": {
+        "A": "It represents a family of functions whose derivative is f(x), differing by a constant.",
+        "B": "It gives the area under the curve between two fixed points.",
+        "C": "It is always a single function with no constant.",
+        "D": "It equals the limit of a Riemann sum as partition size goes to zero"
+      },
+      "correct_option": "A",
+      "answer": "It represents a family of functions whose derivative is f(x), differing by a constant.",
+      "explanation": "An indefinite integral ∫f(x)dx equals F(x)+C, a whole family of antiderivatives that differ only by the constant C. Option B describes a definite integral, C is false, D describes the definition of a definite integral as a limit of Riemann sums.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Use standard integration formulae",
+      "question": "Which of the following is the correct standard integration formula for \\(\\int x^{n}\\,dx\\) (where n \\neq -1)?",
+      "options": {
+        "A": "\\(\\frac{x^{n+1}}{n+1}+C\\)",
+        "B": "\\(\\frac{x^{n-1}}{n-1}+C\\)",
+        "C": "\\(\\ln|x|+C\\)",
+        "D": "\\(e^{x}+C\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{x^{n+1}}{n+1}+C\\)",
+      "explanation": "For any real n ≠ -1, \\(\\int x^{n}dx = \\frac{x^{n+1}}{n+1}+C\\). Option B is the formula for \\(\\int x^{n-2}dx\\), C is for \\(\\int \\frac{1}{x}dx\\), and D is the antiderivative of \\(e^{x}\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand constant of integration",
+      "question": "If \\(\\int 2x\\,dx = x^{2}+C\\), what is the value of C when the antiderivative passes through the point (3,10)?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "Substituting x=3 and the function value 10 gives 3² + C = 10 ⇒ 9 + C = 10 ⇒ C = 1. Hence option B is correct; the other numbers do not satisfy the condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Define antiderivative",
+      "question": "Find an antiderivative of the function \\(f(x)=3x^{2}\\).",
+      "options": {
+        "A": "x^{3}+C",
+        "B": "3x+C",
+        "C": "\\frac{x^{3}}{3}+C",
+        "D": "9x+C"
+      },
+      "correct_option": "A",
+      "answer": "x^{3}+C",
+      "explanation": "Integrating 3x² gives \\(\\int 3x^{2}dx = 3\\cdot \\frac{x^{3}}{3}+C = x^{3}+C\\). Option A matches this result. Options B, C, and D are incorrect integrations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand indefinite integral",
+      "question": "A particle moves with velocity \\(v(t)=4t\\) m/s. Which expression gives its displacement as a function of time, ignoring the initial position?",
+      "options": {
+        "A": "2t^{2}+C",
+        "B": "4t+C",
+        "C": "t^{4}+C",
+        "D": "4t^{2}+C"
+      },
+      "correct_option": "A",
+      "answer": "2t^{2}+C",
+      "explanation": "Displacement s(t) = \\(\\int v(t)dt = \\int 4t dt = 2t^{2}+C\\). Option A is correct. Option B is the integral of a constant velocity, C is unrelated, D is the integral of 8t.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Use standard integration formulae",
+      "question": "Which of the following is the correct antiderivative of \\(\\sin x\\)?",
+      "options": {
+        "A": "-\\cos x + C",
+        "B": "\\cos x + C",
+        "C": "\\sec x + C",
+        "D": "-\\sin x + C"
+      },
+      "correct_option": "A",
+      "answer": "-\\cos x + C",
+      "explanation": "The derivative of \\(-\\cos x\\) is \\(\\sin x\\), so the antiderivative is \\(-\\cos x + C\\). Option B is a common mistake (sign error). Options C and D are unrelated functions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01415",
+      "learning_point": "Understand constant of integration",
+      "question": "Two students find antiderivatives of \\(f(x)=e^{x}\\). Student A writes \\(e^{x}+5\\), Student B writes \\(e^{x}-3\\). Which statement is true?",
+      "options": {
+        "A": "Both are correct antiderivatives because they differ by a constant.",
+        "B": "Only Student A is correct because the constant must be positive.",
+        "C": "Only Student B is correct because the constant must be negative.",
+        "D": "Neither is correct because the constant must be zero."
+      },
+      "correct_option": "A",
+      "answer": "Both are correct antiderivatives because they differ by a constant.",
+      "explanation": "Any function of the form \\(e^{x}+C\\) where C is any real constant is an antiderivative of \\(e^{x}\\). Both expressions satisfy this, so option A is correct. The sign of C is irrelevant; options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}
