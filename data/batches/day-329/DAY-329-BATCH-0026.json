@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Consider the implicit equation x^2 + y^2 = 25. Which of the following represents the correct result after differentiating both sides with respect to x?",
+      "options": {
+        "A": "2x + 2y = 0",
+        "B": "2x + 2y\\,dy/dx = 0",
+        "C": "2x + y = 0",
+        "D": "x + y\\,dy/dx = 0"
+      },
+      "correct_option": "B",
+      "answer": "2x + 2y\\,dy/dx = 0",
+      "explanation": "Differentiating x^2 gives 2x. Differentiating y^2 with respect to x requires the chain rule: d(y^2)/dx = 2y·dy/dx. Hence the derivative of the left side is 2x + 2y·dy/dx, and the right side derivative of the constant 25 is 0, giving 2x + 2y·dy/dx = 0. Option A omits dy/dx, C differentiates y incorrectly, and D differentiates x incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "Given the implicit relation x^3 + y^3 = 6xy, find dy/dx at the point (1,2).",
+      "options": {
+        "A": "3/2",
+        "B": "1",
+        "C": "2",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "3/2",
+      "explanation": "Differentiate both sides: 3x^2 + 3y^2·dy/dx = 6(y + x·dy/dx). Rearranging, (3y^2 - 6x)·dy/dx = 6y - 3x^2, so dy/dx = (6y - 3x^2)/(3y^2 - 6x). Substituting (x,y) = (1,2) gives dy/dx = (12 - 3)/(12 - 6) = 9/6 = 3/2. The other options do not match this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "For the curves (i) x^2 y + y^3 = 7 and (ii) e^{xy} = x + y, which curve has the larger absolute value of dy/dx at the point (1,1)?",
+      "options": {
+        "A": "Curve (i) only",
+        "B": "Curve (ii) only",
+        "C": "Both have equal magnitude",
+        "D": "Cannot be determined"
+      },
+      "correct_option": "B",
+      "answer": "Curve (ii) only",
+      "explanation": "Curve (i): Differentiate to get 2xy + x^2 dy/dx + 3y^2 dy/dx = 0 ⇒ dy/dx = -2xy/(x^2+3y^2). At (1,1), dy/dx = -2/(1+3) = -0.5, |dy/dx| = 0.5. Curve (ii): Differentiate e^{xy}(y + x dy/dx) = 1 + dy/dx. At (1,1), e(y + x dy/dx) = 1 + dy/dx ⇒ e(1 + dy/dx) = 1 + dy/dx ⇒ (e-1) dy/dx = 1 - e ⇒ dy/dx = -1. Hence |dy/dx| = 1, which is larger than 0.5. Therefore curve (ii) has the larger magnitude.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "If (x^2 + y^2)^3 = x^2 - y^2, the derivative dy/dx is given by which of the following expressions?",
+      "options": {
+        "A": "\\frac{2x[1-3(x^2+y^2)^2]}{y[6(x^2+y^2)^2+2]}",
+        "B": "\\frac{2x[1+3(x^2+y^2)^2]}{y[6(x^2+y^2)^2-2]}",
+        "C": "\\frac{2x[3(x^2+y^2)^2-1]}{y[2-6(x^2+y^2)^2]}",
+        "D": "\\frac{x[1-3(x^2+y^2)^2]}{y[3(x^2+y^2)^2+1]}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{2x[1-3(x^2+y^2)^2]}{y[6(x^2+y^2)^2+2]}",
+      "explanation": "Differentiate left side: d/dx[(x^2+y^2)^3] = 3(x^2+y^2)^2·(2x+2y dy/dx)=6(x^2+y^2)^2(x+y dy/dx). Differentiate right side: d/dx[x^2 - y^2]=2x-2y dy/dx. Equate: 6A(x+y dy/dx)=2x-2y dy/dx where A=(x^2+y^2)^2. Expand: 6Ax + 6Ay dy/dx = 2x - 2y dy/dx. Collect dy/dx terms: (6Ay + 2y) dy/dx = 2x - 6Ax. Factor y: y(6A+2) dy/dx = 2x(1-3A). Hence dy/dx = 2x[1-3A]/[y(6A+2)] = 2x[1-3(x^2+y^2)^2]/[y[6(x^2+y^2)^2+2]]. Option A matches this result; the other options have sign or coefficient errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

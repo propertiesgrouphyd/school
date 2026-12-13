@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "Given the function f(x)=3x^4-5x^2+2x-7, what is the second derivative f''(x)?",
+      "options": {
+        "A": "36x^2-10",
+        "B": "12x^3-10x+2",
+        "C": "12x^3-5x+2",
+        "D": "6x^2-5"
+      },
+      "correct_option": "A",
+      "answer": "36x^2-10",
+      "explanation": "First differentiate: f'(x)=12x^3-10x+2. Differentiate again: f''(x)=36x^2-10. Hence option A is correct. The other options are either the first derivative or incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "A particle moves along a line with position s(t)=t^5-4t^3+t (meters). What is the third derivative s'''(t) (the jerk) as a function of t?",
+      "options": {
+        "A": "60t^2-24",
+        "B": "20t^3-24t",
+        "C": "5t^4-12t^2+1",
+        "D": "t^5-4t^3+t"
+      },
+      "correct_option": "A",
+      "answer": "60t^2-24",
+      "explanation": "First derivative (velocity): s'=5t^4-12t^2+1. Second derivative (acceleration): s''=20t^3-24t. Third derivative (jerk): s'''=60t^2-24. Option A matches this result. Options B and C are lower‑order derivatives, and D is the original position function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "Which of the following statements about the second derivative f''(x) is correct?",
+      "options": {
+        "A": "If f''(x)>0, the function f(x) is necessarily increasing at x.",
+        "B": "If f''(x)>0, the graph of f(x) is concave upward at x.",
+        "C": "If f''(x)>0, the function f(x) has a local maximum at x.",
+        "D": "If f''(x)>0, the slope of the tangent line is decreasing at x."
+      },
+      "correct_option": "B",
+      "answer": "If f''(x)>0, the graph of f(x) is concave upward at x.",
+      "explanation": "A positive second derivative indicates the graph is curving upward (concave up). It does not guarantee that the function is increasing (the first derivative could be negative). Hence option B is correct. Options A, C, and D describe incorrect interpretations of the sign of the second derivative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "Find the second derivative of f(x)=ln(x^2+1).",
+      "options": {
+        "A": "2(1-x^2)/(x^2+1)^2",
+        "B": "2(x^2-1)/(x^2+1)",
+        "C": "(2x)/(x^2+1)",
+        "D": "-2x/(x^2+1)^2"
+      },
+      "correct_option": "A",
+      "answer": "2(1-x^2)/(x^2+1)^2",
+      "explanation": "First derivative: f'(x)=2x/(x^2+1). Differentiating again using the quotient rule gives f''(x)= [2(x^2+1)-2x(2x)]/(x^2+1)^2 = 2(1-x^2)/(x^2+1)^2. Thus option A is correct. Options B, C, and D are algebraic mis‑calculations of the differentiation process.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "At x=π/4, compare the second derivatives of f(x)=e^{2x} and g(x)=\\sin x. Which statement is true?",
+      "options": {
+        "A": "f''(π/4) > g''(π/4)",
+        "B": "f''(π/4) = g''(π/4)",
+        "C": "f''(π/4) < g''(π/4)",
+        "D": "Both second derivatives are zero at x=π/4"
+      },
+      "correct_option": "A",
+      "answer": "f''(π/4) > g''(π/4)",
+      "explanation": "f''(x)=4e^{2x}; at π/4, f''=4e^{π/2}, a large positive number. g''(x)=-\\sin x; at π/4, g''=-√2/2, a negative number. Therefore f''(π/4) is greater than g''(π/4). Option A is correct; the others are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "A particle moves along a line with displacement s(t)=t^3-6t^2+9t (metres). Its velocity is v(t)=s'(t) and acceleration a(t)=s''(t). On which intervals does the particle speed up?",
+      "options": {
+        "A": "(1,2) and (3,∞)",
+        "B": "(−∞,1) and (2,3)",
+        "C": "(2,3) only",
+        "D": "(−∞,∞)"
+      },
+      "correct_option": "A",
+      "answer": "(1,2) and (3,∞)",
+      "explanation": "v(t)=3t^2-12t+9, a(t)=6t-12. Speeding up occurs when v and a have the same sign. Sign analysis gives v·a>0 on (1,2) and (3,∞). Hence option A is correct. Options B, C, D do not match the sign analysis.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "If f(x)=x^3, what is f''(x)?",
+      "options": {
+        "A": "6x",
+        "B": "3x^2",
+        "C": "x^3",
+        "D": "9x^2"
+      },
+      "correct_option": "A",
+      "answer": "6x",
+      "explanation": "First derivative f'(x)=3x^2. Differentiating again gives f''(x)=6x. Option A is correct; the other options are either the first derivative or unrelated expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "What is the third derivative of f(x)=x^4?",
+      "options": {
+        "A": "24x",
+        "B": "12x^2",
+        "C": "4x^3",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "24x",
+      "explanation": "f'(x)=4x^3, f''(x)=12x^2, f'''(x)=24x. Hence the third derivative is 24x, which is option A. Options B and C are lower‑order derivatives, and D would be the fourth derivative of a constant, not applicable here.",
+      "difficulty": "easy"
+    }
+  ]
+}
