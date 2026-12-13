@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-97",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify increasing intervals",
+      "question": "For the function \\(f(x)=x^{3}-3x+2\\), which of the following describes the interval(s) on which \\(f\\) is increasing?",
+      "options": {
+        "A": "(-\\infty, -1)",
+        "B": "(-1, 1)",
+        "C": "(1, \\infty)",
+        "D": "(-\\infty, -1) \\cup (1, \\infty)"
+      },
+      "correct_option": "D",
+      "answer": "(-\\infty, -1) \\cup (1, \\infty)",
+      "explanation": "The derivative \\(f'(x)=3x^{2}-3=3(x^{2}-1)\\). It is positive when \\(x^{2}>1\\), i.e., for \\(x<-1\\) or \\(x>1\\). Hence \\(f\\) is increasing on both \\((-\\infty,-1)\\) and \\((1,\\infty)\\). Option D correctly combines these two intervals. Options A and C give only one of the two increasing pieces, while B corresponds to the region where the derivative is negative (decreasing).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-98",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify decreasing intervals",
+      "question": "Consider \\(f(x)=x^{3}-3x+2\\). On which interval does \\(f\\) definitely decrease?",
+      "options": {
+        "A": "(-\\infty, -1)",
+        "B": "(-1, 1)",
+        "C": "(1, \\infty)",
+        "D": "(-\\infty, \\infty)"
+      },
+      "correct_option": "B",
+      "answer": "(-1, 1)",
+      "explanation": "From \\(f'(x)=3(x^{2}-1)\\), the derivative is negative when \\(x^{2}<1\\), i.e., for \\(-1<x<1\\). A negative derivative means the function is decreasing on that interval. Therefore option B is correct. Options A and C correspond to regions where the derivative is positive (increasing), and D is the whole real line, which is false because the function both increases and decreases on different sub‑intervals.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-99",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Use first derivative tests",
+      "question": "Let \\(f(x)=x^{3}-3x\\) and \\(g(x)=x^{3}+3x\\). Which statement about their monotonicity, based on the first‑derivative test, is true?",
+      "options": {
+        "A": "Both are increasing on \\((-\\infty,-1)\\) and decreasing on \\((-1,1)\\).",
+        "B": "f is increasing on \\((-\\infty,-1)\\cup(1,\\infty)\\) while g is increasing on the entire real line.",
+        "C": "g is decreasing on \\((-\\infty,-1)\\cup(1,\\infty)\\) while f is increasing on the entire real line.",
+        "D": "Both have the same intervals of increase and decrease."
+      },
+      "correct_option": "B",
+      "answer": "f is increasing on \\((-\\infty,-1)\\cup(1,\\infty)\\) while g is increasing on the entire real line.",
+      "explanation": "First‑derivative of \\(f\\): \\(f'(x)=3(x^{2}-1)\\). It is positive for \\(x<-1\\) and \\(x>1\\), giving increase on those intervals, and negative on \\((-1,1)\\) (decrease). For \\(g\\): \\(g'(x)=3(x^{2}+1)\\) which is always positive because \\(x^{2}+1>0\\) for all real \\(x\\). Hence \\(g\\) is strictly increasing on \\((-\\infty,\\infty)\\). Option B captures these facts. Options A and D incorrectly claim the same behaviour for both functions, and C reverses the signs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-100",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Analyse monotonicity",
+      "question": "Let \\(h(x)=\\dfrac{x^{2}-4}{x-2}\\) for \\(x\\neq2\\). On which set of intervals is \\(h\\) monotonic increasing?",
+      "options": {
+        "A": "(-\\infty, 2)",
+        "B": "(2, \\infty)",
+        "C": "(-\\infty, 0) \\cup (0, 2)",
+        "D": "(-\\infty, 2) \\cup (2, \\infty)"
+      },
+      "correct_option": "D",
+      "answer": "(-\\infty, 2) \\cup (2, \\infty)",
+      "explanation": "Simplify \\(h(x)\\): \\(\\dfrac{x^{2}-4}{x-2}=\\dfrac{(x-2)(x+2)}{x-2}=x+2\\) for all \\(x\\neq2\\). The simplified function is a straight line with slope 1, which is positive everywhere; therefore it is strictly increasing on its entire domain, i.e., on both sides of the point of discontinuity \\(x=2\\). Hence the correct description is the union of the two intervals \\((-\\infty,2)\\) and \\((2,\\infty)\\), option D. Options A and B give only half of the domain, and C is unrelated to the actual behaviour.",
+      "difficulty": "hard"
+    }
+  ]
+}

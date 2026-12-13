@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify increasing intervals",
+      "question": "For the function f(x)=2x^3-3x^2+12, on which intervals is f increasing?",
+      "options": {
+        "A": "(-\\infty,0) only",
+        "B": "(0,1) only",
+        "C": "(-\\infty,0) \\cup (1,\\infty)",
+        "D": "(0,1) \\cup (1,\\infty)"
+      },
+      "correct_option": "C",
+      "answer": "(-\\infty,0) \\cup (1,\\infty)",
+      "explanation": "The derivative f'(x)=6x(x-1). It is positive when x<0 (both factors negative) and when x>1 (both factors positive). Hence f is increasing on (-\\infty,0) and (1,\\infty). Option C correctly combines these intervals. The other options miss one of the increasing regions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify decreasing intervals",
+      "question": "For the same function f(x)=2x^3-3x^2+12, on which interval is f decreasing?",
+      "options": {
+        "A": "(-\\infty,0)",
+        "B": "(0,1)",
+        "C": "(1,\\infty)",
+        "D": "(-\\infty,\\infty)"
+      },
+      "correct_option": "B",
+      "answer": "(0,1)",
+      "explanation": "From f'(x)=6x(x-1), the derivative is negative when 0<x<1 because x is positive and (x-1) is negative, giving a negative product. Therefore f decreases only on (0,1). Option B states this interval. All other options correspond to intervals where the derivative is non‑negative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Use first derivative tests",
+      "question": "What does the first‑derivative test state about a function at a point where the derivative changes sign?",
+      "options": {
+        "A": "If f'(x) changes from positive to negative, f has a local maximum; if it changes from negative to positive, f has a local minimum.",
+        "B": "The second derivative determines the nature of the extremum.",
+        "C": "A zero derivative always indicates a maximum point.",
+        "D": "The sign of the derivative is irrelevant for monotonicity."
+      },
+      "correct_option": "A",
+      "answer": "If f'(x) changes from positive to negative, f has a local maximum; if it changes from negative to positive, f has a local minimum.",
+      "explanation": "The first‑derivative test examines the sign of f' on either side of a critical point. A change from + to – gives a local maximum; a change from – to + gives a local minimum. Option A captures this rule. Options B and C refer to the second‑derivative test or are incorrect, while D contradicts the definition of monotonicity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Analyse monotonicity",
+      "question": "For g(x)=x^4-4x^2, which of the following correctly describes its monotonic behaviour?",
+      "options": {
+        "A": "g is decreasing on (-\\infty,-\\sqrt{2}) and (0,\\sqrt{2}); increasing on (-\\sqrt{2},0) and (\\sqrt{2},\\infty).",
+        "B": "g is decreasing on (-\\infty,0) and (\\sqrt{2},\\infty); increasing on (0,\\sqrt{2}) only.",
+        "C": "g is increasing on all real numbers.",
+        "D": "g is decreasing on all real numbers."
+      },
+      "correct_option": "A",
+      "answer": "g is decreasing on (-\\infty,-\\sqrt{2}) and (0,\\sqrt{2}); increasing on (-\\sqrt{2},0) and (\\sqrt{2},\\infty).",
+      "explanation": "g'(x)=4x(x^2-2)=4x(x-\\sqrt{2})(x+\\sqrt{2}). Sign analysis gives: negative on (-\\infty,-\\sqrt{2}) and (0,\\sqrt{2}); positive on (-\\sqrt{2},0) and (\\sqrt{2},\\infty). Hence option A correctly lists decreasing and increasing intervals. The other options misstate the sign changes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify increasing intervals",
+      "question": "The function h(x)=\\ln(x^2+1) is increasing on which interval?",
+      "options": {
+        "A": "(-\\infty,0)",
+        "B": "(0,\\infty)",
+        "C": "(-\\infty,\\infty)",
+        "D": "No interval; it is constant."
+      },
+      "correct_option": "B",
+      "answer": "(0,\\infty)",
+      "explanation": "h'(x)=\\frac{2x}{x^2+1}. The denominator is always positive; the sign of the derivative follows the sign of x. Thus h'(x)>0 for x>0, making h increasing on (0,\\infty). Option B reflects this. For x<0 the derivative is negative, so the function decreases there; it is not constant anywhere, ruling out C and D.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify decreasing intervals",
+      "question": "A particle moves along a line with position s(t)=t^3-6t^2+9t (t in seconds). During which time interval is the particle moving backward (position decreasing)?",
+      "options": {
+        "A": "(-\\infty,1)",
+        "B": "(1,3)",
+        "C": "(3,\\infty)",
+        "D": "It never moves backward."
+      },
+      "correct_option": "B",
+      "answer": "(1,3)",
+      "explanation": "Velocity v(t)=s'(t)=3t^2-12t+9=3(t-1)(t-3). v(t) is negative when the factors have opposite signs, i.e., for 1<t<3. Hence the particle moves backward only on (1,3). Option B states this interval. Outside this interval the velocity is non‑negative, so the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Use first derivative tests",
+      "question": "Which statement about a point c where f'(c)=0 is a common misconception?",
+      "options": {
+        "A": "f always has a maximum at c.",
+        "B": "A maximum occurs at c only if f' changes from positive to negative around c.",
+        "C": "f has a maximum at c if the second derivative at c is negative.",
+        "D": "f never has an extremum at c."
+      },
+      "correct_option": "A",
+      "answer": "f always has a maximum at c.",
+      "explanation": "It is a misconception to think that f'(c)=0 guarantees a maximum. The correct condition is a sign change of f' from positive to negative (Option B). Therefore Option A is the false belief being tested. Option C describes a sufficient condition using the second derivative, while D is incorrect because extrema can occur at such points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Analyse monotonicity",
+      "question": "For p(x)=e^x - x, which of the following correctly describes its monotonicity?",
+      "options": {
+        "A": "p is increasing on (-\\infty,0) and decreasing on (0,\\infty).",
+        "B": "p is decreasing on (-\\infty,0) and increasing on (0,\\infty).",
+        "C": "p is increasing on the whole real line.",
+        "D": "p is decreasing on the whole real line."
+      },
+      "correct_option": "B",
+      "answer": "p is decreasing on (-\\infty,0) and increasing on (0,\\infty).",
+      "explanation": "p'(x)=e^x-1. Since e^x<1 for x<0, p'(x)<0 there, so p decreases on (-\\infty,0). For x>0, e^x>1, making p'(x)>0, so p increases on (0,\\infty). Option B captures this behavior. Options A, C, and D contradict the sign of the derivative.",
+      "difficulty": "medium"
+    }
+  ]
+}
