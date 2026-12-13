@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0070",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Which of the following statements correctly describes a critical point of a differentiable function f(x)?",
+      "options": {
+        "A": "A point where f'(x)=0 but f''(x)\\neq0.",
+        "B": "A point where f'(x)=0 or f'(x) does not exist.",
+        "C": "A point where f''(x)=0.",
+        "D": "A point where the function attains its absolute maximum."
+      },
+      "correct_option": "B",
+      "answer": "A point where f'(x)=0 or f'(x) does not exist.",
+      "explanation": "A critical point is defined as any point in the domain of f where the first derivative is zero or the derivative fails to exist. Option B captures this definition. Option A is only a special case, C refers to the second derivative, and D describes an absolute maximum, not the definition of a critical point.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For the function f(x)=x^3-3x^2+2, the first derivative is f'(x)=3x(x-2). Using the first derivative test, what is the nature of the critical point at x=2?",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No extremum"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "The sign of f' changes from negative (for 0<x<2) to positive (for x>2). A change from decreasing to increasing indicates a local minimum at x=2. Hence option B is correct. Options A and C describe opposite sign changes, and D is false because a sign change occurs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "Given f(x)=x^3-3x+1, the critical points are at x=±1. Using the second derivative test, what is the nature of the critical point at x=1?",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Saddle point",
+        "D": "Inconclusive"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "The second derivative f''(x)=6x. At x=1, f''(1)=6>0, indicating the graph is concave upward and the critical point is a local minimum. Therefore option B is correct. A positive second derivative never gives a maximum, and the test is conclusive, so C and D are wrong.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A rectangular garden has a fixed perimeter of 100 m. Which dimensions give the maximum possible area?",
+      "options": {
+        "A": "20 m × 30 m",
+        "B": "25 m × 25 m",
+        "C": "15 m × 35 m",
+        "D": "10 m × 40 m"
+      },
+      "correct_option": "B",
+      "answer": "25 m × 25 m",
+      "explanation": "Let length = x, width = 50‑x (since 2(x+width)=100). Area A(x)=x(50‑x)=50x‑x^2. A'(x)=50‑2x=0 ⇒ x=25 m, giving width also 25 m. The square yields the greatest area, so option B is correct. The other options give smaller areas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which statement correctly defines a local maximum of a function f at point c?",
+      "options": {
+        "A": "f(c) is greater than f(x) for every x in some open interval containing c.",
+        "B": "f'(c) is positive.",
+        "C": "f''(c) is negative.",
+        "D": "f(c) is the greatest value of f on its entire domain."
+      },
+      "correct_option": "A",
+      "answer": "f(c) is greater than f(x) for every x in some open interval containing c.",
+      "explanation": "A local maximum means the function value at c exceeds all nearby values within some interval around c, which is exactly option A. Option B describes a positive slope, not a maximum. Option C is a sufficient condition (second derivative negative) but not the definition. Option D describes an absolute maximum, not a local one.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "Select the correct definition of a local minimum for a function f at point c.",
+      "options": {
+        "A": "f(c) ≤ f(x) for every x in some open interval containing c.",
+        "B": "f(c) is the smallest value of f on its whole domain.",
+        "C": "f'(c)=0 and f''(c)>0.",
+        "D": "f(c) ≥ f(x) for every x in some open interval containing c."
+      },
+      "correct_option": "A",
+      "answer": "f(c) ≤ f(x) for every x in some open interval containing c.",
+      "explanation": "A local minimum occurs when the function value at c is less than or equal to all values of f in a neighbourhood around c, which is option A. Option B describes an absolute minimum. Option C gives a sufficient condition but not the definition. Option D describes a local maximum.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Consider f(x)=x^3-3x and g(x)=x^4-4x^2. Which statement about their critical points is true?",
+      "options": {
+        "A": "Both functions have a critical point at x=0.",
+        "B": "f has a critical point at x=2, while g does not have any critical point at x=2.",
+        "C": "g has critical points at x=±√2, whereas f has no critical points at those values.",
+        "D": "Neither function possesses any critical points."
+      },
+      "correct_option": "C",
+      "answer": "g has critical points at x=±√2, whereas f has no critical points at those values.",
+      "explanation": "For f, f'(x)=3x^2-3=3(x^2-1) ⇒ critical points at x=±1 only. For g, g'(x)=4x^3-8x=4x(x^2-2) ⇒ critical points at x=0 and x=±√2. Thus statement C correctly compares the two functions. Statements A and B are false, and D is incorrect because both have critical points.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For f(x)=x^4-4x^3+6x^2, which of the following correctly describes its intervals of increase/decrease and the nature of the critical point at x=0 using the first derivative test?",
+      "options": {
+        "A": "Decreasing on (-∞,0), increasing on (0,∞); local maximum at x=0.",
+        "B": "Increasing on (-∞,0), decreasing on (0,∞); local minimum at x=0.",
+        "C": "Decreasing on (-∞,0), increasing on (0,∞); local minimum at x=0.",
+        "D": "Increasing everywhere; no extrema."
+      },
+      "correct_option": "C",
+      "answer": "Decreasing on (-∞,0), increasing on (0,∞); local minimum at x=0.",
+      "explanation": "f'(x)=4x(x^2-3x+3). The quadratic has no real roots, so the only critical point is x=0. For x<0, f' is negative (function decreasing); for x>0, f' is positive (function increasing). A change from decreasing to increasing indicates a local minimum at x=0. Hence option C is correct. Options A and B get the sign change wrong, and D ignores the critical point.",
+      "difficulty": "hard"
+    }
+  ]
+}

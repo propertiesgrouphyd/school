@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0069",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Consider the function f(x)= -2x^2 + 8x + 3. Which of the following points is a local maximum of f?",
+      "options": {
+        "A": "(2, 11)",
+        "B": "(1, 9)",
+        "C": "(3, 9)",
+        "D": "(0, 3)"
+      },
+      "correct_option": "A",
+      "answer": "(2, 11)",
+      "explanation": "The derivative f'(x)= -4x + 8. Setting f'(x)=0 gives x=2. The second derivative f''(x)= -4 <0, confirming a local maximum at x=2. Substituting x=2 into f gives f(2)=11, so the point is (2, 11). The other options are not critical points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "A farmer’s cost function for producing x units of a crop is C(x)=5x^2 - 40x + 200. At which production level does the cost attain a local minimum?",
+      "options": {
+        "A": "x = 2 units",
+        "B": "x = 4 units",
+        "C": "x = 6 units",
+        "D": "x = 8 units"
+      },
+      "correct_option": "B",
+      "answer": "x = 4 units",
+      "explanation": "C'(x)=10x-40. Setting C'(x)=0 gives x=4. The second derivative C''(x)=10>0, indicating a local minimum at x=4. Hence the cost is minimized when 4 units are produced. The other values do not satisfy C'(x)=0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "A student claims that every point where f'(x)=0 must be a local extremum. Which function provides a counter‑example to this claim?",
+      "options": {
+        "A": "f(x)=x^3",
+        "B": "f(x)=x^2",
+        "C": "f(x)=\\sin x",
+        "D": "f(x)=e^x"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=x^3",
+      "explanation": "For f(x)=x^3, f'(x)=3x^2, which is zero at x=0. However, the function is increasing on both sides of 0, so x=0 is not a local maximum or minimum—it is a point of inflection. This disproves the student’s statement. The other functions have extrema at their critical points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For f(x)=x^3 - 3x^2, determine the nature of the critical point at x=0 using the first derivative test.",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "Neither maximum nor minimum"
+      },
+      "correct_option": "A",
+      "answer": "Local maximum",
+      "explanation": "f'(x)=3x^2-6x=3x(x-2). For x<0, f'>0; for 0<x<2, f'<0. The derivative changes from positive to negative at x=0, indicating a local maximum. Hence option A is correct. The other descriptions do not match the sign change pattern.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "Which of the following functions allows the second derivative test to classify the critical point at x=0, while the first derivative test would require a more detailed sign analysis?",
+      "options": {
+        "A": "f(x)=x^2",
+        "B": "f(x)=x^3",
+        "C": "f(x)=x^4",
+        "D": "f(x)=x^5"
+      },
+      "correct_option": "A",
+      "answer": "f(x)=x^2",
+      "explanation": "For f(x)=x^2, f'(0)=0 and f''(0)=2>0, so the second derivative test immediately identifies a local minimum at x=0. Although the first derivative test also works (sign changes from negative to positive), it needs checking intervals, making the second derivative test comparatively simpler. For the other functions, either the second derivative test is inconclusive (f''(0)=0) or the point is not an extremum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A rectangular garden must have an area of 200 m². What dimensions of the garden will minimize the amount of fencing required?",
+      "options": {
+        "A": "10 m × 20 m",
+        "B": "14.14 m × 14.14 m",
+        "C": "5 m × 40 m",
+        "D": "8 m × 25 m"
+      },
+      "correct_option": "B",
+      "answer": "14.14 m × 14.14 m",
+      "explanation": "Let sides be x and y with xy=200. Perimeter P=2(x+y)=2(x+200/x). dP/dx=2(1-200/x²)=0 ⇒ x²=200 ⇒ x=√200≈14.14 m, and y=200/x≈14.14 m. This square shape gives the minimum perimeter. Option B matches these dimensions. The other options give larger perimeters.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "A local maximum of a function f(x) is:",
+      "options": {
+        "A": "A point where f(x) is greater than or equal to the values of f at all nearby points",
+        "B": "A point where f(x) is less than or equal to the values of f at all nearby points",
+        "C": "A point where the derivative f'(x) does not exist",
+        "D": "A point where the second derivative f''(x) is zero"
+      },
+      "correct_option": "A",
+      "answer": "A point where f(x) is greater than or equal to the values of f at all nearby points",
+      "explanation": "By definition, a local maximum occurs at a point where the function’s value is not less than any other value in some open interval around that point. Option A states this precisely. Options B, C, and D describe a local minimum, a possible cusp, and an inconclusive second‑derivative test, respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "Which statement correctly defines a local minimum of a function f(x)?",
+      "options": {
+        "A": "f(c) ≤ f(x) for all x in some neighbourhood of c",
+        "B": "f(c) ≥ f(x) for all x in some neighbourhood of c",
+        "C": "f'(c)=0 and f''(c)=0",
+        "D": "f(c) is the smallest value of f on its entire domain"
+      },
+      "correct_option": "A",
+      "answer": "f(c) ≤ f(x) for all x in some neighbourhood of c",
+      "explanation": "A local minimum occurs at c when the function’s value at c is less than or equal to the values at nearby points. Option A captures this definition. Option B describes a local maximum. Option C is a condition that may be true but is not the definition, and Option D describes a global minimum, not necessarily local.",
+      "difficulty": "easy"
+    }
+  ]
+}

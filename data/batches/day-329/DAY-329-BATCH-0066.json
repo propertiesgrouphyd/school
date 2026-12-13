@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0066",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-001",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "What is the definition of a local maximum of a function f at a point c?",
+      "options": {
+        "A": "f(c) is greater than f(x) for every x in some open interval containing c.",
+        "B": "f(c) is less than f(x) for every x in some open interval containing c.",
+        "C": "f(c) is greater than or equal to f(x) for all x in the domain of f.",
+        "D": "f(c) is less than or equal to f(x) for all x in the domain of f."
+      },
+      "correct_option": "A",
+      "answer": "f(c) is greater than f(x) for every x in some open interval containing c.",
+      "explanation": "A point c is a local maximum if there exists an open interval (c‑δ, c+δ) such that for every x in that interval, f(c) ≥ f(x) and the inequality is strict for at least one x. Option A captures this definition. Options B, C and D describe a local minimum, a global maximum, and a global minimum respectively, which are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-002",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "A point c is called a local minimum of a function f if:",
+      "options": {
+        "A": "f(c) is greater than f(x) for every x in some open interval containing c.",
+        "B": "f(c) is less than or equal to f(x) for every x in some open interval containing c.",
+        "C": "f(c) is the smallest value of f on its entire domain.",
+        "D": "f(c) is greater than or equal to f(x) for all x in the domain of f."
+      },
+      "correct_option": "B",
+      "answer": "f(c) is less than or equal to f(x) for every x in some open interval containing c.",
+      "explanation": "A local minimum occurs when, in a neighbourhood around c, the function values are not lower than f(c). Option B states this precisely. Option A describes a local maximum, while C and D refer to global minima or unrelated statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-003",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Which of the following statements correctly defines a critical point of a differentiable function f?",
+      "options": {
+        "A": "A point where f'(x)=0 only.",
+        "B": "A point where f'(x)=0 or f'(x) does not exist.",
+        "C": "A point where f''(x)=0.",
+        "D": "A point where f(x) attains its absolute maximum."
+      },
+      "correct_option": "B",
+      "answer": "A point where f'(x)=0 or f'(x) does not exist.",
+      "explanation": "Critical points are points in the domain where the first derivative is zero or fails to exist. This includes stationary points (f'=0) and points of non‑differentiability. Option B captures both possibilities. Options A, C, and D are incomplete or unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-004",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For the function f(x)=x^3-3x^2+2, the first derivative test shows that the point x=0 is a:",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "Neither a maximum nor a minimum"
+      },
+      "correct_option": "A",
+      "answer": "Local maximum",
+      "explanation": "f'(x)=3x^2-6x=3x(x-2). The sign of f' changes from positive (x<0) to negative (0<x<2), indicating the function rises before x=0 and falls after, which is the pattern of a local maximum. Hence option A is correct. The other options do not match the sign change pattern.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-005",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "For f(x)=x^3-3x+1, using the second derivative test, the critical point x=1 is a:",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "Test inconclusive"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "First, f'(x)=3x^2-3, giving critical points at x=±1. The second derivative f''(x)=6x, so f''(1)=6>0. A positive second derivative at a critical point indicates the graph is concave upward, confirming a local minimum. Therefore option B is correct; the other options are inconsistent with the test.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-006",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A rectangular field is to be fenced with 100 m of material. Which dimensions give the maximum possible area?",
+      "options": {
+        "A": "25 m by 25 m",
+        "B": "20 m by 30 m",
+        "C": "10 m by 40 m",
+        "D": "50 m by 0 m"
+      },
+      "correct_option": "A",
+      "answer": "25 m by 25 m",
+      "explanation": "Let length = l and breadth = b. The perimeter constraint is 2(l+b)=100 ⇒ l+b=50 ⇒ b=50‑l. Area A(l)=l(50‑l)=50l‑l^2. Differentiating, A'(l)=50‑2l=0 ⇒ l=25 m, giving b=25 m. This yields the maximum area. Option A reflects the square, which maximizes area for a given perimeter. The other options give smaller areas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-007",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which of the following statements about a local maximum is NOT correct?",
+      "options": {
+        "A": "At a local maximum, f(c) ≥ f(x) for all x in some open interval containing c.",
+        "B": "A local maximum can occur at an endpoint of the domain.",
+        "C": "If the derivative exists at a local maximum, it must be zero.",
+        "D": "At a local maximum, f(c) is the greatest value of the function on its entire domain."
+      },
+      "correct_option": "D",
+      "answer": "At a local maximum, f(c) is the greatest value of the function on its entire domain.",
+      "explanation": "A local maximum concerns only a neighbourhood of the point, not the whole domain. Therefore statement D is false. Statements A, B, and C correctly describe properties of local maxima (A gives the definition, B notes endpoints can be local extrema, C reflects the first‑derivative condition).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-008",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "Why does f''(c) > 0 together with f'(c)=0 guarantee that c is a local minimum?",
+      "options": {
+        "A": "Because a positive second derivative means the graph is concave upward near c, making c the lowest point in that neighbourhood.",
+        "B": "Because the first derivative being zero forces the function to decrease before and increase after c.",
+        "C": "Because it ensures f(c) is the smallest value of the function on its whole domain.",
+        "D": "Because the derivative does not exist at c."
+      },
+      "correct_option": "A",
+      "answer": "Because a positive second derivative means the graph is concave upward near c, making c the lowest point in that neighbourhood.",
+      "explanation": "When f'(c)=0, the tangent is horizontal. If f''(c)>0, the curvature is upward (concave up), so the point lies at the bottom of a ‘U‑shaped’ region, establishing a local minimum. Option B describes the first‑derivative test, not the second‑derivative reasoning. Options C and D are unrelated.",
+      "difficulty": "medium"
+    }
+  ]
+}
