@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Which of the following statements about the derivative of a position function s(t) is a common misconception?",
+      "options": {
+        "A": "The derivative ds/dt gives the instantaneous speed, which is always non‑negative.",
+        "B": "The derivative ds/dt gives the instantaneous velocity, which can be positive or negative.",
+        "C": "If ds/dt = 0 at a point, the particle is momentarily at rest.",
+        "D": "The magnitude of ds/dt equals the instantaneous speed."
+      },
+      "correct_option": "A",
+      "answer": "The derivative ds/dt gives the instantaneous speed, which is always non‑negative.",
+      "explanation": "The derivative of position with respect to time gives instantaneous velocity, which can be positive or negative depending on direction. Speed is the magnitude of velocity and is always non‑negative. Therefore statement A confuses speed with velocity and is a misconception. Options B, C and D are correct interpretations of the derivative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10 m ladder is leaning against a vertical wall. The foot of the ladder slides away from the wall at 1 m/s. How fast is the top of the ladder sliding down the wall when the foot is 6 m from the wall?",
+      "options": {
+        "A": "0.75 m/s downwards",
+        "B": "0.60 m/s downwards",
+        "C": "0.90 m/s downwards",
+        "D": "1.00 m/s downwards"
+      },
+      "correct_option": "A",
+      "answer": "0.75 m/s downwards",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x²+y²=10². Differentiating: 2x·dx/dt+2y·dy/dt=0 ⇒ dy/dt=-(x/y)·dx/dt. When x=6 m, y=√(100‑36)=8 m and dx/dt=1 m/s. Hence dy/dt=-(6/8)(1)=‑0.75 m/s, i.e., the top slides down at 0.75 m/s. Option A is correct; the other values arise from incorrect substitution or ignoring the negative sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which of the following correctly compares the derivative of (i) the area A of a circle with respect to its radius r, and (ii) the kinetic energy K=½mv² of a particle with respect to its speed v?",
+      "options": {
+        "A": "Both derivatives are 2πr and mv respectively.",
+        "B": "The first derivative is 2πr, the second is mv.",
+        "C": "The first derivative is 2πr, the second is m·v.",
+        "D": "The first derivative is πr², the second is ½mv²."
+      },
+      "correct_option": "C",
+      "answer": "The first derivative is 2πr, the second is m·v.",
+      "explanation": "A=πr² ⇒ dA/dr = 2πr. K=½mv² ⇒ dK/dv = mv. Thus the derivative of area with respect to radius is 2πr and the derivative of kinetic energy with respect to speed is m·v. Option C states this exactly. Options A and B are worded similarly but option A incorrectly pairs the two results, and option D gives the original functions instead of their derivatives.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A particle moves along a line with position s(t)=t³‑6t²+9t (metres) at time t (seconds). At which times does the particle change its direction of motion?",
+      "options": {
+        "A": "t = 1 s only",
+        "B": "t = 3 s only",
+        "C": "t = 1 s and t = 3 s",
+        "D": "The particle never changes direction"
+      },
+      "correct_option": "C",
+      "answer": "t = 1 s and t = 3 s",
+      "explanation": "The direction changes when velocity changes sign. Velocity v(t)=ds/dt=3t²‑12t+9=3(t‑1)(t‑3). The sign of v(t) changes at the zeros t=1 s and t=3 s, indicating a reversal of direction at both times. Hence option C is correct; the other options miss one or both sign‑change points.",
+      "difficulty": "hard"
+    }
+  ]
+}

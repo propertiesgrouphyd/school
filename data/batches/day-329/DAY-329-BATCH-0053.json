@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0053",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-1",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify increasing intervals",
+      "question": "For the function f(x)= -x^2+4x, on which of the following intervals is f increasing?",
+      "options": {
+        "A": "(-∞, 2)",
+        "B": "(2, ∞)",
+        "C": "(0, 2)",
+        "D": "(1, 3)"
+      },
+      "correct_option": "A",
+      "answer": "(-∞, 2)",
+      "explanation": "f'(x)= -2x+4 = 4-2x. The derivative is positive when 4-2x>0 ⇒ x<2. Hence f is increasing for all x less than 2, i.e., on (-∞,2). Option A matches this interval. The other intervals lie where the derivative is non‑positive, so f is not increasing there.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-2",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify decreasing intervals",
+      "question": "Using the same function f(x)= -x^2+4x, which interval correctly describes where f is decreasing?",
+      "options": {
+        "A": "(-∞, 2)",
+        "B": "(2, ∞)",
+        "C": "(0, 2)",
+        "D": "(1, 3)"
+      },
+      "correct_option": "B",
+      "answer": "(2, ∞)",
+      "explanation": "The derivative f'(x)=4-2x is negative when 4-2x<0 ⇒ x>2. Therefore f decreases for x greater than 2, i.e., on (2,∞). Option B states this interval. Options A, C, and D include points where the derivative is non‑negative, so they are not decreasing intervals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-3",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Use first derivative tests",
+      "question": "According to the first derivative test, if the derivative of f changes from positive to negative at a critical point c, then:",
+      "options": {
+        "A": "c is a point of inflection",
+        "B": "f has a local maximum at c",
+        "C": "f has a local minimum at c",
+        "D": "c is a saddle point"
+      },
+      "correct_option": "B",
+      "answer": "f has a local maximum at c",
+      "explanation": "The first derivative test states: if f' changes sign from + to – at a critical point, the function goes from increasing to decreasing, producing a local maximum. Hence option B is correct. A change from – to + gives a local minimum (option C). Options A and D are unrelated to this sign change.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-4",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Analyse monotonicity",
+      "question": "If f'(x) = (x-1)(x+2), on which interval is f decreasing?",
+      "options": {
+        "A": "(-∞, -2)",
+        "B": "(-2, 1)",
+        "C": "(1, ∞)",
+        "D": "(-∞, ∞)"
+      },
+      "correct_option": "B",
+      "answer": "(-2, 1)",
+      "explanation": "Sign analysis of f'(x):\n- For x<-2: (x-1)<0, (x+2)<0 ⇒ product >0 (increasing).\n- For -2<x<1: (x+2)>0, (x-1)<0 ⇒ product <0 (decreasing).\n- For x>1: both factors >0 ⇒ product >0 (increasing).\nThus f is decreasing only on (-2,1), which is option B. The other intervals correspond to increasing behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-5",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify increasing intervals",
+      "question": "For f(x)=x^3, which of the following describes the set of intervals where f is increasing?",
+      "options": {
+        "A": "(-∞, 0)",
+        "B": "(0, ∞)",
+        "C": "(-∞, ∞)",
+        "D": "None of these"
+      },
+      "correct_option": "C",
+      "answer": "(-∞, ∞)",
+      "explanation": "f'(x)=3x^2 ≥0 for all real x and is zero only at x=0. Since the derivative never becomes negative, f never decreases; it is monotonic increasing on the entire real line. Hence the correct description is (-∞,∞), option C. Options A and B give only parts of the domain, while D is incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-6",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Identify decreasing intervals",
+      "question": "A particle’s position is s(t)=t^3-6t^2+9t. During which time interval is its position decreasing?",
+      "options": {
+        "A": "t<1",
+        "B": "1<t<3",
+        "C": "t>3",
+        "D": "All t"
+      },
+      "correct_option": "B",
+      "answer": "1<t<3",
+      "explanation": "Velocity v(t)=s'(t)=3t^2-12t+9=3(t-1)(t-3). The sign of v determines whether the position is increasing (v>0) or decreasing (v<0). v is negative when (t-1)(t-3)<0, i.e., between the roots 1 and 3. Therefore the particle’s position decreases for 1<t<3, which is option B. For t<1 and t>3, v is positive, so the position increases.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-7",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Use first derivative tests",
+      "question": "A student claims: “If f'(c)=0, then c must be a local maximum.” Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The statement is always true for differentiable functions.",
+        "B": "f'(c)=0 is sufficient but not necessary for a maximum.",
+        "C": "f'(c)=0 is necessary but not sufficient for a maximum; the sign change must be examined.",
+        "D": "A zero derivative never occurs at a maximum."
+      },
+      "correct_option": "C",
+      "answer": "f'(c)=0 is necessary but not sufficient for a maximum; the sign change must be examined.",
+      "explanation": "A zero derivative indicates a stationary point, which is necessary for a local extremum, but it does not guarantee a maximum. The first derivative test requires checking how the sign of f' changes around c. Hence option C correctly clarifies the misconception. Options A and D are false, and B reverses the logical relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-8",
+      "learning_unit_id": "LU-01411",
+      "learning_point": "Analyse monotonicity",
+      "question": "Given f'(x)=e^x (x-2), which of the following statements about the monotonicity of f is correct?",
+      "options": {
+        "A": "f is decreasing on (-∞,2) and increasing on (2,∞)",
+        "B": "f is increasing on (-∞,2) and decreasing on (2,∞)",
+        "C": "f is increasing on the whole real line",
+        "D": "f is decreasing on the whole real line"
+      },
+      "correct_option": "A",
+      "answer": "f is decreasing on (-∞,2) and increasing on (2,∞)",
+      "explanation": "e^x is always positive, so the sign of f' depends solely on (x-2). For x<2, (x-2)<0 ⇒ f'<0, so f decreases. For x>2, (x-2)>0 ⇒ f'>0, so f increases. Therefore option A accurately describes the monotonicity. Options B, C, and D contradict the sign analysis.",
+      "difficulty": "medium"
+    }
+  ]
+}
