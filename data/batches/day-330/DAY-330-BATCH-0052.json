@@ -1,0 +1,78 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-97",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following integrals is most suitably evaluated using integration by parts?",
+      "options": {
+        "A": "∫ x e^x dx",
+        "B": "∫ 1/(x^2+1) dx",
+        "C": "∫ sin^2 x dx",
+        "D": "∫ e^{x^2} dx"
+      },
+      "correct_option": "A",
+      "answer": "∫ x e^x dx",
+      "explanation": "Integration by parts is ideal for integrals that are products of an algebraic function and an exponential or trigonometric function. ∫ x e^x dx fits this pattern (let u = x, dv = e^x dx). The other integrals are either standard forms (B, C) or do not have an elementary antiderivative (D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-98",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "To integrate ∫ (5x+7)/(x^2+2x-3) dx, which of the following is the correct partial‑fraction decomposition?",
+      "options": {
+        "A": "2/(x+3) + 3/(x-1)",
+        "B": "3/(x+3) + 2/(x-1)",
+        "C": "(5)/(x+3) + (7)/(x-1)",
+        "D": "(2x+7)/[(x+3)(x-1)]"
+      },
+      "correct_option": "A",
+      "answer": "2/(x+3) + 3/(x-1)",
+      "explanation": "Factorising the denominator gives (x+3)(x-1). Setting (5x+7)/[(x+3)(x-1)] = A/(x+3) + B/(x-1) leads to 5x+7 = A(x-1)+B(x+3). Solving, A=2 and B=3, so the correct decomposition is 2/(x+3)+3/(x-1). The other options either swap the constants or do not represent a proper partial‑fraction form.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-99",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Which integral can be directly evaluated by applying the standard rule that when the power of sin x is odd, one factor of sin x is set aside and the remaining even power is converted using sin²x = 1‑cos²x?",
+      "options": {
+        "A": "∫ sin⁵x cos²x dx",
+        "B": "∫ sin⁴x cos³x dx",
+        "C": "∫ sin²x cos²x dx",
+        "D": "∫ sin³x cos³x dx"
+      },
+      "correct_option": "A",
+      "answer": "∫ sin⁵x cos²x dx",
+      "explanation": "When the exponent of sin x is odd, we separate one sin x and rewrite the remaining even power using sin²x = 1‑cos²x, allowing a substitution u = cos x. Option A has sin raised to the odd power 5, so this method applies. Options B, C, and D either have an even power of sin or both powers even, requiring different techniques.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-100",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral ∫ (ln x)/(x²+1) dx, which integration technique is most appropriate?",
+      "options": {
+        "A": "Integration by parts",
+        "B": "Simple substitution u = ln x",
+        "C": "Partial fraction decomposition",
+        "D": "Trigonometric substitution (x = tan θ)"
+      },
+      "correct_option": "A",
+      "answer": "Integration by parts",
+      "explanation": "The integrand is a product of ln x and 1/(x²+1). Setting u = ln x and dv = dx/(x²+1) leads to du = dx/x and v = arctan x, giving a straightforward antiderivative. Substitution (B) does not simplify the denominator, partial fractions (C) are not applicable because the denominator is irreducible over reals, and trigonometric substitution (D) does not address the logarithmic factor.",
+      "difficulty": "hard"
+    }
+  ]
+}

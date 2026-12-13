@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0055",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-17",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "What is the value of the definite integral \\(\\int_{0}^{2} 3x^{2}\\,dx\\)?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "24",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "8",
+      "explanation": "First find an antiderivative: \\(\\int 3x^{2}dx = x^{3}+C\\). Evaluate between the limits: \\(x^{3}\\big|_{0}^{2}=2^{3}-0^{3}=8\\). Many students mistakenly substitute the limits directly into the integrand (3·2²=12), which is incorrect because integration is not the same as substitution. Hence the correct value is 8.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-18",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "If \\(\\int_{0}^{5} f(x)\\,dx = 20\\) and \\(\\int_{0}^{2} f(x)\\,dx = 8\\), what is \\(\\int_{2}^{5} f(x)\\,dx\\)?",
+      "options": {
+        "A": "12",
+        "B": "28",
+        "C": "8",
+        "D": "20"
+      },
+      "correct_option": "A",
+      "answer": "12",
+      "explanation": "The additive property states \\(\\int_{0}^{5} f(x)dx = \\int_{0}^{2} f(x)dx + \\int_{2}^{5} f(x)dx\\). Substituting the known values: 20 = 8 + \\(\\int_{2}^{5} f(x)dx\\). Therefore \\(\\int_{2}^{5} f(x)dx = 20 - 8 = 12\\). The other options ignore this property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-19",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Let \\(f(x)\\) be an even function and \\(g(x)\\) be an odd function defined on \\([-a,a]\\). Which statement is true?",
+      "options": {
+        "A": "\\(\\int_{-a}^{a} f(x)\\,dx = 2\\int_{0}^{a} f(x)\\,dx\\)",
+        "B": "\\(\\int_{-a}^{a} g(x)\\,dx = 2\\int_{0}^{a} g(x)\\,dx\\)",
+        "C": "\\(\\int_{-a}^{a} f(x)\\,dx = 0\\)",
+        "D": "\\(\\int_{-a}^{a} g(x)\\,dx = \\int_{0}^{a} g(x)\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int_{-a}^{a} f(x)\\,dx = 2\\int_{0}^{a} f(x)\\,dx\\)",
+      "explanation": "For an even function, the graph is symmetric about the y‑axis, so the area from \\(-a\\) to \\(a\\) is twice the area from \\(0\\) to \\(a\\). Hence statement A is correct. For an odd function, the integral over a symmetric interval is zero, making B false. C is false because it applies to odd, not even, functions. D is also false for the same reason.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-20",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral \\(\\int_{0}^{3} (4 - x^{2})\\,dx\\) represents the net signed area between the curve \\(y = 4 - x^{2}\\), the x‑axis, and the lines \\(x = 0\\) and \\(x = 3\\). What is its value?",
+      "options": {
+        "A": "3",
+        "B": "5",
+        "C": "9",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "3",
+      "explanation": "Integrate: \\(\\int (4 - x^{2})dx = 4x - \\frac{x^{3}}{3}\\). Evaluate from 0 to 3: \\(4(3) - \\frac{27}{3} = 12 - 9 = 3\\). This is the net signed area; the portion where the curve goes below the x‑axis (from \\(x=2\\) to \\(x=3\\)) subtracts from the area above, giving a total of 3. The other options ignore the subtraction of the negative part.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-21",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "Which of the following best defines the definite integral of a function \\(f(x)\\) from \\(a\\) to \\(b\\)?",
+      "options": {
+        "A": "The limit of Riemann sums representing the net signed area under the curve between \\(a\\) and \\(b\\).",
+        "B": "The antiderivative of \\(f(x)\\) evaluated at \\(b\\) minus its value at \\(a\\).",
+        "C": "The average value of \\(f(x)\\) on the interval \\([a,b]\\).",
+        "D": "The indefinite integral of \\(f(x)\\)."
+      },
+      "correct_option": "A",
+      "answer": "The limit of Riemann sums representing the net signed area under the curve between \\(a\\) and \\(b\\).",
+      "explanation": "A definite integral is defined as the limit of Riemann sums, which gives the net signed area bounded by the graph of \\(f\\), the x‑axis, and the vertical lines \\(x=a\\) and \\(x=b\\). Option B describes the Fundamental Theorem of Calculus, which is a consequence, not the definition. Options C and D describe different concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-22",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Find the value of \\(\\int_{1}^{4} 2x\\,dx\\).",
+      "options": {
+        "A": "15",
+        "B": "12",
+        "C": "8",
+        "D": "20"
+      },
+      "correct_option": "A",
+      "answer": "15",
+      "explanation": "An antiderivative of \\(2x\\) is \\(x^{2}\\). Evaluate: \\(x^{2}\\big|_{1}^{4}=4^{2}-1^{2}=16-1=15\\). The other options result from arithmetic errors or forgetting to apply the limits.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-23",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Which statement correctly describes the additive property of definite integrals?",
+      "options": {
+        "A": "For any \\(b\\) between \\(a\\) and \\(c\\), \\(\\int_{a}^{c} f(x)dx = \\int_{a}^{b} f(x)dx + \\int_{b}^{c} f(x)dx\\).",
+        "B": "\\(\\int_{a}^{b} f(x)dx = \\int_{b}^{a} f(x)dx\\) for all functions \\(f\\).",
+        "C": "\\(\\int_{a}^{b} k f(x)dx = k\\int_{a}^{b} f(x)dx\\) only when \\(k\\) is positive.",
+        "D": "If \\(f\\) is continuous, then \\(\\int_{a}^{b} f(x)dx = 0\\)."
+      },
+      "correct_option": "A",
+      "answer": "For any \\(b\\) between \\(a\\) and \\(c\\), \\(\\int_{a}^{c} f(x)dx = \\int_{a}^{b} f(x)dx + \\int_{b}^{c} f(x)dx\\).",
+      "explanation": "The additive (or interval) property allows splitting an integral at any intermediate point \\(b\\). Option B is false because reversing limits changes the sign. Option C is false; the constant factor can be taken out regardless of its sign. Option D is false; continuity does not imply a zero integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-24",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Given the odd function \\(f(x)=x^{3}\\), what is the value of \\(\\int_{-2}^{2} f(x)\\,dx\\)?",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "-8",
+        "D": "16"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "For an odd function, \\(f(-x) = -f(x)\\). Over a symmetric interval \\([-a,a]\\), the contributions from \\(-x\\) and \\(x\\) cancel, giving a net integral of zero. Hence the correct answer is 0. The other numbers would arise if the symmetry property were ignored.",
+      "difficulty": "easy"
+    }
+  ]
+}
