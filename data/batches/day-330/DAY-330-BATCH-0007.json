@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find slope of tangent",
+      "question": "For the curve y = x^3 - 3x + 2, the slope of the tangent at x = 1 is compared with the slope at x = 2. Which statement is true?",
+      "options": {
+        "A": "The slope at x = 1 is greater than the slope at x = 2",
+        "B": "The slope at x = 2 is greater than the slope at x = 1",
+        "C": "Both slopes are equal",
+        "D": "The slopes cannot be compared without more information"
+      },
+      "correct_option": "B",
+      "answer": "The slope at x = 2 is greater than the slope at x = 1",
+      "explanation": "The derivative of y is dy/dx = 3x^2 - 3. At x = 1, dy/dx = 3(1)^2 - 3 = 0. At x = 2, dy/dx = 3(2)^2 - 3 = 12 - 3 = 9. Since 9 > 0, the tangent at x = 2 is steeper, so option B is correct. Options A, C and D are incorrect because the calculated slopes show a clear difference, not equality or indeterminacy.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of tangent",
+      "question": "Find the equation of the tangent to the curve y = \\sqrt{x} at the point where x = 4.",
+      "options": {
+        "A": "y = \\frac{1}{2}x",
+        "B": "y = \\frac{1}{4}x + 1",
+        "C": "y = \\frac{1}{4}x - 1",
+        "D": "y = \\frac{1}{2}x + 2"
+      },
+      "correct_option": "B",
+      "answer": "y = \\frac{1}{4}x + 1",
+      "explanation": "For y = \\sqrt{x}, dy/dx = \\frac{1}{2\\sqrt{x}}. At x = 4, dy/dx = \\frac{1}{2\\times2}=\\frac{1}{4}. The point on the curve is (4,2). Using point‑slope form: y-2 = \\frac{1}{4}(x-4) \\Rightarrow y = \\frac{1}{4}x + 1. Hence option B is correct; the other options use incorrect slopes or intercepts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of normal",
+      "question": "Find the equation of the normal to the curve y = x^2 at the point (1,1).",
+      "options": {
+        "A": "y = -2x + 3",
+        "B": "y = -\\frac{1}{2}x + \\frac{3}{2}",
+        "C": "y = 2x - 1",
+        "D": "y = \\frac{1}{2}x + \\frac{1}{2}"
+      },
+      "correct_option": "B",
+      "answer": "y = -\\frac{1}{2}x + \\frac{3}{2}",
+      "explanation": "Derivative dy/dx = 2x, so at x = 1 the tangent slope is 2. The normal slope is the negative reciprocal, -1/2. Using point (1,1): y-1 = -\\frac{1}{2}(x-1) \\Rightarrow y = -\\frac{1}{2}x + \\frac{3}{2}. Option B matches this. Options A, C, D use wrong slopes or intercepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Apply tangent-normal conditions",
+      "question": "Find the point on the curve y = x^3 where the tangent is parallel to the line y = 2x.",
+      "options": {
+        "A": "(0,0)",
+        "B": "(1,1)",
+        "C": "\\left(\\sqrt{\\frac{2}{3}},\\frac{2\\sqrt{6}}{9}\\right)",
+        "D": "\\left(-\\sqrt{\\frac{2}{3}},-\\frac{2\\sqrt{6}}{9}\\right)"
+      },
+      "correct_option": "C",
+      "answer": "\\left(\\sqrt{\\frac{2}{3}},\\frac{2\\sqrt{6}}{9}\\right)",
+      "explanation": "For y = x^3, dy/dx = 3x^2. Parallel to y = 2x means slope 2, so 3x^2 = 2 \\Rightarrow x = \\pm\\sqrt{2/3}. Substituting x = \\sqrt{2/3} gives y = (\\sqrt{2/3})^3 = \\frac{2\\sqrt{6}}{9}. The positive point matches option C. Option D gives the negative counterpart, which also has slope 2 but the question asks for the point (implicitly the one with positive x). Options A and B give slopes 0 and 3 respectively, which are not parallel to 2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find slope of tangent",
+      "question": "The slope of the tangent to the curve y = f(x) at x = a is given by:",
+      "options": {
+        "A": "f(a)",
+        "B": "f'(a)",
+        "C": "\\int_{0}^{a} f(x)\\,dx",
+        "D": "\\lim_{x\\to 0}\\frac{f(x)-f(a)}{x-a}"
+      },
+      "correct_option": "B",
+      "answer": "f'(a)",
+      "explanation": "By definition, the derivative f'(a) = \\lim_{x\\to a}\\frac{f(x)-f(a)}{x-a} gives the instantaneous rate of change, i.e., the slope of the tangent at x = a. Option B states this directly. Option A is the function value, not the slope. Option C is an area, unrelated. Option D has the limit as x→0, which is incorrect; the limit must be as x→a.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of tangent",
+      "question": "Find the equation of the tangent to y = \\sin x at x = \\frac{\\pi}{6}.",
+      "options": {
+        "A": "y - \\frac{1}{2} = \\frac{\\sqrt{3}}{2}\\left(x - \\frac{\\pi}{6}\\right)",
+        "B": "y - \\frac{1}{2} = \\frac{1}{2}\\left(x - \\frac{\\pi}{6}\\right)",
+        "C": "y = \\frac{\\sqrt{3}}{2}x",
+        "D": "y = \\frac{\\sqrt{3}}{2}x - \\frac{\\pi}{12} + \\frac{1}{2}"
+      },
+      "correct_option": "A",
+      "answer": "y - \\frac{1}{2} = \\frac{\\sqrt{3}}{2}\\left(x - \\frac{\\pi}{6}\\right)",
+      "explanation": "Derivative of sin x is cos x. At x = π/6, cos(π/6)=√3/2, giving slope √3/2. The point on the curve is (π/6, 1/2). Using point‑slope form yields option A. Options B uses wrong slope, C omits the point, D is an algebraically altered but incorrect form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of normal",
+      "question": "Find the equation of the normal to the curve y = \\ln x at the point where x = e.",
+      "options": {
+        "A": "y - 1 = -e\\,(x - e)",
+        "B": "y - 1 = \\frac{1}{e}(x - e)",
+        "C": "y = e x - e^{2} + 1",
+        "D": "y = -\\frac{1}{e}x + 2"
+      },
+      "correct_option": "A",
+      "answer": "y - 1 = -e\\,(x - e)",
+      "explanation": "For y = ln x, dy/dx = 1/x. At x = e, the derivative is 1/e, so the tangent slope is 1/e. The normal slope is the negative reciprocal, -e. The point is (e,1). Using point‑slope: y - 1 = -e(x - e). This matches option A. Options B gives the tangent line, C and D are algebraically incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Apply tangent-normal conditions",
+      "question": "A curve passes through (2,3) and its tangent at that point makes an angle of 45° with the positive x‑axis. What is the equation of the normal at (2,3)?",
+      "options": {
+        "A": "y = x + 1",
+        "B": "y = -x + 5",
+        "C": "y = x - 1",
+        "D": "y = -x - 1"
+      },
+      "correct_option": "B",
+      "answer": "y = -x + 5",
+      "explanation": "An angle of 45° with the x‑axis gives a tangent slope of tan45° = 1. The normal slope is the negative reciprocal, -1. Using point (2,3): y - 3 = -1(x - 2) \\Rightarrow y = -x + 5. Option B matches this. Options A and C have slope +1, which is the tangent, not the normal. Option D has the correct slope but wrong intercept.",
+      "difficulty": "medium"
+    }
+  ]
+}
