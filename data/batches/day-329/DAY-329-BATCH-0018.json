@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Which of the following statements correctly defines implicit differentiation?",
+      "options": {
+        "A": "It is a technique to find dy/dx when y is expressed explicitly as a function of x.",
+        "B": "It involves differentiating both sides of an equation that relates x and y, treating y as a function of x, and then solving for dy/dx.",
+        "C": "It requires rewriting the equation to isolate y before differentiating.",
+        "D": "It is only applicable to linear equations."
+      },
+      "correct_option": "B",
+      "answer": "It involves differentiating both sides of an equation that relates x and y, treating y as a function of x, and then solving for dy/dx.",
+      "explanation": "Implicit differentiation is used when y is not given explicitly as a function of x. We differentiate the whole equation with respect to x, applying the chain rule to terms containing y, and then solve the resulting expression for dy/dx. Option B captures this definition; the other options describe explicit differentiation, unnecessary isolation of y, or a restriction that does not exist.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Given the circle x^2 + y^2 = 25, what is dy/dx at the point (3,4)?",
+      "options": {
+        "A": "-3/4",
+        "B": "3/4",
+        "C": "-4/3",
+        "D": "4/3"
+      },
+      "correct_option": "A",
+      "answer": "-3/4",
+      "explanation": "Differentiating x^2 + y^2 = 25 with respect to x gives 2x + 2y(dy/dx) = 0, so dy/dx = -x/y. Substituting x = 3 and y = 4 yields dy/dx = -3/4. The other options are sign or reciprocal errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the curve defined by x^3 + y^3 = 6xy, find dy/dx at the point (1,2).",
+      "options": {
+        "A": "3/2",
+        "B": "2/3",
+        "C": "-3/2",
+        "D": "-2/3"
+      },
+      "correct_option": "A",
+      "answer": "3/2",
+      "explanation": "Differentiating gives 3x^2 + 3y^2(dy/dx) = 6y + 6x(dy/dx). Rearranging, dy/dx(3y^2 - 6x) = 6y - 3x^2, so dy/dx = (6y - 3x^2)/(3y^2 - 6x). Substituting (1,2) gives (12 - 3)/(12 - 6) = 9/6 = 3/2. The other choices arise from sign or algebraic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "A curve is defined implicitly by x^2 + x y = 6. Find dy/dx at the point where x = 2.",
+      "options": {
+        "A": "-5/2",
+        "B": "5/2",
+        "C": "-2/5",
+        "D": "2/5"
+      },
+      "correct_option": "A",
+      "answer": "-5/2",
+      "explanation": "First find y when x = 2: 4 + 2y = 6 ⇒ y = 1. Differentiate the equation: 2x + (y + x dy/dx) = 0 ⇒ dy/dx = -(2x + y)/x. Substituting x = 2, y = 1 gives dy/dx = -(4 + 1)/2 = -5/2. The other options misplace the sign or invert the fraction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Which of the following statements about differentiating implicit equations is incorrect?",
+      "options": {
+        "A": "When differentiating, treat y as a constant.",
+        "B": "After differentiating, collect all terms containing dy/dx on one side before solving.",
+        "C": "Apply the chain rule to terms involving y.",
+        "D": "Both sides of the equation are differentiated with respect to x."
+      },
+      "correct_option": "A",
+      "answer": "When differentiating, treat y as a constant.",
+      "explanation": "In implicit differentiation, y is considered a function of x, not a constant; therefore its derivative dy/dx appears via the chain rule. Options B, C, and D correctly describe the procedure.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the curve defined by x^2 - y^2 = 1, determine the sign of dy/dx at the point (2, √3).",
+      "options": {
+        "A": "Positive",
+        "B": "Negative",
+        "C": "Zero",
+        "D": "Undefined"
+      },
+      "correct_option": "A",
+      "answer": "Positive",
+      "explanation": "Differentiating gives 2x - 2y(dy/dx) = 0 ⇒ dy/dx = x/y. At (2, √3), both x and y are positive, so dy/dx = 2/√3 > 0. Hence the derivative is positive. The other options ignore the sign of the quotient.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Consider the curve given by y = √(x^2 + 1). Which statement correctly compares the derivative obtained by explicit differentiation with that obtained by implicit differentiation of the squared form y^2 = x^2 + 1?",
+      "options": {
+        "A": "Both methods yield dy/dx = x / sqrt(x^2+1).",
+        "B": "Explicit differentiation gives dy/dx = x / sqrt(x^2+1) while implicit differentiation gives dy/dx = 2x / (2y).",
+        "C": "Explicit differentiation yields dy/dx = x / sqrt(x^2+1) but implicit differentiation yields dy/dx = x / y, which simplifies to the same expression.",
+        "D": "Implicit differentiation cannot be applied to this curve."
+      },
+      "correct_option": "C",
+      "answer": "Explicit differentiation yields dy/dx = x / sqrt(x^2+1) but implicit differentiation yields dy/dx = x / y, which simplifies to the same expression.",
+      "explanation": "Explicitly, y = (x^2+1)^{1/2} ⇒ dy/dx = x / √(x^2+1). Implicitly, from y^2 = x^2 + 1, differentiate: 2y dy/dx = 2x ⇒ dy/dx = x / y. Substituting y = √(x^2+1) gives the same result. Option C states this equivalence; the other options are either incomplete or false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "If the curve is defined by x^4 + y^4 = 16, find dy/dx at the point (2,2).",
+      "options": {
+        "A": "-1",
+        "B": "1",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-1",
+      "explanation": "Differentiating gives 4x^3 + 4y^3 dy/dx = 0 ⇒ dy/dx = -x^3 / y^3. At (2,2), x^3 = y^3 = 8, so dy/dx = -8/8 = -1. The other options arise from sign or magnitude errors.",
+      "difficulty": "hard"
+    }
+  ]
+}
