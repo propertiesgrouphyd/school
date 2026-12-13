@@ -1,0 +1,78 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find slope of tangent",
+      "question": "What is the slope of the tangent to the curve y = x^2 at the point (2,4)?",
+      "options": {
+        "A": "2",
+        "B": "4",
+        "C": "8",
+        "D": "1/2"
+      },
+      "correct_option": "B",
+      "answer": "4",
+      "explanation": "The derivative dy/dx = 2x gives the slope of the tangent. At x = 2, dy/dx = 2·2 = 4, so the tangent slope is 4. A common mistake is to think the slope equals y/x = 4/2 = 2, which is incorrect because slope is given by the derivative, not the ratio of coordinates.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of tangent",
+      "question": "Find the equation of the tangent to the curve y = x^3 - 3x + 2 at the point where x = 1.",
+      "options": {
+        "A": "y = 0",
+        "B": "y = x - 1",
+        "C": "y = 2x - 2",
+        "D": "y = -x + 2"
+      },
+      "correct_option": "A",
+      "answer": "y = 0",
+      "explanation": "First compute the derivative: dy/dx = 3x^2 - 3. At x = 1, dy/dx = 3·1^2 - 3 = 0, so the tangent is horizontal. The point on the curve is (1, 1^3 - 3·1 + 2) = (1,0). A horizontal line through (1,0) is y = 0, which is option A. The other options correspond to non‑zero slopes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Find equation of normal",
+      "question": "Find the equation of the normal to the curve y = \\sqrt{x} at the point where x = 4.",
+      "options": {
+        "A": "y = -4x + 18",
+        "B": "y = -4x + 2",
+        "C": "y = 4x - 14",
+        "D": "y = x - 2"
+      },
+      "correct_option": "A",
+      "answer": "y = -4x + 18",
+      "explanation": "For y = \\sqrt{x}, dy/dx = 1/(2\\sqrt{x}). At x = 4, dy/dx = 1/4, so the tangent slope is 1/4 and the normal slope is -4. The point on the curve is (4,2). Using point‑slope form: y - 2 = -4(x - 4) \\Rightarrow y = -4x + 18, which is option A. The other options use incorrect slopes or intercepts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01413",
+      "learning_point": "Apply tangent-normal conditions",
+      "question": "The line 3x - y + 2 = 0 has slope 3. Which of the following is the correct equation of the tangent to the curve y = x^2 that is parallel to this line?",
+      "options": {
+        "A": "y = 3x - 2.25",
+        "B": "y = 3x + 2.25",
+        "C": "y = -3x + 2.25",
+        "D": "y = 3x - 1.5"
+      },
+      "correct_option": "A",
+      "answer": "y = 3x - 2.25",
+      "explanation": "The given line can be written as y = 3x + 2, so its slope is 3. For y = x^2, dy/dx = 2x. Setting 2x = 3 gives x = 1.5. The point on the curve is (1.5, (1.5)^2) = (1.5, 2.25). Using point‑slope form: y - 2.25 = 3(x - 1.5) \\Rightarrow y = 3x - 2.25, which matches option A. Options B, C, and D either have the wrong sign or incorrect intercepts.",
+      "difficulty": "hard"
+    }
+  ]
+}
