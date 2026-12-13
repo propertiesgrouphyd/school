@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0074",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "For the function f(x)=x^3-3x+2, the derivative f'(x)=3x^2-3 vanishes at x=1. Using the second derivative test, what is the nature of the stationary point at x=1?",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No stationary point"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "f''(x)=6x, so f''(1)=6>0. When the second derivative at a critical point is positive, the function is concave upward and the point is a local minimum. Hence option B is correct. Options A and C describe other scenarios, and D is false because a stationary point exists.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A farmer has 100 m of fencing to enclose a rectangular field adjacent to a river (no fence needed along the river). What dimensions of the rectangle give the maximum possible area?",
+      "options": {
+        "A": "20 m by 60 m",
+        "B": "25 m by 50 m",
+        "C": "30 m by 40 m",
+        "D": "15 m by 70 m"
+      },
+      "correct_option": "B",
+      "answer": "25 m by 50 m",
+      "explanation": "Let the side perpendicular to the river be x m; then the side along the river is y=100-2x. Area A=x(100-2x)=100x-2x^2. dA/dx=100-4x=0 ⇒ x=25 m, giving y=50 m. This yields the maximum area, so option B is correct. The other dimensions give smaller areas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which statement correctly defines a local maximum of a function f at a point c?",
+      "options": {
+        "A": "f(c) is greater than f(x) for all x in the domain of f",
+        "B": "There exists an interval (c-δ, c+δ) such that f(c) ≥ f(x) for every x in that interval",
+        "C": "f'(c)=0",
+        "D": "f''(c)<0"
+      },
+      "correct_option": "B",
+      "answer": "There exists an interval (c-δ, c+δ) such that f(c) ≥ f(x) for every x in that interval",
+      "explanation": "A local maximum means the function value at c is at least as large as all nearby values, which is captured by option B. Option A describes a global maximum. Option C is a necessary condition for differentiable functions but not a definition. Option D is a sufficient condition (second derivative test) but not the definition itself.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "A function f has a local minimum at x = a. Which of the following must be true?",
+      "options": {
+        "A": "f'(a)=0",
+        "B": "f''(a)>0",
+        "C": "f(a) ≤ f(x) for all x in some open interval containing a",
+        "D": "f is decreasing for x<a and increasing for x>a"
+      },
+      "correct_option": "C",
+      "answer": "f(a) ≤ f(x) for all x in some open interval containing a",
+      "explanation": "The definition of a local minimum requires that the function value at a be less than or equal to all values in some neighbourhood of a, which is option C. The derivative being zero (A) or the second derivative being positive (B) are sufficient conditions when they exist, but not necessary. Option D describes typical behaviour but is not required for a local minimum.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Consider the functions f(x)=x^3-3x and g(x)=x^4-4x^2. Which statement correctly compares their critical points?",
+      "options": {
+        "A": "Both have critical points at x=0 and x=±1",
+        "B": "f has three critical points while g has two",
+        "C": "g has critical points at x=0 and x=±√2, while f has critical points at x=±1",
+        "D": "Both have the same number of critical points but at different locations"
+      },
+      "correct_option": "C",
+      "answer": "g has critical points at x=0 and x=±√2, while f has critical points at x=±1",
+      "explanation": "For f, f'(x)=3x^2-3=0 ⇒ x=±1 (two critical points). For g, g'(x)=4x^3-8x=4x(x^2-2)=0 ⇒ x=0, x=±√2 (three critical points). Hence option C accurately describes the sets of critical points. Options A, B, and D are incorrect descriptions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For f(x)=x^3-6x^2+9x+1, determine the nature of the stationary point at x=1 using the first derivative test.",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No stationary point"
+      },
+      "correct_option": "A",
+      "answer": "Local maximum",
+      "explanation": "f'(x)=3x^2-12x+9=3(x-1)(x-3). Sign of f' changes from positive (x<1) to negative (1<x<3), indicating a change from increasing to decreasing, which characterises a local maximum at x=1. Hence option A is correct. Option B would require a negative‑to‑positive sign change, C is not a stationary point, and D is false because f'(1)=0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "According to the second derivative test, if f''(c) > 0 at a critical point c, then f has a ______ at c.",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No extremum"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "A positive second derivative at a critical point means the graph is concave upward there, indicating a local minimum. Therefore option B is correct. Option A corresponds to a negative second derivative, C occurs when f''(c)=0 with a change in concavity, and D is incorrect because a critical point with f''>0 is an extremum.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "In an optimisation problem, why do we set the derivative of the quantity to be optimised equal to zero?",
+      "options": {
+        "A": "Because the function reaches its absolute maximum",
+        "B": "Because the slope of the tangent is zero at stationary points, which are candidates for extrema",
+        "C": "Because the second derivative is always zero at optimum",
+        "D": "Because the function becomes linear"
+      },
+      "correct_option": "B",
+      "answer": "Because the slope of the tangent is zero at stationary points, which are candidates for extrema",
+      "explanation": "Setting the first derivative to zero finds stationary points where the tangent is horizontal. These points are potential maxima or minima, which are then examined further. Option A is too strong (absolute maximum is not guaranteed). Option C confuses first and second derivatives, and D is unrelated.",
+      "difficulty": "easy"
+    }
+  ]
+}

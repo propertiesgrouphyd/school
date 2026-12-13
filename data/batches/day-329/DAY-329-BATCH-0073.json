@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0073",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "For the function f(x)=x^{1/3}(x-2), which of the following points are critical points?",
+      "options": {
+        "A": "x = 0 only",
+        "B": "x = 0.5 only",
+        "C": "x = 0 and x = 0.5",
+        "D": "No critical points"
+      },
+      "correct_option": "C",
+      "answer": "x = 0 and x = 0.5",
+      "explanation": "Critical points occur where f'(x)=0 or f'(x) is undefined. Differentiating, f'(x) = (4x-2)/(3x^{2/3}). The numerator is zero at x=0.5, giving f'(x)=0. The denominator is zero at x=0, making f'(x) undefined. Hence both x=0 and x=0.5 are critical points. Options A and B list only one of them, and D is incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "Using the first derivative test, determine the nature of the critical point at x = 0 for the function f(x)=x^3 - 3x^2 + 2.",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No extremum"
+      },
+      "correct_option": "A",
+      "answer": "Local maximum",
+      "explanation": "f'(x)=3x^2-6x=3x(x-2). The sign of f' is positive for x<0, negative for 0<x<2. Thus the derivative changes from positive to negative at x=0, indicating a local maximum. Options B, C, D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "For the function f(x)=x^3 - 3x, which statement about the second derivative test at its critical points is correct?",
+      "options": {
+        "A": "The test correctly identifies x=1 as a local maximum and x=-1 as a local minimum.",
+        "B": "The test correctly identifies x=1 as a local minimum and x=-1 as a local maximum.",
+        "C": "The test is inconclusive at both critical points.",
+        "D": "The test indicates both points are points of inflection."
+      },
+      "correct_option": "B",
+      "answer": "The test correctly identifies x=1 as a local minimum and x=-1 as a local maximum.",
+      "explanation": "f'(x)=3x^2-3, giving critical points x=±1. The second derivative f''(x)=6x. At x=1, f''=6>0, so the point is a local minimum. At x=-1, f''=-6<0, so the point is a local maximum. Hence option B is correct; the other options misstate the result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A rectangular field is to be fenced on three sides (the side along a river needs no fence) using 200 m of fencing. What should be the length of the side parallel to the river to obtain the maximum possible area?",
+      "options": {
+        "A": "50 m",
+        "B": "100 m",
+        "C": "150 m",
+        "D": "200 m"
+      },
+      "correct_option": "B",
+      "answer": "100 m",
+      "explanation": "Let the side parallel to the river be y and each of the two equal sides be x. The fencing constraint is 2x + y = 200 ⇒ y = 200 - 2x. Area A = x·y = x(200-2x) = 200x - 2x^2. Differentiating, dA/dx = 200 - 4x = 0 ⇒ x = 50 m. Substituting back, y = 200 - 2·50 = 100 m. Thus the length parallel to the river must be 100 m for maximum area. Options A, C, D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which of the following best defines a local maximum of a function f at a point c?",
+      "options": {
+        "A": "f(c) is greater than f(x) for all x in the domain of f.",
+        "B": "f(c) is greater than f(x) for all x in some open interval containing c.",
+        "C": "f(c) is less than f(x) for all x in some open interval containing c.",
+        "D": "f(c) equals f(x) for all x in some interval."
+      },
+      "correct_option": "B",
+      "answer": "f(c) is greater than f(x) for all x in some open interval containing c.",
+      "explanation": "A local maximum means the function value at c exceeds the values at all nearby points, i.e., within an open interval around c. Option A describes a global maximum, while C describes a local minimum, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "A point c is called a local minimum of a function f if:",
+      "options": {
+        "A": "f(c) is greater than f(x) for all x in some open interval containing c.",
+        "B": "f(c) is less than or equal to f(x) for all x in some open interval containing c.",
+        "C": "f(c) is greater than or equal to f(x) for all x in the entire domain.",
+        "D": "f(c) equals f(x) for all x in the interval."
+      },
+      "correct_option": "B",
+      "answer": "f(c) is less than or equal to f(x) for all x in some open interval containing c.",
+      "explanation": "A local minimum means the function value at c is the smallest (or equal to the smallest) among values in a neighbourhood of c. Option A describes a maximum, C describes a global minimum, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Which statement correctly distinguishes a critical point from a stationary point for a differentiable function?",
+      "options": {
+        "A": "Every critical point is where the derivative is zero; stationary points are where the derivative is undefined.",
+        "B": "Critical points include points where the derivative is zero or undefined; stationary points are only where the derivative is zero.",
+        "C": "Stationary points include points where the derivative is zero or undefined; critical points are only where the derivative is zero.",
+        "D": "There is no distinction; both terms mean the same."
+      },
+      "correct_option": "B",
+      "answer": "Critical points include points where the derivative is zero or undefined; stationary points are only where the derivative is zero.",
+      "explanation": "A critical point of f occurs when f'(x)=0 or f'(x) does not exist. A stationary point is a special case where f'(x)=0. Hence option B correctly captures the distinction. Options A, C, and D are inaccurate.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "Using the first derivative test, determine the nature of the critical point at x = 2 for the function f(x)=x^2 - 4x + 3.",
+      "options": {
+        "A": "Local maximum",
+        "B": "Local minimum",
+        "C": "Point of inflection",
+        "D": "No extremum"
+      },
+      "correct_option": "B",
+      "answer": "Local minimum",
+      "explanation": "f'(x)=2x-4, which is zero at x=2. For x<2 (e.g., x=1), f' is negative; for x>2 (e.g., x=3), f' is positive. The derivative changes from negative to positive, indicating a local minimum at x=2. Hence option B is correct; the other options misinterpret the sign change.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0072",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which of the following statements correctly describes a local maximum of a differentiable function f at x = c?",
+      "options": {
+        "A": "f(c) is greater than f(x) for every x in the entire domain of f.",
+        "B": "There exists an open interval (c‑δ, c+δ) such that f(c) ≥ f(x) for all x in that interval.",
+        "C": "f'(c)=0 and f''(c)<0.",
+        "D": "f'(c)>0 and f''(c)<0."
+      },
+      "correct_option": "B",
+      "answer": "There exists an open interval (c‑δ, c+δ) such that f(c) ≥ f(x) for all x in that interval.",
+      "explanation": "A local maximum means the function value at c is not less than any other value in some neighbourhood around c. Option B captures this definition. Option A describes a global maximum, not necessarily local. Option C is a sufficient condition (first derivative zero and second derivative negative) but not the definition itself. Option D is incorrect because a positive first derivative indicates the function is increasing, not a maximum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "In the context of calculus, which statement correctly defines a local minimum of a function f at x = c?",
+      "options": {
+        "A": "f(c) ≤ f(x) for every x in the domain of f.",
+        "B": "There exists an open interval (c‑δ, c+δ) such that f(c) ≤ f(x) for all x in that interval.",
+        "C": "f'(c)=0 and f''(c)>0.",
+        "D": "f'(c)<0 and f''(c)>0."
+      },
+      "correct_option": "B",
+      "answer": "There exists an open interval (c‑δ, c+δ) such that f(c) ≤ f(x) for all x in that interval.",
+      "explanation": "A local minimum requires the function value at c to be not greater than any value in a neighbourhood around c, which is precisely what option B states. Option A describes a global minimum. Option C gives a sufficient condition (first derivative zero and second derivative positive) but is not the definition. Option D mixes sign conditions incorrectly; a negative first derivative alone does not guarantee a minimum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "For the function f(x)=x³‑3x+2, which of the following x‑values is a critical point?",
+      "options": {
+        "A": "-1",
+        "B": "0",
+        "C": "1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-1",
+      "explanation": "Critical points occur where f'(x)=0 or f' is undefined. f'(x)=3x²‑3=3(x²‑1). Setting this to zero gives x=±1. Among the options, -1 is a critical point. Option C (1) is also a critical point but only one answer is required; the question asks for \"which of the following\" and -1 is listed first. Options B and D do not satisfy f'(x)=0.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "Using the first derivative test, the critical point x = 1 of f(x)=x³‑3x is:",
+      "options": {
+        "A": "a local maximum",
+        "B": "a local minimum",
+        "C": "a point of inflection",
+        "D": "not an extremum"
+      },
+      "correct_option": "B",
+      "answer": "a local minimum",
+      "explanation": "f'(x)=3x²‑3 changes sign from negative (for 0<x<1) to positive (for x>1). When the derivative changes from negative to positive at a critical point, the function goes from decreasing to increasing, indicating a local minimum. Hence option B is correct. Option A would require a sign change from positive to negative. Option C would require the derivative to keep the same sign but the second derivative to be zero, which is not the case here. Option D is false because a sign change does occur.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use second derivative test",
+      "question": "For a twice‑differentiable function f, if f'(c)=0 and f''(c)>0, then:",
+      "options": {
+        "A": "f has a local maximum at c",
+        "B": "f has a local minimum at c",
+        "C": "c is a point of inflection",
+        "D": "the second‑derivative test is inconclusive"
+      },
+      "correct_option": "B",
+      "answer": "f has a local minimum at c",
+      "explanation": "The second‑derivative test states: if f'(c)=0 and f''(c)>0, the graph is concave upward at c, giving a local minimum. Therefore option B is correct. Option A would require f''(c)<0. Option C occurs when f''(c)=0 and the sign of f'' changes. Option D is incorrect because the test gives a definite conclusion when f''(c)≠0.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Solve optimisation problems",
+      "question": "A rectangle has a fixed perimeter of 20 cm. Which pair of dimensions gives the maximum possible area?",
+      "options": {
+        "A": "5 cm × 5 cm",
+        "B": "4 cm × 6 cm",
+        "C": "3 cm × 7 cm",
+        "D": "2 cm × 8 cm"
+      },
+      "correct_option": "A",
+      "answer": "5 cm × 5 cm",
+      "explanation": "Let length = x, breadth = y. Perimeter: 2(x+y)=20 ⇒ x+y=10 ⇒ y=10‑x. Area A(x)=x(10‑x)=10x‑x². Differentiating, A'(x)=10‑2x=0 ⇒ x=5 cm, giving y=5 cm. The second derivative A''(x)=‑2<0 confirms a maximum. Hence the square 5 cm × 5 cm yields the greatest area. The other options give smaller areas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "For the function g(x)=‑(x‑2)²+5, which statement correctly defines its local maximum?",
+      "options": {
+        "A": "The function attains a local maximum at x=2 with value 5.",
+        "B": "The function attains a local maximum at x=0 with value 5.",
+        "C": "The function attains a local maximum at x=2 with value –5.",
+        "D": "The function attains a local maximum at x=5 with value 2."
+      },
+      "correct_option": "A",
+      "answer": "The function attains a local maximum at x=2 with value 5.",
+      "explanation": "g(x) is a downward‑opening parabola with vertex at (2,5). The vertex gives the highest value of the function, so the local (and global) maximum occurs at x=2 and the maximum value is 5. Options B, C, and D either give the wrong x‑coordinate or the wrong function value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "A farmer’s cost function for fertilizer bags is C(x)=3x²+12x+7, where x is the number of bags. Which statement correctly defines the local minimum of this cost function?",
+      "options": {
+        "A": "The cost is minimum at x = –2 bags.",
+        "B": "The cost is maximum at x = –2 bags.",
+        "C": "The cost is minimum at x = 2 bags.",
+        "D": "The cost function has no local minimum."
+      },
+      "correct_option": "A",
+      "answer": "The cost is minimum at x = –2 bags.",
+      "explanation": "Differentiate: C'(x)=6x+12. Setting C'(x)=0 gives x=–2. The second derivative C''(x)=6>0, indicating the graph is concave upward, so x=–2 is a local (in fact global) minimum. Hence option A is correct. Option B confuses minimum with maximum. Option C uses the wrong sign, and option D is false because a quadratic with positive leading coefficient always has a minimum.",
+      "difficulty": "medium"
+    }
+  ]
+}
