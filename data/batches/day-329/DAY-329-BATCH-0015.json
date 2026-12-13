@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-9",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "For the curve defined by \\(x^{3}+y^{3}=6xy\\), which of the following expressions correctly represents \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "(2y - x^2) / (y^2 - 2x)",
+        "B": "(x^2 - 2y) / (2x - y^2)",
+        "C": "(3x^2 + 3y^2) / (6x + 6y)",
+        "D": "(x^2 + y^2) / (x + y)"
+      },
+      "correct_option": "A",
+      "answer": "(2y - x^2) / (y^2 - 2x)",
+      "explanation": "Differentiating implicitly: \\(3x^2 + 3y^2\\,dy/dx = 6(y + x\\,dy/dx)\\). Rearranging gives \\(dy/dx = (6y - 3x^2)/(3y^2 - 6x) = (2y - x^2)/(y^2 - 2x)\\). Options B, C, D arise from algebraic mistakes such as swapping numerator and denominator or omitting the factor 3.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-10",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "If \\(x^{2}y + y^{3} = 7\\), then \\(\\dfrac{dy}{dx}\\) equals:",
+      "options": {
+        "A": "-2xy / (x^2 + 3y^2)",
+        "B": "- (x^2 + 3y^2) / (2xy)",
+        "C": "2xy / (x^2 - 3y^2)",
+        "D": "(x^2 - 3y^2) / (2xy)"
+      },
+      "correct_option": "A",
+      "answer": "-2xy / (x^2 + 3y^2)",
+      "explanation": "Differentiate term‑wise: \\(d(x^2y)/dx = 2xy + x^2 dy/dx\\) and \\(d(y^3)/dx = 3y^2 dy/dx\\). Setting the sum to zero gives \\(2xy + (x^2+3y^2)dy/dx = 0\\), so \\(dy/dx = -2xy/(x^2+3y^2)\\). The other options invert the fraction or change signs incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-11",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "Find \\(\\dfrac{dy}{dx}\\) for the implicit curve \\(x^{2}+xy+y^{2}=7\\).",
+      "options": {
+        "A": "-(2x + y) / (x + 2y)",
+        "B": "-(x + 2y) / (2x + y)",
+        "C": "(2x + y) / (x + 2y)",
+        "D": "-(2x - y) / (x - 2y)"
+      },
+      "correct_option": "A",
+      "answer": "-(2x + y) / (x + 2y)",
+      "explanation": "Differentiating: \\(2x + (x\\,dy/dx + y) + 2y\\,dy/dx = 0\\). Collecting \\(dy/dx\\) terms gives \\((x+2y)dy/dx = -(2x + y)\\), hence \\(dy/dx = -(2x + y)/(x + 2y)\\). Options B‑D arise from swapping numerator‑denominator or sign errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-12",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "When differentiating an implicit relation between \\(x\\) and \\(y\\), which step is essential?",
+      "options": {
+        "A": "Treat \\(y\\) as a function of \\(x\\) and apply the chain rule to every term containing \\(y\\).",
+        "B": "Consider \\(y\\) as a constant while differentiating.",
+        "C": "Differentiate only with respect to \\(y\\).",
+        "D": "Replace \\(y\\) by \\(x\\) before differentiating."
+      },
+      "correct_option": "A",
+      "answer": "Treat \\(y\\) as a function of \\(x\\) and apply the chain rule to every term containing \\(y\\).",
+      "explanation": "In implicit differentiation, \\(y\\) depends on \\(x\\); therefore each occurrence of \\(y\\) contributes a factor \\(dy/dx\\) via the chain rule. Assuming \\(y\\) constant (B) or differentiating only w.r.t. \\(y\\) (C) is incorrect, and substituting \\(y\\) by \\(x\\) (D) destroys the original relation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-13",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Which statement correctly distinguishes implicit differentiation from explicit differentiation?",
+      "options": {
+        "A": "Implicit differentiation works on equations where \\(y\\) is not isolated, using the chain rule; explicit differentiation works when \\(y\\) is already expressed as a function of \\(x\\).",
+        "B": "Implicit differentiation can be applied only to linear equations.",
+        "C": "Explicit differentiation requires solving for \\(dy/dx\\) before any differentiation is done.",
+        "D": "Implicit differentiation directly yields second‑order derivatives without first finding \\(dy/dx\\)."
+      },
+      "correct_option": "A",
+      "answer": "Implicit differentiation works on equations where \\(y\\) is not isolated, using the chain rule; explicit differentiation works when \\(y\\) is already expressed as a function of \\(x\\).",
+      "explanation": "When \\(y\\) is not isolated, we differentiate the whole relation and treat \\(y\\) as a function of \\(x\\), applying the chain rule (implicit). If \\(y = f(x)\\) is already given, we differentiate directly (explicit). Options B‑D state false properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCU-329-14",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "The curve of a hill is given by \\(x^{2}+y^{2}=100\\). What is the slope \\(dy/dx\\) at the point \\((6,8)\\)?",
+      "options": {
+        "A": "-3/4",
+        "B": "-4/3",
+        "C": "3/4",
+        "D": "4/3"
+      },
+      "correct_option": "A",
+      "answer": "-3/4",
+      "explanation": "Differentiating: \\(2x + 2y\\,dy/dx = 0\\) ⇒ \\(dy/dx = -x/y\\). At (6,8), \\(dy/dx = -6/8 = -3/4\\). The other options arise from sign or reciprocal mistakes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-15",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Given the implicit equation \\(x^{2}y + y^{2} = 12\\), find \\(dy/dx\\) at the point \\((2,2)\\).",
+      "options": {
+        "A": "-1",
+        "B": "1",
+        "C": "-2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "-1",
+      "explanation": "Differentiate: \\(2xy + x^{2}dy/dx + 2y dy/dx = 0\\) ⇒ \\(dy/dx = -2xy/(x^{2}+2y)\\). Substituting (2,2) gives \\(-8/8 = -1\\). Options B‑D are sign or magnitude errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-16",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "A particle moves such that its position satisfies \\(x^{2}+y^{2}=r^{2}\\), where \\(r\\) varies with time \\(t\\). If \\(dx/dt\\) and \\(dr/dt\\) are known, which expression gives \\(dy/dx\\)?",
+      "options": {
+        "A": "-x/y + (r\\,dr/dt)/(y\\,dx/dt)",
+        "B": "-y/x + (r\\,dr/dt)/(x\\,dy/dt)",
+        "C": "x/y - (r\\,dr/dt)/(y\\,dx/dt)",
+        "D": "y/x + (r\\,dr/dt)/(x\\,dy/dt)"
+      },
+      "correct_option": "A",
+      "answer": "-x/y + (r\\,dr/dt)/(y\\,dx/dt)",
+      "explanation": "Differentiate with respect to time: \\(2x\\,dx/dt + 2y\\,dy/dt = 2r\\,dr/dt\\). Solve for \\(dy/dt\\): \\(dy/dt = (r\\,dr/dt - x\\,dx/dt)/y\\). Divide by \\(dx/dt\\) to obtain \\(dy/dx = (r\\,dr/dt)/(y\\,dx/dt) - x/y\\). Option A matches this; the others misplace variables or signs.",
+      "difficulty": "medium"
+    }
+  ]
+}

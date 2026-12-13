@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-001",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Which statement correctly describes how to differentiate an implicit equation with respect to x?",
+      "options": {
+        "A": "Treat y as a constant and differentiate only the x‑terms",
+        "B": "Differentiate both sides with respect to x, treating y as a function of x and applying the chain rule where y appears",
+        "C": "Differentiate only the terms that contain x, ignoring any y‑terms",
+        "D": "Replace y directly by dy/dx before differentiating"
+      },
+      "correct_option": "B",
+      "answer": "Differentiate both sides with respect to x, treating y as a function of x and applying the chain rule where y appears",
+      "explanation": "In implicit differentiation we regard y as a dependent variable of x. Therefore we differentiate every term on both sides with respect to x, and whenever y appears we multiply its derivative by dy/dx (chain rule). Option B captures this process; the other options ignore the dependence of y on x.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-002",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the curve defined by x² + y² = 25, what is dy/dx at any point on the curve?",
+      "options": {
+        "A": "-x/y",
+        "B": "-y/x",
+        "C": "x/y",
+        "D": "y/x"
+      },
+      "correct_option": "A",
+      "answer": "-x/y",
+      "explanation": "Differentiating x² + y² = 25 with respect to x gives 2x + 2y·dy/dx = 0. Solving for dy/dx yields dy/dx = -x/y. Hence option A is correct; the other choices arise from swapping numerator and denominator or missing the negative sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-003",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "Which of the following best distinguishes implicit differentiation from explicit differentiation?",
+      "options": {
+        "A": "Implicit differentiation requires first solving the equation for y",
+        "B": "Implicit differentiation treats y as a dependent variable and differentiates both sides with respect to x, applying the chain rule to y‑terms",
+        "C": "Explicit differentiation can only be used for linear equations",
+        "D": "Implicit differentiation uses partial derivatives instead of ordinary derivatives"
+      },
+      "correct_option": "B",
+      "answer": "Implicit differentiation treats y as a dependent variable and differentiates both sides with respect to x, applying the chain rule to y‑terms",
+      "explanation": "In implicit differentiation we do not solve for y beforehand; we differentiate the whole relation, remembering that y = y(x) and therefore each occurrence of y contributes a factor dy/dx. Option B states this precisely. Options A, C and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-004",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "Given the implicit relation x³ + y³ = 6xy, what is dy/dx?",
+      "options": {
+        "A": "(2y - x²)/(y² - 2x)",
+        "B": "(x² - 2y)/(y² + 2x)",
+        "C": "(3x² - 6y)/(3y² + 6x)",
+        "D": "(6y + 3x²)/(3y² + 6x)"
+      },
+      "correct_option": "A",
+      "answer": "(2y - x²)/(y² - 2x)",
+      "explanation": "Differentiate: 3x² + 3y²·dy/dx = 6y + 6x·dy/dx. Rearranging gives (3y² - 6x)dy/dx = 6y - 3x², so dy/dx = (6y - 3x²)/(3y² - 6x) = (2y - x²)/(y² - 2x). Option A matches this result; the other options are algebraic mis‑arrangements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-005",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "If x²y + y³ = 7, what is dy/dx?",
+      "options": {
+        "A": "-2xy/(x² + 3y²)",
+        "B": "2xy/(x² + 3y²)",
+        "C": "-2x/(y² + 3x²)",
+        "D": "(2x + y)/(x² - y²)"
+      },
+      "correct_option": "A",
+      "answer": "-2xy/(x² + 3y²)",
+      "explanation": "Differentiating gives 2xy + x²·dy/dx + 3y²·dy/dx = 0 ⇒ dy/dx (x² + 3y²) = -2xy ⇒ dy/dx = -2xy/(x² + 3y²). Option A is correct; B has the wrong sign, C and D are unrelated expressions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-006",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Solve implicit differentiation problems",
+      "question": "A particle moves along the curve defined by x² – xy + y² = 10. What is the slope dy/dx of the tangent at the point (2, 1)?",
+      "options": {
+        "A": "1",
+        "B": "-3",
+        "C": "Undefined (vertical tangent)",
+        "D": "0"
+      },
+      "correct_option": "C",
+      "answer": "Undefined (vertical tangent)",
+      "explanation": "Differentiating: 2x – (y + x·dy/dx) + 2y·dy/dx = 0 ⇒ (‑x + 2y)dy/dx = y – 2x. At (2,1) the denominator (‑2 + 2·1) = 0, while the numerator = 1 – 4 = –3, giving dy/dx = –3/0, which is undefined. Hence the tangent is vertical. Option C is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-007",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Differentiate implicit equations",
+      "question": "When differentiating the implicit equation x² + y = 4, which of the following reflects a common misconception?",
+      "options": {
+        "A": "Treating y as a constant and assigning its derivative zero",
+        "B": "Writing dy/dx = 1 because the coefficient of y is 1",
+        "C": "Forgetting to differentiate the x² term",
+        "D": "Multiplying dy/dx by x²"
+      },
+      "correct_option": "A",
+      "answer": "Treating y as a constant and assigning its derivative zero",
+      "explanation": "A frequent error is to regard y as a constant when it is actually a function of x, leading to omission of the dy/dx term. The correct differentiation is 2x + dy/dx = 0. Option A describes the misconception; the other options are not typical mistakes for this equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-008",
+      "learning_unit_id": "LU-01408",
+      "learning_point": "Find dy/dx",
+      "question": "For the relation x·e^{y} + y^{2} = 5, which sequence of steps correctly yields dy/dx?",
+      "options": {
+        "A": "Differentiate: e^{y} + x·e^{y}·dy/dx + 2y·dy/dx = 0, then solve for dy/dx",
+        "B": "Differentiate: e^{y} + x·e^{y} + 2y = 0, then solve for dy/dx",
+        "C": "Treat y as constant, giving e^{y} + 2y = 0",
+        "D": "Differentiate: x·e^{y}·dy/dx + 2y = 5"
+      },
+      "correct_option": "A",
+      "answer": "Differentiate: e^{y} + x·e^{y}·dy/dx + 2y·dy/dx = 0, then solve for dy/dx",
+      "explanation": "Applying implicit differentiation: derivative of x·e^{y} is e^{y} + x·e^{y}·dy/dx (product rule with chain rule), derivative of y² is 2y·dy/dx, right‑hand side derivative of constant 5 is 0. Solving gives dy/dx = -e^{y}/(x·e^{y}+2y). Option A follows this correct reasoning; the other options miss the dy/dx terms or treat y incorrectly.",
+      "difficulty": "medium"
+    }
+  ]
+}

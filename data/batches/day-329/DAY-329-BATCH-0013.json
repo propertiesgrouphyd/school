@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-97",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse cosine",
+      "question": "What is the derivative of the function \\(y = \\arccos x\\) with respect to \\(x\\)?",
+      "options": {
+        "A": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+        "B": "\\frac{1}{\\sqrt{1-x^{2}}}",
+        "C": "-\\sqrt{1-x^{2}}",
+        "D": "\\sqrt{1-x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{1}{\\sqrt{1-x^{2}}}",
+      "explanation": "For \\(y = \\arccos x\\), differentiate using the identity \\(\\arccos x = \\frac{\\pi}{2} - \\arcsin x\\). Hence \\(dy/dx = -\\frac{1}{\\sqrt{1-x^{2}}}\\). Option A gives the correct sign and algebraic form. Options B, C, and D either have the wrong sign or an incorrect expression.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-98",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate inverse tangent",
+      "question": "If \\(y = \\arctan(3x^{2})\\), what is \\(\\dfrac{dy}{dx}\\)?",
+      "options": {
+        "A": "\\frac{6x}{1+9x^{4}}",
+        "B": "\\frac{6x}{1+3x^{2}}",
+        "C": "\\frac{3}{1+9x^{4}}",
+        "D": "\\frac{6x}{1+9x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{6x}{1+9x^{4}}",
+      "explanation": "Let \\(u = 3x^{2}\\). Then \\(y = \\arctan u\\) and \\(dy/du = 1/(1+u^{2})\\). Also \\(du/dx = 6x\\). By the chain rule, \\(dy/dx = (1/(1+u^{2}))\\cdot 6x = \\frac{6x}{1+(3x^{2})^{2}} = \\frac{6x}{1+9x^{4}}\\). Option A matches this result; the other options miss the square on \\(u\\) or the factor of \\(6x\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-99",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Differentiate other standard inverse functions",
+      "question": "Which of the following lists the derivatives of \\(y = \\arcsec x\\), \\(y = \\arccsc x\\) and \\(y = \\arccot x\\) respectively?",
+      "options": {
+        "A": "[\\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{1+x^{2}}]",
+        "B": "[\\frac{1}{|x|\\sqrt{x^{2}-1}}, \\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{1+x^{2}}]",
+        "C": "[-\\frac{1}{|x|\\sqrt{x^{2}-1}}, \\frac{1}{|x|\\sqrt{x^{2}-1}}, \\frac{1}{1+x^{2}}]",
+        "D": "[\\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{|x|\\sqrt{x^{2}-1}}, \\frac{1}{1+x^{2}}]"
+      },
+      "correct_option": "A",
+      "answer": "[\\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{|x|\\sqrt{x^{2}-1}}, -\\frac{1}{1+x^{2}}]",
+      "explanation": "The standard derivatives are: \\(\\frac{d}{dx}\\arcsec x = \\frac{1}{|x|\\sqrt{x^{2}-1}}\\), \\(\\frac{d}{dx}\\arccsc x = -\\frac{1}{|x|\\sqrt{x^{2}-1}}\\), and \\(\\frac{d}{dx}\\arccot x = -\\frac{1}{1+x^{2}}\\). Option A correctly orders these three expressions. Options B, C, and D contain sign errors or incorrect formulas for one or more functions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-100",
+      "learning_unit_id": "LU-01407",
+      "learning_point": "Apply chain rule",
+      "question": "Let \\(y = \\arcsin\\left(\\frac{2x-1}{x+3}\\right)\\). Find \\(\\dfrac{dy}{dx}\\) at \\(x = 1\\).",
+      "options": {
+        "A": "\\frac{7\\sqrt{15}}{60}",
+        "B": "\\frac{\\sqrt{15}}{7}",
+        "C": "\\frac{7}{4\\sqrt{15}}",
+        "D": "\\frac{15}{7\\sqrt{15}}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{7\\sqrt{15}}{60}",
+      "explanation": "Set \\(u = \\frac{2x-1}{x+3}\\). Then \\(y = \\arcsin u\\) and \\(dy/dx = u' / \\sqrt{1-u^{2}}\\). Using the quotient rule, \\(u' = \\frac{7}{(x+3)^{2}}\\). At \\(x=1\\), \\(u = \\frac{1}{4}\\) and \\(u' = \\frac{7}{16}\\). Hence \\(dy/dx = \\frac{7/16}{\\sqrt{1-(1/4)^{2}}} = \\frac{7/16}{\\sqrt{15/16}} = \\frac{7}{4\\sqrt{15}} = \\frac{7\\sqrt{15}}{60}\\). Option A presents the simplified exact value. Options B, C, and D are algebraically different and do not equal the correct derivative.",
+      "difficulty": "hard"
+    }
+  ]
+}
