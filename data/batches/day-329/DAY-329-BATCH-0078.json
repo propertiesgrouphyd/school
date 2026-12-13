@@ -1,0 +1,78 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0078",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local maximum",
+      "question": "Which of the following statements about a local maximum of a differentiable function f(x) is **incorrect**?",
+      "options": {
+        "A": "At a local maximum point c, the derivative f'(c) equals zero.",
+        "B": "If f''(c) < 0, then c is a local maximum.",
+        "C": "The function must be increasing on both sides of c.",
+        "D": "There exists an open interval around c where f(c) ≥ f(x) for all x in that interval."
+      },
+      "correct_option": "C",
+      "answer": "The function must be increasing on both sides of c.",
+      "explanation": "At a local maximum, the function typically increases before the point and decreases after it; it is not increasing on both sides. Options A and D are true by definition, and B is a sufficient condition (negative second derivative) for a local maximum. Hence option C is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Define local minimum",
+      "question": "If a function f(x) has a local minimum at x = a, which statement must be true?",
+      "options": {
+        "A": "f'(a) = 0 and f''(a) > 0.",
+        "B": "f'(a) = 0 and f''(a) < 0.",
+        "C": "f'(a) may be zero or undefined, and f(x) ≥ f(a) for all x in some open interval containing a.",
+        "D": "f'(a) > 0."
+      },
+      "correct_option": "C",
+      "answer": "f'(a) may be zero or undefined, and f(x) ≥ f(a) for all x in some open interval containing a.",
+      "explanation": "The definition of a local minimum requires that the function's value at a is not greater than nearby values; the derivative can be zero or may not exist (e.g., cusp). Option A is a sufficient condition but not necessary, B describes a maximum, and D is unrelated. Therefore, C correctly captures the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Find critical points",
+      "question": "Consider the functions f(x)=x³‑3x+2 and g(x)=x⁴‑4x². Which of the following correctly compares the number of critical points of the two functions?",
+      "options": {
+        "A": "Both functions have exactly two critical points.",
+        "B": "f(x) has two critical points, while g(x) has three critical points.",
+        "C": "f(x) has three critical points, while g(x) has two critical points.",
+        "D": "Both functions have exactly three critical points."
+      },
+      "correct_option": "B",
+      "answer": "f(x) has two critical points, while g(x) has three critical points.",
+      "explanation": "Critical points occur where the derivative is zero or undefined. For f(x), f'(x)=3x²‑3=0 ⇒ x=±1 (two points). For g(x), g'(x)=4x³‑8x=4x(x²‑2)=0 ⇒ x=0, ±√2 (three points). Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01412",
+      "learning_point": "Use first derivative test",
+      "question": "For the function f(x)=‑2x²+8x+5, apply the first derivative test to determine the point at which f attains a local maximum. At which x‑value does the local maximum occur?",
+      "options": {
+        "A": "x = 2",
+        "B": "x = –2",
+        "C": "The function has no local maximum",
+        "D": "x = 0"
+      },
+      "correct_option": "A",
+      "answer": "x = 2",
+      "explanation": "First derivative: f'(x)=‑4x+8. Setting f'(x)=0 gives x=2. For x<2, f'(x)>0 (function increasing); for x>2, f'(x)<0 (function decreasing). By the first derivative test, the function changes from increasing to decreasing at x=2, indicating a local maximum there. Options B, C, and D do not satisfy the derivative condition.",
+      "difficulty": "hard"
+    }
+  ]
+}
