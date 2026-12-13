@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For the function y = √x, use the differential to estimate the value of √4.1. Which of the following is the best estimate?",
+      "options": {
+        "A": "2.025",
+        "B": "2.050",
+        "C": "2.015",
+        "D": "2.100"
+      },
+      "correct_option": "A",
+      "answer": "2.025",
+      "explanation": "For y = x^{1/2}, dy = (1/(2√x)) dx. At x = 4, √x = 2, so dy = (1/(2·2))·0.1 = 0.025. Hence y ≈ 2 + 0.025 = 2.025. The other options either ignore the differential or use an incorrect factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A metal rod 2.00 m long at 20 °C expands linearly with coefficient of linear expansion α = 12×10⁻⁶ °C⁻¹. Using differentials, estimate its length at 25 °C.",
+      "options": {
+        "A": "2.00012 m",
+        "B": "2.00120 m",
+        "C": "2.01200 m",
+        "D": "2.12000 m"
+      },
+      "correct_option": "A",
+      "answer": "2.00012 m",
+      "explanation": "ΔT = 5 °C. Differential change dL = α·L·ΔT = 12×10⁻⁶·2·5 = 1.2×10⁻⁴ m = 0.00012 m. New length ≈ 2.00 m + 0.00012 m = 2.00012 m. Options B‑D use larger factors or misplace the decimal.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which statement about using differentials to approximate Δy is correct?",
+      "options": {
+        "A": "Differentials give the exact value of Δy for any size of Δx.",
+        "B": "Differentials give a good approximation only when Δx is small.",
+        "C": "Differentials are unrelated to the derivative of the function.",
+        "D": "Differentials always overestimate the actual change Δy."
+      },
+      "correct_option": "B",
+      "answer": "Differentials give a good approximation only when Δx is small.",
+      "explanation": "A differential dy = f'(x)dx is derived from the linear term of the Taylor series; it is accurate only when the increment Δx is sufficiently small. Option A is false for large Δx, C contradicts the definition, and D is not universally true.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using linear approximation, estimate sin 0.31 rad from sin 0.30 rad. What is the maximum possible error of this approximation?",
+      "options": {
+        "A": "1.5 × 10⁻⁵",
+        "B": "1.5 × 10⁻⁴",
+        "C": "1.5 × 10⁻³",
+        "D": "1.5 × 10⁻²"
+      },
+      "correct_option": "A",
+      "answer": "1.5 × 10⁻⁵",
+      "explanation": "For f(x)=sin x, the remainder after linearization satisfies |R₂| ≤ (M/2)(Δx)², where M = max|f''| = max|‑sin x| on [0.30,0.31] ≈ 0.306. Thus |R₂| ≤ (0.306/2)(0.01)² ≈ 1.53×10⁻⁵. Option A matches this bound; the others are an order of magnitude larger.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For f(x)=x³, let Δx = 0.5 at x = 2. Which of the following correctly describes the relationship between the differential dy and the actual change Δy?",
+      "options": {
+        "A": "dy equals Δy",
+        "B": "dy overestimates Δy",
+        "C": "dy underestimates Δy",
+        "D": "dy is unrelated to Δy"
+      },
+      "correct_option": "C",
+      "answer": "dy underestimates Δy",
+      "explanation": "At x=2, f'(x)=3x²=12. Hence dy = 12·0.5 = 6. The true change is Δy = f(2.5)‑f(2)=15.625‑8=7.625, which is larger than dy. Therefore dy underestimates Δy. Options A and B are false, and D ignores the linear relationship.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = e^{x²}, estimate the change in y when x increases from 1.00 to 1.02 using differentials. Choose the closest value of the new y.",
+      "options": {
+        "A": "2.827",
+        "B": "2.828",
+        "C": "2.830",
+        "D": "2.840"
+      },
+      "correct_option": "A",
+      "answer": "2.827",
+      "explanation": "dy = (dy/dx)dx, where dy/dx = 2x e^{x²}. At x=1, dy/dx = 2·1·e¹ = 2e ≈ 5.4366. With dx = 0.02, dy ≈ 5.4366·0.02 = 0.1087. Original y = e¹ ≈ 2.7183, so estimated new y ≈ 2.7183 + 0.1087 = 2.8270. Option A matches this estimate; the others are slightly higher.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "For a differentiable function y = f(x), the differential dy is defined as:",
+      "options": {
+        "A": "dy = f(x)·dx",
+        "B": "dy = f'(x)·dx",
+        "C": "dy = f''(x)·dx",
+        "D": "dy = ∫f(x)dx"
+      },
+      "correct_option": "B",
+      "answer": "dy = f'(x)·dx",
+      "explanation": "The differential dy represents the linear part of the change in y and is given by the derivative f'(x) multiplied by the infinitesimal change dx. Options A, C, and D misuse the function, second derivative, or integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "In the linear (first‑order) Taylor approximation of a function, which term provides the bound on the approximation error?",
+      "options": {
+        "A": "The first derivative term",
+        "B": "The second derivative term",
+        "C": "The third derivative term",
+        "D": "There is no error term"
+      },
+      "correct_option": "B",
+      "answer": "The second derivative term",
+      "explanation": "The remainder after truncating after the first derivative involves the second derivative: |R₂| ≤ (M/2)(Δx)², where M is the maximum of |f''| on the interval. Hence the second derivative term governs the error bound. Options A and C refer to incorrect orders, and D is false.",
+      "difficulty": "easy"
+    }
+  ]
+}

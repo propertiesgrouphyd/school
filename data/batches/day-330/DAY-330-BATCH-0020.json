@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0020",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For the function f(x)=x³, at x=2 the increment Δx is 0.1. Which statement correctly compares the differential dy with the actual change Δy = f(2.1)-f(2)?",
+      "options": {
+        "A": "dy is always greater than Δy.",
+        "B": "dy is always less than Δy.",
+        "C": "dy equals Δy for any Δx.",
+        "D": "dy approximates Δy and the error is of order (Δx)²."
+      },
+      "correct_option": "D",
+      "answer": "dy approximates Δy and the error is of order (Δx)².",
+      "explanation": "The differential dy = f'(a)·dx gives the linear (first‑order) approximation of the actual change Δy. For f(x)=x³, f'(2)=12, so dy=12·0.1=1.2. The true change is Δy = (2.1)³‑8 = 9.261‑8 = 1.261. The difference (error) is 0.061, which is proportional to (Δx)² (0.01). Hence dy approximates Δy and the error is of order (Δx)². Options A, B, C are false because dy is not always greater or smaller, nor exactly equal, except when Δx→0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Using differentials, estimate the change in √(25+x) when x increases from 0 to 0.04.",
+      "options": {
+        "A": "0.004",
+        "B": "0.002",
+        "C": "0.008",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "0.004",
+      "explanation": "Let f(x)=√(25+x) = (25+x)^{1/2}. f'(x)=1/[2√(25+x)]. At x=0, f'(0)=1/(2·5)=0.1. The differential dy = f'(0)·dx = 0.1·0.04 = 0.004. Hence the estimated increase is 0.004. The other options correspond to incorrect multiplications or forgetting the factor 1/2.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which of the following best describes the differential approximation method?",
+      "options": {
+        "A": "It replaces the function with its second derivative.",
+        "B": "It uses dy = f'(a)dx to approximate the change in the function for a small change dx.",
+        "C": "It computes the exact change Δy without approximation.",
+        "D": "It finds the integral of the derivative."
+      },
+      "correct_option": "B",
+      "answer": "It uses dy = f'(a)dx to approximate the change in the function for a small change dx.",
+      "explanation": "Differential approximation relies on the linearization dy = f'(a)·dx, which gives an estimate of the actual change Δy when the increment dx is small. Option A mentions the second derivative, which is not part of the basic differential approximation. Option C is false because the method is approximate, not exact. Option D confuses differentiation with integration.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "When a function is approximated by its differential, the dominant term in the error is proportional to:",
+      "options": {
+        "A": "The square of the increment (dx)².",
+        "B": "The first power of the increment dx.",
+        "C": "Zero, because the approximation is exact.",
+        "D": "The cube of the increment (dx)³."
+      },
+      "correct_option": "A",
+      "answer": "The square of the increment (dx)².",
+      "explanation": "Linear (differential) approximation retains only the first‑order term of the Taylor series. The next omitted term is of order (dx)², which dominates the error for small dx. Therefore the error behaves like a constant times (dx)². Options B and D describe higher‑order or lower‑order behavior that does not match the leading error term, and C is incorrect because the approximation is not exact unless dx=0.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which statement correctly distinguishes a differential dy from the derivative f'(x)?",
+      "options": {
+        "A": "dy is the derivative f'(x) itself.",
+        "B": "dy = f'(x)dx, whereas the derivative is the ratio dy/dx.",
+        "C": "dy and the derivative are unrelated concepts.",
+        "D": "dy is the integral of f'(x)."
+      },
+      "correct_option": "B",
+      "answer": "dy = f'(x)dx, whereas the derivative is the ratio dy/dx.",
+      "explanation": "The differential dy is defined as f'(x)·dx, giving an infinitesimal change in the function corresponding to an infinitesimal change dx. The derivative f'(x) is the limit of the ratio dy/dx as dx→0. Hence option B correctly captures the relationship. Options A, C, and D misrepresent the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A sphere has radius r = 5 cm. Using differentials, estimate the increase in its volume when the radius is increased by dr = 0.1 cm.",
+      "options": {
+        "A": "31.4 cm³",
+        "B": "15.7 cm³",
+        "C": "62.8 cm³",
+        "D": "0.5 cm³"
+      },
+      "correct_option": "A",
+      "answer": "31.4 cm³",
+      "explanation": "Volume V = (4/3)πr³. Its differential dV = 4πr² dr. Substituting r = 5 cm and dr = 0.1 cm gives dV = 4π·25·0.1 = 10π ≈ 31.4 cm³. This is the estimated increase. The other options arise from arithmetic mistakes such as omitting the factor 4π or using half the radius.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Use differential approximation to estimate (1.02)⁵. Which of the following is the best estimate?",
+      "options": {
+        "A": "1.1",
+        "B": "1.104",
+        "C": "1.12",
+        "D": "1.08"
+      },
+      "correct_option": "A",
+      "answer": "1.1",
+      "explanation": "Let f(x)=x⁵. At a = 1, f(1)=1 and f'(1)=5. With dx = 0.02, dy ≈ f'(1)·dx = 5·0.02 = 0.1. Hence the linear approximation gives f(1+dx) ≈ 1 + 0.1 = 1.1. The exact value (1.02)⁵ ≈ 1.10408, so 1.1 is the correct differential estimate. Option B is closer to the true value but represents a higher‑order correction, not the basic differential method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "A student approximates ln(1.05) by using the differential at x = 1. The differential gives dy = 0.05. What is the maximum possible error in this approximation?",
+      "options": {
+        "A": "0.0012",
+        "B": "0.005",
+        "C": "0.01",
+        "D": "0.0001"
+      },
+      "correct_option": "A",
+      "answer": "0.0012",
+      "explanation": "For f(x)=ln x, the Taylor expansion about a = 1 is ln(1+dx) = dx – (dx)²/2 + … . With dx = 0.05, the first neglected term is –(0.05)²/2 = –0.00125. Hence the error magnitude is about 0.00125, i.e., roughly 0.0012. The differential estimate dy = 0.05, while the true value ln(1.05) ≈ 0.04879, giving an actual error of 0.00121, confirming option A. Options B, C, D are far from the correct error magnitude.",
+      "difficulty": "medium"
+    }
+  ]
+}

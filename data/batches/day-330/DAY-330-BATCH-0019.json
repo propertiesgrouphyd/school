@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For a differentiable function y = f(x), what is the expression for the differential dy at x = a?",
+      "options": {
+        "A": "dy = f'(a) \\; dx",
+        "B": "dy = f(a) \\; dx",
+        "C": "dy = f'(x) \\; dx evaluated at x = a + dx",
+        "D": "dy = \\frac{dx}{f'(a)}"
+      },
+      "correct_option": "A",
+      "answer": "dy = f'(a) \\; dx",
+      "explanation": "The differential dy is defined as dy = f'(a)·dx, where f'(a) is the derivative of f at the point a and dx is an infinitesimal change in x. Options B, C, and D misuse the definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Using differentials, estimate the change in y when y = x³ and x increases from 2 to 2.1.",
+      "options": {
+        "A": "1.2",
+        "B": "1.08",
+        "C": "1.5",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "1.2",
+      "explanation": "For y = x³, dy = 3x² dx. At x = 2, dx = 0.1, so dy = 3·(2)²·0.1 = 3·4·0.1 = 1.2. This is the differential estimate of Δy. The other numbers arise from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which statement correctly distinguishes differential approximation from linear approximation?",
+      "options": {
+        "A": "Differential approximation uses dy = f'(a)dx to estimate Δy, while linear approximation uses L(x)=f(a)+f'(a)(x-a) to estimate the function value itself.",
+        "B": "Differential approximation gives the exact value of the function, whereas linear approximation only gives an estimate.",
+        "C": "Both methods are identical; there is no distinction between them.",
+        "D": "Linear approximation uses dy = f'(a)dx, while differential approximation uses L(x)=f(a)+f'(a)(x-a)."
+      },
+      "correct_option": "A",
+      "answer": "Differential approximation uses dy = f'(a)dx to estimate Δy, while linear approximation uses L(x)=f(a)+f'(a)(x-a) to estimate the function value itself.",
+      "explanation": "Differential approximation focuses on estimating the change Δy via dy = f'(a)dx. Linear approximation constructs the tangent line L(x) = f(a)+f'(a)(x-a) to estimate the function value at nearby points. Options B, C, and D invert or confuse the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Approximate the maximum error when √(16.1) is estimated using the linear approximation at a = 16.",
+      "options": {
+        "A": "0.0125",
+        "B": "0.025",
+        "C": "0.005",
+        "D": "0.1"
+      },
+      "correct_option": "A",
+      "answer": "0.0125",
+      "explanation": "For f(x)=√x, f'(x)=1/(2√x). At a=16, f'(16)=1/(2·4)=1/8=0.125. With dx = 0.1, dy = f'(16)·dx = 0.125·0.1 = 0.0125. This dy is the estimated error. The other options are multiples or fractions of the correct value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Given y = sin x, at x = π/6 a small increase dx = 0.02 rad occurs. What is the differential dy?",
+      "options": {
+        "A": "0.0173",
+        "B": "0.0346",
+        "C": "0.0120",
+        "D": "0.0200"
+      },
+      "correct_option": "A",
+      "answer": "0.0173",
+      "explanation": "dy = cos x·dx. At x = π/6, cos(π/6)=√3/2≈0.8660. Thus dy≈0.8660·0.02≈0.01732, rounded to 0.0173. Option B doubles the value, C underestimates, D ignores the cosine factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A cylindrical tank has radius r = 10 cm and height h = 50 cm. If the radius increases by 0.2 cm while the height stays the same, what is the approximate increase in volume?",
+      "options": {
+        "A": "628 cm³",
+        "B": "314 cm³",
+        "C": "1256 cm³",
+        "D": "200 cm³"
+      },
+      "correct_option": "A",
+      "answer": "628 cm³",
+      "explanation": "Volume V = πr²h. Differential dV = 2πrh·dr. Substituting r = 10 cm, h = 50 cm, dr = 0.2 cm gives dV = 2·π·10·50·0.2 = 200π ≈ 628 cm³. Options B, C, D result from using half, double, or ignoring π.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which of the following statements about differential approximation is incorrect?",
+      "options": {
+        "A": "The differential dy approximates the actual change Δy when Δx is small.",
+        "B": "In differential approximation, we replace Δx by dx, an infinitesimally small quantity.",
+        "C": "The differential dy gives the exact value of Δy for any size of Δx.",
+        "D": "The linear approximation L(x)=f(a)+f'(a)(x-a) is derived from the differential."
+      },
+      "correct_option": "C",
+      "answer": "The differential dy gives the exact value of Δy for any size of Δx.",
+      "explanation": "Differentials provide an approximation that is accurate only when Δx is small; they are not exact for arbitrary Δx. Hence statement C is false. Statements A, B, and D correctly describe the concept.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using linear approximation at a = 2, estimate the maximum error in approximating ln(2.05).",
+      "options": {
+        "A": "0.025",
+        "B": "0.050",
+        "C": "0.0125",
+        "D": "0.100"
+      },
+      "correct_option": "A",
+      "answer": "0.025",
+      "explanation": "For f(x)=ln x, f'(x)=1/x. At a=2, f'(2)=0.5. The increment dx = 0.05. Hence dy = f'(2)·dx = 0.5·0.05 = 0.025, which estimates the error. Options B, C, D are incorrect multiples of the correct value.",
+      "difficulty": "medium"
+    }
+  ]
+}

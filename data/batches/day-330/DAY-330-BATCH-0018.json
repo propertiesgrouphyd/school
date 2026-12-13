@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following statements correctly defines the differential dy of a function y = f(x) and distinguishes it from the derivative dy/dx?",
+      "options": {
+        "A": "dy = f'(x) dx, representing the actual change in y; dy/dx is the ratio of these changes.",
+        "B": "dy = f'(x) dx, which approximates the change in y for a small change dx; dy/dx is the derivative, the instantaneous rate of change of y with respect to x.",
+        "C": "dy is the same as Δy, the exact change in y; dy/dx is the average rate of change over an interval.",
+        "D": "dy is the derivative itself; dy/dx is the differential."
+      },
+      "correct_option": "B",
+      "answer": "dy = f'(x) dx, which approximates the change in y for a small change dx; dy/dx is the derivative, the instantaneous rate of change of y with respect to x.",
+      "explanation": "The differential dy is defined as dy = f'(x)·dx and serves as a linear approximation of the actual change Δy when dx is small. The derivative dy/dx is the instantaneous rate of change, not the differential itself. Option B captures this definition correctly; the other options either confuse dy with the exact change or reverse the meanings.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = x³, estimate the change in y when x increases from 2.00 to 2.05 using differentials.",
+      "options": {
+        "A": "0.6",
+        "B": "0.8",
+        "C": "0.4",
+        "D": "0.2"
+      },
+      "correct_option": "A",
+      "answer": "0.6",
+      "explanation": "For y = x³, dy = 3x²dx. At x = 2, dx = 0.05, so dy = 3·(2)²·0.05 = 3·4·0.05 = 0.6. This gives the approximate change in y. The other options result from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Using linear approximation, estimate √4.1.",
+      "options": {
+        "A": "2.025",
+        "B": "2.05",
+        "C": "2.01",
+        "D": "2.10"
+      },
+      "correct_option": "A",
+      "answer": "2.025",
+      "explanation": "Let y = √x. Then dy = (1/(2√x))dx. At x = 4, √x = 2 and dx = 0.1, so dy = (1/4)·0.1 = 0.025. Hence √4.1 ≈ 2 + 0.025 = 2.025. The other choices ignore the correct differential factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "A sphere has radius 5.00 m. If the radius is measured with a possible error of ±0.01 m, what is the maximum possible error in the calculated volume using differentials?",
+      "options": {
+        "A": "π m³ (≈3.14 m³)",
+        "B": "0.5π m³",
+        "C": "2π m³",
+        "D": "0.1π m³"
+      },
+      "correct_option": "A",
+      "answer": "π m³ (≈3.14 m³)",
+      "explanation": "Volume V = (4/3)πr³. Its differential dV = 4πr²dr. With r = 5 m and dr = 0.01 m, dV = 4π·25·0.01 = π m³. This is the maximum error. The other options correspond to incorrect multiplication of the constants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following statements about differentials is a common misconception?",
+      "options": {
+        "A": "dy = f'(x)dx gives an approximation of Δy for small dx.",
+        "B": "dy equals the exact change Δy for any size of dx.",
+        "C": "dy can be used to estimate errors in measurements.",
+        "D": "dy is proportional to dx with factor f'(x)."
+      },
+      "correct_option": "B",
+      "answer": "dy equals the exact change Δy for any size of dx.",
+      "explanation": "The differential dy is only an approximation of the actual change Δy when dx is small; it is not exact for arbitrary increments. Option B states the false belief, while the other options correctly describe the role of differentials.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Why does the differential dy = f'(x)dx provide a good estimate of the actual change Δy when the increment Δx is very small?",
+      "options": {
+        "A": "Because higher‑order terms in the Taylor series become negligible for small Δx.",
+        "B": "Because dy equals Δy exactly for all functions.",
+        "C": "Because the derivative f'(x) is constant for all x.",
+        "D": "Because dx is always zero."
+      },
+      "correct_option": "A",
+      "answer": "Because higher‑order terms in the Taylor series become negligible for small Δx.",
+      "explanation": "The Taylor expansion of f(x+Δx) is f(x)+f'(x)Δx+½f''(x)Δx²+…, so when Δx is tiny, the Δx² and higher terms are negligible, making dy = f'(x)Δx a close approximation to Δy. The other options are mathematically incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "For f(x)=e^x, which approximation gives a smaller absolute error for estimating f(0.1): (i) linear approximation using dy, or (ii) second‑order approximation including the term (½)f''(x)(dx)²?",
+      "options": {
+        "A": "Linear approximation (i) gives the smaller error.",
+        "B": "Second‑order approximation (ii) gives the smaller error.",
+        "C": "Both give the same error.",
+        "D": "Neither provides a usable estimate."
+      },
+      "correct_option": "B",
+      "answer": "Second‑order approximation (ii) gives the smaller error.",
+      "explanation": "The second‑order Taylor term accounts for curvature, reducing the truncation error. For e^x at x=0.1, the linear estimate is 1+0.1=1.1, while the second‑order estimate adds (½)(0.1)²=0.005, giving 1.105, which is closer to the true value e^{0.1}≈1.10517. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "If y = ln x and the measured value of x is 2.00 ± 0.02, what is the approximate relative error in y obtained using differentials?",
+      "options": {
+        "A": "0.014 (≈1.4 %)",
+        "B": "0.020 (2 %)",
+        "C": "0.005 (0.5 %)",
+        "D": "0.100 (10 %)"
+      },
+      "correct_option": "A",
+      "answer": "0.014 (≈1.4 %)",
+      "explanation": "dy = (1/x)dx, so dy = (1/2)·0.02 = 0.01. The true value y = ln 2 ≈ 0.6931. Relative error = dy / y ≈ 0.01 / 0.6931 ≈ 0.0144 ≈ 1.4 %. Option A matches this calculation; the other options are off by a factor.",
+      "difficulty": "hard"
+    }
+  ]
+}

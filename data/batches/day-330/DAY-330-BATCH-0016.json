@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0016",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-17",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following statements about the differential dy of a function y = f(x) is incorrect?",
+      "options": {
+        "A": "dy = f'(x) dx",
+        "B": "dy approximates the change in y for a small change dx",
+        "C": "dy is exactly equal to the actual change Δy for any Δx",
+        "D": "dy can be used to estimate values of the function near a point"
+      },
+      "correct_option": "C",
+      "answer": "dy is exactly equal to the actual change Δy for any Δx",
+      "explanation": "The differential dy = f'(x)dx gives the linear (first‑order) approximation of the change in y. It equals the true change Δy only when the change in x is infinitesimally small. For a finite Δx, dy is an approximation, not an exact equality. Hence statement C is false, while the other statements correctly describe differentials.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-18",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = x³, what is the approximate change in y when x increases from 2 to 2.05 using differentials?",
+      "options": {
+        "A": "0.60",
+        "B": "0.61",
+        "C": "0.62",
+        "D": "0.63"
+      },
+      "correct_option": "A",
+      "answer": "0.60",
+      "explanation": "For y = x³, dy = 3x² dx. At x = 2, dx = 0.05, so dy = 3·(2)²·0.05 = 3·4·0.05 = 0.60. This linear estimate gives the small change in y. The other options are off by at least 0.01.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-19",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "For f(x) = (1 + x)⁵, compare the differential approximation of Δf when x changes from 0 to 0.02 with the actual change. Which statement is true?",
+      "options": {
+        "A": "The differential approximation overestimates the actual change.",
+        "B": "The differential approximation underestimates the actual change.",
+        "C": "The differential approximation equals the actual change.",
+        "D": "The differential approximation cannot be used for this function."
+      },
+      "correct_option": "B",
+      "answer": "The differential approximation underestimates the actual change.",
+      "explanation": "Differential: df = f'(0)·dx = 5·0.02 = 0.10. Exact change: (1.02)⁵ – 1 ≈ 1.1040808 – 1 = 0.1040808. Since 0.10 < 0.10408, the linear (differential) estimate is slightly smaller than the true change; thus it underestimates. Options A, C, D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-20",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using linear approximation at 30°, what is the maximum possible absolute error when approximating sin 31°?",
+      "options": {
+        "A": "0.0006",
+        "B": "0.006",
+        "C": "0.06",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "0.0006",
+      "explanation": "Let θ = 30° (π/6 rad) and Δθ = 2° = π/90 rad ≈ 0.0349066. For sinθ, the remainder term is |R₂| ≤ (M/2)(Δθ)² where M = max|f''(c)| = max|‑sin c| ≤ 1. Hence |error| ≤ ½·(0.0349066)² ≈ 0.000609 ≈ 0.0006. This is the tightest bound; the other options are far larger.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-21",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "In the context of differentials, what does the symbol dy represent?",
+      "options": {
+        "A": "The exact change in y for a finite change in x",
+        "B": "The product of the derivative f'(x) and an infinitesimal change dx",
+        "C": "The integral of dy/dx",
+        "D": "The second derivative of y with respect to x"
+      },
+      "correct_option": "B",
+      "answer": "The product of the derivative f'(x) and an infinitesimal change dx",
+      "explanation": "By definition, dy = f'(x)·dx, where dx is an infinitesimally small change in x. It is not the exact finite change (that would be Δy), nor an integral or second derivative. Hence option B correctly describes dy.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-22",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Which statement best describes how differentials are used to estimate a small change in a function?",
+      "options": {
+        "A": "By calculating the exact new function value after the change.",
+        "B": "By multiplying the derivative at the point by the small change in the variable.",
+        "C": "By adding the second derivative term to the linear term.",
+        "D": "By ignoring the derivative and using only the original function value."
+      },
+      "correct_option": "B",
+      "answer": "By multiplying the derivative at the point by the small change in the variable.",
+      "explanation": "The differential dy = f'(x)·dx uses the first derivative evaluated at the point of interest and the small increment dx to give a linear estimate of the change. Options A and D ignore the linear approximation principle, while C involves higher‑order terms which are not part of the basic differential estimate.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-23",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "How does differential approximation differ from the exact change Δy of a function?",
+      "options": {
+        "A": "Differential approximation includes higher‑order terms, while Δy does not.",
+        "B": "Differential approximation uses only the first derivative term, whereas Δy is the true change.",
+        "C": "Differential approximation is always larger than Δy.",
+        "D": "Differential approximation is only valid for decreasing functions."
+      },
+      "correct_option": "B",
+      "answer": "Differential approximation uses only the first derivative term, whereas Δy is the true change.",
+      "explanation": "Differential approximation (dy) is the linear part f'(x)dx of the change; the exact change Δy = f(x+dx)‑f(x) contains all higher‑order terms. Therefore B correctly captures the distinction. A is opposite, C and D are false statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-24",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using differentials, approximate (1.02)⁵ and estimate the absolute error compared to the exact value. Which of the following is the best estimate of the error?",
+      "options": {
+        "A": "0.0004",
+        "B": "0.004",
+        "C": "0.04",
+        "D": "0.4"
+      },
+      "correct_option": "B",
+      "answer": "0.004",
+      "explanation": "Let f(x) = (1+x)⁵ with x = 0.02. Linear approximation gives f(0) + f'(0)·x = 1 + 5·0.02 = 1.10. The exact value is (1.02)⁵ ≈ 1.1040808, so the absolute error ≈ 0.0040808, which is closest to 0.004. Option B is therefore the best estimate. Options A, C, D are far from the true error.",
+      "difficulty": "easy"
+    }
+  ]
+}
