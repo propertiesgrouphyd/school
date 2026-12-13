@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Consider the curves y = x^2 and y = \\sqrt{x} on the interval [0,1]. Which statement correctly compares the areas under these curves?",
+      "options": {
+        "A": "The area under y = x^2 from 0 to 1 is greater than that under y = \\sqrt{x}.",
+        "B": "The area under y = \\sqrt{x} from 0 to 1 is greater than that under y = x^2.",
+        "C": "Both areas are equal.",
+        "D": "Neither integral converges on [0,1]."
+      },
+      "correct_option": "B",
+      "answer": "The area under y = \\sqrt{x} from 0 to 1 is greater than that under y = x^2.",
+      "explanation": "The area under y = \\sqrt{x} is \\int_0^1 x^{1/2}dx = \\frac{2}{3}. The area under y = x^2 is \\int_0^1 x^2dx = \\frac{1}{3}. Since \\frac{2}{3} > \\frac{1}{3}, option B is correct. Options A and C are false, and both integrals clearly converge, so D is incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "To find the total area enclosed between the curves y = x^3 and y = x, which limits of integration should be used?",
+      "options": {
+        "A": "0 to 1",
+        "B": "-1 to 1",
+        "C": "1 to 2",
+        "D": "-2 to 0"
+      },
+      "correct_option": "B",
+      "answer": "-1 to 1",
+      "explanation": "The curves intersect where x^3 = x \\Rightarrow x(x^2-1)=0, giving x = -1, 0, 1. The region between the curves from the leftmost to the rightmost intersection is therefore bounded by x = -1 and x = 1. Hence the correct limits are -1 to 1. Options A, C and D do not cover the whole region.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "The curve y = -x lies below the x‑axis on [0,3]. Which method gives the correct area between the curve and the x‑axis?",
+      "options": {
+        "A": "Compute \\int_0^3 (-x)\\,dx directly.",
+        "B": "Compute -\\int_0^3 (-x)\\,dx.",
+        "C": "Compute \\int_0^3 | -x |\\,dx = \\int_0^3 x\\,dx.",
+        "D": "The area is zero because the curve is below the axis."
+      },
+      "correct_option": "C",
+      "answer": "Compute \\int_0^3 | -x |\\,dx = \\int_0^3 x\\,dx.",
+      "explanation": "Area is always non‑negative. For a function below the axis we take the absolute value, i.e., integrate the positive quantity |f(x)|. Here | -x | = x, so the area is \\int_0^3 x dx = 9/2. Option A gives a negative value, B gives a positive value but with an extra minus sign, and D is incorrect because area is not zero.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "What is the signed area (i.e., the value of the definite integral) of the function y = x over the interval [-1, 1]?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The signed area is \\int_{-1}^{1} x\\,dx = [x^2/2]_{-1}^{1} = (1/2) - (1/2) = 0. The positive area from 0 to 1 cancels the negative area from -1 to 0. Hence option A is correct; the other values are not obtained from the integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Which statement correctly distinguishes between a definite integral and the geometric area under a curve?",
+      "options": {
+        "A": "The definite integral always gives a positive value, whereas area can be negative.",
+        "B": "The area under a curve is the absolute value of the definite integral over that interval.",
+        "C": "The definite integral equals the area only when the function is non‑negative on the interval.",
+        "D": "There is no difference; they are identical concepts."
+      },
+      "correct_option": "C",
+      "answer": "The definite integral equals the area only when the function is non‑negative on the interval.",
+      "explanation": "If f(x) ≥ 0 on [a,b], then \\int_a^b f(x)dx gives the geometric area. When f(x) takes negative values, the integral yields signed area, not the geometric (absolute) area. Hence option C is correct. A is false because integrals can be negative; B is misleading because area is the sum of absolute values of signed pieces, not simply the absolute value of the whole integral; D ignores the distinction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "Find the limits of integration required to compute the area under the line y = 2x between x = 1 and x = 4.",
+      "options": {
+        "A": "0 to 2",
+        "B": "1 to 4",
+        "C": "2 to 5",
+        "D": "4 to 1"
+      },
+      "correct_option": "B",
+      "answer": "1 to 4",
+      "explanation": "The region of interest is bounded horizontally by x = 1 (left) and x = 4 (right). Therefore the definite integral \\int_{1}^{4} 2x\\,dx gives the required area. Option B states these limits correctly. Options A, C, and D refer to different intervals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "Calculate the total area between the curve y = x - 3 and the x‑axis from x = 0 to x = 5.",
+      "options": {
+        "A": "4.5",
+        "B": "6.5",
+        "C": "8.5",
+        "D": "10.5"
+      },
+      "correct_option": "B",
+      "answer": "6.5",
+      "explanation": "The curve crosses the x‑axis at x = 3. Area = \\int_0^3 (3 - x)dx + \\int_3^5 (x - 3)dx = [3x - x^2/2]_0^3 + [x^2/2 - 3x]_3^5 = 9/2 + 2 = 13/2 = 6.5. Option B matches this value; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "A particle moves along a line with velocity v(t) = t^2 - 4t + 3 (in units per second) for 0 \\le t \\le 4 seconds. What is the particle's net displacement over this interval?",
+      "options": {
+        "A": "0",
+        "B": "4/3",
+        "C": "2",
+        "D": "8/3"
+      },
+      "correct_option": "B",
+      "answer": "4/3",
+      "explanation": "Net displacement = \\int_0^4 (t^2 - 4t + 3)dt = [t^3/3 - 2t^2 + 3t]_0^4 = (64/3 - 32 + 12) = 64/3 - 20 = 4/3. This signed area represents the total change in position. Option B is correct; the other numbers do not result from the integral.",
+      "difficulty": "medium"
+    }
+  ]
+}

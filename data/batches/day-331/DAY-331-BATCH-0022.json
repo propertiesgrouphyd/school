@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Find the area under the curve y = x^2 between x = 0 and x = 2.",
+      "options": {
+        "A": "4/3",
+        "B": "8/3",
+        "C": "2",
+        "D": "16/3"
+      },
+      "correct_option": "B",
+      "answer": "8/3",
+      "explanation": "The area is given by the definite integral \\(\\int_{0}^{2} x^2\\,dx = \\left[\\frac{x^3}{3}\\right]_{0}^{2}=\\frac{8}{3}. This positive value represents the geometric area under the curve.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "A region is bounded by the curve y = \\sqrt{x}, the x‑axis and the vertical line x = 4. Which of the following gives the correct limits of integration to find its area?",
+      "options": {
+        "A": "\\int_{0}^{4} \\sqrt{x}\\,dx",
+        "B": "\\int_{-4}^{0} \\sqrt{x}\\,dx",
+        "C": "\\int_{0}^{2} \\sqrt{x}\\,dx",
+        "D": "\\int_{2}^{4} \\sqrt{x}\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{4} \\sqrt{x}\\,dx",
+      "explanation": "The region starts where the curve meets the x‑axis (x = 0) and ends at the vertical line x = 4, so the limits are 0 to 4. The integral \\(\\int_{0}^{4}\\sqrt{x}\\,dx\\) computes the required area.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "The curve y = -x + 2 lies below the x‑axis for x > 2. What is the area of the region between this curve and the x‑axis from x = 2 to x = 4?",
+      "options": {
+        "A": "-2",
+        "B": "2",
+        "C": "0",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "The definite integral \\(\\int_{2}^{4} (-x+2)\\,dx = -2\\) gives a negative signed area. The geometric (positive) area is the absolute value, \\(|-2| = 2\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "The definite integral \\(\\int_{-1}^{2} (x^{2}-1)\\,dx\\) equals -1. What does this value represent?",
+      "options": {
+        "A": "The total geometric area between the curve and the x‑axis",
+        "B": "The signed area, counting regions below the axis as negative",
+        "C": "The length of the curve",
+        "D": "The average value of the function on the interval"
+      },
+      "correct_option": "B",
+      "answer": "The signed area, counting regions below the axis as negative",
+      "explanation": "A definite integral gives signed area: portions of the curve above the x‑axis contribute positively, those below contribute negatively. Here the negative result indicates that the area below the axis outweighs the area above it, giving a net signed area of -1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Find the area enclosed between y = x and y = x^{2} from x = 0 to x = 1. Which statement is true?",
+      "options": {
+        "A": "Using \\(\\int_{0}^{1} (x - x^{2})\\,dx\\) gives the area directly",
+        "B": "Using \\(\\int_{0}^{1} (x^{2} - x)\\,dx\\) gives the area directly",
+        "C": "Both integrals give the same positive area",
+        "D": "The area cannot be found using integrals"
+      },
+      "correct_option": "A",
+      "answer": "Using \\(\\int_{0}^{1} (x - x^{2})\\,dx\\) gives the area directly",
+      "explanation": "For 0 ≤ x ≤ 1, the line y = x lies above the parabola y = x^{2}. Hence the required area is \\(\\int_{0}^{1} (x - x^{2})\\,dx = \\left[\\frac{x^{2}}{2} - \\frac{x^{3}}{3}\\right]_{0}^{1}=\\frac{1}{6}\\). Option B would give a negative value, and both integrals are not equal.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "In a JEE‑Advanced problem, the area enclosed between y = sin x and the x‑axis from x = 0 to x = \\pi is required. Which limits of integration correctly represent this area?",
+      "options": {
+        "A": "\\int_{0}^{\\pi} \\sin x\\,dx",
+        "B": "\\int_{-\\pi}^{0} \\sin x\\,dx",
+        "C": "\\int_{0}^{\\pi/2} \\sin x\\,dx",
+        "D": "\\int_{\\pi}^{2\\pi} \\sin x\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{\\pi} \\sin x\\,dx",
+      "explanation": "The curve sin x is non‑negative on [0, π], so the area under it is given by the integral from 0 to π. Integrals over other intervals either give zero or a negative signed area.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "True or false: When a curve lies entirely below the x‑axis between a and b, the definite integral \\(\\int_{a}^{b} f(x)\\,dx\\) gives the geometric area of the region.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Depends on the function",
+        "D": "Cannot be determined"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "If the curve is below the x‑axis, the integral yields a negative value (signed area). The geometric area is the absolute value of that integral, not the integral itself.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "Which statement best describes the signed area obtained from a definite integral?",
+      "options": {
+        "A": "It is always positive",
+        "B": "It counts area above the x‑axis as positive and below as negative",
+        "C": "It ignores the position relative to the x‑axis",
+        "D": "It equals the perimeter of the region"
+      },
+      "correct_option": "B",
+      "answer": "It counts area above the x‑axis as positive and below as negative",
+      "explanation": "A definite integral computes signed area: contributions from portions of the curve above the x‑axis are added, while those below are subtracted, resulting in a net value that may be positive, negative, or zero.",
+      "difficulty": "easy"
+    }
+  ]
+}

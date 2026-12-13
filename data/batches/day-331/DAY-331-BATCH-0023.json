@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Which of the following statements correctly defines the area under the curve y = f(x) between x = a and x = b?",
+      "options": {
+        "A": "It is the definite integral \\(\\int_{a}^{b} f(x)\\,dx\\) representing the signed area between the curve and the x‑axis.",
+        "B": "It is the product of the function values at the endpoints, f(a)·f(b).",
+        "C": "It is the average value of the function multiplied by (b‑a).",
+        "D": "It is the length of the curve from x = a to x = b."
+      },
+      "correct_option": "A",
+      "answer": "It is the definite integral \\(\\int_{a}^{b} f(x)\\,dx\\) representing the signed area between the curve and the x‑axis.",
+      "explanation": "The area under a curve over an interval is given by the definite integral \\(\\int_{a}^{b} f(x)dx\\). This integral yields the signed area: portions of the curve above the x‑axis contribute positively, those below contribute negatively. Options B, C and D describe unrelated quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "Find the limits of integration required to compute the area bounded by the curves \\(y = \\sqrt{x}\\) and \\(y = \\frac{x}{2}\\).",
+      "options": {
+        "A": "0 to 2",
+        "B": "0 to 4",
+        "C": "1 to 4",
+        "D": "2 to 8"
+      },
+      "correct_option": "B",
+      "answer": "0 to 4",
+      "explanation": "The limits are the x‑coordinates where the two curves intersect. Solving \\(\\sqrt{x} = \\frac{x}{2}\\) gives \\(x = 0\\) or \\(x = 4\\). Hence the region lies between x = 0 and x = 4. The other options do not correspond to the points of intersection.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "The curve y = x – 2 cuts the x‑axis at x = 2. Find the total area enclosed between the curve and the x‑axis from x = 0 to x = 4.",
+      "options": {
+        "A": "2 square units",
+        "B": "4 square units",
+        "C": "6 square units",
+        "D": "8 square units"
+      },
+      "correct_option": "B",
+      "answer": "4 square units",
+      "explanation": "From 0 to 2 the curve lies below the axis, so area = \\(\\int_{0}^{2} (2 - x)dx = 2\\). From 2 to 4 it lies above, area = \\(\\int_{2}^{4} (x - 2)dx = 2\\). Total area = 2 + 2 = 4. Options A, C, D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "A particle moves along a line with velocity \\(v(t) = t^{2} - 4t + 3\\) m/s for \\(0 \\le t \\le 5\\) seconds. What does the definite integral \\(\\int_{0}^{5} v(t)\\,dt\\) represent?",
+      "options": {
+        "A": "The total distance travelled by the particle.",
+        "B": "The net displacement of the particle.",
+        "C": "The average velocity of the particle over the interval.",
+        "D": "The maximum speed attained by the particle."
+      },
+      "correct_option": "B",
+      "answer": "The net displacement of the particle.",
+      "explanation": "The integral of velocity over time gives the signed area under the velocity curve, which equals net displacement. Total distance would require integrating the absolute value of velocity. Options C and D are unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "A student evaluates \\(\\int_{-1}^{1} x^{3}\\,dx\\) and claims that the area under the curve on this interval is zero. Which of the following statements is correct?",
+      "options": {
+        "A": "The student's answer is correct because the area can be zero.",
+        "B": "The student should take the absolute value of the integrand to obtain a positive area.",
+        "C": "The integral gives signed area; the actual (geometric) area is \\(2\\times\\int_{0}^{1} x^{3}dx = \\frac{1}{2}\\).",
+        "D": "Since the function does not cross the x‑axis, the area is zero."
+      },
+      "correct_option": "C",
+      "answer": "The integral gives signed area; the actual (geometric) area is \\(2\\times\\int_{0}^{1} x^{3}dx = \\frac{1}{2}\\).",
+      "explanation": "The definite integral \\(\\int_{-1}^{1} x^{3}dx\\) equals zero because the positive and negative signed areas cancel. The geometric (total) area is the sum of absolute values: \\(2\\int_{0}^{1} x^{3}dx = 2\\times\\frac{1}{4}=\\frac{1}{2}\\). Option B is partially true but does not give the correct numeric value; A and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "The region bounded by \\(y = \\sin x\\), the x‑axis, \\(x = 0\\) and \\(x = \\pi\\) is to be evaluated. Which limits correctly describe this region?",
+      "options": {
+        "A": "0 to \\(\\pi\\)",
+        "B": "\\(\\frac{\\pi}{2}\\) to \\(\\pi\\)",
+        "C": "0 to \\(\\frac{\\pi}{2}\\)",
+        "D": "-\\(\\pi\\) to \\(\\pi\\)"
+      },
+      "correct_option": "A",
+      "answer": "0 to \\(\\pi\\)",
+      "explanation": "The curve \\(y = \\sin x\\) is above the x‑axis from 0 to \\(\\pi\\). Hence the region is bounded vertically by the x‑axis and the curve, and horizontally by x = 0 and x = \\(\\pi\\). Options B and C describe only parts of the region, and D extends beyond the required interval.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "Consider two regions:\n1) Between \\(y = x^{2} - 4\\) and the x‑axis from \\(x = 0\\) to \\(x = 3\\).\n2) Between \\(y = 4 - x^{2}\\) and the x‑axis from \\(x = 0\\) to \\(x = 2\\).\nWhich region has the larger total (geometric) area?",
+      "options": {
+        "A": "Region 1 has the larger total area.",
+        "B": "Region 2 has the larger total area.",
+        "C": "Both regions have equal total area.",
+        "D": "The comparison cannot be determined without further calculation."
+      },
+      "correct_option": "A",
+      "answer": "Region 1 has the larger total area.",
+      "explanation": "For Region 1, the area below the axis (0 to 2) is \\(\\int_{0}^{2} (4 - x^{2})dx = \\frac{16}{3}\\). The area above the axis (2 to 3) is \\(\\int_{2}^{3} (x^{2} - 4)dx = \\frac{7}{3}\\). Total = \\(\\frac{23}{3} \\approx 7.67\\). Region 2’s area is \\(\\int_{0}^{2} (4 - x^{2})dx = \\frac{16}{3} \\approx 5.33\\). Hence Region 1 is larger. Options B, C, D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "The definite integral \\(\\int_{0}^{\\pi} \\sin x\\,dx\\) equals 2. What does this value represent?",
+      "options": {
+        "A": "The net signed area between the curve \\(y=\\sin x\\) and the x‑axis from 0 to \\(\\pi\\).",
+        "B": "The total (unsigned) area between the curve and the x‑axis over the same interval.",
+        "C": "The average value of \\(\\sin x\\) on \\([0,\\pi]\\).",
+        "D": "The length of the curve \\(y=\\sin x\\) from 0 to \\(\\pi\\)."
+      },
+      "correct_option": "A",
+      "answer": "The net signed area between the curve \\(y=\\sin x\\) and the x‑axis from 0 to \\(\\pi\\).",
+      "explanation": "The integral of a function over an interval gives the signed area: portions above the axis contribute positively, below negatively. Since \\(\\sin x\\) is non‑negative on \\([0,\\pi]\\), the signed area equals the total geometric area, which is 2. Option B would be correct only if the function changed sign; C and D describe different concepts.",
+      "difficulty": "hard"
+    }
+  ]
+}
