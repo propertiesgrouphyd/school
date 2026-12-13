@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0003",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements about the Fundamental Theorem of Calculus reflects a common misconception?",
+      "options": {
+        "A": "If f is continuous on [a,b], then d/dx ∫_a^x f(t)dt = f(x) for all x in [a,b].",
+        "B": "The theorem remains valid even if f has a jump discontinuity at the point where the derivative is taken.",
+        "C": "The integral function F(x)=∫_a^x f(t)dt is differentiable at every point where f is continuous.",
+        "D": "The theorem allows us to evaluate definite integrals by finding antiderivatives."
+      },
+      "correct_option": "B",
+      "answer": "The theorem remains valid even if f has a jump discontinuity at the point where the derivative is taken.",
+      "explanation": "The Fundamental Theorem of Calculus (Part I) requires the integrand f to be continuous at the point of differentiation. If f has a jump discontinuity, the derivative of the integral function may fail to exist there. Options A, C and D are correct statements; option B is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let G(x)=∫_{2}^{x^{2}} √t \\; dt. What is G'(x) for x>0?",
+      "options": {
+        "A": "2x^{2}",
+        "B": "2x\\sqrt{x}",
+        "C": "2x\\,|x|",
+        "D": "2\\sqrt{x}"
+      },
+      "correct_option": "A",
+      "answer": "2x^{2}",
+      "explanation": "By the Fundamental Theorem of Calculus, d/dx ∫_{2}^{x^{2}} √t dt = √(x^{2})·d/dx(x^{2}) = |x|·2x. For x>0, |x|=x, so the derivative simplifies to 2x·x = 2x^{2}. Option A is therefore correct; the other options either miss the chain‑rule factor or treat the absolute value incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which of the following integrals is equal to ∫_{0}^{2} (x+1)\\,dx?",
+      "options": {
+        "A": "∫_{0}^{2} x\\,dx + ∫_{0}^{2} 1\\,dx",
+        "B": "∫_{0}^{2} x\\,dx - ∫_{0}^{2} 1\\,dx",
+        "C": "∫_{0}^{2} (x-1)\\,dx",
+        "D": "∫_{0}^{2} (2x+1)\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{2} x\\,dx + ∫_{0}^{2} 1\\,dx",
+      "explanation": "Using linearity of the integral, ∫_{0}^{2} (x+1)dx = ∫_{0}^{2} xdx + ∫_{0}^{2} 1dx. This decomposition is valid and yields the same numerical value (which is 6). Options B, C, and D change the integrand and therefore give different results.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The accumulation function A(x)=∫_{0}^{x} (2t-5)\\,dt represents the net area accumulated from 0 to x. For x>0, at which value of x (other than x=0) does A(x) become zero again?",
+      "options": {
+        "A": "x = 2",
+        "B": "x = 5",
+        "C": "x = 0.5",
+        "D": "x = 10"
+      },
+      "correct_option": "B",
+      "answer": "x = 5",
+      "explanation": "Compute the integral: A(x)= [t^{2}-5t]_{0}^{x}=x^{2}-5x. Setting A(x)=0 gives x(x-5)=0, so x=0 or x=5. Since we look for the non‑zero solution, x=5 is correct. The other options do not satisfy the equation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which statement correctly states the Fundamental Theorem of Calculus (Part I)?",
+      "options": {
+        "A": "If F is an antiderivative of f on [a,b], then ∫_{a}^{b} f(x)dx = F(b)-F(a).",
+        "B": "If f is continuous on [a,b], then the function F(x)=∫_{a}^{x} f(t)dt is differentiable on (a,b) and F'(x)=f(x).",
+        "C": "Every continuous function has a primitive function.",
+        "D": "The derivative of an integral is always zero."
+      },
+      "correct_option": "B",
+      "answer": "If f is continuous on [a,b], then the function F(x)=∫_{a}^{x} f(t)dt is differentiable on (a,b) and F'(x)=f(x).",
+      "explanation": "Part I of the Fundamental Theorem of Calculus asserts that for a continuous integrand f, the integral function F(x)=∫_{a}^{x} f(t)dt is differentiable and its derivative equals the original function: F'(x)=f(x). Option A describes Part II of the theorem. Options C and D are inaccurate.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let H(x)=∫_{1}^{x} (3t^{2})\\,dt. Which of the following gives H'(x)?",
+      "options": {
+        "A": "3x^{2}",
+        "B": "x^{3}",
+        "C": "9x",
+        "D": "6x"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}",
+      "explanation": "By the Fundamental Theorem of Calculus, the derivative of the integral with variable upper limit is the integrand evaluated at that limit: H'(x)=3x^{2}. The other options are algebraic manipulations that do not follow directly from the theorem.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "What is the main difference between an antiderivative of a function f and the definite integral ∫_{a}^{b} f(x)dx?",
+      "options": {
+        "A": "An antiderivative is a family of functions differing by a constant, while a definite integral yields a single numerical value.",
+        "B": "An antiderivative gives the area under the curve, whereas a definite integral gives the slope of the curve.",
+        "C": "Both are the same; they produce the same result up to a constant.",
+        "D": "An antiderivative is always positive, while a definite integral can be negative."
+      },
+      "correct_option": "A",
+      "answer": "An antiderivative is a family of functions differing by a constant, while a definite integral yields a single numerical value.",
+      "explanation": "An antiderivative F satisfies F' = f and is determined up to an additive constant (F + C). The definite integral ∫_{a}^{b} f(x)dx computes the net signed area between a and b, giving a specific number. Options B, C, and D misrepresent the concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "Find the area under the curve f(x)=3x between x=2 and x=5.",
+      "options": {
+        "A": "31.5",
+        "B": "27",
+        "C": "45",
+        "D": "21"
+      },
+      "correct_option": "A",
+      "answer": "31.5",
+      "explanation": "Area = ∫_{2}^{5} 3x dx = [1.5x^{2}]_{2}^{5} = 1.5(25-4) = 1.5×21 = 31.5. The other options correspond to incorrect evaluations of the integral.",
+      "difficulty": "easy"
+    }
+  ]
+}

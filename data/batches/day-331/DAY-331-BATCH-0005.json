@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements correctly describes the Fundamental Theorem of Calculus (FTC) for a continuous function f on [a,b]?",
+      "options": {
+        "A": "If F(x)=∫_a^x f(t)dt, then F'(x)=f(x) for all x in [a,b].",
+        "B": "If F(x)=∫_a^x f(t)dt, then ∫_a^b f(t)dt = F(b) - F(a) only when f is differentiable.",
+        "C": "The FTC states that every indefinite integral has an elementary antiderivative.",
+        "D": "If F'(x)=f(x), then ∫_a^b f(t)dt = F(b)+F(a)."
+      },
+      "correct_option": "A",
+      "answer": "If F(x)=∫_a^x f(t)dt, then F'(x)=f(x) for all x in [a,b].",
+      "explanation": "Option A is the precise statement of FTC Part 1: for a continuous integrand f, the derivative of the integral function F(x)=∫_a^x f(t)dt equals f(x). Option B adds an unnecessary differentiability condition, C is false because many antiderivatives are non‑elementary, and D has the wrong sign in the formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let H(x)=∫_{0}^{3x} sin t \\;dt. What is H'(x)?",
+      "options": {
+        "A": "3 sin(3x)",
+        "B": "sin(3x)",
+        "C": "3x cos(3x)",
+        "D": "cos(3x)"
+      },
+      "correct_option": "A",
+      "answer": "3 sin(3x)",
+      "explanation": "By the FTC, d/dx ∫_{0}^{g(x)} sin t dt = sin(g(x))·g'(x). Here g(x)=3x, g'(x)=3, so H'(x)=3·sin(3x). The other options ignore the chain rule or differentiate incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Evaluate the definite integral \\(\\int_{1}^{4} 3x^{2}\\,dx\\) using antiderivatives.",
+      "options": {
+        "A": "63",
+        "B": "48",
+        "C": "57",
+        "D": "60"
+      },
+      "correct_option": "A",
+      "answer": "63",
+      "explanation": "An antiderivative of 3x² is x³. Evaluating from 1 to 4 gives 4³−1³ = 64−1 = 63. The other numbers result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "A tank is being filled at a rate r(t)=4t liters per minute, where t is time in minutes. Using integration, what is the total volume of water added during the first 3 minutes?",
+      "options": {
+        "A": "18 liters",
+        "B": "12 liters",
+        "C": "24 liters",
+        "D": "36 liters"
+      },
+      "correct_option": "A",
+      "answer": "18 liters",
+      "explanation": "Total volume = ∫₀³ 4t dt = 4·(t²/2)│₀³ = 2·9 = 18 L. Options B, C, D correspond to incorrect evaluation of the integral.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements about the Fundamental Theorem of Calculus is FALSE?",
+      "options": {
+        "A": "The derivative of the integral function ∫_a^x f(t)dt equals f(x) provided f is continuous.",
+        "B": "The FTC allows us to evaluate a definite integral by finding any antiderivative of the integrand.",
+        "C": "If f has a discontinuity at a point c in (a,b), the FTC cannot be applied on [a,b].",
+        "D": "The FTC connects the concepts of area under a curve and antiderivatives."
+      },
+      "correct_option": "C",
+      "answer": "If f has a discontinuity at a point c in (a,b), the FTC cannot be applied on [a,b].",
+      "explanation": "Continuity is sufficient but not necessary for the FTC; the theorem still holds for many functions with isolated discontinuities. Hence statement C is the misconception. Statements A, B and D correctly describe the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let K(x)=∫_{x}^{5} e^{t^{2}}\\,dt. What is K'(x)?",
+      "options": {
+        "A": "-e^{x^{2}}",
+        "B": "e^{x^{2}}",
+        "C": "-2x e^{x^{2}}",
+        "D": "2x e^{x^{2}}"
+      },
+      "correct_option": "A",
+      "answer": "-e^{x^{2}}",
+      "explanation": "With a variable lower limit, the FTC gives K'(x)= -f(x) where f(t)=e^{t^{2}}. Thus K'(x)= -e^{x^{2}}. Options B, C, D either miss the negative sign or incorrectly apply the chain rule to the integrand itself.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Consider I₁ = ∫_{0}^{π} sin x \\;dx and I₂ = ∫_{0}^{π} cos x \\;dx. Which statement is true?",
+      "options": {
+        "A": "I₁ > I₂",
+        "B": "I₁ = I₂",
+        "C": "I₁ < I₂",
+        "D": "Both integrals are zero"
+      },
+      "correct_option": "A",
+      "answer": "I₁ > I₂",
+      "explanation": "I₁ = [-cos x]₀^{π}=(-cos π)-(-cos 0)=1-(-1)=2. I₂ = [sin x]₀^{π}=0-0=0. Hence I₁ (2) is greater than I₂ (0). Options B, C, D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "If a continuous function f satisfies \\(\\int_{0}^{x} f(t)\\,dt = x^{3}\\) for all x, what is the value of f(2)?",
+      "options": {
+        "A": "12",
+        "B": "8",
+        "C": "6",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "12",
+      "explanation": "Differentiating both sides gives f(x)=d/dx(x³)=3x². Therefore f(2)=3·(2)²=12. The other options correspond to mis‑calculations of the derivative or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

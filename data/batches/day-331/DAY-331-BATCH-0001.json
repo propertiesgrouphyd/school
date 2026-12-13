@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-331-1",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements correctly describes the Fundamental Theorem of Calculus for a continuous function f on [a,b]?",
+      "options": {
+        "A": "The integral of f from a to b equals f(b)-f(a).",
+        "B": "If F(x)=\\int_{a}^{x}f(t)dt, then F'(x)=f(x).",
+        "C": "The derivative of f equals the area under its graph from a to x.",
+        "D": "The antiderivative of f is always a polynomial."
+      },
+      "correct_option": "B",
+      "answer": "If F(x)=\\int_{a}^{x}f(t)dt, then F'(x)=f(x).",
+      "explanation": "The Fundamental Theorem of Calculus states that for a continuous function f, the function defined by F(x)=∫_{a}^{x}f(t)dt is differentiable and its derivative is f(x). Option B captures this relationship. Option A confuses integral with difference of function values, C reverses the relationship, and D is false in general.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-331-2",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let G(x)=\\int_{2}^{x}(3t^{2}+1)\\,dt. What is G'(x)?",
+      "options": {
+        "A": "3x^{2}+1",
+        "B": "x^{3}+x",
+        "C": "3x^{2}",
+        "D": "2x+1"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}+1",
+      "explanation": "By the Fundamental Theorem of Calculus, the derivative of an integral with variable upper limit is the integrand evaluated at that limit. Hence G'(x)=3x^{2}+1. The other options either omit the constant term or are unrelated expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-331-3",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "To compute \\int_{0}^{2}4x^{3}\\,dx, which of the following steps is correct?",
+      "options": {
+        "A": "Integrate to obtain 4x^{4} and evaluate 4(2)^{4}-4(0)^{4}.",
+        "B": "Find the antiderivative x^{4} and evaluate (2)^{4}-(0)^{4}.",
+        "C": "Use the antiderivative x^{4} and compute 2^{4}+0^{4}.",
+        "D": "Differentiate 4x^{3} to get 12x^{2} and then evaluate at the limits."
+      },
+      "correct_option": "B",
+      "answer": "Find the antiderivative x^{4} and evaluate (2)^{4}-(0)^{4}.",
+      "explanation": "The antiderivative of 4x^{3} is x^{4}. Evaluating from 0 to 2 gives 2^{4}-0^{4}=16. Option A incorrectly multiplies the antiderivative by 4 again. Option C adds instead of subtracts. Option D confuses differentiation with integration.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-331-4",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "A tank is filled at a rate of r(t)=5t\\,L/h, where t is time in hours. How much water is in the tank after 3 hours, assuming it starts empty?",
+      "options": {
+        "A": "15 L",
+        "B": "22.5 L",
+        "C": "30 L",
+        "D": "45 L"
+      },
+      "correct_option": "B",
+      "answer": "22.5 L",
+      "explanation": "The total water is the integral of the rate: \\int_{0}^{3}5t\\,dt = 5\\cdot(3^{2}/2)=5\\cdot9/2=22.5 L. Option A ignores the factor 1/2, C and D overestimate the accumulation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-331-5",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "If F(x)=\\int_{1}^{x}\\sin t\\,dt, what is the value of F'(\\pi/2)?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "\\cos(\\pi/2)",
+        "D": "-1"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "By the Fundamental Theorem, F'(x)=\\sin x. Therefore F'(\\pi/2)=\\sin(\\pi/2)=1. Option C equals 0, which is \\cos(\\pi/2), not the derivative. Options A and D are incorrect values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-331-6",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "A particle’s position is given by s(t)=\\int_{0}^{t}(4\\tau^{2}+2)\\,d\\tau. What is its instantaneous speed at t=3 seconds?",
+      "options": {
+        "A": "38 m/s",
+        "B": "44 m/s",
+        "C": "34 m/s",
+        "D": "30 m/s"
+      },
+      "correct_option": "A",
+      "answer": "38 m/s",
+      "explanation": "The instantaneous speed is the derivative s'(t), which equals the integrand evaluated at t: s'(t)=4t^{2}+2. At t=3, s'(3)=4(9)+2=36+2=38 m/s. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-331-7",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which of the following is the correct evaluation of \\int_{1}^{4}2x\\,dx?",
+      "options": {
+        "A": "2\\cdot4-2\\cdot1=6",
+        "B": "(2/2)(4^{2}-1^{2})=15",
+        "C": "2(4^{2}-1^{2})=30",
+        "D": "(4^{2}-1^{2})=15"
+      },
+      "correct_option": "B",
+      "answer": "(2/2)(4^{2}-1^{2})=15",
+      "explanation": "The antiderivative of 2x is x^{2}. Evaluating gives 4^{2}-1^{2}=16-1=15. Option B shows the correct computation (the factor 2/2 simplifies to 1). Option A incorrectly treats the integral as a simple subtraction of products, C multiplies by 2 again, and D omits the antiderivative step but arrives at the right numeric value by coincidence; the reasoning is incomplete.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-331-8",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "Why does the definite integral of a velocity function v(t) over [a,b] give the displacement of an object between times a and b?",
+      "options": {
+        "A": "Because integration adds up all the instantaneous speeds without considering direction.",
+        "B": "Because the integral computes the total area under the speed-time graph, which equals distance traveled.",
+        "C": "Because integration sums infinitesimal displacements v(t)\\,dt, accounting for both magnitude and direction.",
+        "D": "Because the Fundamental Theorem of Calculus converts velocity directly into position without any constants."
+      },
+      "correct_option": "C",
+      "answer": "Because integration sums infinitesimal displacements v(t)\\,dt, accounting for both magnitude and direction.",
+      "explanation": "Displacement is the net change in position, obtained by integrating velocity (which includes direction) over time: \\int_{a}^{b}v(t)\\,dt = \\sum v(t)\\,dt, i.e., infinitesimal displacements. Option A ignores direction, B refers to speed (magnitude only), and D misstates the theorem; a constant of integration is needed for indefinite integrals.",
+      "difficulty": "medium"
+    }
+  ]
+}

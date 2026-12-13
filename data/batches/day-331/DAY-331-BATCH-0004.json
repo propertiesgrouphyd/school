@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "If \\(F(x)=\\int_{0}^{x}(t^{2}+1)\\,dt\\), what is \\(F'(x)\\)?",
+      "options": {
+        "A": "x^{2}+1",
+        "B": "2x",
+        "C": "(x^{2}+1)^{2}",
+        "D": "x^{2}"
+      },
+      "correct_option": "A",
+      "answer": "x^{2}+1",
+      "explanation": "By the Fundamental Theorem of Calculus Part 1, if \\(F(x)=\\int_{a}^{x}f(t)dt\\) then \\(F'(x)=f(x)\\). Here \\(f(t)=t^{2}+1\\), so \\(F'(x)=x^{2}+1\\). The other options either differentiate incorrectly or square the integrand.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(G(x)=\\int_{2}^{x^{2}}\\sin t\\,dt\\). Find \\(G'(x)\\).",
+      "options": {
+        "A": "2x\\,\\sin(x^{2})",
+        "B": "\\sin(x^{2})",
+        "C": "2x\\,\\cos(x^{2})",
+        "D": "-2x\\,\\sin(x^{2})"
+      },
+      "correct_option": "A",
+      "answer": "2x\\,\\sin(x^{2})",
+      "explanation": "Using the chain rule with the FTC: \\(G'(x)=\\sin(x^{2})\\cdot\\frac{d}{dx}(x^{2})=2x\\sin(x^{2})\\). Option B omits the derivative of the upper limit, C uses cosine incorrectly, and D has the wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which statement is true when evaluating \\(\\int_{1}^{4}2x\\,dx\\) using antiderivatives?",
+      "options": {
+        "A": "The antiderivative is \\(2x^{2}\\) and the integral equals 30",
+        "B": "The antiderivative is \\(x^{2}\\) and the integral equals 15",
+        "C": "The antiderivative is \\(x^{2}+C\\) and the integral equals 15",
+        "D": "The antiderivative is \\(x^{2}+C\\) and the integral equals 30"
+      },
+      "correct_option": "C",
+      "answer": "The antiderivative is \\(x^{2}+C\\) and the integral equals 15",
+      "explanation": "The correct antiderivative of \\(2x\\) is \\(x^{2}+C\\). Evaluating from 1 to 4 gives \\(4^{2}-1^{2}=16-1=15\\). Adding a constant \\(C\\) cancels in the definite integral, so option C is correct. Options A and D use the wrong antiderivative, and B omits the constant (which is acceptable but C states it explicitly, matching the learning point).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The function \\(A(x)=\\int_{0}^{x}\\sqrt{1+t^{3}}\\,dt\\) represents the accumulated area under the curve \\(y=\\sqrt{1+t^{3}}\\) from \\(t=0\\) to \\(t=x\\). Which of the following best describes \\(A'(x)\\)?",
+      "options": {
+        "A": "\\(A'(x)=\\sqrt{1+x^{3}}\\)",
+        "B": "\\(A'(x)=\\dfrac{3x^{2}}{2\\sqrt{1+x^{3}}}\\)",
+        "C": "\\(A'(x)=0\\)",
+        "D": "\\(A'(x)=\\int_{0}^{x}\\sqrt{1+t^{3}}\\,dt\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(A'(x)=\\sqrt{1+x^{3}}\\)",
+      "explanation": "By the FTC Part 1, the derivative of an accumulation function \\(A(x)=\\int_{a}^{x}f(t)dt\\) is the integrand evaluated at the upper limit: \\(A'(x)=f(x)\\). Here \\(f(t)=\\sqrt{1+t^{3}}\\), so \\(A'(x)=\\sqrt{1+x^{3}}\\). Options B and D are unrelated expressions, and C is false because the accumulated area changes with \\(x\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Consider the statements: (i) If \\(F(x)=\\int_{a}^{x}f(t)dt\\) then \\(F'(x)=f(x)\\). (ii) If \\(G\\) is an antiderivative of \\(f\\) on \\([a,b]\\) then \\(\\int_{a}^{b}f(x)dx = G(b)-G(a)\\). Which is correct?",
+      "options": {
+        "A": "Both statements are true",
+        "B": "Only statement (i) is true",
+        "C": "Only statement (ii) is true",
+        "D": "Neither statement is true"
+      },
+      "correct_option": "A",
+      "answer": "Both statements are true",
+      "explanation": "Statement (i) is the FTC Part 1, and statement (ii) is the FTC Part 2 (evaluation of a definite integral using any antiderivative). Both are fundamental results, so option A is correct. The other options incorrectly deny one of the parts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(H(x)=\\int_{0}^{x}|t-1|\\,dt\\). For \\(x>2\\), what is \\(H'(x)\\)?",
+      "options": {
+        "A": "x-1",
+        "B": "1-x",
+        "C": "x+1",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "x-1",
+      "explanation": "For \\(x>2\\), the integrand \\(|t-1|\\) simplifies to \\(t-1\\) because \\(t>1\\). By the FTC, \\(H'(x)=|x-1|=x-1\\). Option B has the wrong sign, C adds instead of subtracts, and D ignores the variable dependence.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Compute \\(\\int_{0}^{3}4x^{3}\\,dx\\).",
+      "options": {
+        "A": "81",
+        "B": "108",
+        "C": "64",
+        "D": "36"
+      },
+      "correct_option": "A",
+      "answer": "81",
+      "explanation": "An antiderivative of \\(4x^{3}\\) is \\(x^{4}\\). Evaluating from 0 to 3 gives \\(3^{4}-0^{4}=81\\). The other numbers result from arithmetic errors or using incorrect antiderivatives.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The function \\(S(x)=\\int_{2}^{x}3t^{2}\\,dt\\) represents:",
+      "options": {
+        "A": "The area under \\(y=3t^{2}\\) between \\(t=2\\) and \\(t=x\\)",
+        "B": "The slope of the curve \\(y=3t^{2}\\) at \\(x\\)",
+        "C": "The average value of \\(y=3t^{2}\\) on \\([2,x]\\)",
+        "D": "The derivative of \\(3t^{2}\\) at \\(x\\)"
+      },
+      "correct_option": "A",
+      "answer": "The area under \\(y=3t^{2}\\) between \\(t=2\\) and \\(t=x\\)",
+      "explanation": "An integral of a function over an interval gives the signed area under its graph on that interval. Hence \\(S(x)\\) accumulates the area under \\(y=3t^{2}\\) from 2 to \\(x\\). Options B, C, and D describe different concepts (derivative, average value, derivative of the integrand) and are incorrect.",
+      "difficulty": "easy"
+    }
+  ]
+}
