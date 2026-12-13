@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10 m long ladder is leaning against a vertical wall. The bottom of the ladder is pulled away from the wall at a speed of 1 m/s. How fast is the top of the ladder sliding down the wall when the bottom is 6 m from the wall?",
+      "options": {
+        "A": "-0.60 m/s",
+        "B": "-0.75 m/s",
+        "C": "-0.80 m/s",
+        "D": "-1.20 m/s"
+      },
+      "correct_option": "B",
+      "answer": "-0.75 m/s",
+      "explanation": "Using x²+y²=10², differentiate: 2x·dx/dt+2y·dy/dt=0 ⇒ dy/dt=-(x/y)·dx/dt. When x=6 m, y=√(100-36)=8 m and dx/dt=1 m/s, so dy/dt=-(6/8)(1)=-0.75 m/s. Thus the top slides down at 0.75 m/s. Options A, C and D result from incorrect substitution or arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Water is being pumped into a conical tank whose height is 12 m and top radius is 5 m. If water is entering the tank at 3 m³/min, at what rate is the water level rising when the water is 6 m deep?",
+      "options": {
+        "A": "0.10 m/min",
+        "B": "0.15 m/min",
+        "C": "0.20 m/min",
+        "D": "0.25 m/min"
+      },
+      "correct_option": "B",
+      "answer": "0.15 m/min",
+      "explanation": "For a cone, r/h = 5/12 ⇒ r = (5/12)h. Volume V = (1/3)πr²h = (25π/432)h³. Differentiate: dV/dt = (25π/144)h²·dh/dt. Plug dV/dt=3 m³/min and h=6 m: dh/dt = 3·144/(25π·36)=432/(900π)≈0.1527 m/min ≈0.15 m/min. Other options arise from omitting the similarity ratio or arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Which of the following statements about the derivative dy/dx is incorrect?",
+      "options": {
+        "A": "dy/dx at a point gives the slope of the tangent line at that point.",
+        "B": "dy/dx represents the average rate of change of y over an interval.",
+        "C": "dy/dx can be used to find instantaneous velocity when y is position and x is time.",
+        "D": "If dy/dx = 0 at a point, the function may have a local maximum, minimum, or a point of inflection."
+      },
+      "correct_option": "B",
+      "answer": "dy/dx represents the average rate of change of y over an interval.",
+      "explanation": "The derivative gives the instantaneous rate of change, not the average over an interval. Option A describes the geometric meaning, C is a standard application, and D correctly notes that a zero derivative may correspond to several types of stationary points. Hence B is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "In a related‑rates problem involving a balloon rising vertically, why must we first write an equation that relates the variables before differentiating?",
+      "options": {
+        "A": "Because differentiation can only be applied to equations that involve time explicitly.",
+        "B": "Because the relationship connects the variables, allowing us to relate their rates via the chain rule.",
+        "C": "Because the derivative of a constant is zero, which simplifies the problem.",
+        "D": "Because the variables are independent and do not affect each other's rates."
+      },
+      "correct_option": "B",
+      "answer": "Because the relationship connects the variables, allowing us to relate their rates via the chain rule.",
+      "explanation": "The core idea of related rates is that the variables are linked by a geometric or physical relation. Differentiating that relation with respect to time (using the chain rule) produces an equation linking the unknown rates. Option A is false—time need not appear explicitly. Option C is irrelevant, and D contradicts the premise of related rates.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A circle and a sphere have the same instantaneous rate of increase of radius dr/dt. Which statement correctly compares the rate of change of the circle’s area and the sphere’s volume?",
+      "options": {
+        "A": "The area changes twice as fast as the volume for any radius.",
+        "B": "The volume changes twice as fast as the area for any radius.",
+        "C": "The volume changes 2r times faster than the area, where r is the common radius.",
+        "D": "Both change at the same rate regardless of the radius."
+      },
+      "correct_option": "C",
+      "answer": "The volume changes 2r times faster than the area, where r is the common radius.",
+      "explanation": "For a circle, A=πr² ⇒ dA/dt=2πr·dr/dt. For a sphere, V=4/3πr³ ⇒ dV/dt=4πr²·dr/dt. The ratio dV/dt ÷ dA/dt = (4πr²)/(2πr)=2r. Hence the volume’s rate is 2r times the area’s rate. Options A, B, and D ignore the dependence on r.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A particle moves along a line with position s(t)=t³−6t²+9t (metres), where t is in seconds. In the interval 0 ≤ t ≤ 5, at which time does the particle attain its maximum instantaneous speed?",
+      "options": {
+        "A": "t = 0 s",
+        "B": "t = 1 s",
+        "C": "t = 3 s",
+        "D": "t = 5 s"
+      },
+      "correct_option": "D",
+      "answer": "t = 5 s",
+      "explanation": "Velocity v=ds/dt=3t²−12t+9=3(t−1)(t−3). Speed is |v|. Critical points where v=0 are t=1 and t=3 (speed zero). Evaluate speed at endpoints: |v(0)|=9, |v(5)|=|75−60+9|=24. The largest speed is 24 m/s at t=5 s. Options A, B, C give smaller speeds.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which of the following is a typical first step when solving a related‑rates problem?",
+      "options": {
+        "A": "Assume the variables are independent and do not relate them.",
+        "B": "Write an equation that relates the variables involved.",
+        "C": "Differentiate the equation with respect to the spatial variable.",
+        "D": "Ignore the units of the quantities involved."
+      },
+      "correct_option": "B",
+      "answer": "Write an equation that relates the variables involved.",
+      "explanation": "The essential first step is to establish a relationship (often geometric) among the quantities whose rates are linked. Only after this can we differentiate with respect to time. Options A, C, and D are incorrect approaches.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A square has side length 5 cm, and the side is increasing at 4 cm/s. What is the rate at which the area of the square is increasing at that instant?",
+      "options": {
+        "A": "20 cm²/s",
+        "B": "40 cm²/s",
+        "C": "60 cm²/s",
+        "D": "80 cm²/s"
+      },
+      "correct_option": "B",
+      "answer": "40 cm²/s",
+      "explanation": "Area A = s². Differentiate: dA/dt = 2s·ds/dt. With s = 5 cm and ds/dt = 4 cm/s, dA/dt = 2·5·4 = 40 cm²/s. Option A uses only ds/dt, C and D are overestimates.",
+      "difficulty": "easy"
+    }
+  ]
+}

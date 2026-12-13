@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Which statement correctly interprets the derivative dy/dx of a function y = f(x) at a particular point?",
+      "options": {
+        "A": "The average change of y over a large interval of x.",
+        "B": "The instantaneous rate at which y changes with respect to x at that point.",
+        "C": "The maximum value of y.",
+        "D": "The total accumulation of y from the origin to that point."
+      },
+      "correct_option": "B",
+      "answer": "The instantaneous rate at which y changes with respect to x at that point.",
+      "explanation": "The derivative dy/dx at a point gives the instantaneous rate of change of the function with respect to its variable, which is also the slope of the tangent line at that point. Option B states this precisely; the other options describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10‑m ladder rests against a vertical wall. The bottom slides away from the wall at 1 m/s. How fast is the top sliding down when the bottom is 6 m from the wall?",
+      "options": {
+        "A": "0.6 m/s downwards",
+        "B": "0.75 m/s downwards",
+        "C": "1.2 m/s downwards",
+        "D": "0.5 m/s downwards"
+      },
+      "correct_option": "B",
+      "answer": "0.75 m/s downwards",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x² + y² = 10². Differentiating: 2x·dx/dt + 2y·dy/dt = 0 ⇒ dy/dt = -(x/y)·dx/dt. When x = 6 m, y = √(100‑36) = 8 m, and dx/dt = 1 m/s, so dy/dt = -(6/8)(1) = -0.75 m/s. The negative sign indicates downward motion, giving 0.75 m/s downwards (Option B).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The radius r of a circular oil spill increases at a constant rate of 0.3 m/min. What is the rate at which the area A of the spill is increasing when r = 5 m?",
+      "options": {
+        "A": "0.6π m²/min",
+        "B": "3π m²/min",
+        "C": "5π m²/min",
+        "D": "9π m²/min"
+      },
+      "correct_option": "B",
+      "answer": "3π m²/min",
+      "explanation": "Area A = πr². Differentiate with respect to time: dA/dt = 2πr·dr/dt. Substituting r = 5 m and dr/dt = 0.3 m/min gives dA/dt = 2π·5·0.3 = 3π m²/min. Hence Option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A tank is being filled with water such that the water level h (in meters) rises at a rate of dh/dt = 0.02 m/min. If the cross‑sectional area of the tank is constant at 4 m², what does the derivative dV/dt represent in this context?",
+      "options": {
+        "A": "The instantaneous rate of change of water volume with respect to time.",
+        "B": "The total volume of water in the tank.",
+        "C": "The height of water at a given time.",
+        "D": "The rate at which the cross‑sectional area changes."
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous rate of change of water volume with respect to time.",
+      "explanation": "dV/dt denotes how the volume V of water changes per unit time. Since V = (area)·h and the area is constant, dV/dt = (area)·dh/dt, which is precisely the instantaneous volume‑flow rate. Option A captures this meaning; the other options describe unrelated quantities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "In a related‑rate problem, a student writes d/dt (xy) = (dx/dt)(dy/dt). Which of the following statements is correct?",
+      "options": {
+        "A": "The equality is always true.",
+        "B": "The correct derivative is x·dy/dt + y·dx/dt.",
+        "C": "The derivative equals zero because x and y are independent.",
+        "D": "The derivative equals (dx/dt) + (dy/dt)."
+      },
+      "correct_option": "B",
+      "answer": "The correct derivative is x·dy/dt + y·dx/dt.",
+      "explanation": "The product rule states that d/dt (xy) = x·dy/dt + y·dx/dt. The student's expression (dx/dt)(dy/dt) omits the original functions and is incorrect. Option B correctly applies the product rule; the other options are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Why does differentiating the volume V = (4/3)π r³ of a sphere with respect to its radius r give the formula for the surface area of the sphere?",
+      "options": {
+        "A": "Because the derivative measures how volume changes per unit change in radius, which equals the surface area.",
+        "B": "Because volume and surface area are the same quantity.",
+        "C": "Because π cancels out during differentiation.",
+        "D": "Because the radius does not affect surface area."
+      },
+      "correct_option": "A",
+      "answer": "Because the derivative measures how volume changes per unit change in radius, which equals the surface area.",
+      "explanation": "Differentiating V = (4/3)π r³ gives dV/dr = 4π r², which is exactly the formula for the surface area of a sphere. This occurs because a small increase dr adds a thin spherical shell whose volume is approximately surface area × dr. Option A explains this relationship; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Consider two interpretations of the derivative of a position function s(t): (i) as the slope of the tangent to the s‑t graph, and (ii) as the instantaneous velocity. Which statement best compares these interpretations?",
+      "options": {
+        "A": "The slope interpretation applies only to linear motion, while velocity applies to any motion.",
+        "B": "Both interpretations are mathematically identical; the slope at a point equals the instantaneous velocity at that time.",
+        "C": "The slope gives average velocity over an interval, whereas instantaneous velocity is unrelated.",
+        "D": "The tangent slope is a geometric concept, whereas velocity has no geometric meaning."
+      },
+      "correct_option": "B",
+      "answer": "Both interpretations are mathematically identical; the slope at a point equals the instantaneous velocity at that time.",
+      "explanation": "The derivative ds/dt is the slope of the tangent to the s‑t curve at a particular instant, and by definition this slope equals the instantaneous velocity. Hence the two interpretations describe the same quantity. Option B states this equivalence; the other options misrepresent the relationship.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A conical tank with its vertex down has height 12 m and base radius 6 m. Water is being pumped in so that the water level rises at 0.1 m/min. At the instant when the water is 4 m deep, how fast is the water volume increasing? (Take π as π.)",
+      "options": {
+        "A": "0.2π m³/min",
+        "B": "0.4π m³/min",
+        "C": "0.6π m³/min",
+        "D": "0.8π m³/min"
+      },
+      "correct_option": "B",
+      "answer": "0.4π m³/min",
+      "explanation": "For a cone, V = (1/3)π r² h. Similar triangles give r/h = 6/12 = 1/2, so r = h/2. Substituting, V = (1/12)π h³. Differentiating: dV/dt = (π/4) h² dh/dt. With h = 4 m and dh/dt = 0.1 m/min, dV/dt = (π/4)·16·0.1 = 0.4π m³/min. Option B matches this result.",
+      "difficulty": "hard"
+    }
+  ]
+}

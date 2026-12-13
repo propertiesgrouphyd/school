@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which of the following statements correctly applies a derivative to a physical or geometric quantity?",
+      "options": {
+        "A": "The derivative of area with respect to radius gives the circumference.",
+        "B": "The derivative of distance with respect to time gives speed.",
+        "C": "The derivative of volume with respect to temperature gives pressure.",
+        "D": "The derivative of mass with respect to length gives density."
+      },
+      "correct_option": "B",
+      "answer": "The derivative of distance with respect to time gives speed.",
+      "explanation": "The derivative of distance s(t) with respect to time t is ds/dt, which equals the instantaneous speed. This is a direct application of a derivative to a physical quantity. Option A confuses area and circumference, Option C mixes unrelated variables, and Option D does not represent a standard derivative relationship.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "What does the derivative of a function at a particular point represent?",
+      "options": {
+        "A": "The instantaneous rate of change of the function at that point.",
+        "B": "The average rate of change of the function over an interval.",
+        "C": "The total change of the function over its entire domain.",
+        "D": "The second derivative of the function."
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous rate of change of the function at that point.",
+      "explanation": "By definition, f'(x) gives the instantaneous rate at which f changes with respect to x at that specific point. The average rate (B) uses a finite interval, total change (C) is not a derivative concept, and the second derivative (D) measures curvature, not the first‑order rate.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which description best characterises a related‑rate problem?",
+      "options": {
+        "A": "Find the derivative of a function at a point.",
+        "B": "Find the rate at which one quantity changes given the rate of another related quantity.",
+        "C": "Find the maximum or minimum value of a function.",
+        "D": "Find the integral of a function over an interval."
+      },
+      "correct_option": "B",
+      "answer": "Find the rate at which one quantity changes given the rate of another related quantity.",
+      "explanation": "Related‑rate problems involve two or more variables linked by an equation; knowing the rate of change of one variable allows us to determine the rate of change of another. Options A, C, and D describe different calculus tasks (differentiation at a point, optimisation, and integration).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A spherical balloon’s radius is increasing at 2 cm s⁻¹. What is the rate of increase of its volume when the radius is 5 cm? (Use π≈3.14)",
+      "options": {
+        "A": "100π cm³ s⁻¹",
+        "B": "200π cm³ s⁻¹",
+        "C": "400π cm³ s⁻¹",
+        "D": "50π cm³ s⁻¹"
+      },
+      "correct_option": "B",
+      "answer": "200π cm³ s⁻¹",
+      "explanation": "Volume V = (4/3)πr³. Differentiate: dV/dt = 4πr²·dr/dt. Substituting r=5 cm and dr/dt=2 cm s⁻¹ gives dV/dt = 4π·25·2 = 200π cm³ s⁻¹. The other options arise from arithmetic errors such as omitting the factor 2 or using r incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A 10 m ladder leans against a vertical wall. If the bottom slides away from the wall at 1 m s⁻¹, what does the derivative dy/dx represent in this situation?",
+      "options": {
+        "A": "The rate at which the top of the ladder descends as the bottom moves away.",
+        "B": "The total length of the ladder.",
+        "C": "The angle between the ladder and the ground.",
+        "D": "The speed of the person walking away from the wall."
+      },
+      "correct_option": "A",
+      "answer": "The rate at which the top of the ladder descends as the bottom moves away.",
+      "explanation": "Let y be the height of the ladder’s top and x the distance of the bottom from the wall. The derivative dy/dx gives how y changes with respect to x – i.e., how fast the top descends as the bottom slides. Options B, C, and D are unrelated to the rate relationship between y and x.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Water drains from an inverted conical tank whose full height is 10 m and top radius 5 m. When the water depth h is 4 m, the volume is decreasing at 2 m³ min⁻¹. What is the rate of change of the water level dh/dt at that instant?",
+      "options": {
+        "A": "-1/(2π) m min⁻¹",
+        "B": "-1/π m min⁻¹",
+        "C": "-2/π m min⁻¹",
+        "D": "-1/(4π) m min⁻¹"
+      },
+      "correct_option": "A",
+      "answer": "-1/(2π) m min⁻¹",
+      "explanation": "For a cone, r = (5/10)h = h/2. Volume V = (1/3)πr²h = (πh³)/12. Differentiate: dV/dt = (π/4)h²·dh/dt. With dV/dt = -2 m³ min⁻¹ and h = 4 m, dh/dt = (-2)*(4)/(π*16) = -8/(16π) = -1/(2π) m min⁻¹. The other choices result from algebraic slips in the differentiation or substitution steps.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Statement: \"The derivative of the area of a circle with respect to its radius equals the area itself.\" Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Sometimes true",
+        "D": "Depends on the radius"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Area A = πr². Differentiating gives dA/dr = 2πr, which is not equal to A (πr²) except at the trivial radius r = 0. Hence the statement is false. Options C and D suggest conditional correctness, which is not the case.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "If f'(x) > 0 for every x in an interval, which of the following must be true about f on that interval?",
+      "options": {
+        "A": "The function is increasing on that interval.",
+        "B": "The function is decreasing on that interval.",
+        "C": "The function is constant on that interval.",
+        "D": "No conclusion can be drawn about the function’s behavior."
+      },
+      "correct_option": "A",
+      "answer": "The function is increasing on that interval.",
+      "explanation": "A positive derivative at each point means the instantaneous rate of change is upward, so the function rises as x increases – i.e., it is strictly increasing. Option B contradicts the sign of the derivative, C would require f' = 0, and D ignores the direct implication of a positive derivative.",
+      "difficulty": "medium"
+    }
+  ]
+}
