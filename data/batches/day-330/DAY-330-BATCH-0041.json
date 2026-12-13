@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-9",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Consider the integrals I₁ = ∫ sin³x cos²x dx and I₂ = ∫ sin²x cos³x dx. Which of the following statements is true?",
+      "options": {
+        "A": "I₁ = (1/3) sin³x – (1/5) sin⁵x + C, and I₂ = (1/3) cos³x – (1/5) cos⁵x + C",
+        "B": "I₁ = –(1/3) cos³x + (1/5) cos⁵x + C, and I₂ = (1/3) sin³x – (1/5) sin⁵x + C",
+        "C": "Both I₁ and I₂ evaluate to (1/3) sin³x cos³x + C",
+        "D": "I₁ is best integrated by the substitution u = sin x, while I₂ requires integration by parts"
+      },
+      "correct_option": "B",
+      "answer": "I₁ = –(1/3) cos³x + (1/5) cos⁵x + C, and I₂ = (1/3) sin³x – (1/5) sin⁵x + C",
+      "explanation": "For I₁, write sin³x = sin x(1‑cos²x) and substitute u = cos x, du = –sin x dx, giving I₁ = –∫(u²‑u⁴)du = –(u³/3) + (u⁵/5) + C = –(1/3)cos³x + (1/5)cos⁵x + C. For I₂, write cos³x = cos x(1‑sin²x) and let u = sin x, du = cos x dx, yielding I₂ = ∫(u²‑u⁴)du = u³/3 – u⁵/5 + C = (1/3)sin³x – (1/5)sin⁵x + C. Hence option B is correct. The other options either give wrong antiderivatives or misuse the technique.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-10",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "Which integration technique should be employed to evaluate the integral ∫ x e^{x²} dx?",
+      "options": {
+        "A": "Integration by parts",
+        "B": "Partial fractions",
+        "C": "Substitution (u = x²)",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "C",
+      "answer": "Substitution (u = x²)",
+      "explanation": "Let u = x² ⇒ du = 2x dx ⇒ (1/2)du = x dx. The integral becomes (1/2)∫ e^{u} du = (1/2) e^{u} + C = (1/2) e^{x²} + C. Substitution directly simplifies the integral, whereas integration by parts or partial fractions are not applicable, and trigonometric substitution is unnecessary.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-11",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Evaluate ∫ (2x + 1)⁵ dx using an appropriate substitution.",
+      "options": {
+        "A": "(2x + 1)⁶ / 6 + C",
+        "B": "(2x + 1)⁶ / 12 + C",
+        "C": "(2x + 1)⁵ / 5 + C",
+        "D": "(2x + 1)⁴ / 4 + C"
+      },
+      "correct_option": "B",
+      "answer": "(2x + 1)⁶ / 12 + C",
+      "explanation": "Set u = 2x + 1 ⇒ du = 2 dx ⇒ dx = du/2. The integral becomes ∫ u⁵·(du/2) = (1/2)∫ u⁵ du = (1/2)·(u⁶/6) + C = u⁶/12 + C = (2x + 1)⁶/12 + C. Options A, C, and D result from incorrect handling of the differential or exponent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-12",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following integrals is most suitably solved by the integration‑by‑parts method?",
+      "options": {
+        "A": "∫ (3x² + 2) dx",
+        "B": "∫ 1/(x² + 1) dx",
+        "C": "∫ x sin x dx",
+        "D": "∫ e^{2x} dx"
+      },
+      "correct_option": "C",
+      "answer": "∫ x sin x dx",
+      "explanation": "Integration by parts is ideal when the integrand is a product of algebraic and transcendental functions. In ∫ x sin x dx, let u = x (du = dx) and dv = sin x dx (v = –cos x). This yields –x cos x + ∫ cos x dx = –x cos x + sin x + C. Options A and D are simple power or exponential integrals, and B is a standard arctangent form; none require parts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-13",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Partial fraction decomposition is primarily used to integrate which type of functions?",
+      "options": {
+        "A": "Products of trigonometric functions",
+        "B": "Rational functions whose denominator can be factored into linear or irreducible quadratic factors",
+        "C": "Functions involving radicals like √(x² + 1)",
+        "D": "Exponential functions of the form a^{bx}"
+      },
+      "correct_option": "B",
+      "answer": "Rational functions whose denominator can be factored into linear or irreducible quadratic factors",
+      "explanation": "Partial fractions break a rational function into a sum of simpler fractions whose denominators are linear (ax + b) or irreducible quadratic (ax² + bx + c). This makes each term integrable using elementary formulas. Trigonometric products, radicals, and pure exponentials are handled by other techniques.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-14",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Find the antiderivative of the standard trigonometric form ∫ sec²x dx.",
+      "options": {
+        "A": "tan x + C",
+        "B": "–cot x + C",
+        "C": "sec x + C",
+        "D": "ln|sec x| + C"
+      },
+      "correct_option": "A",
+      "answer": "tan x + C",
+      "explanation": "The derivative of tan x is sec²x, therefore ∫ sec²x dx = tan x + C. The other options correspond to derivatives of different functions: –cot x differentiates to csc²x, sec x differentiates to sec x tan x, and ln|sec x| differentiates to tan x.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-330-15",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "Evaluate ∫ (x)/(x² + 1) dx. Which method gives the most direct solution?",
+      "options": {
+        "A": "Integration by parts",
+        "B": "Partial fractions",
+        "C": "Substitution (u = x² + 1)",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "C",
+      "answer": "Substitution (u = x² + 1)",
+      "explanation": "Let u = x² + 1 ⇒ du = 2x dx ⇒ (1/2)du = x dx. The integral becomes (1/2)∫ du/u = (1/2)ln|u| + C = (1/2)ln(x² + 1) + C. Integration by parts and partial fractions are unnecessary, and trigonometric substitution would complicate the problem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-330-16",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "To find the area under the curve y = √(1 – x²) from x = 0 to x = 1, which substitution is most appropriate?",
+      "options": {
+        "A": "x = sin θ, dx = cos θ dθ",
+        "B": "x = tan θ, dx = sec²θ dθ",
+        "C": "x = 1 – u, dx = –du",
+        "D": "x = √u, dx = (1/(2√u)) du"
+      },
+      "correct_option": "A",
+      "answer": "x = sin θ, dx = cos θ dθ",
+      "explanation": "With x = sin θ, the expression √(1 – x²) becomes √(1 – sin²θ) = cos θ, and dx = cos θ dθ. The integral transforms to ∫ cos²θ dθ, which is straightforward. The other substitutions do not simplify the square‑root term and would lead to more complex integrals.",
+      "difficulty": "medium"
+    }
+  ]
+}

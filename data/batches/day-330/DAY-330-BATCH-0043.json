@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-330-25",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral \\(\\int x^{3} e^{x^{2}}\\,dx\\), which integration method should be chosen to evaluate it most directly?",
+      "options": {
+        "A": "Substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "A",
+      "answer": "Substitution",
+      "explanation": "Let \\(u = x^{2}\\); then \\(du = 2x\\,dx\\). The integral becomes \\(\\frac{1}{2}\\int x^{2} e^{u}\\,du\\), which is straightforward after substitution. Substitution is therefore the appropriate method. The other methods do not simplify the integrand effectively.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-330-26",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Evaluate the integral \\(\\int \\frac{2x}{x^{2}+1}\\,dx\\) using an appropriate substitution.",
+      "options": {
+        "A": "\\(\\ln\\left(x^{2}+1\\right)+C\\)",
+        "B": "\\(\\frac{(x^{2}+1)^{2}}{2}+C\\)",
+        "C": "\\(\\frac{x^{2}}{2}+C\\)",
+        "D": "\\(\\tan^{-1}x + C\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\ln\\left(x^{2}+1\\right)+C\\)",
+      "explanation": "Set \\(u = x^{2}+1\\); then \\(du = 2x\\,dx\\). The integral becomes \\(\\int \\frac{1}{u}\\,du = \\ln|u|+C = \\ln(x^{2}+1)+C\\). Options B, C, and D result from incorrect substitutions or antiderivatives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-27",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "A student claims that to integrate \\(\\int x\\cos x\\,dx\\) one can first integrate \\(\\cos x\\) to get \\(\\sin x\\) and then multiply by \\(x\\). Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The integral must be evaluated using integration by parts.",
+        "B": "A simple substitution \\(u = \\cos x\\) will solve it.",
+        "C": "Partial fractions are required for this integral.",
+        "D": "The integral equals \\(x\\sin x + C\\) without any further work."
+      },
+      "correct_option": "A",
+      "answer": "The integral must be evaluated using integration by parts.",
+      "explanation": "For \\(\\int x\\cos x\\,dx\\), let \\(u = x\\) and \\(dv = \\cos x\\,dx\\). Then \\(du = dx\\) and \\(v = \\sin x\\). Integration by parts gives \\(x\\sin x - \\int \\sin x\\,dx = x\\sin x + \\cos x + C\\). Directly integrating \\(\\cos x\\) and multiplying by \\(x\\) ignores the product rule and leads to an incorrect result. Substitution and partial fractions are not applicable here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-28",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which method should be employed to evaluate the integral \\(\\int \\frac{2x+3}{x^{2}-x-2}\\,dx\\)?",
+      "options": {
+        "A": "Partial fractions",
+        "B": "Substitution",
+        "C": "Integration by parts",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "A",
+      "answer": "Partial fractions",
+      "explanation": "The denominator \\(x^{2}-x-2\\) factors as \\((x-2)(x+1)\\). Decomposing \\(\\frac{2x+3}{(x-2)(x+1)}\\) into partial fractions yields terms of the form \\(\\frac{A}{x-2}+\\frac{B}{x+1}\\), which can be integrated easily. Substitution, integration by parts, and trigonometric substitution do not simplify this rational function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-29",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Which of the following integrals can be directly evaluated by applying the identity \\(\\sin^{2}x = \\frac{1-\\cos 2x}{2}\\)?",
+      "options": {
+        "A": "\\(\\int \\sin^{2}x\\,dx\\)",
+        "B": "\\(\\int \\cos^{2}x\\,dx\\)",
+        "C": "\\(\\int \\tan^{2}x\\,dx\\)",
+        "D": "\\(\\int \\sec^{2}x\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int \\sin^{2}x\\,dx\\)",
+      "explanation": "The identity \\(\\sin^{2}x = \\frac{1-\\cos 2x}{2}\\) rewrites the integrand into a sum of a constant and a cosine term, which are easy to integrate. While a similar identity exists for \\(\\cos^{2}x\\), the question specifically asks for the identity given, making option A the correct choice. Options C and D involve different functions that require other techniques.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-30",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral \\(\\int \\frac{x^{2}}{\\sqrt{x^{2}+1}}\\,dx\\), which integration technique will lead to the simplest evaluation?",
+      "options": {
+        "A": "Substitution \\(u = x^{2}+1\\)",
+        "B": "Integration by parts",
+        "C": "Trigonometric substitution \\(x = \\tan \\theta\\)",
+        "D": "Partial fractions"
+      },
+      "correct_option": "A",
+      "answer": "Substitution \\(u = x^{2}+1\\)",
+      "explanation": "Let \\(u = x^{2}+1\\); then \\(du = 2x\\,dx\\). Rewrite the integral as \\(\\int \\frac{x}{\\sqrt{u}}\\,\\frac{du}{2x} = \\frac{1}{2}\\int u^{-1/2}\\,du = \\sqrt{u}+C = \\sqrt{x^{2}+1}+C\\). This substitution reduces the integral to a basic power form. Integration by parts or trigonometric substitution introduces unnecessary complexity, and partial fractions cannot be applied to this irrational expression.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-31",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Which statement best describes the substitution method in integration?",
+      "options": {
+        "A": "It replaces a complicated part of the integrand with a new variable to simplify the integral.",
+        "B": "It splits the integrand into a product of two functions and integrates each separately.",
+        "C": "It expresses the integrand as a sum of simpler fractions.",
+        "D": "It converts the integral into a differential equation."
+      },
+      "correct_option": "A",
+      "answer": "It replaces a complicated part of the integrand with a new variable to simplify the integral.",
+      "explanation": "Substitution (u‑substitution) involves choosing \\(u\\) as a function of \\(x\\) so that \\(du\\) appears in the integral, turning it into a simpler form. Option B describes integration by parts, C describes partial fractions, and D is unrelated to standard integration techniques.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-32",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following formulas correctly represents the integration by parts technique?",
+      "options": {
+        "A": "\\(\\int u\\,dv = uv - \\int v\\,du\\)",
+        "B": "\\(\\int \\frac{du}{dx}\\,dx = u + C\\)",
+        "C": "\\(\\int \\frac{1}{x}\\,dx = \\ln|x| + C\\)",
+        "D": "\\(\\int (a+b)\\,dx = \\int a\\,dx + \\int b\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int u\\,dv = uv - \\int v\\,du\\)",
+      "explanation": "The integration by parts formula is derived from the product rule and is given by \\(\\int u\\,dv = uv - \\int v\\,du\\). Option B is the basic antiderivative definition, C is the logarithmic integral, and D is the linearity property of integrals.",
+      "difficulty": "easy"
+    }
+  ]
+}

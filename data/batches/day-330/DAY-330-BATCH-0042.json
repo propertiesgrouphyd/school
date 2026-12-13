@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-17",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following evaluations of an integral correctly applies integration by parts?",
+      "options": {
+        "A": "∫ x e^x dx = x e^x − e^x + C",
+        "B": "∫ x e^x dx = e^x + C",
+        "C": "∫ x sin x dx = −x cos x + sin x + C",
+        "D": "∫ ln x dx = (ln x)^2 + C"
+      },
+      "correct_option": "A",
+      "answer": "∫ x e^x dx = x e^x − e^x + C",
+      "explanation": "Using integration by parts with u = x (du = dx) and dv = e^x dx (v = e^x) gives ∫ x e^x dx = x e^x − ∫ e^x dx = x e^x − e^x + C, which is option A. Options B and D ignore the need for parts, and option C has an incorrect sign for the sin x term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-18",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "The integral ∫ (5x + 7)/(x² + 2x − 3) dx can be evaluated after decomposing the integrand into partial fractions. Which decomposition is correct?",
+      "options": {
+        "A": "2/(x + 3) + 3/(x − 1)",
+        "B": "3/(x + 3) + 2/(x − 1)",
+        "C": "5/(x + 3) + 7/(x − 1)",
+        "D": "1/(x + 3) + 1/(x − 1)"
+      },
+      "correct_option": "A",
+      "answer": "2/(x + 3) + 3/(x − 1)",
+      "explanation": "Factor the denominator: x² + 2x − 3 = (x + 3)(x − 1). Assume (5x + 7)/[(x + 3)(x − 1)] = A/(x + 3) + B/(x − 1). Multiplying through gives 5x + 7 = A(x − 1) + B(x + 3). Equating coefficients yields A + B = 5 and −A + 3B = 7, solving to A = 2, B = 3. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-19",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate the integrals ∫₀^π sin²x dx and ∫₀^π cos²x dx. Which statement is true?",
+      "options": {
+        "A": "Both integrals equal π⁄2.",
+        "B": "∫₀^π sin²x dx = π and ∫₀^π cos²x dx = 0.",
+        "C": "∫₀^π sin²x dx = 0 and ∫₀^π cos²x dx = π.",
+        "D": "Both integrals equal π."
+      },
+      "correct_option": "A",
+      "answer": "Both integrals equal π⁄2.",
+      "explanation": "Using the identity sin²x = (1 − cos2x)/2, ∫₀^π sin²x dx = ½∫₀^π (1 − cos2x)dx = ½[π − 0] = π⁄2. Similarly, cos²x = (1 + cos2x)/2 gives the same result. Hence both integrals equal π⁄2, which is option A.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-20",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "To evaluate ∫ x √(1 + x²) dx, which integration technique should be chosen first?",
+      "options": {
+        "A": "Integration by parts",
+        "B": "Substitution with u = 1 + x²",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution x = tan θ"
+      },
+      "correct_option": "B",
+      "answer": "Substitution with u = 1 + x²",
+      "explanation": "Let u = 1 + x² ⇒ du = 2x dx ⇒ x dx = du⁄2. The integral becomes (1/2)∫ √u du, which is straightforward. Integration by parts or partial fractions are unnecessary, and trigonometric substitution is more complicated. Therefore option B is the appropriate method.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-21",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "What is the value of ∫ 3 cos(3x) dx?",
+      "options": {
+        "A": "sin(3x) + C",
+        "B": "3 sin(3x) + C",
+        "C": "−sin(3x) + C",
+        "D": "−3 sin(3x) + C"
+      },
+      "correct_option": "A",
+      "answer": "sin(3x) + C",
+      "explanation": "Set u = 3x ⇒ du = 3 dx ⇒ dx = du⁄3. The integral becomes ∫ 3 cos(u)·(du⁄3) = ∫ cos(u) du = sin(u) + C = sin(3x) + C. Option A is correct; the other options have incorrect coefficients or signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-22",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following integrals is most suitably solved by the method of integration by parts?",
+      "options": {
+        "A": "∫ x² dx",
+        "B": "∫ e^x sin x dx",
+        "C": "∫ 1⁄(x² + 1) dx",
+        "D": "∫ √x dx"
+      },
+      "correct_option": "B",
+      "answer": "∫ e^x sin x dx",
+      "explanation": "Integration by parts is ideal for products of functions where each factor simplifies upon differentiation or integration. The integral ∫ e^x sin x dx involves a product of an exponential and a trigonometric function, making it a classic candidate for parts. Options A, C, and D are elementary integrals that do not require parts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-23",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which statement correctly describes the method of partial fractions?",
+      "options": {
+        "A": "It is used to integrate rational functions whose denominator can be factored into linear factors over the real numbers.",
+        "B": "It is used to integrate any function involving radicals.",
+        "C": "It is a technique for solving differential equations.",
+        "D": "It is applicable only when the numerator degree is higher than the denominator degree."
+      },
+      "correct_option": "A",
+      "answer": "It is used to integrate rational functions whose denominator can be factored into linear factors over the real numbers.",
+      "explanation": "Partial fractions decompose a rational function into a sum of simpler fractions when the denominator factors into linear (or irreducible quadratic) terms, allowing each term to be integrated easily. The other options describe unrelated concepts or impose incorrect restrictions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-24",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate ∫ sin³x cos x dx.",
+      "options": {
+        "A": "(1⁄4) sin⁴x + C",
+        "B": "−(1⁄4) cos⁴x + C",
+        "C": "(1⁄2) sin²x + C",
+        "D": "−(1⁄2) cos²x + C"
+      },
+      "correct_option": "A",
+      "answer": "(1⁄4) sin⁴x + C",
+      "explanation": "Let u = sin x ⇒ du = cos x dx. The integral becomes ∫ u³ du = u⁴⁄4 + C = sin⁴x⁄4 + C. Option A matches this result; the other options arise from incorrect substitutions or algebraic errors.",
+      "difficulty": "easy"
+    }
+  ]
+}
