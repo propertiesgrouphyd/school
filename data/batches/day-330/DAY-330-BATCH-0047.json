@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which of the following statements about the integration‑by‑parts formula \\(\\int u\\,dv = uv - \\int v\\,du\\) reflects a common misconception?",
+      "options": {
+        "A": "The formula can be applied only when \\(u\\) is a polynomial.",
+        "B": "The choice of \\(u\\) and \\(dv\\) does not affect the difficulty of the resulting integral.",
+        "C": "The formula always reduces the power of \\(x\\) in the integrand.",
+        "D": "The formula can be used repeatedly if needed."
+      },
+      "correct_option": "B",
+      "answer": "The choice of \\(u\\) and \\(dv\\) does not affect the difficulty of the resulting integral.",
+      "explanation": "Many students think that any choice of \\(u\\) and \\(dv\\) will make the new integral easier. In reality, a poor choice can lead to a more complicated integral, so the statement in option B is the misconception. Options A and C are also false but are not the typical misconception addressed here; option D is true because the formula can indeed be applied repeatedly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which of the following represents the correct partial‑fraction decomposition of \\(\\frac{2x+3}{x^{2}-x-6}\\)?",
+      "options": {
+        "A": "\\(\\frac{9}{5}\\cdot\\frac{1}{x-3}+\\frac{1}{5}\\cdot\\frac{1}{x+2}\\)",
+        "B": "\\(\\frac{1}{5}\\cdot\\frac{1}{x-3}+\\frac{9}{5}\\cdot\\frac{1}{x+2}\\)",
+        "C": "\\(\\frac{2}{x-3}+\\frac{3}{x+2}\\)",
+        "D": "\\(\\frac{2x+3}{x-3}+\\frac{x+2}{ }\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{9}{5}\\cdot\\frac{1}{x-3}+\\frac{1}{5}\\cdot\\frac{1}{x+2}\\)",
+      "explanation": "Factorising the denominator gives \\((x-3)(x+2)\\). Setting \\(\\frac{2x+3}{(x-3)(x+2)}=\\frac{A}{x-3}+\\frac{B}{x+2}\\) leads to \\(2x+3=A(x+2)+B(x-3)\\). Solving, \\(A=9/5\\) and \\(B=1/5\\). Hence option A is correct; the other options give incorrect coefficients or are not proper decompositions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Which statement correctly compares the techniques needed for \\(\\int \\sin^{2}x\\,dx\\) and \\(\\int \\sec^{3}x\\,dx\\)?",
+      "options": {
+        "A": "Both integrals are best solved by the substitution \\(u=\\tan x\\).",
+        "B": "\\(\\int \\sin^{2}x\\,dx\\) is efficiently handled using the power‑reduction identity, whereas \\(\\int \\sec^{3}x\\,dx\\) requires integration by parts.",
+        "C": "Both require partial‑fraction decomposition.",
+        "D": "Both are evaluated using trigonometric substitution."
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int \\sin^{2}x\\,dx\\) is efficiently handled using the power‑reduction identity, whereas \\(\\int \\sec^{3}x\\,dx\\) requires integration by parts.",
+      "explanation": "The integral of \\(\\sin^{2}x\\) is simplified by the identity \\(\\sin^{2}x=\\frac{1-\\cos2x}{2}\\). The integral of \\(\\sec^{3}x\\) does not simplify with a simple identity; the standard approach is to write \\(\\sec^{3}x=\\sec x\\sec^{2}x\\) and apply integration by parts, leading to a reduction formula. Hence option B is correct; the other options describe inappropriate methods.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For evaluating \\(\\int e^{x}\\sin x\\,dx\\), which integration technique is most appropriate?",
+      "options": {
+        "A": "Substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "B",
+      "answer": "Integration by parts",
+      "explanation": "The integrand is a product of an exponential and a trigonometric function. The standard method is to apply integration by parts twice, which yields a solvable equation for the original integral. Substitution, partial fractions, and trigonometric substitution are not suitable for this form.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Which substitution will simplify the integral \\(\\int 2x\\sqrt{x^{2}+1}\\,dx\\)?",
+      "options": {
+        "A": "\\(u = x^{2}+1\\)",
+        "B": "\\(u = \\sqrt{x}\\)",
+        "C": "\\(u = x+1\\)",
+        "D": "\\(u = x^{2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(u = x^{2}+1\\)",
+      "explanation": "Setting \\(u = x^{2}+1\\) gives \\(du = 2x\\,dx\\), which matches the remaining factor in the integrand, turning the integral into \\(\\int \\sqrt{u}\\,du\\). The other substitutions do not produce a direct differential match.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "What is the correct integration‑by‑parts formula?",
+      "options": {
+        "A": "\\(\\int u\\,dv = uv - \\int v\\,du\\)",
+        "B": "\\(\\int u\\,dv = uv + \\int v\\,du\\)",
+        "C": "\\(\\int u\\,dv = \\frac{u}{v} - \\int v\\,du\\)",
+        "D": "\\(\\int u\\,dv = uv - \\int u\\,dv\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int u\\,dv = uv - \\int v\\,du\\)",
+      "explanation": "The standard integration‑by‑parts identity is derived from the product rule and is given by option A. Options B, C, and D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which statement correctly defines the method of partial fractions?",
+      "options": {
+        "A": "Decomposing a rational function into a sum of simpler fractions whose denominators are linear or irreducible quadratic factors.",
+        "B": "Rewriting an integral as a product of two functions to apply integration by parts.",
+        "C": "Converting trigonometric integrals into algebraic forms using substitution.",
+        "D": "Approximating integrals using Riemann sums."
+      },
+      "correct_option": "A",
+      "answer": "Decomposing a rational function into a sum of simpler fractions whose denominators are linear or irreducible quadratic factors.",
+      "explanation": "Partial fractions is a technique used to break a rational expression into a sum of simpler fractions, facilitating integration. Options B, C, and D describe unrelated methods.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate \\(\\int \\sin^{2}x\\,dx\\).",
+      "options": {
+        "A": "\\(\\frac{x}{2}-\\frac{\\sin 2x}{4}+C\\)",
+        "B": "\\(\\frac{x}{2}+\\frac{\\sin 2x}{4}+C\\)",
+        "C": "\\(-\\cos x + C\\)",
+        "D": "\\(\\sin x + C\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{x}{2}-\\frac{\\sin 2x}{4}+C\\)",
+      "explanation": "Using the identity \\(\\sin^{2}x = \\frac{1-\\cos 2x}{2}\\), the integral becomes \\(\\int \\frac{1}{2}dx - \\int \\frac{\\cos 2x}{2}dx = \\frac{x}{2} - \\frac{\\sin 2x}{4} + C\\). Options B, C, and D are incorrect results.",
+      "difficulty": "easy"
+    }
+  ]
+}

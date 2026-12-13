@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-330-73",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Which of the following best describes the method of partial fractions used in integration?",
+      "options": {
+        "A": "It expresses a rational function as a sum of simpler fractions whose denominators are powers of irreducible quadratics, allowing term‑wise integration.",
+        "B": "It replaces the integrand by its derivative to simplify the integral.",
+        "C": "It involves differentiating a product of functions and integrating each part separately.",
+        "D": "It uses a trigonometric substitution to convert the integral into a polynomial form."
+      },
+      "correct_option": "A",
+      "answer": "It expresses a rational function as a sum of simpler fractions whose denominators are powers of irreducible quadratics, allowing term‑wise integration.",
+      "explanation": "Partial fractions decomposes a rational function into a sum of simpler fractions with linear or quadratic factors, each of which can be integrated directly. Options B, C, and D describe other techniques (substitution, integration by parts, and trig substitution) and are not the definition of partial fractions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-330-74",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate the integral \\(\\int \\sin^{3}x\\,\\cos^{2}x\\,dx\\).",
+      "options": {
+        "A": "-\\frac{\\cos^{3}x}{3}+\\frac{\\cos^{5}x}{5}+C",
+        "B": "\\frac{\\sin^{4}x}{4}+C",
+        "C": "\\frac{\\cos^{3}x}{3}-\\frac{\\cos^{5}x}{5}+C",
+        "D": "-\\frac{\\sin^{3}x}{3}+\\frac{\\sin^{5}x}{5}+C"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{\\cos^{3}x}{3}+\\frac{\\cos^{5}x}{5}+C",
+      "explanation": "Write \\(\\sin^{3}x\\cos^{2}x = (1-\\cos^{2}x)\\cos^{2}x\\sin x\\). Let \\(u=\\cos x\\), \\(du=-\\sin x\\,dx\\). The integral becomes \\(-\\int (u^{2}-u^{4})du = -\\frac{u^{3}}{3}+\\frac{u^{5}}{5}+C\\), i.e., \\(-\\frac{\\cos^{3}x}{3}+\\frac{\\cos^{5}x}{5}+C\\). The other options result from incorrect substitutions or missing the negative sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-330-75",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral \\(\\int x\\,e^{x^{2}}\\,dx\\), which integration technique should be applied?",
+      "options": {
+        "A": "Substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "A",
+      "answer": "Substitution",
+      "explanation": "Let \\(u = x^{2}\\); then \\(du = 2x\\,dx\\) and the integral becomes \\(\\frac{1}{2}\\int e^{u}\\,du = \\frac{1}{2}e^{u}+C = \\frac{1}{2}e^{x^{2}}+C\\). Substitution directly simplifies the integral, whereas integration by parts or other methods are unnecessary.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-330-76",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "To evaluate \\(\\int \\frac{2x}{x^{2}+1}\\,dx\\), which substitution is most appropriate?",
+      "options": {
+        "A": "u = x^{2}+1",
+        "B": "u = x",
+        "C": "u = \\ln x",
+        "D": "u = \\sin x"
+      },
+      "correct_option": "A",
+      "answer": "u = x^{2}+1",
+      "explanation": "Setting \\(u = x^{2}+1\\) gives \\(du = 2x\\,dx\\), which matches the numerator. The integral becomes \\(\\int \\frac{du}{u}=\\ln|u|+C\\). The other substitutions do not produce a direct differential match.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-77",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "When applying integration by parts to \\(\\int \\ln x\\,dx\\), the statement \"choose \\(u = dx\\) and \\(dv = \\ln x\\) because differentiating \\(\\ln x\\) makes the integral simpler\" is:",
+      "options": {
+        "A": "Correct",
+        "B": "Partially correct",
+        "C": "Incorrect; the proper choice is \\(u = \\ln x\\) and \\(dv = dx\\)",
+        "D": "Irrelevant to integration by parts"
+      },
+      "correct_option": "C",
+      "answer": "Incorrect; the proper choice is \\(u = \\ln x\\) and \\(dv = dx\\)",
+      "explanation": "In integration by parts, we set \\(u\\) to a function that becomes simpler when differentiated. \\(\\ln x\\) differentiates to \\(1/x\\), which is simpler, while \\(dx\\) is not a function. Hence the correct choice is \\(u = \\ln x\\), \\(dv = dx\\). Options A and B are false, and D does not address the method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-78",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "Why is the method of partial fractions most suitable for integrating \\(\\int \\frac{3x+5}{x^{2}-x-6}\\,dx\\)?",
+      "options": {
+        "A": "Because the denominator can be factored into linear factors, allowing decomposition into simpler fractions.",
+        "B": "Because the numerator degree is higher than the denominator, requiring long division first.",
+        "C": "Because the integrand contains trigonometric functions that need special identities.",
+        "D": "Because a substitution \\(u = x^{2}\\) directly simplifies the integral."
+      },
+      "correct_option": "A",
+      "answer": "Because the denominator can be factored into linear factors, allowing decomposition into simpler fractions.",
+      "explanation": "The quadratic \\(x^{2}-x-6\\) factors as \\((x-3)(x+2)\\). This enables the rational function to be expressed as \\(\\frac{A}{x-3}+\\frac{B}{x+2}\\), each of which integrates to a logarithm. The numerator is lower degree, so no long division is needed, and there are no trigonometric terms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-79",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Which of the following expressions is equal to \\(\\int \\sec^{2}x\\,\\tan x\\,dx\\)?",
+      "options": {
+        "A": "\\frac{1}{2}\\sec^{2}x + C",
+        "B": "\\frac{1}{2}\\tan^{2}x + C",
+        "C": "\\frac{1}{3}\\sec^{3}x + C",
+        "D": "\\frac{1}{3}\\tan^{3}x + C"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{2}\\sec^{2}x + C",
+      "explanation": "Let \\(u = \\sec x\\); then \\(du = \\sec x\\tan x\\,dx\\). The integral becomes \\(\\int u\\,du = \\frac{u^{2}}{2}+C = \\frac{\\sec^{2}x}{2}+C\\). Options B, C, and D arise from incorrect substitutions or misidentifying the antiderivative.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-80",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral \\(\\int \\frac{x^{2}}{\\sqrt{1-x^{2}}}\\,dx\\), which integration technique is most efficient in a competitive exam setting?",
+      "options": {
+        "A": "Trigonometric substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Simple substitution \\(u = 1 - x^{2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "Trigonometric substitution",
+      "explanation": "The presence of \\(\\sqrt{1-x^{2}}\\) suggests the substitution \\(x = \\sin\\theta\\) (or \\(x = \\cos\\theta\\)). This converts the integral to a polynomial in \\(\\theta\\) that integrates easily. Direct substitution \\(u = 1 - x^{2}\\) does not simplify the numerator, and integration by parts or partial fractions are not applicable.",
+      "difficulty": "hard"
+    }
+  ]
+}

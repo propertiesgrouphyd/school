@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "Which of the following integrals can be most conveniently evaluated by the method of substitution?",
+      "options": {
+        "A": "\\int 3x^{2}\\sqrt{1+x^{3}}\\,dx",
+        "B": "\\int e^{x^{2}}\\,dx",
+        "C": "\\int \\frac{\\ln x}{x}\\,dx",
+        "D": "\\int \\sin x\\cos x\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int 3x^{2}\\sqrt{1+x^{3}}\\,dx",
+      "explanation": "Let u=1+x^{3}; then du=3x^{2}dx and the integral becomes \\int \\sqrt{u}\\,du, which is straightforward. The other integrals either do not admit a simple u‑substitution or are better handled by other techniques.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Which integral is best solved using integration by parts?",
+      "options": {
+        "A": "\\int x e^{x}\\,dx",
+        "B": "\\int \\frac{1}{x^{2}+1}\\,dx",
+        "C": "\\int \\sin^{2}x\\,dx",
+        "D": "\\int 2x\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int x e^{x}\\,dx",
+      "explanation": "For \\int x e^{x}dx we set u=x (du=dx) and dv=e^{x}dx (v=e^{x}); applying \\int u,dv = uv-\\int v,du gives the antiderivative. The other integrals are elementary or use trigonometric identities, not integration by parts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "The technique of partial fractions is applied to integrate which type of function?",
+      "options": {
+        "A": "A rational function whose denominator can be factored into distinct linear or irreducible quadratic factors",
+        "B": "Any function involving trigonometric identities",
+        "C": "Functions that are products of exponential and polynomial terms",
+        "D": "Integrals containing square roots of quadratic expressions"
+      },
+      "correct_option": "A",
+      "answer": "A rational function whose denominator can be factored into distinct linear or irreducible quadratic factors",
+      "explanation": "Partial fraction decomposition works only for rational functions where the denominator splits into linear or irreducible quadratic factors, allowing the fraction to be expressed as a sum of simpler fractions. The other choices describe situations where other methods are used.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Integrate standard trigonometric forms",
+      "question": "Evaluate \\int \\sin^{3}x\\cos^{2}x\\,dx. Which of the following is the correct antiderivative (up to a constant)?",
+      "options": {
+        "A": "-\\frac{\\cos^{3}x}{3}+\\frac{\\cos^{5}x}{5}",
+        "B": "\\frac{\\sin^{3}x}{3}-\\frac{\\sin^{5}x}{5}",
+        "C": "\\frac{\\cos^{3}x}{3}-\\frac{\\cos^{5}x}{5}",
+        "D": "-\\frac{\\sin^{3}x}{3}+\\frac{\\sin^{5}x}{5}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{\\cos^{3}x}{3}+\\frac{\\cos^{5}x}{5}",
+      "explanation": "Write sin³x as sin x(1‑cos²x) and let u=cos x, du=‑sin x dx. The integral becomes -\\int (1‑u^{2})u^{2}du = -\\int (u^{2}-u^{4})du = -\\left(\\frac{u^{3}}{3}-\\frac{u^{5}}{5}\\right)+C, giving the result in option A. The other options arise from incorrect sign handling or using sin instead of cos.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Choose appropriate integration method",
+      "question": "For the integral \\int \\frac{2x}{x^{2}+1}\\,dx, which integration method should be chosen?",
+      "options": {
+        "A": "Substitution",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Trigonometric substitution"
+      },
+      "correct_option": "A",
+      "answer": "Substitution",
+      "explanation": "Let u = x^{2}+1; then du = 2x,dx, and the integral becomes \\int \\frac{1}{u}\\,du = \\ln|u|+C. Substitution directly simplifies the integral, whereas the other methods are unnecessary.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use substitution",
+      "question": "To find the area under the curve y = \\sqrt{1+x^{3}} from x=0 to x=1, which technique is most appropriate?",
+      "options": {
+        "A": "Substitution with u = 1 + x^{3}",
+        "B": "Integration by parts",
+        "C": "Partial fractions",
+        "D": "Direct antiderivative lookup"
+      },
+      "correct_option": "A",
+      "answer": "Substitution with u = 1 + x^{3}",
+      "explanation": "Setting u = 1 + x^{3} gives du = 3x^{2}dx, but the integrand lacks x^{2}. Rewrite the area integral as \\int_{0}^{1} \\sqrt{1+x^{3}}\\,dx and use the substitution u = 1 + x^{3}; the limits change to u=1 and u=2, leading to an integral in u that can be evaluated. Other methods do not simplify the problem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use integration by parts",
+      "question": "Identify the misconception in the following statement: \"Integration by parts must be used to evaluate \\int \\sin x\\,dx because it is a product of functions.\"",
+      "options": {
+        "A": "The statement is correct; integration by parts is required.",
+        "B": "The statement is a misconception; \\int \\sin x\\,dx can be integrated directly without integration by parts.",
+        "C": "The statement is correct; integration by parts simplifies the integral.",
+        "D": "The statement is a misconception; integration by parts is only for rational functions."
+      },
+      "correct_option": "B",
+      "answer": "The statement is a misconception; \\int \\sin x\\,dx can be integrated directly without integration by parts.",
+      "explanation": "\\int \\sin x\\,dx = -\\cos x + C is a basic antiderivative. Integration by parts is unnecessary and would complicate the process. Hence the claim that it must be used is a misconception. Options A and C incorrectly endorse the misuse, while D misstates the scope of integration by parts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01416",
+      "learning_point": "Use partial fractions",
+      "question": "When decomposing \\frac{2x+3}{x^{2}-x-2} into partial fractions, which of the following is the correct form of the decomposition?",
+      "options": {
+        "A": "\\frac{A}{x-2}+\\frac{B}{x+1}",
+        "B": "\\frac{Ax+B}{x^{2}-x-2}",
+        "C": "\\frac{A}{x+2}+\\frac{B}{x-1}",
+        "D": "\\frac{A}{x-1}+\\frac{B}{x+2}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{A}{x-2}+\\frac{B}{x+1}",
+      "explanation": "The denominator factors as (x-2)(x+1). Therefore the proper partial fraction form is A/(x-2) + B/(x+1). Option B leaves the fraction unchanged, while C and D use incorrect factors.",
+      "difficulty": "medium"
+    }
+  ]
+}
