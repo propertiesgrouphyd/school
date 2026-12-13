@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which statement best defines how derivatives are applied to physical and geometric quantities?",
+      "options": {
+        "A": "A derivative gives the instantaneous rate at which a physical quantity changes with respect to time and the slope of a geometric curve at a point.",
+        "B": "A derivative measures the total change of a quantity over a finite interval.",
+        "C": "A derivative is only useful for finding areas under curves.",
+        "D": "A derivative converts a geometric shape into a physical object."
+      },
+      "correct_option": "A",
+      "answer": "A derivative gives the instantaneous rate at which a physical quantity changes with respect to time and the slope of a geometric curve at a point.",
+      "explanation": "The derivative represents the instantaneous rate of change. In physics it gives quantities like speed (change of position with time), and in geometry it gives the slope of a curve at a point. Options B, C and D describe unrelated or incorrect ideas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A particle moves along a straight line with its position given by s(t)=5t^2 meters, where t is in seconds. What does the derivative ds/dt represent at t = 3 s?",
+      "options": {
+        "A": "The instantaneous speed of the particle at t = 3 s.",
+        "B": "The total distance traveled from t = 0 to t = 3 s.",
+        "C": "The acceleration of the particle at t = 3 s.",
+        "D": "The average speed over the interval from t = 2 s to t = 4 s."
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous speed of the particle at t = 3 s.",
+      "explanation": "ds/dt is the derivative of position with respect to time, which gives the instantaneous velocity (speed) at that instant. Options B and D refer to average quantities, and C refers to the second derivative (acceleration).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10‑ft ladder rests against a vertical wall. The foot of the ladder slides away from the wall at 1 ft/s. How fast is the top of the ladder sliding down the wall when the foot is 6 ft from the wall?",
+      "options": {
+        "A": "-0.75 ft/s",
+        "B": "-0.60 ft/s",
+        "C": "-1.20 ft/s",
+        "D": "-0.50 ft/s"
+      },
+      "correct_option": "A",
+      "answer": "-0.75 ft/s",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x² + y² = 100. Differentiating: 2x·dx/dt + 2y·dy/dt = 0 ⇒ dy/dt = -(x/y)·dx/dt. At x = 6 ft, y = √(100‑36)=8 ft, dx/dt = 1 ft/s, so dy/dt = -(6/8)(1)= -0.75 ft/s. The negative sign shows the top is moving downward.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A spherical balloon is being inflated so that its radius increases at a constant rate of 2 cm/s. What is the rate at which the volume of the balloon is increasing when the radius is 5 cm?",
+      "options": {
+        "A": "200π cm³/s",
+        "B": "100π cm³/s",
+        "C": "50π cm³/s",
+        "D": "400π cm³/s"
+      },
+      "correct_option": "A",
+      "answer": "200π cm³/s",
+      "explanation": "Volume V = (4/3)πr³. Differentiate: dV/dt = 4πr²·dr/dt. With r = 5 cm and dr/dt = 2 cm/s, dV/dt = 4π·25·2 = 200π cm³/s.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Which of the following statements about the derivative of position with respect to time is a common misconception?",
+      "options": {
+        "A": "The derivative gives the instantaneous velocity of the particle.",
+        "B": "The derivative indicates how fast the position is changing at a particular instant.",
+        "C": "The derivative equals the average speed over a time interval.",
+        "D": "The derivative can be used to predict future positions via integration."
+      },
+      "correct_option": "C",
+      "answer": "The derivative equals the average speed over a time interval.",
+      "explanation": "A derivative represents an instantaneous rate, not an average over an interval. Options A, B and D correctly describe the role of the derivative; option C is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Water is draining from an inverted conical tank with height 12 m and top radius 5 m at a rate of 3 m³/min. At the instant when the water depth is 4 m, what is the rate at which the water level is falling?",
+      "options": {
+        "A": "-27/(25π) m/min",
+        "B": "-3/(π) m/min",
+        "C": "-9/(10π) m/min",
+        "D": "-12/(5π) m/min"
+      },
+      "correct_option": "A",
+      "answer": "-27/(25π) m/min",
+      "explanation": "For a cone, V = (1/3)πr²h and r/h = 5/12 ⇒ r = (5/12)h. Substituting gives V = (25π/432)h³. Differentiating: dV/dt = (25π/144)h²·dh/dt. With dV/dt = -3 m³/min and h = 4 m, dh/dt = -3·144/(25π·16) = -432/(400π) = -27/(25π) m/min. The negative sign indicates the level is falling.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "In comparing the use of derivatives, which statement correctly contrasts their role in physics with their role in geometry?",
+      "options": {
+        "A": "In physics, the derivative of position with respect to time gives velocity, a physical rate, whereas in geometry the derivative of a curve’s equation gives the slope, a purely geometric quantity.",
+        "B": "In physics, derivatives are only used for motion, while in geometry they are only used for area calculations.",
+        "C": "Both physics and geometry use derivatives solely to compute areas under curves.",
+        "D": "Derivatives in physics measure mass, whereas in geometry they measure angle."
+      },
+      "correct_option": "A",
+      "answer": "In physics, the derivative of position with respect to time gives velocity, a physical rate, whereas in geometry the derivative of a curve’s equation gives the slope, a purely geometric quantity.",
+      "explanation": "Option A accurately describes the distinct interpretations: velocity (a physical quantity) versus slope (a geometric quantity). Options B, C, and D misstate the applications of derivatives.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "For y = ln(x² + 1), the derivative dy/dx at x = 1 equals 1. Which of the following best interprets this value?",
+      "options": {
+        "A": "At x = 1, y is increasing at a rate of 1 unit of y per unit increase in x.",
+        "B": "At x = 1, y is decreasing at a rate of 1 unit of y per unit increase in x.",
+        "C": "It represents the average change of y from x = 0 to x = 2.",
+        "D": "It indicates that y has a maximum at x = 1."
+      },
+      "correct_option": "A",
+      "answer": "At x = 1, y is increasing at a rate of 1 unit of y per unit increase in x.",
+      "explanation": "dy/dx = 1 at x = 1 means the instantaneous rate of change of y with respect to x is +1; y is increasing. Option B reverses the sign, C confuses instantaneous with average change, and D incorrectly claims a maximum.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-329-17",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10 m ladder rests against a vertical wall. If the bottom slides away from the wall at 1 m/s, what is the speed of the top of the ladder sliding down the wall when the bottom is 6 m from the wall?",
+      "options": {
+        "A": "-0.60 m/s",
+        "B": "-0.75 m/s",
+        "C": "-1.00 m/s",
+        "D": "-1.25 m/s"
+      },
+      "correct_option": "B",
+      "answer": "-0.75 m/s",
+      "explanation": "For a ladder of length L, x² + y² = L². Differentiating gives 2x·dx/dt + 2y·dy/dt = 0 ⇒ dy/dt = -(x/y)·dx/dt. When x = 6 m, y = √(100‑36) = 8 m and dx/dt = 1 m/s, so dy/dt = -(6/8)(1) = -0.75 m/s. The common mistake is to assume dy/dt = -dx/dt, which ignores the geometry of the ladder.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-329-18",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The radius of a circular disc is increasing at a constant rate of 0.2 cm/s. What is the instantaneous rate at which the area of the disc is increasing when the radius is 5 cm?",
+      "options": {
+        "A": "2π cm²/s",
+        "B": "4π cm²/s",
+        "C": "5π cm²/s",
+        "D": "6π cm²/s"
+      },
+      "correct_option": "A",
+      "answer": "2π cm²/s",
+      "explanation": "Area A = πr². Differentiate: dA/dt = 2πr·dr/dt. Substituting r = 5 cm and dr/dt = 0.2 cm/s gives dA/dt = 2π·5·0.2 = 2π cm²/s. This shows how the derivative links a geometric quantity (area) to the rate of change of its defining length (radius).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-19",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "Which of the following statements correctly matches each derivative with its physical interpretation?\n\n(i) s(t) – position of a car along a straight road.\n(ii) T(t) – temperature of a room.\n\nOptions:",
+      "options": {
+        "A": "ds/dt is the instantaneous speed of the car; dT/dt is the rate at which the room is heating or cooling.",
+        "B": "ds/dt is the total distance traveled; dT/dt is the average temperature change over a time interval.",
+        "C": "ds/dt is the car's acceleration; dT/dt is the instantaneous temperature value.",
+        "D": "ds/dt is the instantaneous speed of the car; dT/dt is the average temperature change over a time interval."
+      },
+      "correct_option": "A",
+      "answer": "ds/dt is the instantaneous speed of the car; dT/dt is the rate at which the room is heating or cooling.",
+      "explanation": "The derivative of position with respect to time, ds/dt, gives instantaneous velocity (speed with direction). The derivative of temperature with respect to time, dT/dt, measures how fast the temperature is changing at that instant – i.e., heating or cooling rate. Options B, C, and D misinterpret these derivatives.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-20",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A conical tank (vertex down) has a height of 12 m and a top radius of 6 m. Water is being pumped in so that the water level rises at 0.5 m/min. At the instant when the water depth is 4 m, what is the rate at which the volume of water in the tank is increasing?",
+      "options": {
+        "A": "π m³/min",
+        "B": "2π m³/min",
+        "C": "4π m³/min",
+        "D": "8π m³/min"
+      },
+      "correct_option": "B",
+      "answer": "2π m³/min",
+      "explanation": "For a cone, V = (1/3)πr²h. Because r/h = 6/12 = 1/2, we have r = h/2. Substituting, V = (π/12)h³. Differentiate: dV/dt = (π/12)·3h²·dh/dt = (π/4)h²·dh/dt. With h = 4 m and dh/dt = 0.5 m/min, dV/dt = (π/4)·16·0.5 = 2π m³/min. This illustrates a typical JEE‑style related‑rate calculation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-21",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "If the side length of a square is s metres, what is the derivative of its area A = s² with respect to s?",
+      "options": {
+        "A": "2s",
+        "B": "s²",
+        "C": "s",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "2s",
+      "explanation": "A = s². Differentiating with respect to s gives dA/ds = 2s. This derivative tells how fast the area changes when the side length changes, a basic application of differentiation to a geometric quantity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-22",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "If x(t) denotes the position of a particle moving along a line, what does the derivative dx/dt represent?",
+      "options": {
+        "A": "The total displacement of the particle",
+        "B": "The average speed of the particle over a time interval",
+        "C": "The instantaneous velocity of the particle",
+        "D": "The particle's acceleration"
+      },
+      "correct_option": "C",
+      "answer": "The instantaneous velocity of the particle",
+      "explanation": "dx/dt is the limit of the average velocity as the time interval approaches zero, giving the instantaneous velocity (speed with direction). It is not the total displacement, average speed, or acceleration (which would be d²x/dt²).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-23",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which statement correctly distinguishes a related‑rate problem from a simple rate problem?",
+      "options": {
+        "A": "Related‑rate problems involve two or more quantities changing with respect to the same independent variable, whereas a simple rate problem concerns only one changing quantity.",
+        "B": "Related‑rate problems deal only with constant rates, while simple rate problems involve variable rates.",
+        "C": "In related‑rate problems the rates are unrelated, whereas in simple rate problems the rates are directly proportional.",
+        "D": "Related‑rate problems are solved using integration, while simple rate problems are solved using differentiation."
+      },
+      "correct_option": "A",
+      "answer": "Related‑rate problems involve two or more quantities changing with respect to the same independent variable, whereas a simple rate problem concerns only one changing quantity.",
+      "explanation": "A related‑rate problem requires linking the rates of change of two (or more) interdependent variables via a given relationship, typically using differentiation. A simple rate problem asks for the rate of change of a single variable with respect to the independent variable. The other options misstate the nature of the problems.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-24",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The radius of a circle is increasing at 3 cm/s. What is the instantaneous rate of change of the circle’s circumference at that moment?",
+      "options": {
+        "A": "3π cm/s",
+        "B": "6π cm/s",
+        "C": "9π cm/s",
+        "D": "12π cm/s"
+      },
+      "correct_option": "B",
+      "answer": "6π cm/s",
+      "explanation": "Circumference C = 2πr. Differentiate: dC/dt = 2π·dr/dt. With dr/dt = 3 cm/s, dC/dt = 2π·3 = 6π cm/s. This demonstrates applying the derivative to a geometric quantity (circumference) based on the rate of change of its defining length (radius).",
+      "difficulty": "easy"
+    }
+  ]
+}

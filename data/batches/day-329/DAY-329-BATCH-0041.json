@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-329-9",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which of the following statements correctly compares the rate at which the area of a circle changes with respect to its radius to the rate at which the volume of a sphere changes with respect to its radius?",
+      "options": {
+        "A": "The rate of change of the area with respect to radius is twice the rate of change of the volume with respect to radius.",
+        "B": "The rate of change of the volume with respect to radius equals twice the radius times the rate of change of the area with respect to radius.",
+        "C": "Both rates are equal for any radius.",
+        "D": "The rate of change of the area is independent of the radius."
+      },
+      "correct_option": "B",
+      "answer": "The rate of change of the volume with respect to radius equals twice the radius times the rate of change of the area with respect to radius.",
+      "explanation": "For a circle, A = πr², so dA/dr = 2πr. For a sphere, V = (4/3)πr³, so dV/dr = 4πr² = 2r·(2πr) = 2r·dA/dr. Hence the volume’s rate of change equals twice the radius multiplied by the area’s rate of change. Options A, C and D are incorrect because they misstate the relationship.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-329-10",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A particle moves along a line with position s(t) = t³ – 6t² + 9t meters. At what time does its instantaneous velocity equal the average velocity over the interval [0, 3] seconds?",
+      "options": {
+        "A": "t = 0 seconds",
+        "B": "t = 1 second",
+        "C": "t = 2 seconds",
+        "D": "t = 3 seconds"
+      },
+      "correct_option": "B",
+      "answer": "t = 1 second",
+      "explanation": "Average velocity = [s(3) – s(0)]/3 = (27 – 54 + 27)/3 = 0 m/s. Instantaneous velocity is s'(t) = 3t² – 12t + 9 = 3(t‑1)(t‑3). Setting s'(t)=0 gives t = 1 s or t = 3 s. The first time after t = 0 is t = 1 s, so option B is correct. Option D also gives zero velocity but is not the first occurrence; options A and C give non‑zero velocities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-329-11",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Water is poured into a conical tank whose radius is 5 cm and height is 12 cm at a rate of 3 cm³/min. At what rate is the water level rising when the water is 6 cm deep?",
+      "options": {
+        "A": "0.048 / π cm/min",
+        "B": "0.48 / π cm/min",
+        "C": "0.96 / π cm/min",
+        "D": "1.44 / π cm/min"
+      },
+      "correct_option": "B",
+      "answer": "0.48 / π cm/min",
+      "explanation": "For a cone, V = (1/3)πr²h. Similar triangles give r = (5/12)h. Substituting, V = (25π/432)h³. Differentiating: dV/dt = (25π/144)h² dh/dt. With dV/dt = 3 cm³/min and h = 6 cm, dh/dt = 3·144 / (25π·36) = 432/(900π) = 0.48/π cm/min. Option B matches this value; the others are incorrect multiples.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-329-12",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which physical quantity is directly represented by the derivative of displacement with respect to time?",
+      "options": {
+        "A": "Acceleration",
+        "B": "Velocity",
+        "C": "Momentum",
+        "D": "Force"
+      },
+      "correct_option": "B",
+      "answer": "Velocity",
+      "explanation": "The derivative of displacement s(t) with respect to time t is ds/dt, which defines instantaneous velocity. Acceleration is the derivative of velocity, momentum involves mass, and force is mass times acceleration, so only option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-329-13",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "The derivative of a function at a point gives:",
+      "options": {
+        "A": "The function's maximum value",
+        "B": "The slope of the tangent line at that point",
+        "C": "The area under the curve up to that point",
+        "D": "The y‑intercept of the function"
+      },
+      "correct_option": "B",
+      "answer": "The slope of the tangent line at that point",
+      "explanation": "By definition, the derivative f'(x₀) is the limit of the average rate of change as the interval shrinks, which geometrically equals the slope of the tangent to the curve at x₀. Options A, C, and D describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-329-14",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10 m long ladder rests against a vertical wall. The bottom slides away from the wall at 1 m/s. How fast is the top sliding down the wall when the bottom is 6 m from the wall?",
+      "options": {
+        "A": "0.6 m/s upward",
+        "B": "0.75 m/s upward",
+        "C": "0.75 m/s downward",
+        "D": "1.2 m/s downward"
+      },
+      "correct_option": "C",
+      "answer": "0.75 m/s downward",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x² + y² = 10². Differentiating: 2x dx/dt + 2y dy/dt = 0 ⇒ dy/dt = –(x/y) dx/dt. When x = 6 m, y = √(100–36) = 8 m, and dx/dt = 1 m/s, so dy/dt = –(6/8)(1) = –0.75 m/s. The negative sign indicates downward motion, matching option C.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-329-15",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The radius r of a circular oil spill increases at a constant rate of 0.5 m/min. At the instant when r = 4 m, what is the rate at which the area of the spill is increasing?",
+      "options": {
+        "A": "2π m²/min",
+        "B": "4π m²/min",
+        "C": "6π m²/min",
+        "D": "8π m²/min"
+      },
+      "correct_option": "B",
+      "answer": "4π m²/min",
+      "explanation": "Area A = πr². Differentiate: dA/dt = 2πr dr/dt. Substituting r = 4 m and dr/dt = 0.5 m/min gives dA/dt = 2π·4·0.5 = 4π m²/min. Option B is correct; the others are incorrect multiples.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-329-16",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A car's fuel consumption C (in litres per 100 km) varies with its speed v (km/h) according to C = 0.01v² – 0.2v + 8. At a speed of 60 km/h, what is the instantaneous rate of change of fuel consumption with respect to speed?",
+      "options": {
+        "A": "-1.0 litre per 100 km per km/h",
+        "B": "0 litre per 100 km per km/h",
+        "C": "1.0 litre per 100 km per km/h",
+        "D": "2.0 litre per 100 km per km/h"
+      },
+      "correct_option": "C",
+      "answer": "1.0 litre per 100 km per km/h",
+      "explanation": "Differentiate C with respect to v: dC/dv = 0.02v – 0.2. At v = 60 km/h, dC/dv = 0.02·60 – 0.2 = 1.2 – 0.2 = 1.0. Hence the fuel consumption increases by 1 litre per 100 km for each additional km/h of speed, matching option C.",
+      "difficulty": "medium"
+    }
+  ]
+}

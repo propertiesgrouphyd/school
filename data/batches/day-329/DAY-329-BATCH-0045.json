@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "When solving a related‑rate problem, which of the following steps is essential?",
+      "options": {
+        "A": "Assume the variables are constant throughout the motion",
+        "B": "Identify the relationship between the variables and differentiate with respect to time",
+        "C": "Integrate both sides of the equation to find the original functions",
+        "D": "Plot the variables on a graph before any calculation"
+      },
+      "correct_option": "B",
+      "answer": "Identify the relationship between the variables and differentiate with respect to time",
+      "explanation": "The core of a related‑rate problem is to first write an equation linking the quantities, then differentiate that equation with respect to time (t). This yields a relation among the rates (dx/dt, dy/dt, etc.) needed to solve the problem. Options A, C and D are not required steps for the standard method.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Derivatives can be used to find the instantaneous rate of change of which of the following quantities?",
+      "options": {
+        "A": "Temperature with respect to time",
+        "B": "Area of a circle with respect to its radius",
+        "C": "Both A and B",
+        "D": "None of the above"
+      },
+      "correct_option": "C",
+      "answer": "Both A and B",
+      "explanation": "The derivative of temperature with respect to time gives the rate of temperature change, and the derivative of the area A=πr^2 with respect to the radius r gives dA/dr = 2πr, the rate at which area changes as the radius changes. Hence both are valid applications of derivatives. Options A and B alone are incomplete, and D is false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "In a related‑rate context, the derivative dy/dt represents:",
+      "options": {
+        "A": "The instantaneous change in y with respect to x",
+        "B": "The instantaneous change in y with respect to time",
+        "C": "The average change of y over a given interval",
+        "D": "The slope of the curve y versus x"
+      },
+      "correct_option": "B",
+      "answer": "The instantaneous change in y with respect to time",
+      "explanation": "dy/dt measures how y varies at a particular instant as time changes, which is the definition of a rate of change with respect to time. Option A describes dy/dx, C describes an average rate, and D is also dy/dx, not dy/dt.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 10‑m ladder rests against a vertical wall. The bottom slides away from the wall at 1 m/s. How fast is the top sliding down the wall when the bottom is 6 m from the wall?",
+      "options": {
+        "A": "-0.60 m/s",
+        "B": "-0.75 m/s",
+        "C": "-0.90 m/s",
+        "D": "-1.20 m/s"
+      },
+      "correct_option": "B",
+      "answer": "-0.75 m/s",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x²+y²=10². Differentiating: 2x·dx/dt+2y·dy/dt=0 ⇒ dy/dt=-(x/y)·dx/dt. With x=6 m, y=√(100-36)=8 m and dx/dt=1 m/s, dy/dt=-(6/8)(1)= -0.75 m/s. Negative sign indicates downward motion. The other options result from incorrect arithmetic or forgetting the negative sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The volume of a sphere is V=\\(\\frac{4}{3}\\)πr³. If the radius is increasing at 2 cm/s when r=5 cm, at what rate is the volume increasing?",
+      "options": {
+        "A": "100π cm³/s",
+        "B": "200π cm³/s",
+        "C": "400π cm³/s",
+        "D": "800π cm³/s"
+      },
+      "correct_option": "B",
+      "answer": "200π cm³/s",
+      "explanation": "Differentiate V with respect to time: dV/dt = 4πr²·dr/dt. Substituting r=5 cm and dr/dt=2 cm/s gives dV/dt = 4π·25·2 = 200π cm³/s. Options A, C, D arise from using wrong coefficients or forgetting the factor 4πr².",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A car’s position along a straight road is given by s(t)=5t²+2t (metres, t in seconds). What does ds/dt represent at t=3 s?",
+      "options": {
+        "A": "The instantaneous speed of the car at t=3 s",
+        "B": "The total distance traveled up to t=3 s",
+        "C": "The average speed of the car over the interval [0,3]",
+        "D": "The car’s acceleration at t=3 s"
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous speed of the car at t=3 s",
+      "explanation": "ds/dt = 10t+2, so at t=3 s, ds/dt = 32 m/s, which is the instantaneous velocity (speed) at that moment. Option B is the position value, C is average speed (s(3)/3), and D would be the second derivative d²s/dt² =10, not ds/dt.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which of the following statements reflects a common mistake when solving related‑rate problems?",
+      "options": {
+        "A": "Treating dx/dt as zero because x is a distance",
+        "B": "Differentiating the relationship with respect to x instead of time t",
+        "C": "Assuming the variables change independently of each other",
+        "D": "All of the above"
+      },
+      "correct_option": "D",
+      "answer": "All of the above",
+      "explanation": "All three listed actions are typical errors: (A) ignoring the rate of change of a distance, (B) differentiating with respect to the wrong variable, and (C) treating linked quantities as independent. Each leads to incorrect results, so the correct choice is D. The other options isolate only one mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "The radius of a circular oil spill is increasing at 0.5 m/min. How fast is the area of the spill increasing when the radius is 10 m?",
+      "options": {
+        "A": "5π m²/min",
+        "B": "10π m²/min",
+        "C": "15π m²/min",
+        "D": "20π m²/min"
+      },
+      "correct_option": "B",
+      "answer": "10π m²/min",
+      "explanation": "Area A = πr². Differentiate with respect to time: dA/dt = 2πr·dr/dt. Substituting r=10 m and dr/dt=0.5 m/min gives dA/dt = 2π·10·0.5 = 10π m²/min. The other options result from arithmetic errors (e.g., forgetting the factor 2 or using wrong radius).",
+      "difficulty": "medium"
+    }
+  ]
+}

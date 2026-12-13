@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "If the distance travelled by a car in time t (in seconds) is given by s(t) = 5t² metres, what does the derivative ds/dt represent at any instant?",
+      "options": {
+        "A": "The instantaneous velocity of the car",
+        "B": "The total distance travelled so far",
+        "C": "The acceleration of the car",
+        "D": "The time elapsed"
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous velocity of the car",
+      "explanation": "The derivative ds/dt gives the instantaneous rate of change of distance with respect to time, which is the definition of instantaneous velocity. It is not the total distance, acceleration (which would be the second derivative), or the time itself.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "A 5‑metre ladder rests against a vertical wall. The foot of the ladder slides away from the wall at 0.5 m/s. How fast is the top of the ladder sliding down the wall when the foot is 3 m from the wall?",
+      "options": {
+        "A": "-0.375 m/s",
+        "B": "-0.600 m/s",
+        "C": "-0.250 m/s",
+        "D": "-0.500 m/s"
+      },
+      "correct_option": "A",
+      "answer": "-0.375 m/s",
+      "explanation": "Let x be the distance of the foot from the wall and y the height of the top. x² + y² = 5². Differentiating: 2x·dx/dt + 2y·dy/dt = 0 ⇒ dy/dt = -(x/y)·dx/dt. When x = 3 m, y = √(25‑9) = 4 m, and dx/dt = 0.5 m/s. Hence dy/dt = -(3/4)(0.5) = -0.375 m/s. The negative sign indicates the top is descending.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "Which of the following statements is a common misconception about using derivatives on geometric quantities?",
+      "options": {
+        "A": "The derivative of the surface area of a sphere with respect to its radius gives the volume of the sphere.",
+        "B": "The derivative of the volume of a sphere with respect to its radius gives the surface area of the sphere.",
+        "C": "The derivative of the area of a circle with respect to its radius equals its circumference.",
+        "D": "The derivative of the length of a curve with respect to a parameter gives the speed along the curve."
+      },
+      "correct_option": "A",
+      "answer": "The derivative of the surface area of a sphere with respect to its radius gives the volume of the sphere.",
+      "explanation": "Option A is false: d(4πr²)/dr = 8πr, which is not the volume (V = 4/3πr³). Options B, C, and D are correct applications of differentiation. Hence A reflects a typical misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "A temperature sensor records temperature T(t) = 20 + 5t (°C) where t is measured in hours. Which reasoning correctly explains the meaning of dT/dt = 5?",
+      "options": {
+        "A": "The temperature increases by 5 °C every hour, regardless of the current temperature.",
+        "B": "The temperature will be 5 °C after one hour.",
+        "C": "The temperature rises by 5 °C only when t = 1 hour.",
+        "D": "The temperature decreases by 5 °C each hour."
+      },
+      "correct_option": "A",
+      "answer": "The temperature increases by 5 °C every hour, regardless of the current temperature.",
+      "explanation": "The derivative dT/dt = 5 represents the constant instantaneous rate of change of temperature with respect to time: a uniform increase of 5 °C per hour at any moment. It does not give a specific temperature value (B), nor is it limited to a particular time (C), and the sign is positive, not negative (D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Two related‑rate problems are considered:\n\n(i) The radius of a circle is increasing at 3 cm/s. Find the rate of change of its area when the radius is 4 cm.\n(ii) The radius of a sphere is increasing at 3 cm/s. Find the rate of change of its volume when the radius is 4 cm.\n\nWhich statement correctly compares the magnitudes of the two rates of change?",
+      "options": {
+        "A": "The rate of change of the area in (i) is larger than the rate of change of the volume in (ii).",
+        "B": "The rate of change of the volume in (ii) is larger than the rate of change of the area in (i).",
+        "C": "Both rates have the same magnitude.",
+        "D": "The comparison cannot be made without additional information."
+      },
+      "correct_option": "B",
+      "answer": "The rate of change of the volume in (ii) is larger than the rate of change of the area in (i).",
+      "explanation": "For (i): dA/dt = 2πr·dr/dt = 2π·4·3 = 24π cm²/s ≈ 75.4 cm²/s.\nFor (ii): dV/dt = 4πr²·dr/dt = 4π·16·3 = 192π cm³/s ≈ 603.2 cm³/s.\nSince 192π > 24π, the magnitude of the volume’s rate of change is larger. Options A and C are therefore incorrect, and D is unnecessary because the needed data are given.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Apply derivatives to physical and geometric quantities",
+      "question": "A particle moves along the x‑axis with position x(t) = t³ – 6t² + 9t (metres), where t is in seconds. What is the rate of change of the particle’s speed at t = 2 s?",
+      "options": {
+        "A": "0",
+        "B": "3 m/s²",
+        "C": "-3 m/s²",
+        "D": "6 m/s²"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Velocity v = dx/dt = 3t² – 12t + 9. At t = 2, v = -3 m/s, so speed = |v| = 3 m/s. Since v is negative in the interval (1,3), speed = -v. Differentiate speed: d|v|/dt = -dv/dt. dv/dt = 6t – 12, which at t = 2 gives 0. Hence the rate of change of speed is 0 m/s². Options B, C, and D are incorrect because they ignore the absolute‑value handling.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Interpret derivative as rate of change",
+      "question": "The derivative of a function f at a point x = a represents:",
+      "options": {
+        "A": "The instantaneous rate of change of f with respect to x at a",
+        "B": "The average value of f over an interval containing a",
+        "C": "The maximum value of f on the interval",
+        "D": "The integral of f from 0 to a"
+      },
+      "correct_option": "A",
+      "answer": "The instantaneous rate of change of f with respect to x at a",
+      "explanation": "By definition, f'(a) = lim_{h→0} [f(a+h) – f(a)]/h, which measures how f changes at the exact point a, i.e., its instantaneous rate of change. Options B, C, and D describe different concepts (average value, extremum, and definite integral).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01410",
+      "learning_point": "Solve related-rate problems",
+      "question": "Which of the following is NOT a correct step when solving a related‑rate problem?",
+      "options": {
+        "A": "Identify all variables that change with time.",
+        "B": "Write an equation relating the variables.",
+        "C": "Differentiate the relation with respect to time before substituting known rates.",
+        "D": "Substitute the numerical values of the variables before differentiating."
+      },
+      "correct_option": "D",
+      "answer": "Substitute the numerical values of the variables before differentiating.",
+      "explanation": "In related‑rate problems, differentiation must be performed while variables are still symbolic; only after differentiation should the known numerical values be substituted. Steps A, B, and C are essential parts of the method, while D is an incorrect approach.",
+      "difficulty": "easy"
+    }
+  ]
+}
