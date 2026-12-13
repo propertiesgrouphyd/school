@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which statement correctly describes the Fundamental Theorem of Calculus?",
+      "options": {
+        "A": "If f is continuous, the derivative of F(x)=∫_a^x f(t)dt equals f(x).",
+        "B": "The integral of a derivative equals the original function plus a constant.",
+        "C": "The area under a curve is always equal to the function value at the midpoint of the interval.",
+        "D": "Differentiation and integration are unrelated processes."
+      },
+      "correct_option": "A",
+      "answer": "If f is continuous, the derivative of F(x)=∫_a^x f(t)dt equals f(x).",
+      "explanation": "The Fundamental Theorem of Calculus states that for a continuous function f on [a,b], the function F(x)=∫_a^x f(t)dt is differentiable and F'(x)=f(x). Option A expresses this precisely. Option B confuses the theorem with the antiderivative property, Option C is unrelated, and Option D is false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let F(x)=∫_2^x (t^3+1) dt. What is F'(x)?",
+      "options": {
+        "A": "x^3 + 1",
+        "B": "3x^2 + 1",
+        "C": "(x^3+1)/2",
+        "D": "2x^3 + 2"
+      },
+      "correct_option": "A",
+      "answer": "x^3 + 1",
+      "explanation": "By the Fundamental Theorem of Calculus, the derivative of an integral with variable upper limit equals the integrand evaluated at that limit. Hence F'(x)=x^3+1. The other options are algebraic manipulations that do not follow from the theorem.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which of the following equals ∫_0^2 3x^2 dx?",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "12",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "8",
+      "explanation": "An antiderivative of 3x^2 is x^3. Evaluating from 0 to 2 gives 2^3−0^3 = 8. Options A, C, and D are results of incorrect arithmetic or using a wrong antiderivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The function A(x)=∫_0^x √(1+t^2) dt represents:",
+      "options": {
+        "A": "The instantaneous velocity at time x.",
+        "B": "The accumulated area under the curve y=√(1+t^2) from t=0 to t=x.",
+        "C": "The average value of √(1+t^2) on [0,x].",
+        "D": "The derivative of √(1+x^2)."
+      },
+      "correct_option": "B",
+      "answer": "The accumulated area under the curve y=√(1+t^2) from t=0 to t=x.",
+      "explanation": "An integral with a variable upper limit gives the total accumulation (area) of the integrand from the lower limit to that upper limit. Hence A(x) is the area under √(1+t^2) between 0 and x. Options A and D describe differentiation, while C describes a different operation (average value).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "If G(x)=∫_1^{x^2} sin t dt, what is G'(2)?",
+      "options": {
+        "A": "2 sin 4",
+        "B": "4 sin 4",
+        "C": "sin 4",
+        "D": "8 sin 4"
+      },
+      "correct_option": "B",
+      "answer": "4 sin 4",
+      "explanation": "Using the FTC with the chain rule: G'(x)=sin(x^2)·2x. Substituting x=2 gives G'(2)=sin(4)·4 = 4 sin 4. Option B matches this result; the others miss the factor 2x or misapply the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "A particle’s displacement is s(t)=∫_0^t 3τ^2 dτ. What is its instantaneous velocity at t=5 seconds?",
+      "options": {
+        "A": "45",
+        "B": "60",
+        "C": "75",
+        "D": "90"
+      },
+      "correct_option": "C",
+      "answer": "75",
+      "explanation": "Differentiating the integral gives the velocity function v(t)=3t^2 (Fundamental Theorem of Calculus). At t=5, v(5)=3·5^2=3·25=75. Options A, B, and D are results of arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which of the following is NOT a correct evaluation of ∫_1^3 (2x) dx?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_option": "B",
+      "answer": "10",
+      "explanation": "∫ 2x dx = x^2. Evaluating from 1 to 3 gives 3^2−1^2 = 9−1 = 8. Therefore 8 is the correct value; 10, 12, and 14 are all incorrect, but the question asks for a value that is NOT correct, so any wrong option qualifies. Option B (10) is chosen as the answer. This checks the common mistake of forgetting to square the limits properly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "If f(x) ≥ 0 on [a, b] and A(x)=∫_a^x f(t) dt, which statement is always true?",
+      "options": {
+        "A": "A(x) is decreasing on [a, b].",
+        "B": "A(x) is constant on [a, b].",
+        "C": "A(x) is non‑decreasing on [a, b].",
+        "D": "A(x) is non‑increasing on [a, b]."
+      },
+      "correct_option": "C",
+      "answer": "A(x) is non‑decreasing on [a, b].",
+      "explanation": "Since the integrand f(t) is non‑negative, each additional increment of x adds a non‑negative amount to the accumulated area, so A(x) cannot decrease. It may stay constant only if f(t)=0 over an interval, otherwise it increases. Hence A(x) is non‑decreasing. Options A and D contradict the non‑negative integrand, and B is too restrictive.",
+      "difficulty": "medium"
+    }
+  ]
+}

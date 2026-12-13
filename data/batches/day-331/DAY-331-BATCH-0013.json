@@ -1,0 +1,78 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements about the Fundamental Theorem of Calculus reflects a common misconception?",
+      "options": {
+        "A": "If f is integrable on [a,b], then d/dx ∫_a^x f(t) dt = f(x) for every x in [a,b].",
+        "B": "If f is continuous at c, then d/dx ∫_a^x f(t) dt evaluated at x=c equals f(c).",
+        "C": "The derivative of the integral function equals the original function at points where the original function is continuous.",
+        "D": "The Fundamental Theorem provides a method to evaluate definite integrals by finding antiderivatives."
+      },
+      "correct_option": "A",
+      "answer": "If f is integrable on [a,b], then d/dx ∫_a^x f(t) dt = f(x) for every x in [a,b].",
+      "explanation": "The Fundamental Theorem of Calculus Part II requires the integrand to be continuous at the point where the derivative is taken. Merely being integrable is insufficient; discontinuities can cause the derivative of the integral function to differ from f(x). Hence statement A is a misconception. Statements B, C and D are correct descriptions of the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let G(x)=∫_{0}^{x^{2}} sin(t^{2}) dt. What is G'(x)?",
+      "options": {
+        "A": "2x sin(x^{2})",
+        "B": "2x sin(x^{4})",
+        "C": "sin(x^{2})",
+        "D": "4x^{3} cos(x^{4})"
+      },
+      "correct_option": "B",
+      "answer": "2x sin(x^{4})",
+      "explanation": "By the Fundamental Theorem of Calculus, d/dx ∫_{0}^{u(x)} f(t) dt = f(u(x))·u'(x). Here u(x)=x^{2} and f(t)=sin(t^{2}). Thus G'(x)=sin((x^{2})^{2})·2x = 2x·sin(x^{4}). Options A, C, and D arise from incorrect handling of the inner function or the chain rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Evaluate the integrals I₁=∫_{0}^{1} x e^{x^{2}} dx and I₂=∫_{0}^{1} x e^{x} dx using antiderivatives. Which of the following comparisons is correct?",
+      "options": {
+        "A": "I₁ = I₂",
+        "B": "I₁ > I₂",
+        "C": "I₁ < I₂",
+        "D": "The comparison cannot be determined without a calculator."
+      },
+      "correct_option": "C",
+      "answer": "I₁ < I₂",
+      "explanation": "For I₁, let u = x^{2} ⇒ du = 2x dx ⇒ I₁ = ½∫_{0}^{1} e^{u} du = ½(e^{1} - e^{0}) = (e-1)/2 ≈ 0.859. For I₂, integrate by parts: ∫ x e^{x} dx = x e^{x} - ∫ e^{x} dx = x e^{x} - e^{x} + C. Evaluating from 0 to 1 gives (1·e - e) - (0·1 - 1) = 1. Hence I₁ ≈ 0.859 < I₂ = 1, so option C is correct. Options A and B are false, and D is unnecessary because exact values are obtainable analytically.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "Define A(x)=∫_{0}^{x} t^{2} dt. Which statement correctly describes the meaning of A(3)?",
+      "options": {
+        "A": "A(3) equals the area of the region bounded by y = t^{2}, the t‑axis, and the vertical lines t = 0 and t = 3.",
+        "B": "A(3) equals the length of the curve y = t^{2} from t = 0 to t = 3.",
+        "C": "A(3) equals the volume obtained by rotating y = t^{2} about the t‑axis from t = 0 to t = 3.",
+        "D": "A(3) equals the average value of t^{2} on the interval [0,3]."
+      },
+      "correct_option": "A",
+      "answer": "A(3) equals the area of the region bounded by y = t^{2}, the t‑axis, and the vertical lines t = 0 and t = 3.",
+      "explanation": "The integral ∫_{0}^{3} t^{2} dt represents the signed area under the curve y = t^{2} above the t‑axis from 0 to 3. Hence A(3) gives exactly that area. Option B describes arc length, which requires a different integral. Option C describes a volume of revolution, also a different integral. Option D describes the average value, which would be (1/3)∫_{0}^{3} t^{2} dt, not the integral itself.",
+      "difficulty": "hard"
+    }
+  ]
+}
