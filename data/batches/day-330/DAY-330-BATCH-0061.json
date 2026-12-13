@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-330-65",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "Consider the function f(x)=x^2 on the interval [0,2]. The definite integral \\(\\int_{0}^{2} x^{2}\\,dx\\) equals 8/3. What does this numerical value represent geometrically?",
+      "options": {
+        "A": "The length of the curve y = x^2 from x = 0 to x = 2",
+        "B": "The area of the region bounded by the curve y = x^2, the x‑axis, and the vertical lines x = 0 and x = 2",
+        "C": "The volume of the solid obtained by rotating the curve about the x‑axis",
+        "D": "The slope of the tangent to the curve at x = 1"
+      },
+      "correct_option": "B",
+      "answer": "The area of the region bounded by the curve y = x^2, the x‑axis, and the vertical lines x = 0 and x = 2",
+      "explanation": "A definite integral of a non‑negative function over an interval gives the net area under the curve between the limits. Here \\(\\int_{0}^{2} x^{2}dx\\) computes exactly that area, which is 8/3 square units. The other options describe different geometric quantities that are not given by this integral.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-330-66",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "A water tank is being filled at a rate of \\(r(t)=3t^{2}\\) litres per minute, where \\(t\\) is measured in minutes. The total volume of water added from \\(t=0\\) to \\(t=2\\) minutes is given by which of the following expressions that correctly defines a definite integral?",
+      "options": {
+        "A": "The limit of Riemann sums \\(\\displaystyle \\lim_{n\\to\\infty}\\sum_{k=1}^{n}3\\left(\\frac{2k}{n}\\right)^{2}\\frac{2}{n}\\)",
+        "B": "The antiderivative \\(F(t)=t^{3}\\) evaluated as \\(F(2)-F(0)\\)",
+        "C": "The average rate \\(\\frac{1}{2}\\int_{0}^{2}3t^{2}dt\\)",
+        "D": "The product \\(3\\int_{0}^{2}t^{2}dt\\)"
+      },
+      "correct_option": "A",
+      "answer": "The limit of Riemann sums \\(\\displaystyle \\lim_{n\\to\\infty}\\sum_{k=1}^{n}3\\left(\\frac{2k}{n}\\right)^{2}\\frac{2}{n}\\)",
+      "explanation": "A definite integral is defined as the limit of Riemann sums over the interval of interest. Option A explicitly shows this definition for the interval [0,2]. Option B describes the Fundamental Theorem of Calculus, which uses the definition but is not the definition itself. Options C and D are algebraic manipulations that do not capture the formal definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-330-67",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "What is the value of the definite integral \\(\\displaystyle \\int_{0}^{\\pi} \\sin x\\,dx\\)?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "π"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "The antiderivative of \\(\\sin x\\) is \\(-\\cos x\\). Evaluating from 0 to \\(\\pi\\) gives \\(-\\cos \\pi + \\cos 0 = -(-1)+1 = 2\\). A common mistake is to think the integral of a sine wave over a full half‑period is zero, but the area under the curve from 0 to \\(\\pi\\) is entirely positive, giving 2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-330-68",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Given \\(\\displaystyle \\int_{0}^{4} f(x)\\,dx = 10\\) and \\(\\displaystyle \\int_{0}^{2} f(x)\\,dx = 4\\), what is \\(\\displaystyle \\int_{2}^{4} f(x)\\,dx\\)?",
+      "options": {
+        "A": "6",
+        "B": "14",
+        "C": "4",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "The additive property of definite integrals states \\(\\int_{0}^{4} f(x)dx = \\int_{0}^{2} f(x)dx + \\int_{2}^{4} f(x)dx\\). Substituting the known values: 10 = 4 + \\(\\int_{2}^{4} f(x)dx\\), so \\(\\int_{2}^{4} f(x)dx = 6\\). The other options ignore this property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-330-69",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "If \\(f(x)\\) is an odd function, which of the following statements about the integral \\(\\displaystyle \\int_{-a}^{a} f(x)\\,dx\\) is true?",
+      "options": {
+        "A": "The integral equals 0",
+        "B": "The integral equals \\(2\\int_{0}^{a} f(x)\\,dx\\)",
+        "C": "The integral equals \\(\\int_{0}^{a} f(x)\\,dx\\)",
+        "D": "The value cannot be determined without knowing the explicit form of \\(f\\)"
+      },
+      "correct_option": "A",
+      "answer": "The integral equals 0",
+      "explanation": "For an odd function, \\(f(-x) = -f(x)\\). The areas on symmetric intervals cancel, giving a net integral of zero. Option B would be correct for an even function, while C and D ignore the symmetry property.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-330-70",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The integral \\(\\displaystyle \\int_{0}^{1} (x - x^{2})\\,dx\\) appears in a competitive exam. What does this integral represent geometrically?",
+      "options": {
+        "A": "The area of the region bounded above by y = x and below by y = x^{2} between x = 0 and x = 1",
+        "B": "The area under the curve y = x from 0 to 1",
+        "C": "The area under the curve y = x^{2} from 0 to 1",
+        "D": "The length of the curve y = x - x^{2} from 0 to 1"
+      },
+      "correct_option": "A",
+      "answer": "The area of the region bounded above by y = x and below by y = x^{2} between x = 0 and x = 1",
+      "explanation": "The integrand \\(x - x^{2}\\) is the vertical distance between the two curves y = x (upper) and y = x^{2} (lower) on [0,1]. Integrating this difference gives the exact area of the region enclosed by the curves. Options B and C consider only a single curve, and D refers to arc length, which requires a square‑root expression.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-330-71",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "Which of the following statements correctly defines a definite integral of a function \\(f(x)\\) over the interval \\([a,b]\\)?",
+      "options": {
+        "A": "The limit of Riemann sums of \\(f(x)\\) as the partition of \\([a,b]\\) becomes infinitely fine",
+        "B": "The antiderivative of \\(f(x)\\) evaluated at \\(b\\) minus its value at \\(a\\)",
+        "C": "The average value of \\(f(x)\\) on \\([a,b]\\)",
+        "D": "The maximum value of \\(f(x)\\) on \\([a,b]\\)"
+      },
+      "correct_option": "A",
+      "answer": "The limit of Riemann sums of \\(f(x)\\) as the partition of \\([a,b]\\) becomes infinitely fine",
+      "explanation": "The formal definition of a definite integral is the limit of Riemann sums as the norm of the partition approaches zero. Option B describes the Fundamental Theorem of Calculus, which uses the definition but is not the definition itself. Options C and D are unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-330-72",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Calculate the value of \\(\\displaystyle \\int_{1}^{3} 2x\\,dx\\).",
+      "options": {
+        "A": "6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "B",
+      "answer": "8",
+      "explanation": "An antiderivative of \\(2x\\) is \\(x^{2}\\). Evaluating from 1 to 3 gives \\(3^{2} - 1^{2} = 9 - 1 = 8\\). The other options result from arithmetic errors or misapplication of the limits.",
+      "difficulty": "easy"
+    }
+  ]
+}

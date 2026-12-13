@@ -1,0 +1,78 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Evaluate the definite integral \\(\\int_{0}^{3} (2x^{2} - 5x + 1)\\,dx\\). Many students forget to subtract the value at the lower limit. What is the correct value?",
+      "options": {
+        "A": "-\\frac{3}{2}",
+        "B": "\\frac{3}{2}",
+        "C": "0",
+        "D": "\\frac{5}{2}"
+      },
+      "correct_option": "A",
+      "answer": "-\\frac{3}{2}",
+      "explanation": "The antiderivative of \\(2x^{2} - 5x + 1\\) is \\(\\frac{2}{3}x^{3} - \\frac{5}{2}x^{2} + x\\). Evaluating at the limits gives \\[\\left(\\frac{2}{3}\\cdot27 - \\frac{5}{2}\\cdot9 + 3\\right) - \\left(0\\right) = 18 - 22.5 + 3 = -1.5 = -\\frac{3}{2}.\\] Forgetting to subtract the lower‑limit value would give \\(\\frac{3}{2}\\), which is a common mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "If \\(\\int_{1}^{5} f(x)\\,dx = 8\\) and \\(\\int_{5}^{9} f(x)\\,dx = -3\\), what is the value of \\(\\int_{1}^{9} f(x)\\,dx\\) using the additive property of definite integrals?",
+      "options": {
+        "A": "5",
+        "B": "11",
+        "C": "-5",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "5",
+      "explanation": "The additive property states \\(\\int_{a}^{c} f(x)dx = \\int_{a}^{b} f(x)dx + \\int_{b}^{c} f(x)dx\\). Hence \\(\\int_{1}^{9} f(x)dx = \\int_{1}^{5} f(x)dx + \\int_{5}^{9} f(x)dx = 8 + (-3) = 5.\\] The other options ignore the sign of the second integral or add incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Consider the two integrals \\(I_{1}=\\int_{-2}^{2} (x^{3}-4x)\\,dx\\) and \\(I_{2}=\\int_{-2}^{2} (x^{2}-4)\\,dx\\). Which statement correctly compares their values?",
+      "options": {
+        "A": "Both integrals are zero.",
+        "B": "The first integral is zero, while the second integral is non‑zero.",
+        "C": "The first integral is non‑zero, while the second integral is zero.",
+        "D": "Both integrals are non‑zero."
+      },
+      "correct_option": "B",
+      "answer": "The first integral is zero, while the second integral is non‑zero.",
+      "explanation": "The integrand of \\(I_{1}\\) is \\(x^{3}-4x\\), an odd function (f(-x) = -f(x)). The integral of an odd function over symmetric limits \\([-a,a]\\) is zero, so \\(I_{1}=0\\). The integrand of \\(I_{2}\\) is \\(x^{2}-4\\), an even function. Evaluating gives \\(I_{2}=\\int_{-2}^{2} x^{2}dx - \\int_{-2}^{2}4dx = \\frac{16}{3} - 16 = -\\frac{32}{3}\\neq0\\). Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral \\(\\int_{0}^{\\pi} \\sin x\\,dx\\) represents the area under the curve \\(y=\\sin x\\) between \\(x=0\\) and \\(x=\\pi\\). What is its numerical value and what does it represent geometrically?",
+      "options": {
+        "A": "2, which equals the net signed area under \\(y=\\sin x\\) from 0 to \\(\\pi\\).",
+        "B": "2, which equals the total area between the curve and the x‑axis, even though part of the curve lies below the axis.",
+        "C": "0, because the positive and negative areas cancel out.",
+        "D": "-2, because the curve is below the x‑axis on this interval."
+      },
+      "correct_option": "A",
+      "answer": "2, which equals the net signed area under \\(y=\\sin x\\) from 0 to \\(\\pi\\).",
+      "explanation": "Evaluating the integral gives \\(\\int_{0}^{\\pi} \\sin x\\,dx = [-\\cos x]_{0}^{\\pi}=(-\\cos \\pi)-(-\\cos 0)=1+1=2\\). On \\([0,\\pi]\\) the sine function is non‑negative, so the net signed area equals the geometric area under the curve. Option B is incorrect because it incorrectly claims part of the curve is below the axis. Options C and D are wrong values.",
+      "difficulty": "hard"
+    }
+  ]
+}

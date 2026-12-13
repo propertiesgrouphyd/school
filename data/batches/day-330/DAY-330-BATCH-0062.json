@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0062",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Which of the following statements correctly states a property of definite integrals?",
+      "options": {
+        "A": "∫_a^b f(x) dx = -∫_b^a f(x) dx",
+        "B": "∫_a^b [f(x) + g(x)] dx = ∫_a^b f(x) dx - ∫_a^b g(x) dx",
+        "C": "∫_a^b k·f(x) dx = k·∫_a^b f(x) dx only when k > 0",
+        "D": "∫_a^b f(x) dx = ∫_a^c f(x) dx + ∫_c^b f(x) dx is valid only if c = (a+b)/2"
+      },
+      "correct_option": "A",
+      "answer": "∫_a^b f(x) dx = -∫_b^a f(x) dx",
+      "explanation": "Reversing the limits of integration changes the sign of a definite integral: ∫_a^b f(x)dx = -∫_b^a f(x)dx. The other options either give incorrect signs or add unnecessary conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Evaluate ∫_{-2}^{2} x^3 dx using symmetry properties.",
+      "options": {
+        "A": "0",
+        "B": "8",
+        "C": "-8",
+        "D": "16"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The integrand x^3 is an odd function (f(-x) = -f(x)). Over symmetric limits [-a,a] the integral of an odd function is zero. Hence the value is 0.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral ∫_{0}^{3} (4 - x) dx represents the area of a region in the xy‑plane. What is the geometric shape whose area is given by this integral and what is its area?",
+      "options": {
+        "A": "A right triangle with base 3 units and height 4 units, area 6 square units",
+        "B": "A rectangle of dimensions 3 by 4, area 12 square units",
+        "C": "A parabola segment with area 9 square units",
+        "D": "A trapezoid with area 10 square units"
+      },
+      "correct_option": "A",
+      "answer": "A right triangle with base 3 units and height 4 units, area 6 square units",
+      "explanation": "The line y = 4 - x meets the x‑axis at x = 4. Between x = 0 and x = 3 it forms a right triangle with base 3 and height 4. Area = (1/2)·base·height = (1/2)·3·4 = 6.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Define definite integral",
+      "question": "A tank is being filled at a rate of r(t) = 5t liters per minute, where t is in minutes. The total volume of water added from t = 0 to t = 4 minutes is given by which definite integral?",
+      "options": {
+        "A": "∫_{0}^{4} 5t dt",
+        "B": "∫_{0}^{5} t dt",
+        "C": "∫_{0}^{4} (5 + t) dt",
+        "D": "∫_{0}^{4} 5 dt"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{4} 5t dt",
+      "explanation": "The definite integral of the rate function over the time interval gives the accumulated quantity. Hence the volume added is ∫_{0}^{4} 5t dt. The other options either use wrong limits or wrong integrand.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Evaluate definite integrals",
+      "question": "Find ∫_{1}^{3} (2x) dx. A common mistake is to evaluate the antiderivative as 2x^2 and then compute 2·3^2 - 2·1^2. What is the correct value of the integral?",
+      "options": {
+        "A": "8",
+        "B": "10",
+        "C": "12",
+        "D": "14"
+      },
+      "correct_option": "A",
+      "answer": "8",
+      "explanation": "The correct antiderivative of 2x is x^2 (since d/dx[x^2]=2x). Evaluating gives x^2|_{1}^{3}=9-1=8. The mistaken antiderivative 2x^2 leads to an over‑estimate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Use properties of definite integrals",
+      "question": "Given that ∫_{2}^{5} f(x) dx = 7, which of the following equals ∫_{2}^{5} [3f(x) - 4] dx?",
+      "options": {
+        "A": "9",
+        "B": "11",
+        "C": "13",
+        "D": "15"
+      },
+      "correct_option": "A",
+      "answer": "9",
+      "explanation": "Using linearity: ∫[3f(x)]dx = 3·∫f(x)dx = 3·7 = 21. ∫(-4)dx = -4·(5-2) = -12. Sum = 21‑12 = 9. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Apply symmetry properties",
+      "question": "Consider the integrals I1 = ∫_{-π}^{π} sin x dx and I2 = ∫_{-π}^{π} |sin x| dx. Which statement correctly compares I1 and I2?",
+      "options": {
+        "A": "I1 = I2",
+        "B": "I1 = 0 and I2 > 0",
+        "C": "I1 > 0 and I2 = 0",
+        "D": "Both I1 and I2 are zero"
+      },
+      "correct_option": "B",
+      "answer": "I1 = 0 and I2 > 0",
+      "explanation": "sin x is odd, so its integral over symmetric limits is zero. |sin x| is even and positive except at isolated points, so its integral is positive. Therefore I1 = 0 while I2 > 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01417",
+      "learning_point": "Interpret definite integrals geometrically",
+      "question": "The definite integral ∫_{0}^{2} √(4 - x^2) dx represents the area of a region in the xy‑plane. Identify the region and compute its exact area.",
+      "options": {
+        "A": "Quarter circle of radius 2, area π",
+        "B": "Half circle of radius 2, area 2π",
+        "C": "Quarter circle of radius 2, area (π·2)/2",
+        "D": "Full circle of radius 2, area 4π"
+      },
+      "correct_option": "A",
+      "answer": "Quarter circle of radius 2, area π",
+      "explanation": "y = √(4‑x^2) is the upper half of a circle of radius 2 centred at the origin. From x = 0 to 2 it covers the first‑quadrant quarter of the circle. Area = (πr^2)/4 = (π·4)/4 = π. Option A correctly describes the region and its area.",
+      "difficulty": "hard"
+    }
+  ]
+}
