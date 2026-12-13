@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-331-41",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "What is the area under the curve y = x^2 between x = 0 and x = 2?",
+      "options": {
+        "A": "4",
+        "B": "8/3",
+        "C": "2",
+        "D": "16/3"
+      },
+      "correct_option": "B",
+      "answer": "8/3",
+      "explanation": "The area is given by the definite integral \\(\\int_{0}^{2} x^2\\,dx = [x^3/3]_{0}^{2}= (8/3)-0 = 8/3. Option B is correct; the other numbers result from incorrect integration or arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-331-42",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "To find the area bounded by y = \\sqrt{x}, the x‑axis and the vertical line x = 4, which limits should be used in the integral?",
+      "options": {
+        "A": "0 to 2",
+        "B": "0 to 4",
+        "C": "2 to 4",
+        "D": "-4 to 4"
+      },
+      "correct_option": "B",
+      "answer": "0 to 4",
+      "explanation": "The region starts where the curve meets the x‑axis, i.e., at x = 0, and ends at the given vertical line x = 4. Hence the limits are 0 and 4. The other choices either miss part of the region or are irrelevant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-331-43",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "When a curve lies below the x‑axis, how is the geometric area between the curve and the axis obtained?",
+      "options": {
+        "A": "Integrate the function as usual and keep the negative sign",
+        "B": "Take the absolute value of the definite integral",
+        "C": "Integrate the negative of the function",
+        "D": "No area can be defined below the x‑axis"
+      },
+      "correct_option": "B",
+      "answer": "Take the absolute value of the definite integral",
+      "explanation": "The definite integral gives signed area; for a region below the axis the integral is negative. The geometric (positive) area is the absolute value of that result. Option B states this correctly. Option C would also give a positive number but is equivalent only after recognizing the function is negative; the standard definition uses absolute value of the integral. Options A and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-331-44",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "The definite integral \\(\\int_{0}^{5} (x-3)\\,dx\\) equals:",
+      "options": {
+        "A": "2.5",
+        "B": "-2.5",
+        "C": "0",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "answer": "-2.5",
+      "explanation": "Integrate: \\(\\int (x-3)dx = x^2/2 -3x\\). Evaluating from 0 to 5 gives \\((25/2 -15) - 0 = 12.5 -15 = -2.5\\). The negative sign indicates that the region where the curve is below the x‑axis (from 0 to 3) outweighs the region above it (from 3 to 5). Hence the signed area is -2.5. The other options ignore the sign or mis‑calculate the integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-331-45",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Find the area enclosed between the curve y = sin x and the x‑axis from x = 0 to x = \\(\\pi\\).",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "\\(\\pi\\)"
+      },
+      "correct_option": "C",
+      "answer": "2",
+      "explanation": "The area is \\(\\int_{0}^{\\pi} \\sin x\\,dx = [-\\cos x]_{0}^{\\pi}= (-(-1)) - (-1) = 2\\). Since sin x is non‑negative on [0,π], the integral directly gives the geometric area. Option C is correct; the other numbers arise from forgetting the limits or mis‑integrating.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-331-46",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "To compute the area between the curves y = x^2 and y = 2x + 3, which limits of integration should be used?",
+      "options": {
+        "A": "0 to 3",
+        "B": "-1 to 3",
+        "C": "-3 to 1",
+        "D": "1 to 4"
+      },
+      "correct_option": "B",
+      "answer": "-1 to 3",
+      "explanation": "Set the curves equal: x^2 = 2x + 3 ⇒ x^2 -2x -3 = 0 ⇒ (x-3)(x+1)=0, giving intersection points x = -1 and x = 3. These are the limits for the integral of the top function minus the bottom function. Option B correctly lists them. The other intervals do not correspond to the region bounded by the two curves.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-331-47",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "A student writes: “The area between y = -x^2 and the x‑axis from x = 0 to x = 2 is \\(\\int_{0}^{2} -x^2 dx = -\\frac{8}{3}\\), so the area is \\(-\\frac{8}{3}\\).” Which statement is correct?",
+      "options": {
+        "A": "The student’s answer is correct; area can be negative",
+        "B": "The area is \\(\\frac{8}{3}\\) (positive) because area is always taken as a positive quantity",
+        "C": "The integral should be taken from 2 to 0 to get a positive value",
+        "D": "No area exists because the curve is below the axis"
+      },
+      "correct_option": "B",
+      "answer": "The area is \\(\\frac{8}{3}\\) (positive) because area is always taken as a positive quantity",
+      "explanation": "The definite integral gives signed area (negative here). Geometric area is the absolute value, \\(\\frac{8}{3}\\). Hence option B is correct. Option A confuses signed area with geometric area. Option C changes limits unnecessarily; the magnitude remains the same. Option D is false because area can be defined for regions below the axis.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-331-48",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "If \\(\\int_{a}^{b} f(x)\\,dx\\) is positive, which of the following must be true about the graph of f(x) on [a,b]?",
+      "options": {
+        "A": "f(x) is positive for every x in [a,b]",
+        "B": "The region where f(x) is above the x‑axis outweighs the region where it is below",
+        "C": "The function has no zeros in [a,b]",
+        "D": "The average value of f(x) on [a,b] is zero"
+      },
+      "correct_option": "B",
+      "answer": "The region where f(x) is above the x‑axis outweighs the region where it is below",
+      "explanation": "A positive definite integral means the net (signed) area is positive, i.e., the total area above the axis exceeds the total area below it. The function may still cross the axis (so A and C are not necessary). The average value being zero would make the integral zero, not positive, so D is incorrect. Hence B is the correct reasoning.",
+      "difficulty": "medium"
+    }
+  ]
+}

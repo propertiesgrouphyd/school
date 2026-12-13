@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "Which statement correctly defines the geometric area under a curve y = f(x) between x = a and x = b and distinguishes it from the signed area?",
+      "options": {
+        "A": "Area = \\(\\int_{a}^{b} f(x)\\,dx\\) for any f(x), while signed area = \\(\\int_{a}^{b} |f(x)|\\,dx\\).",
+        "B": "Area = \\(\\int_{a}^{b} |f(x)|\\,dx\\); the signed area is \\(\\int_{a}^{b} f(x)\\,dx\\).",
+        "C": "Both area and signed area are given by \\(\\int_{a}^{b} f(x)\\,dx\\) regardless of the sign of f(x).",
+        "D": "Area is the average value of f(x) on [a,b] multiplied by (b‑a)."
+      },
+      "correct_option": "B",
+      "answer": "Area = \\(\\int_{a}^{b} |f(x)|\\,dx\\); the signed area is \\(\\int_{a}^{b} f(x)\\,dx\\).",
+      "explanation": "The geometric (always non‑negative) area between a curve and the x‑axis is obtained by integrating the absolute value of the function: \\(\\int_{a}^{b} |f(x)|dx\\). The definite integral \\(\\int_{a}^{b} f(x)dx\\) gives the signed area, counting portions below the axis as negative. Option B states this distinction correctly; the other options either reverse the definitions or give unrelated formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "Find the limits of integration needed to compute the area bounded by the curves y = x² and y = 4.",
+      "options": {
+        "A": "0 to 2",
+        "B": "-2 to 2",
+        "C": "0 to 4",
+        "D": "-4 to 4"
+      },
+      "correct_option": "B",
+      "answer": "-2 to 2",
+      "explanation": "The curves intersect where x² = 4, giving x = ±2. Hence the region of interest lies between x = -2 and x = 2, which are the required limits of integration. Options A, C and D correspond to incorrect intersection points.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "The curve y = x³ – 3x cuts the x‑axis at x = –√3, 0, √3. What is the total area enclosed between the curve and the x‑axis from x = –2 to x = 2?",
+      "options": {
+        "A": "4 square units",
+        "B": "5 square units",
+        "C": "6 square units",
+        "D": "7 square units"
+      },
+      "correct_option": "B",
+      "answer": "5 square units",
+      "explanation": "The area is \\(\\int_{-2}^{-\\sqrt3} \\! -f(x)dx + \\int_{-\\sqrt3}^{0} f(x)dx + \\int_{0}^{\\sqrt3} \\! -f(x)dx + \\int_{\\sqrt3}^{2} f(x)dx\\). Evaluating each part gives 0.25 + 2.25 + 2.25 + 0.25 = 5. Hence the total geometric area is 5 square units. The other options result from omitting the absolute‑value treatment or mis‑calculating the integrals.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "A particle moves along a line with velocity v(t) = t – 2 m/s for 0 ≤ t ≤ 4 s. What is the net displacement of the particle during this interval?",
+      "options": {
+        "A": "0 m",
+        "B": "4 m",
+        "C": "-4 m",
+        "D": "8 m"
+      },
+      "correct_option": "A",
+      "answer": "0 m",
+      "explanation": "Net displacement equals the signed area under the velocity curve: \\(\\int_{0}^{4} (t-2)dt = [t^{2}/2 - 2t]_{0}^{4} = (8-8) - 0 = 0\\). Positive and negative contributions cancel, giving zero displacement. The other options ignore the sign of the area.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "For the curve y = –x² + 4 on the interval [0,2], which statement is FALSE?",
+      "options": {
+        "A": "The integral \\(\\int_{0}^{2} (-x^{2}+4)dx\\) gives the exact geometric area because the curve lies above the x‑axis.",
+        "B": "The value of the integral represents the signed area, which is positive in this case.",
+        "C": "Since the function is non‑negative on [0,2], the geometric area equals the integral value.",
+        "D": "To obtain the area one must first take the absolute value of the integrand before integrating."
+      },
+      "correct_option": "D",
+      "answer": "To obtain the area one must first take the absolute value of the integrand before integrating.",
+      "explanation": "On [0,2] the function –x²+4 is non‑negative, so the ordinary definite integral already yields the correct area. Taking the absolute value is unnecessary, making statement D false. Statements A, B, and C correctly describe the situation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "The region bounded by y = x² and y = 2x + 3 is to be integrated with respect to x. What are the correct limits of integration?",
+      "options": {
+        "A": "-3 to 1",
+        "B": "-1 to 3",
+        "C": "0 to 3",
+        "D": "-1 to 2"
+      },
+      "correct_option": "B",
+      "answer": "-1 to 3",
+      "explanation": "Set the curves equal: x² = 2x + 3 ⇒ x² – 2x – 3 = 0 ⇒ (x‑3)(x+1)=0, giving intersection points x = –1 and x = 3. These are the limits for integrating the vertical slices of the region. The other options correspond to incorrect intersection solutions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "Consider the curve y = –x² on the interval [‑1,1]. Compare the results of (i) \\(\\int_{-1}^{1} (-x^{2})dx\\) and (ii) \\(\\int_{-1}^{1} |‑x^{2}|dx\\). Which statement is correct?",
+      "options": {
+        "A": "Both integrals give the same positive area.",
+        "B": "Integral (i) yields a negative value, while integral (ii) yields the positive geometric area.",
+        "C": "Integral (i) gives zero, whereas integral (ii) gives a positive area.",
+        "D": "Both integrals evaluate to zero."
+      },
+      "correct_option": "B",
+      "answer": "Integral (i) yields a negative value, while integral (ii) yields the positive geometric area.",
+      "explanation": "Since y = –x² is entirely below the x‑axis, \\(\\int_{-1}^{1} (-x^{2})dx = -\\frac{2}{3}\\) (negative signed area). Taking the absolute value before integrating gives \\(\\int_{-1}^{1} x^{2}dx = \\frac{2}{3}\\), the actual geometric area. Hence statement B correctly contrasts the two results.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "The graph of f(x) = sin x is drawn from x = 0 to x = 2π. The signed area under the curve is zero. What is the total (unsigned) area enclosed between the curve and the x‑axis over this interval?",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "4",
+        "D": "2π"
+      },
+      "correct_option": "C",
+      "answer": "4",
+      "explanation": "The curve is positive on (0,π) and negative on (π,2π). The unsigned area is \\(\\int_{0}^{π} \\sin x\\,dx + \\int_{π}^{2π} |\\sin x|\\,dx = 2\\times \\int_{0}^{π} \\sin x\\,dx = 2\\times 2 = 4\\). The signed integral cancels to zero, but the total geometric area equals 4 square units. Options A, B, and D are therefore incorrect.",
+      "difficulty": "hard"
+    }
+  ]
+}
