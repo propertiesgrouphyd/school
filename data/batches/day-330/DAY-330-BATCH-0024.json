@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0024",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following best describes the differential dy of a function y = f(x) at x = a?",
+      "options": {
+        "A": "The change in y when x changes by Δx",
+        "B": "The product of the derivative f'(a) and an infinitesimally small change dx",
+        "C": "The exact value of Δy",
+        "D": "The second derivative of f at a"
+      },
+      "correct_option": "B",
+      "answer": "The product of the derivative f'(a) and an infinitesimally small change dx",
+      "explanation": "The differential dy is defined as dy = f'(a)·dx, representing the linear part of the change in y for an infinitesimal change dx. Option A describes Δy, not dy. Option C is incorrect because dy approximates Δy, not equals it. Option D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = √x, estimate the change in y when x increases from 16 to 16.1 using differentials.",
+      "options": {
+        "A": "0.0125",
+        "B": "0.025",
+        "C": "0.03125",
+        "D": "0.05"
+      },
+      "correct_option": "A",
+      "answer": "0.0125",
+      "explanation": "For y = √x, dy = (1/(2√x))dx. At x = 16, √x = 4, so dy = (1/8)(0.1) = 0.0125. This is the estimated change in y. The other options result from incorrect arithmetic or using Δx instead of dx.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which statement correctly distinguishes differential approximation from linear approximation of a function at a point?",
+      "options": {
+        "A": "Differential approximation gives Δy, while linear approximation gives dy",
+        "B": "Differential approximation uses dy = f'(a)dx, whereas linear approximation uses L(x)=f(a)+f'(a)(x-a)",
+        "C": "Both methods give exactly the same numerical value for any change in x",
+        "D": "Linear approximation is only applicable to polynomial functions"
+      },
+      "correct_option": "B",
+      "answer": "Differential approximation uses dy = f'(a)dx, whereas linear approximation uses L(x)=f(a)+f'(a)(x-a)",
+      "explanation": "Differential approximation focuses on the infinitesimal change dy = f'(a)dx. Linear approximation constructs the tangent line L(x) = f(a)+f'(a)(x-a) to estimate function values. Option A reverses the definitions, C is false except for linear functions, and D is incorrect because linear approximation works for any differentiable function locally.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "The side of a square is measured as 20.0 cm with a possible error of ±0.1 cm. Using differentials, what is the maximum possible error in the area of the square?",
+      "options": {
+        "A": "±0.4 cm²",
+        "B": "±0.8 cm²",
+        "C": "±2.0 cm²",
+        "D": "±4.0 cm²"
+      },
+      "correct_option": "D",
+      "answer": "±4.0 cm²",
+      "explanation": "For a square of side s, area A = s². Differential dA = 2s ds. With s = 20 cm and ds = 0.1 cm, dA = 2·20·0.1 = 4 cm². Hence the maximum error is ±4 cm². Options A‑C underestimate the error.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Given y = ln x, at x = 2 a small increase dx = 0.05 occurs. What is the differential dy?",
+      "options": {
+        "A": "0.025",
+        "B": "0.035",
+        "C": "0.045",
+        "D": "0.055"
+      },
+      "correct_option": "A",
+      "answer": "0.025",
+      "explanation": "For y = ln x, dy = (1/x)dx. At x = 2, dy = (1/2)(0.05) = 0.025. The other options arise from using incorrect derivative values or arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A spherical balloon has radius 5 cm. If the radius increases by 0.1 cm due to heating, estimate the increase in volume using differentials.",
+      "options": {
+        "A": "≈12.6 cm³",
+        "B": "≈25.1 cm³",
+        "C": "≈31.4 cm³",
+        "D": "≈40.0 cm³"
+      },
+      "correct_option": "C",
+      "answer": "≈31.4 cm³",
+      "explanation": "Volume V = (4/3)πr³, so dV = 4πr² dr. With r = 5 cm and dr = 0.1 cm, dV = 4π·25·0.1 = 10π ≈ 31.4 cm³. Options A, B, and D result from using wrong formulas or arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "When applying differentials, the approximation dy equals the actual change Δy for any function and any size of dx.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Only for linear functions",
+        "D": "Only when dx = 0"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Differentials provide a linear approximation: dy ≈ Δy when dx is very small. They are exact only for linear functions or infinitesimally small dx. Hence the statement is false. Option C is partially true but the question asks about \"any function and any size of dx\", making B the correct answer.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "A cylindrical tank has radius measured as 50 cm ± 0.5 cm and height measured as 200 cm ± 1 cm. Which expression gives the approximate maximum error in the volume using differentials?",
+      "options": {
+        "A": "ΔV ≈ 2πr h Δr + πr² Δh",
+        "B": "ΔV ≈ πr² Δh",
+        "C": "ΔV ≈ 2πr h Δh",
+        "D": "ΔV ≈ π(2r Δr) h"
+      },
+      "correct_option": "A",
+      "answer": "ΔV ≈ 2πr h Δr + πr² Δh",
+      "explanation": "For V = πr²h, the differential is dV = 2πr h dr + πr² dh. Replacing dr and dh with the maximum measurement errors Δr and Δh gives the expression in option A. Options B and C omit one of the error contributions, and D misplaces the terms.",
+      "difficulty": "medium"
+    }
+  ]
+}

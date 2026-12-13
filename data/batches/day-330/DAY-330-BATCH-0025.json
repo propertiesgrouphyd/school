@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For the function f(x)=√x, at x=4 a change Δx=0.1 is made (i.e., x changes from 4 to 4.1). Which statement correctly compares the differential dy with the actual change Δy?",
+      "options": {
+        "A": "dy = 0.025, which is greater than the actual change Δy ≈ 0.0248.",
+        "B": "dy = 0.025, which is less than the actual change Δy ≈ 0.0248.",
+        "C": "dy equals the actual change Δy exactly.",
+        "D": "dy cannot be compared with Δy because the function is not linear."
+      },
+      "correct_option": "A",
+      "answer": "dy = 0.025, which is greater than the actual change Δy ≈ 0.0248.",
+      "explanation": "At x=4, f'(x)=1/(2√4)=1/4. With Δx=0.1, dy = f'(4)·Δx = (1/4)(0.1)=0.025. The true value is √4.1≈2.024845, so Δy≈0.024845. Thus dy slightly overestimates the actual change, making option A correct. The other options misstate the comparison or ignore the concept of differential approximation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Using differentials, estimate the change in sin x when x increases from 30° to 30.5°. (Take angles in radians.)",
+      "options": {
+        "A": "≈ 0.0052",
+        "B": "≈ 0.0076",
+        "C": "≈ 0.0098",
+        "D": "≈ 0.0120"
+      },
+      "correct_option": "B",
+      "answer": "≈ 0.0076",
+      "explanation": "Convert the increment: Δx = 0.5° = (π/180)·0.5 = π/360 ≈ 0.00872665 rad. For f(x)=sin x, f'(x)=cos x. At 30° (π/6 rad), cos x = √3/2 ≈ 0.866025. Hence dy ≈ 0.866025·0.00872665 ≈ 0.00756, which rounds to 0.0076. Option B is the correct estimate. The other numbers result from incorrect conversion or omission of the cosine factor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "For y = x³, estimate the change in y when x increases from 2 to 2.1 using differentials.",
+      "options": {
+        "A": "0.6",
+        "B": "0.9",
+        "C": "1.2",
+        "D": "1.5"
+      },
+      "correct_option": "C",
+      "answer": "1.2",
+      "explanation": "dy = f'(x)·Δx = 3x²·Δx. At x = 2, f'(2)=3·4=12. Δx = 0.1, so dy = 12·0.1 = 1.2. Hence option C is correct. Options A, B, and D arise from using wrong derivative values or forgetting the factor of Δx.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "When approximating Δy by dy for f(x)=eˣ at x=0 with Δx=0.2, which statement about the possible error is correct?",
+      "options": {
+        "A": "The error is exactly 0.02.",
+        "B": "The error is less than 0.025.",
+        "C": "The error is greater than 0.05.",
+        "D": "The error can be negative, so dy may underestimate the true change."
+      },
+      "correct_option": "B",
+      "answer": "The error is less than 0.025.",
+      "explanation": "The error in linear approximation is bounded by (M/2)(Δx)², where M is the maximum of |f''(x)| on the interval. For f(x)=eˣ, f''(x)=eˣ ≤ e^{0.2}≈1.2214. Thus error ≤ (1.2214/2)(0.2)² ≈0.0244 < 0.025. Hence option B is correct. Option A gives a specific value not justified; C overstates the error; D is misleading because for eˣ the differential underestimates the increase, making the error positive, not negative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following best defines the differential dy of a function y = f(x) and distinguishes it from the actual change Δy?",
+      "options": {
+        "A": "dy = f'(x)·dx and represents the exact change in y, whereas Δy is an approximation.",
+        "B": "dy = f'(x)·dx and approximates Δy for small dx; Δy is the true change in y between two points.",
+        "C": "dy and Δy are identical; both equal f'(x)·dx.",
+        "D": "dy is the change in the independent variable x, while Δy is the change in the dependent variable y."
+      },
+      "correct_option": "B",
+      "answer": "dy = f'(x)·dx and approximates Δy for small dx; Δy is the true change in y between two points.",
+      "explanation": "The differential dy is defined as f'(x)·dx and serves as a linear approximation to the actual change Δy = f(x+dx) – f(x). It becomes accurate when dx is very small. Therefore option B correctly captures the definition and the distinction. Option A incorrectly states dy is exact; C conflates the two; D swaps the roles of x and y.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A solid sphere has radius 10 cm. Using differentials, estimate the increase in its volume when the radius is increased by 0.2 cm.",
+      "options": {
+        "A": "≈ 40 π cm³",
+        "B": "≈ 80 π cm³",
+        "C": "≈ 120 π cm³",
+        "D": "≈ 160 π cm³"
+      },
+      "correct_option": "B",
+      "answer": "≈ 80 π cm³",
+      "explanation": "For V = (4/3)πr³, dV = 4πr² dr. At r = 10 cm and dr = 0.2 cm, dV = 4π·100·0.2 = 80π cm³. Hence the volume increases by about 80π cm³, making option B correct. The other options arise from using incorrect coefficients or forgetting the factor of dr.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Use differential approximation to estimate (1.05)³. Which of the following is the estimated value?",
+      "options": {
+        "A": "1.10",
+        "B": "1.13",
+        "C": "1.15",
+        "D": "1.18"
+      },
+      "correct_option": "C",
+      "answer": "1.15",
+      "explanation": "Let f(x)=x³, a=1, Δx=0.05. dy = f'(a)·Δx = 3·1²·0.05 = 0.15. Hence f(1.05) ≈ f(1)+dy = 1+0.15 = 1.15. Option C matches this estimate. The other options correspond to either neglecting the differential term or using incorrect multipliers.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "A student approximates √50 by using the linear approximation at a=49 (√49=7). Which statement about the possible error of this approximation is correct?",
+      "options": {
+        "A": "The error is exactly 0.001.",
+        "B": "The error is less than 0.0004.",
+        "C": "The error is greater than 0.001.",
+        "D": "The error could be as large as 0.01."
+      },
+      "correct_option": "B",
+      "answer": "The error is less than 0.0004.",
+      "explanation": "For f(x)=√x, f''(x)= -1/(4x^{3/2}). On [49,50], |f''(x)| ≤ 1/(4·49^{3/2}) ≈ 0.000728. Error ≤ (M/2)(Δx)² = (0.000728/2)(1) ≈ 0.000364 < 0.0004. Hence option B is correct. Option A gives a specific value not guaranteed; C and D overstate the possible error.",
+      "difficulty": "medium"
+    }
+  ]
+}

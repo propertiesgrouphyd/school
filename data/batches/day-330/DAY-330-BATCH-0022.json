@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Using differentials, approximate \\(\\sqrt{25.1}\\). Choose the best estimate.",
+      "options": {
+        "A": "5.01",
+        "B": "5.10",
+        "C": "5.001",
+        "D": "5.02"
+      },
+      "correct_option": "A",
+      "answer": "5.01",
+      "explanation": "For \\(f(x)=\\sqrt{x}\\), \\(f'(x)=\\frac{1}{2\\sqrt{x}}\\). At \\(x=25\\), \\(f(25)=5\\) and \\(f'(25)=\\frac{1}{10}=0.1\\). With \\(dx=0.1\\), \\(dy=f'(25)dx=0.1\\times0.1=0.01\\). Hence \\(\\sqrt{25.1}\\approx5+0.01=5.01\\). The other options do not follow from this linear approximation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "A solid sphere has radius 10 cm. If the radius increases to 10.2 cm, use differentials to estimate the increase in its volume. What is the estimated increase?",
+      "options": {
+        "A": "80\\pi \\text{ cm}^3",
+        "B": "40\\pi \\text{ cm}^3",
+        "C": "160\\pi \\text{ cm}^3",
+        "D": "200\\pi \\text{ cm}^3"
+      },
+      "correct_option": "A",
+      "answer": "80\\pi \\text{ cm}^3",
+      "explanation": "Volume \\(V=\\frac{4}{3}\\pi r^3\\). Differential \\(dV=4\\pi r^2 dr\\). At \\(r=10\\) cm and \\(dr=0.2\\) cm, \\(dV=4\\pi(10)^2(0.2)=80\\pi\\) cm³. This linear estimate is the best among the choices. The other values correspond to incorrect multiplications of the formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which statement about using differentials to approximate \\((1.02)^3\\) is incorrect?",
+      "options": {
+        "A": "Set \\(x=1\\) and \\(dx=0.02\\) then compute \\(dy=3x^2dx\\).",
+        "B": "Treat \\(dy\\) as the exact change \\((1.02)^3-1^3\\).",
+        "C": "Use only the linear term of the Taylor expansion.",
+        "D": "Neglect higher‑order terms because \\(dx\\) is small."
+      },
+      "correct_option": "B",
+      "answer": "Treat \\(dy\\) as the exact change \\((1.02)^3-1^3\\).",
+      "explanation": "Differentials give a linear approximation, not the exact change. Statement B claims \\(dy\\) equals the true change, which is false. Statements A, C and D correctly describe the differential method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using linear approximation at \\(x=0.3\\), estimate \\(\\sin 0.31\\). Which of the following is a valid upper bound for the absolute error of this approximation?",
+      "options": {
+        "A": "\\(1.5\\times10^{-5}\\)",
+        "B": "\\(1\\times10^{-3}\\)",
+        "C": "\\(1\\times10^{-2}\\)",
+        "D": "\\(1\\times10^{-1}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(1.5\\times10^{-5}\\)",
+      "explanation": "For \\(f(x)=\\sin x\\), the remainder after linear term satisfies \\(|R_2|\\le \\frac{M}{2}|dx|^2\\) where \\(M=\\max|f''|\\) on the interval. \\(f''(x)=-\\sin x\\), so \\(M\\le \\sin0.31\\approx0.306\\). With \\(dx=0.01\\), \\(|R_2|\\le \\frac{0.306}{2}(0.01)^2\\approx1.5\\times10^{-5}\\). Hence option A is the correct bound.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For \\(f(x)=e^x\\) at \\(x=0\\) with \\(dx=0.05\\), the differential gives \\(dy=0.05\\). The actual change is \\(\\Delta y=e^{0.05}-1\\approx0.05127\\). Which statement best describes the relationship between \\(dy\\) and \\(\\Delta y\\)?",
+      "options": {
+        "A": "\\(dy\\) overestimates \\(\\Delta y\\).",
+        "B": "\\(dy\\) underestimates \\(\\Delta y\\).",
+        "C": "\\(dy\\) equals \\(\\Delta y\\).",
+        "D": "\\(dy\\) is unrelated to \\(\\Delta y\\)."
+      },
+      "correct_option": "B",
+      "answer": "\\(dy\\) underestimates \\(\\Delta y\\).",
+      "explanation": "Because \\(e^x\\) is convex, its tangent line lies below the curve for \\(x>0\\). Thus the linear differential \\(dy\\) is smaller than the true increase \\(\\Delta y\\). Option B correctly captures this; the other options are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "Using differentials, find an approximate value of \\(\\ln 1.07\\).",
+      "options": {
+        "A": "0.07",
+        "B": "0.0693",
+        "C": "0.071",
+        "D": "0.0695"
+      },
+      "correct_option": "A",
+      "answer": "0.07",
+      "explanation": "For \\(y=\\ln x\\), \\(dy=\\frac{1}{x}dx\\). At \\(x=1\\), \\(dx=0.07\\), so \\(dy=1\\times0.07=0.07\\). Hence \\(\\ln1.07\\approx0.07\\). The other options are close but arise from using higher‑order terms or rounding; the differential method yields 0.07.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "In the context of linear approximation, the differential \\(dy\\) represents:",
+      "options": {
+        "A": "The exact change in the function value",
+        "B": "The linear (first‑order) approximation to the change in the function value",
+        "C": "The second derivative of the function",
+        "D": "A constant independent of \\(dx\\)"
+      },
+      "correct_option": "B",
+      "answer": "The linear (first‑order) approximation to the change in the function value",
+      "explanation": "Differential \\(dy=f'(a)dx\\) gives the first‑order term of the Taylor expansion, i.e., the best linear estimate of the actual change \\(\\Delta y\\). It is not the exact change (A), nor a second derivative (C), nor a constant (D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Which expression gives the upper bound for the error when a function \\(f\\) is approximated linearly at \\(a\\) for a point \\(x\\)?",
+      "options": {
+        "A": "\\(\\frac{|f''(c)|}{2}(x-a)^2\\) for some \\(c\\) between \\(a\\) and \\(x\\)",
+        "B": "\\(|f'(c)|(x-a)\\) for some \\(c\\) between \\(a\\) and \\(x\\)",
+        "C": "\\(\\frac{|f'''(c)|}{6}(x-a)^3\\) for some \\(c\\) between \\(a\\) and \\(x\\)",
+        "D": "\\(|f(a)|\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\frac{|f''(c)|}{2}(x-a)^2\\) for some \\(c\\) between \\(a\\) and \\(x\\)",
+      "explanation": "The remainder term of the Taylor series after the linear term is bounded by \\(\\frac{M}{2}|x-a|^2\\) where \\(M=\\max_{c\\in[a,x]}|f''(c)|\\). Hence option A correctly states the error bound. Options B and C correspond to first‑order and third‑order remainders, respectively, and D is unrelated.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following correctly defines a differential and distinguishes it from a derivative?",
+      "options": {
+        "A": "Differential dy = f'(x)dx, while the derivative is the limit of Δy/Δx as Δx→0",
+        "B": "Differential and derivative are two names for the same concept",
+        "C": "Differential is the integral of the function, whereas the derivative is its slope",
+        "D": "Differential is the second derivative of the function"
+      },
+      "correct_option": "A",
+      "answer": "Differential dy = f'(x)dx, while the derivative is the limit of Δy/Δx as Δx→0",
+      "explanation": "A differential dy is defined as f'(x)dx, representing an infinitesimal change in y corresponding to an infinitesimal change dx. The derivative, on the other hand, is the limit of the ratio Δy/Δx as Δx approaches zero. Options B, C and D confuse the concepts, making A the only correct definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = x³, estimate the change in y when x increases from 2.0 to 2.1 using differentials.",
+      "options": {
+        "A": "1.2",
+        "B": "1.0",
+        "C": "0.6",
+        "D": "2.4"
+      },
+      "correct_option": "A",
+      "answer": "1.2",
+      "explanation": "For y = x³, dy = 3x²dx. At x = 2, dx = 0.1, so dy = 3·(2)²·0.1 = 3·4·0.1 = 1.2. This differential gives the estimated change in y. The other options result from incorrect calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Use differential approximation to estimate √50, taking the base point at x = 49.",
+      "options": {
+        "A": "7.07 (approximately)",
+        "B": "7.14 (approximately)",
+        "C": "7.00",
+        "D": "7.10 (approximately)"
+      },
+      "correct_option": "A",
+      "answer": "7.07 (approximately)",
+      "explanation": "Let f(x)=√x. f'(x)=1/(2√x). At x=49, f(49)=7 and f'(49)=1/(2·7)=1/14≈0.0714. With dx=1, dy≈0.0714, so √50≈7+0.0714≈7.07. The other options use incorrect derivative values or neglect the differential term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "Using linear approximation, estimate sin 0.31 (radians) from the known value sin 0.30, and state the absolute error of this approximation (to 5 decimal places).",
+      "options": {
+        "A": "Error ≈ 0.00046",
+        "B": "Error ≈ 0.0046",
+        "C": "Error ≈ 0.046",
+        "D": "Error ≈ 0.00005"
+      },
+      "correct_option": "A",
+      "answer": "Error ≈ 0.00046",
+      "explanation": "sin 0.30≈0.29552, cos 0.30≈0.95534. Linear approximation: sin 0.31≈0.29552+0.95534·0.01≈0.30507. Actual sin 0.31≈0.30553. Absolute error ≈|0.30553‑0.30507|≈0.00046. Options B‑D are off by an order of magnitude.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "Which of the following statements about the differential dy is FALSE?",
+      "options": {
+        "A": "dy = f'(x)dx",
+        "B": "dy approximates the actual change Δy when dx is small",
+        "C": "dy is the exact change in the function value y",
+        "D": "dy depends on the chosen increment dx"
+      },
+      "correct_option": "C",
+      "answer": "dy is the exact change in the function value y",
+      "explanation": "dy = f'(x)dx gives an approximation of the actual change Δy; it is not exact unless the function is linear. Therefore statement C is false. Statements A, B, and D correctly describe the differential.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "For the function f(x)=eˣ, which of the following best estimates the change in f when x increases from 1.00 to 1.05?",
+      "options": {
+        "A": "≈0.136",
+        "B": "≈0.050",
+        "C": "≈0.100",
+        "D": "≈0.200"
+      },
+      "correct_option": "A",
+      "answer": "≈0.136",
+      "explanation": "f'(x)=eˣ. At x=1, f'(1)=e≈2.718. With dx=0.05, dy≈f'(1)·dx≈2.718·0.05≈0.1359≈0.136. The other options ignore the factor e or use incorrect dx values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "Which statement correctly compares differential approximation with tangent‑line approximation for a function f at a point a?",
+      "options": {
+        "A": "Both give the same linear expression for f(x) near a",
+        "B": "The differential gives the change Δf, while the tangent line gives an approximation to the function value itself",
+        "C": "The tangent‑line approximation is a second‑order (quadratic) approximation, whereas the differential is first‑order",
+        "D": "Differential approximation is exact for all x, while the tangent line is only approximate"
+      },
+      "correct_option": "B",
+      "answer": "The differential gives the change Δf, while the tangent line gives an approximation to the function value itself",
+      "explanation": "A differential dy = f'(a)dx estimates the change in the function, whereas the tangent line y = f(a)+f'(a)(x‑a) estimates the function’s value near a. Option A is misleading because the tangent line includes the constant term f(a). Options C and D are incorrect about the order of approximation and exactness.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "For f(x)=ln x, using linear approximation at x=2 to estimate f(2.02), what is the maximum possible absolute error? (Take the bound from the second derivative.)",
+      "options": {
+        "A": "5×10⁻⁵",
+        "B": "5×10⁻⁴",
+        "C": "5×10⁻³",
+        "D": "5×10⁻²"
+      },
+      "correct_option": "A",
+      "answer": "5×10⁻⁵",
+      "explanation": "f'(x)=1/x, f''(x)=‑1/x². On [2,2.02], |f''(x)| ≤ 1/4 = 0.25. Error ≤ (M/2)(Δx)² = (0.25/2)(0.02)² = 0.125·0.0004 = 0.00005 = 5×10⁻⁵. The other options overestimate the bound.",
+      "difficulty": "hard"
+    }
+  ]
+}
