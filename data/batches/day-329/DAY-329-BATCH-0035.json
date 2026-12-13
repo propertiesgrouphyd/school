@@ -1,0 +1,150 @@
+{
+  "day": 329,
+  "batch_id": "DAY-329-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "Given the function f(x)=x^4-3x^3+2x^2, what is the third derivative f'''(x)?",
+      "options": {
+        "A": "24x-18",
+        "B": "12x-9",
+        "C": "24x+18",
+        "D": "12x+9"
+      },
+      "correct_option": "A",
+      "answer": "24x-18",
+      "explanation": "First differentiate: f'(x)=4x^3-9x^2+4x. Second differentiate: f''(x)=12x^2-18x+4. Third differentiate: f'''(x)=24x-18. Hence option A is correct; the other options are results of incorrect multiplication or sign errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "A particle moves along a line with position s(t)=5t^3-15t^2+20t (in metres). What does the second derivative s''(2) represent at t=2 seconds?",
+      "options": {
+        "A": "The instantaneous velocity at t=2 s",
+        "B": "The instantaneous acceleration at t=2 s",
+        "C": "The jerk (rate of change of acceleration) at t=2 s",
+        "D": "The total displacement up to t=2 s"
+      },
+      "correct_option": "B",
+      "answer": "The instantaneous acceleration at t=2 s",
+      "explanation": "s'(t)=15t^2-30t+20 is velocity; s''(t)=30t-30 is acceleration. At t=2, s''(2)=30(2)-30=30 m/s^2, which is the instantaneous acceleration. The other options describe different quantities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "If f(x)=sin x, what is the second derivative f''(x)?",
+      "options": {
+        "A": "-sin x",
+        "B": "cos x",
+        "C": "sin x",
+        "D": "-cos x"
+      },
+      "correct_option": "A",
+      "answer": "-sin x",
+      "explanation": "The first derivative of sin x is cos x. Differentiating again gives f''(x) = -sin x. Many mistakenly think the second derivative returns the original function, but it actually introduces a negative sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "For f(x)=e^{3x}, what is the fourth derivative f^{(4)}(x)?",
+      "options": {
+        "A": "81e^{3x}",
+        "B": "27e^{3x}",
+        "C": "9e^{3x}",
+        "D": "3e^{3x}"
+      },
+      "correct_option": "A",
+      "answer": "81e^{3x}",
+      "explanation": "Each differentiation multiplies the exponential by the inner derivative 3. Thus f' =3e^{3x}, f'' =9e^{3x}, f''' =27e^{3x}, f^{(4)} =81e^{3x}. Option A follows this pattern; the others correspond to fewer differentiations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "Which of the following statements about the sign of the second derivative and the shape of the graph is correct?",
+      "options": {
+        "A": "If f''(x)>0, the graph is concave down",
+        "B": "If f''(x)<0, the graph is concave up",
+        "C": "If f''(x)>0, the graph is concave up",
+        "D": "If f''(x)=0, the graph must have an inflection point"
+      },
+      "correct_option": "C",
+      "answer": "If f''(x)>0, the graph is concave up",
+      "explanation": "A positive second derivative indicates the function is curving upward (concave up). Option C states this correctly. Options A and B reverse the relationship, and while f''=0 can indicate a possible inflection, it is not guaranteed, making D inaccurate.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate second derivatives",
+      "question": "Let f(x)=\\ln(x^{2}+1). Find f''(1).",
+      "options": {
+        "A": "0",
+        "B": "\\frac{1}{2}",
+        "C": "-\\frac{1}{2}",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "First derivative: f'(x)=\\frac{2x}{x^{2}+1}. Second derivative: f''(x)=\\frac{2(1-x^{2})}{(x^{2}+1)^{2}}. Substituting x=1 gives f''(1)=\\frac{2(1-1)}{(1+1)^{2}}=0. Hence option A is correct; the other values arise from arithmetic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Calculate higher derivatives",
+      "question": "What is the definition of the nth derivative of a function?",
+      "options": {
+        "A": "The function obtained after differentiating the original function n times",
+        "B": "The integral of the original function taken n times",
+        "C": "The limit of the function as x approaches n",
+        "D": "The value of the function at x=n"
+      },
+      "correct_option": "A",
+      "answer": "The function obtained after differentiating the original function n times",
+      "explanation": "The nth derivative is produced by applying the differentiation operation repeatedly n times. Options B, C, and D describe unrelated concepts (integration, limits, and evaluation).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72-1",
+      "learning_unit_id": "LU-01409",
+      "learning_point": "Interpret second derivative in applications",
+      "question": "In kinematics, if the second derivative of displacement with respect to time is positive, what does this indicate about the object's motion?",
+      "options": {
+        "A": "The object moves with constant speed",
+        "B": "The object is accelerating in the positive direction",
+        "C": "The object is decelerating",
+        "D": "The object is at rest"
+      },
+      "correct_option": "B",
+      "answer": "The object is accelerating in the positive direction",
+      "explanation": "A positive second derivative of displacement (i.e., positive acceleration) means the object's velocity is increasing in the positive direction. Constant speed would give zero acceleration, deceleration would be negative acceleration, and being at rest does not imply a positive second derivative.",
+      "difficulty": "easy"
+    }
+  ]
+}
