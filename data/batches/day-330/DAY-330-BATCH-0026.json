@@ -1,0 +1,78 @@
+{
+  "day": 330,
+  "batch_id": "DAY-330-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Understand differentials",
+      "question": "For a differentiable function y = f(x), which statement about the differential dy is correct?",
+      "options": {
+        "A": "dy equals the actual change Δy for any finite change in x.",
+        "B": "dy is defined as f'(x)·dx and approximates Δy only when dx is very small.",
+        "C": "dy is independent of the choice of dx.",
+        "D": "dy can be used to compute exact values of the function at any point."
+      },
+      "correct_option": "B",
+      "answer": "dy is defined as f'(x)·dx and approximates Δy only when dx is very small.",
+      "explanation": "The differential dy is defined by dy = f'(x)·dx. It serves as a linear approximation of the actual change Δy = f(x+dx) - f(x) and becomes accurate only when the increment dx is infinitesimally small. Therefore option B correctly describes the nature of dy, while the other options misstate its relationship to Δy or its dependence on dx.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Estimate small changes",
+      "question": "If y = √x, estimate the change in y when x increases from 16 to 16.5 using differentials.",
+      "options": {
+        "A": "0.03125",
+        "B": "0.0625",
+        "C": "0.125",
+        "D": "0.25"
+      },
+      "correct_option": "B",
+      "answer": "0.0625",
+      "explanation": "For y = √x, dy = (1/(2√x))·dx. At x = 16, √x = 4, so dy = (1/(2·4))·0.5 = (1/8)·0.5 = 0.0625. This is the estimated increase in y. Options A, C, and D are incorrect because they result from mis‑applying the derivative or using the wrong dx.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Use differential approximation",
+      "question": "For f(x) = sin x, at x = 0.1 rad, compare the actual change Δf = f(0.1) – f(0) with the differential approximation dy = f'(0)·dx. Which statement is true?",
+      "options": {
+        "A": "The differential approximation overestimates the actual change.",
+        "B": "The differential approximation underestimates the actual change.",
+        "C": "The differential approximation equals the actual change.",
+        "D": "The differential approximation gives a negative value while the actual change is positive."
+      },
+      "correct_option": "A",
+      "answer": "The differential approximation overestimates the actual change.",
+      "explanation": "f'(0) = cos0 = 1, so dy = 1·0.1 = 0.1. The actual change is Δf = sin0.1 ≈ 0.0998334, slightly less than 0.1. Hence the linear (differential) approximation is a little larger than the true change, i.e., it overestimates. Options B, C, and D contradict the computed values.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01414",
+      "learning_point": "Solve error-estimation problems",
+      "question": "The radius of a sphere is measured as r = 10 cm with a possible absolute error of at most 0.2 cm. Using differentials, what is the maximum possible absolute error in the volume V = (4/3)πr³?",
+      "options": {
+        "A": "40π cm³",
+        "B": "80π cm³",
+        "C": "120π cm³",
+        "D": "160π cm³"
+      },
+      "correct_option": "B",
+      "answer": "80π cm³",
+      "explanation": "For V = (4/3)πr³, the differential dV = 4πr² dr. Substituting r = 10 cm and dr = 0.2 cm gives dV = 4π·(10)²·0.2 = 4π·100·0.2 = 80π cm³. This represents the maximum possible absolute error in volume. Options A, C, and D arise from incorrect multiplication or omission of the factor 4π.",
+      "difficulty": "hard"
+    }
+  ]
+}
