@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements correctly expresses the Fundamental Theorem of Calculus (Part I) for a continuous function f on [a, b]?",
+      "options": {
+        "A": "If F(x)=∫_a^x f(t) dt, then F'(x)=f(x) for every x in [a, b].",
+        "B": "If F(x)=∫_a^x f(t) dt, then ∫_a^b f(t) dt = F(b) - F(a).",
+        "C": "The derivative of any antiderivative of f equals f.",
+        "D": "The integral of f over [a, b] equals the product of its maximum value and (b-a)."
+      },
+      "correct_option": "A",
+      "answer": "If F(x)=∫_a^x f(t) dt, then F'(x)=f(x) for every x in [a, b].",
+      "explanation": "The Fundamental Theorem of Calculus (Part I) states that if f is continuous on [a, b] and F(x)=∫_a^x f(t) dt, then F is differentiable and F'(x)=f(x). Option A captures this exact relationship. Option B describes Part II of the theorem, while C is vague and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let G(x)=∫_0^{x^2} sin t \\;dt. What is G'(x)?",
+      "options": {
+        "A": "2x \\;sin(x^2)",
+        "B": "sin(x^2)",
+        "C": "2x \\;cos(x^2)",
+        "D": "cos(x^2)"
+      },
+      "correct_option": "A",
+      "answer": "2x \\;sin(x^2)",
+      "explanation": "By the Fundamental Theorem of Calculus, d/dx ∫_0^{u(x)} sin t dt = sin(u(x))·u'(x). Here u(x)=x^2, so u'(x)=2x. Hence G'(x)=2x·sin(x^2). Options B, C, D miss either the chain rule factor or use the wrong trigonometric function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which of the following is the correct antiderivative to evaluate \\(\\int 3x^2\\,dx\\)?",
+      "options": {
+        "A": "x^3 + C",
+        "B": "3x + C",
+        "C": "(3/2)x^2 + C",
+        "D": "x^3/3 + C"
+      },
+      "correct_option": "A",
+      "answer": "x^3 + C",
+      "explanation": "Integrating 3x^2 gives (3·x^3)/3 = x^3 plus the constant of integration C. Option A is therefore correct. Options B and C are results of incorrect power rules, and D is the antiderivative of x^2, not 3x^2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "A particle moves with velocity \\(v(t)=4t^2\\) m/s. Which integral correctly gives the total distance traveled from \\(t=0\\) to \\(t=3\\) seconds, and what does it represent?",
+      "options": {
+        "A": "∫_0^3 4t^2 dt, which equals the area under the velocity‑time graph and gives the displacement.",
+        "B": "∫_0^3 4t^2 dt, which equals the area under the velocity‑time graph and gives the total distance traveled.",
+        "C": "∫_0^3 (4t^2)^2 dt, which gives the kinetic energy of the particle.",
+        "D": "∫_0^3 4t dt, which gives the average velocity over the interval."
+      },
+      "correct_option": "B",
+      "answer": "∫_0^3 4t^2 dt, which equals the area under the velocity‑time graph and gives the total distance traveled.",
+      "explanation": "When velocity is non‑negative, the integral of velocity over time equals the total distance (which coincides with displacement). Option B states this correctly. Option A is partially correct but mentions displacement; while numerically equal here, the wording focuses on distance. Options C and D describe unrelated quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Given \\(F(x)=\\int_2^x t^3\\,dt\\), find \\(F'(3)\\).",
+      "options": {
+        "A": "27",
+        "B": "81",
+        "C": "9",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "27",
+      "explanation": "By the Fundamental Theorem of Calculus, F'(x)=x^3. Substituting x=3 gives 3^3=27. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "A car’s distance from the start at time \\(t\\) (in hours) is \\(s(t)=\\int_0^t (4\\tau+1)\\,d\\tau\\) km. What is the car’s instantaneous speed at \\(t=5\\) hours?",
+      "options": {
+        "A": "21 km/h",
+        "B": "20 km/h",
+        "C": "19 km/h",
+        "D": "22 km/h"
+      },
+      "correct_option": "A",
+      "answer": "21 km/h",
+      "explanation": "Differentiating s(t) gives the integrand evaluated at t: s'(t)=4t+1. At t=5, s'(5)=4·5+1=21 km/h. Options B‑D arise from mis‑applying the derivative or arithmetic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Evaluate \\(\\int_0^2 x\\,dx\\). Which statement is correct?",
+      "options": {
+        "A": "The integral equals 4 because \\(\\int x\\,dx = x^2\\) evaluated from 0 to 2.",
+        "B": "The integral equals 2 because the average value of x on [0,2] is 1.",
+        "C": "The integral equals 2 because \\(\\int_0^2 x\\,dx = \\frac{1}{2}x^2\\big|_0^2 = 2\\).",
+        "D": "The integral cannot be evaluated without knowing the antiderivative."
+      },
+      "correct_option": "C",
+      "answer": "The integral equals 2 because \\(\\int_0^2 x\\,dx = \\frac{1}{2}x^2\\big|_0^2 = 2\\).",
+      "explanation": "The correct antiderivative of x is (1/2)x^2. Evaluating from 0 to 2 gives (1/2)(4)‑0 = 2. Option A forgets the 1/2 factor, leading to 4. Option B gives the average value, not the integral. Option D is false because the antiderivative is known.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "If \\(A(x)=\\int_0^x f(t)\\,dt\\), which statement about the relationship between \\(A(x)\\) and \\(f(x)\\) is always true (assuming f is continuous)?",
+      "options": {
+        "A": "A'(x)=f(x) for all x where f is continuous.",
+        "B": "A(x)=f(x) for all x.",
+        "C": "A'(x)=\\int_0^x f(t)\\,dt.",
+        "D": "A(x) is always increasing regardless of the sign of f(x)."
+      },
+      "correct_option": "A",
+      "answer": "A'(x)=f(x) for all x where f is continuous.",
+      "explanation": "By the Fundamental Theorem of Calculus, the derivative of the accumulation function A(x) equals the original integrand f(x) wherever f is continuous. Option B confuses the function with its integral, C repeats the definition of A, and D is false when f takes negative values.",
+      "difficulty": "medium"
+    }
+  ]
+}

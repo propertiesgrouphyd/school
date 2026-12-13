@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "If \\(F(x)=\\int_{0}^{x} (t^{2}+1)\\,dt\\), what is \\(F'(x)\\)?",
+      "options": {
+        "A": "x^{2}+1",
+        "B": "2x",
+        "C": "\\frac{x^{2}+1}{x}",
+        "D": "\\frac{x^{3}}{3}+x"
+      },
+      "correct_option": "A",
+      "answer": "x^{2}+1",
+      "explanation": "By the Fundamental Theorem of Calculus Part 1, if \\(F(x)=\\int_{a}^{x} f(t)dt\\) and \\(f\\) is continuous, then \\(F'(x)=f(x)\\). Here \\(f(t)=t^{2}+1\\), so \\(F'(x)=x^{2}+1\\). The other options are unrelated derivatives or algebraic manipulations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(G(x)=\\int_{2}^{x^{2}} \\sin t\\,dt\\). Find \\(\\dfrac{dG}{dx}\\) at \\(x=1\\).",
+      "options": {
+        "A": "2\\sin 1",
+        "B": "\\sin 1",
+        "C": "2\\cos 1",
+        "D": "\\cos 1"
+      },
+      "correct_option": "A",
+      "answer": "2\\sin 1",
+      "explanation": "Using the chain rule with the Fundamental Theorem: \\(G'(x)=\\sin(x^{2})\\cdot 2x\\). At \\(x=1\\), \\(G'(1)=2\\sin(1)\\). The other choices miss the factor \\(2x\\) or replace sine with cosine.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "What is the exact value of \\(\\displaystyle\\int_{0}^{2} 3x^{2}\\,dx\\)?",
+      "options": {
+        "A": "8",
+        "B": "12",
+        "C": "16",
+        "D": "24"
+      },
+      "correct_option": "A",
+      "answer": "8",
+      "explanation": "An antiderivative of \\(3x^{2}\\) is \\(x^{3}\\). Evaluating from 0 to 2 gives \\(2^{3}-0^{3}=8\\). Options B, C, D result from incorrect multiplication or power errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The function \\(A(x)=\\int_{0}^{x}\\sqrt{t}\\,dt\\) gives the area under \\(y=\\sqrt{t}\\) from 0 to \\(x\\). What is \\(A(4)\\)?",
+      "options": {
+        "A": "\\frac{8}{3}",
+        "B": "\\frac{16}{3}",
+        "C": "4",
+        "D": "12"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{16}{3}",
+      "explanation": "\\(\\int_{0}^{4} t^{1/2}dt = \\left[\\frac{2}{3}t^{3/2}\\right]_{0}^{4}=\\frac{2}{3}\\cdot 4^{3/2}=\\frac{2}{3}\\cdot 8=\\frac{16}{3}\\). The other options arise from arithmetic mistakes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which statement correctly distinguishes the two parts of the Fundamental Theorem of Calculus?",
+      "options": {
+        "A": "Part 1 gives the derivative of an integral function; Part 2 evaluates a definite integral using an antiderivative.",
+        "B": "Part 1 evaluates a definite integral; Part 2 gives the derivative of an integral function.",
+        "C": "Both parts state the same relationship between differentiation and integration.",
+        "D": "Part 1 applies only to continuous functions, while Part 2 applies only to differentiable functions."
+      },
+      "correct_option": "A",
+      "answer": "Part 1 gives the derivative of an integral function; Part 2 evaluates a definite integral using an antiderivative.",
+      "explanation": "FTC Part 1: If \\(F(x)=\\int_{a}^{x}f(t)dt\\) then \\(F'(x)=f(x)\\). FTC Part 2: If \\(F\\) is an antiderivative of \\(f\\), then \\(\\int_{a}^{b}f(x)dx = F(b)-F(a)\\). Option A captures this distinction; the others mix up the roles or add incorrect conditions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(H(x)=\\int_{\\sin x}^{x^{2}} e^{t^{2}}\\,dt\\). Find \\(H'\\bigl(\\frac{\\pi}{2}\\bigr)\\).",
+      "options": {
+        "A": "\\pi\\,e^{(\\pi/2)^{4}}",
+        "B": "\\pi\\,e^{\\pi^{2}/4}",
+        "C": "e^{(\\pi/2)^{4}}",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "\\pi\\,e^{(\\pi/2)^{4}}",
+      "explanation": "Differentiate using FTC and chain rule: \\(H'(x)=e^{(x^{2})^{2}}\\cdot2x - e^{(\\sin x)^{2}}\\cos x\\). At \\(x=\\pi/2\\), \\(\\sin(\\pi/2)=1\\) and \\(\\cos(\\pi/2)=0\\), so \\(H'(\\pi/2)=2(\\pi/2) e^{(\\pi/2)^{4}}=\\pi e^{(\\pi/2)^{4}}\\). Options B, C, D miss the correct exponent or the factor \\(\\pi\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "What is the indefinite integral \\(\\displaystyle\\int 5x^{4}\\,dx\\)?",
+      "options": {
+        "A": "x^{5}+C",
+        "B": "\\frac{x^{5}}{5}+C",
+        "C": "x^{5}+5C",
+        "D": "\\frac{5}{5}x^{5}+C"
+      },
+      "correct_option": "A",
+      "answer": "x^{5}+C",
+      "explanation": "Integrating \\(5x^{4}\\) gives \\(5\\cdot\\frac{x^{5}}{5}=x^{5}\\). Hence the antiderivative is \\(x^{5}+C\\). Options B and D incorrectly divide by 5; option C adds an unnecessary constant multiple.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "The definite integral \\(\\displaystyle\\int_{a}^{b} f(x)\\,dx\\) represents:",
+      "options": {
+        "A": "The net area between the curve \\(y=f(x)\\) and the \\(x\\)-axis from \\(a\\) to \\(b\\).",
+        "B": "The average value of \\(f(x)\\) on \\([a,b]\\).",
+        "C": "The slope of the tangent to \\(f(x)\\) at \\(x=a\\).",
+        "D": "The length of the curve \\(y=f(x)\\) from \\(a\\) to \\(b\\)."
+      },
+      "correct_option": "A",
+      "answer": "The net area between the curve \\(y=f(x)\\) and the \\(x\\)-axis from \\(a\\) to \\(b\\).",
+      "explanation": "By definition, a definite integral gives the signed (net) area under the graph of \\(f\\) between the limits. Option B describes the average value formula \\(\\frac{1}{b-a}\\int_a^b f(x)dx\\). Options C and D refer to different concepts (derivative and arc length).",
+      "difficulty": "easy"
+    }
+  ]
+}

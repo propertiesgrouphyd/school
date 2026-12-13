@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements about the Fundamental Theorem of Calculus (FTC) is NOT true?",
+      "options": {
+        "A": "If F is an antiderivative of f on [a,b], then \\(\\int_a^b f(x)dx = F(b)-F(a)\\).",
+        "B": "For G(x)=\\(\\int_a^x f(t)dt\\), the derivative is G'(x)=f(x) for all x in [a,b].",
+        "C": "The FTC holds even if f is discontinuous at a finite number of points in [a,b].",
+        "D": "The FTC provides a method to compute definite integrals using antiderivatives."
+      },
+      "correct_option": "C",
+      "answer": "The FTC holds even if f is discontinuous at a finite number of points in [a,b].",
+      "explanation": "Statement C is false because the FTC requires the integrand to be continuous (or at least integrable and continuous at the point of differentiation). Statements A, B and D correctly describe the FTC. Hence option C is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(F(x)=\\int_{2}^{x} (3t^{2}-4)\\,dt\\). What is \\(F'(x)\\)?",
+      "options": {
+        "A": "3x^{2}-4",
+        "B": "3x^{2}+4",
+        "C": "6x-4",
+        "D": "3x-4"
+      },
+      "correct_option": "A",
+      "answer": "3x^{2}-4",
+      "explanation": "By the Fundamental Theorem of Calculus, the derivative of an integral with variable upper limit equals the integrand evaluated at that limit. Hence \\(F'(x)=3x^{2}-4\\). The other options either change the sign or omit the correct coefficient.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Consider the integral \\(I=\\int_{0}^{2} (4x^{3}-6x)\\,dx\\). Which statement correctly compares the use of antiderivatives with direct evaluation?",
+      "options": {
+        "A": "Using the antiderivative \\(F(x)=x^{4}-3x^{2}\\), we obtain \\(I=F(2)-F(0)=(16-12)-0=4\\).",
+        "B": "Using the antiderivative gives \\(I=F(2)-F(0)=(16+12)-0=28\\), which is incorrect.",
+        "C": "Direct evaluation via Riemann sums yields \\(I=4\\), the same as the antiderivative method, but the antiderivative method is slower.",
+        "D": "The antiderivative method cannot be applied because the integrand is not continuous on \\([0,2]\\)."
+      },
+      "correct_option": "A",
+      "answer": "Using the antiderivative \\(F(x)=x^{4}-3x^{2}\\), we obtain \\(I=F(2)-F(0)=(16-12)-0=4\\).",
+      "explanation": "The integrand \\(4x^{3}-6x\\) is continuous, so the FTC applies. The antiderivative is \\(F(x)=x^{4}-3x^{2}\\). Evaluating gives \\(F(2)=16-12=4\\) and \\(F(0)=0\\); thus \\(I=4\\). Options B, C, and D contain incorrect calculations or false statements.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "Define \\(G(x)=\\int_{1}^{x} (t^{2}-4)\\,dt\\). Which of the following statements about \\(G\\) at \\(x=3\\) is true?",
+      "options": {
+        "A": "\\(G(3)=\\frac{2}{3}\\) and \\(G'(3)=5\\).",
+        "B": "\\(G(3)=5\\) and \\(G'(3)=\\frac{2}{3}\\).",
+        "C": "\\(G(3)=0\\) and \\(G'(3)=5\\).",
+        "D": "\\(G(3)=\\frac{2}{3}\\) and \\(G'(3)=3\\)."
+      },
+      "correct_option": "A",
+      "answer": "\\(G(3)=\\frac{2}{3}\\) and \\(G'(3)=5\\).",
+      "explanation": "First compute \\(G(3)=\\int_{1}^{3}(t^{2}-4)dt=[\\tfrac{t^{3}}{3}-4t]_{1}^{3}=\\left(9-12\\right)-\\left(\\tfrac13-4\\right)= -3-(-\\tfrac{11}{3})=\\tfrac{2}{3}.\\) By the FTC, \\(G'(x)=x^{2}-4\\); thus \\(G'(3)=9-4=5\\). Only option A satisfies both results. The other options mix up the values.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "The Fundamental Theorem of Calculus establishes a connection between which two major concepts in calculus?",
+      "options": {
+        "A": "Limits and continuity",
+        "B": "Differentiation and integration",
+        "C": "Series and sequences",
+        "D": "Probability and statistics"
+      },
+      "correct_option": "B",
+      "answer": "Differentiation and integration",
+      "explanation": "The FTC shows that differentiation and integration are inverse processes: the derivative of an integral function returns the original integrand, and a definite integral can be evaluated using antiderivatives. The other pairs are unrelated to the FTC.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "If \\(H(x)=\\int_{0}^{x^{2}} \\sin t\\,dt\\), what is \\(H'(x)\\)?",
+      "options": {
+        "A": "2x\\,\\sin(x^{2})",
+        "B": "\\sin(x^{2})",
+        "C": "2x\\,\\cos(x^{2})",
+        "D": "\\cos(x^{2})"
+      },
+      "correct_option": "A",
+      "answer": "2x\\,\\sin(x^{2})",
+      "explanation": "By the FTC, \\(\\frac{d}{dx}\\int_{0}^{u(x)}\\sin t\\,dt = \\sin(u(x))\\cdot u'(x)\\). Here \\(u(x)=x^{2}\\) and \\(u'(x)=2x\\), so \\(H'(x)=2x\\sin(x^{2})\\). The other options miss the chain‑rule factor or use the wrong trigonometric function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which statement correctly distinguishes an indefinite integral from an antiderivative?",
+      "options": {
+        "A": "An indefinite integral of \\(f(x)\\) is a family of functions \\(F(x)+C\\), while an antiderivative is a single specific function \\(F(x)\\) such that \\(F'(x)=f(x)\\).",
+        "B": "An indefinite integral gives the area under the curve, whereas an antiderivative gives the slope of the curve.",
+        "C": "An indefinite integral exists only for continuous functions, while an antiderivative exists for any function.",
+        "D": "There is no difference; the terms are synonymous."
+      },
+      "correct_option": "A",
+      "answer": "An indefinite integral of \\(f(x)\\) is a family of functions \\(F(x)+C\\), while an antiderivative is a single specific function \\(F(x)\\) such that \\(F'(x)=f(x)\\).",
+      "explanation": "The indefinite integral denotes the set of all antiderivatives, expressed as \\(F(x)+C\\). An antiderivative refers to any particular function \\(F\\) whose derivative equals \\(f\\). Options B, C, and D misrepresent the relationship.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "A tank is being filled at a rate \\(r(t)=4t^{3}\\) liters per hour, where \\(t\\) is in hours. The total volume of water in the tank after 2 hours is given by which integral and what is its value?",
+      "options": {
+        "A": "\\(\\int_{0}^{2}4t^{3}dt = 8\\) liters",
+        "B": "\\(\\int_{0}^{2}4t^{3}dt = 16\\) liters",
+        "C": "\\(\\int_{0}^{2}4t^{3}dt = 32\\) liters",
+        "D": "\\(\\int_{0}^{2}4t^{3}dt = 64\\) liters"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int_{0}^{2}4t^{3}dt = 16\\) liters",
+      "explanation": "Integrating the rate gives the accumulated volume: \\(\\int_{0}^{2}4t^{3}dt = [t^{4}]_{0}^{2}=2^{4}=16\\) liters. Option B reflects the correct computation; the other options result from arithmetic errors.",
+      "difficulty": "easy"
+    }
+  ]
+}

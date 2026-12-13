@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Which of the following statements correctly describes both parts of the Fundamental Theorem of Calculus?",
+      "options": {
+        "A": "It states that the derivative of the integral of a continuous function f from a to x equals f(x), and that the definite integral of f from a to b equals an antiderivative evaluated at b minus the antiderivative evaluated at a.",
+        "B": "It states that every continuous function possesses an antiderivative.",
+        "C": "It states that the integral of a derivative always returns the original function without any constant of integration.",
+        "D": "It states that differentiation and integration are unrelated processes."
+      },
+      "correct_option": "A",
+      "answer": "It states that the derivative of the integral of a continuous function f from a to x equals f(x), and that the definite integral of f from a to b equals an antiderivative evaluated at b minus the antiderivative evaluated at a.",
+      "explanation": "Part 1 of the Fundamental Theorem says that if F(x)=∫_a^x f(t)dt, then F'(x)=f(x). Part 2 says that if F is any antiderivative of f, then ∫_a^b f(t)dt = F(b)-F(a). Option A captures both statements accurately; the other options either omit conditions or are false.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(F(x)=\\int_{2}^{x^{2}} \\sin t\\,dt\\). What is \\(F'(x)\\)?",
+      "options": {
+        "A": "2x\\,\\sin(x^{2})",
+        "B": "\\sin(2x)",
+        "C": "\\cos(x^{2})",
+        "D": "2\\,\\sin x"
+      },
+      "correct_option": "A",
+      "answer": "2x\\,\\sin(x^{2})",
+      "explanation": "By the Fundamental Theorem, \\(\\frac{d}{dx}\\int_{a}^{g(x)} f(t)dt = f(g(x))\\,g'(x)\\). Here \\(f(t)=\\sin t\\) and \\(g(x)=x^{2}\\), so \\(F'(x)=\\sin(x^{2})\\cdot 2x = 2x\\sin(x^{2})\\). The other options ignore the chain rule or differentiate incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Evaluate the definite integral \\(\\displaystyle \\int_{0}^{\\pi} (3x^{2}-4)\\,dx\\) using antiderivatives.",
+      "options": {
+        "A": "\\(\\pi^{3}-4\\pi\\)",
+        "B": "\\(\\pi^{3}+4\\pi\\)",
+        "C": "0",
+        "D": "3\\pi^{2}-4\\pi"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\pi^{3}-4\\pi\\)",
+      "explanation": "An antiderivative of \\(3x^{2}-4\\) is \\(x^{3}-4x\\). Evaluating from 0 to \\(\\pi\\) gives \\((\\pi^{3}-4\\pi)-0 = \\pi^{3}-4\\pi\\). Options B, C, D are results of arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "Water flows into a tank at a rate \\(r(t)=4t\\) litres per minute. How much water has accumulated in the tank from \\(t=0\\) to \\(t=3\\) minutes?",
+      "options": {
+        "A": "18 litres",
+        "B": "12 litres",
+        "C": "24 litres",
+        "D": "9 litres"
+      },
+      "correct_option": "A",
+      "answer": "18 litres",
+      "explanation": "The accumulated volume is the integral \\(\\int_{0}^{3}4t\\,dt = 4\\cdot\\frac{t^{2}}{2}\\big|_{0}^{3}=2\\cdot9=18\\) litres. The other options arise from forgetting the factor 2 or mis‑evaluating the limits.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Understand fundamental theorem",
+      "question": "Consider the statement: “If \\(F'(x)=f(x)\\) then \\(\\int_{a}^{b} f(x)\\,dx = F(b)-F(a)\\) for any functions \\(F\\) and \\(f\\), even when \\(f\\) is not continuous on \\([a,b]\\).” Which option correctly identifies the status of this statement?",
+      "options": {
+        "A": "The statement is always true.",
+        "B": "The statement is false; continuity of \\(f\\) on \\([a,b]\\) is required for the theorem to hold.",
+        "C": "The theorem applies only to indefinite integrals, not definite ones.",
+        "D": "The theorem does not involve antiderivatives at all."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false; continuity of \\(f\\) on \\([a,b]\\) is required for the theorem to hold.",
+      "explanation": "The Fundamental Theorem of Calculus requires \\(f\\) to be continuous on the closed interval \\([a,b]\\) for \\(\\int_{a}^{b} f(x)dx = F(b)-F(a)\\) to be valid. Without continuity, the equality may fail. Options A, C, and D misrepresent the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Differentiate an integral-defined function",
+      "question": "Let \\(G(x)=\\displaystyle\\int_{\\sin x}^{x^{2}} e^{t^{2}}\\,dt\\). What is \\(G'(x)\\)?",
+      "options": {
+        "A": "2x\\,e^{x^{4}}\\; -\\; \\cos x\\,e^{\\sin^{2}x}",
+        "B": "2x\\,e^{x^{4}}\\; +\\; \\cos x\\,e^{\\sin^{2}x}",
+        "C": "e^{x^{4}}\\; -\\; e^{\\sin^{2}x}",
+        "D": "2x\\,e^{x^{2}}\\; -\\; \\cos x\\,e^{\\sin x}"
+      },
+      "correct_option": "A",
+      "answer": "2x\\,e^{x^{4}}\\; -\\; \\cos x\\,e^{\\sin^{2}x}",
+      "explanation": "Using Leibniz’s rule, \\(G'(x)=e^{(x^{2})^{2}}\\cdot\\frac{d}{dx}(x^{2})-e^{(\\sin x)^{2}}\\cdot\\frac{d}{dx}(\\sin x)=2x e^{x^{4}}-\\cos x\\,e^{\\sin^{2}x}\\). Options B, C, D either miss the minus sign or differentiate incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Evaluate integrals using antiderivatives",
+      "question": "Which method provides the simplest evaluation of \\(\\displaystyle \\int_{0}^{1} x\\,e^{x^{2}}\\,dx\\)?",
+      "options": {
+        "A": "Use the substitution \\(u=x^{2}\\) to obtain \\(\\frac{1}{2}(e-1)\\), which is simpler than attempting to find an antiderivative directly.",
+        "B": "Integrate by parts, leading to a more complicated expression.",
+        "C": "Apply the Fundamental Theorem directly without any substitution, yielding \\(e-1\\).",
+        "D": "Rewrite \\(e^{x^{2}}\\) as a power series and integrate term‑by‑term."
+      },
+      "correct_option": "A",
+      "answer": "Use the substitution \\(u=x^{2}\\) to obtain \\(\\frac{1}{2}(e-1)\\), which is simpler than attempting to find an antiderivative directly.",
+      "explanation": "Let \\(u=x^{2}\\); then \\(du=2x\\,dx\\) and the integral becomes \\(\\frac{1}{2}\\int_{0}^{1} e^{u}\\,du = \\frac{1}{2}(e^{1}-e^{0}) = \\frac{1}{2}(e-1)\\). This substitution avoids the need for a complicated antiderivative. Options B and D are unnecessary, and option C misses the factor \\(1/2\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01418",
+      "learning_point": "Connect area and accumulation with integration",
+      "question": "A particle moves with speed \\(v(t)=3t^{2}-6t+2\\) metres per second for \\(0\\le t\\le 4\\) seconds. What total distance does it travel during this interval?",
+      "options": {
+        "A": "24 metres",
+        "B": "20 metres",
+        "C": "28 metres",
+        "D": "32 metres"
+      },
+      "correct_option": "A",
+      "answer": "24 metres",
+      "explanation": "Distance = \\(\\int_{0}^{4} (3t^{2}-6t+2)\\,dt = [t^{3}-3t^{2}+2t]_{0}^{4}= (64-48+8)-0 = 24\\) metres. The other options result from arithmetic slips in evaluating the antiderivative at the limits.",
+      "difficulty": "hard"
+    }
+  ]
+}
