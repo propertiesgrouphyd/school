@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-25",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "The rate of cooling of a hot object is proportional to the difference between its temperature T (in °C) and the ambient temperature of 20°C. At time t=0 the object is at 80°C and after 5 minutes its temperature is 50°C. What is its temperature after 10 minutes?",
+      "options": {
+        "A": "30°C",
+        "B": "35°C",
+        "C": "40°C",
+        "D": "45°C"
+      },
+      "correct_option": "B",
+      "answer": "35°C",
+      "explanation": "The governing equation is dT/dt = -k(T-20). Solving gives T-20 = C e^{-kt}. Using T(0)=80 ⇒ C=60. Using T(5)=50 ⇒ 30 = 60 e^{-5k} ⇒ e^{-5k}=0.5 ⇒ k = (ln2)/5. Then T(10)-20 = 60 e^{-10k}=60(0.5)^2=15 ⇒ T(10)=35°C. Option B is correct; the other values arise from incorrect handling of the exponential factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-26",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which one of the following differential equations can be solved by the method of separation of variables?",
+      "options": {
+        "A": "dy/dx = x + y",
+        "B": "dy/dx = x y + x",
+        "C": "dy/dx = \\frac{x^{2}}{1+y^{2}}",
+        "D": "dy/dx = \\frac{x^{3}}{y}"
+      },
+      "correct_option": "D",
+      "answer": "dy/dx = \\frac{x^{3}}{y}",
+      "explanation": "An equation is separable if it can be written as f(y) dy = g(x) dx. For D, dy/dx = x^{3}/y ⇒ y dy = x^{3} dx, which separates variables. Options A, B, and C involve sums of x and y or y in a non‑multiplicative way, so they are not separable. Hence D is the correct choice.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-27",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "A student solving dy/dx = x^{2} y^{3} writes: dy/dx = x^{2} y^{3} → dy = x^{2} y^{3} dx → (1/y^{3}) dy = x^{2} dx. Which statement about this manipulation is FALSE?",
+      "options": {
+        "A": "Dividing both sides by y^{3} is a valid algebraic step.",
+        "B": "Treating dy as a fraction that can be cancelled is acceptable in separation of variables.",
+        "C": "After separation, the student should integrate both sides with respect to x.",
+        "D": "A constant of integration appears after performing the integrations."
+      },
+      "correct_option": "C",
+      "answer": "After separation, the student should integrate both sides with respect to x.",
+      "explanation": "Once the variables are separated, each side must be integrated with respect to its own variable: ∫ y^{-3} dy = ∫ x^{2} dx. Integrating with respect to x on the left side (option C) is incorrect. Options A, B and D describe legitimate steps in the method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-28",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for dy/dx = \\frac{x e^{x}}{y}, the student obtains y\\,dy = x e^{x}\\,dx. Which of the following correctly represents the integral that must be evaluated?",
+      "options": {
+        "A": "\\int y\\,dy = \\int x e^{x}\\,dx",
+        "B": "\\int y\\,dy = \\int e^{x}\\,dx",
+        "C": "\\int dy = \\int x e^{x}\\,dx",
+        "D": "\\int y\\,dy = \\int x\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int y\\,dy = \\int x e^{x}\\,dx",
+      "explanation": "The separated form y dy = x e^{x} dx leads directly to integrating each side with respect to its own variable, giving ∫ y dy on the left and ∫ x e^{x} dx on the right. Options B, C, and D either omit a factor or integrate with respect to the wrong variable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-29",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The separable equation dy/dx = 3x^{2} y^{2} has solutions satisfying y(0)=1 and y(0)=2 respectively. Which statement about the two solutions is true?",
+      "options": {
+        "A": "Both solutions are defined for all real x.",
+        "B": "The solution with y(0)=2 becomes unbounded at a smaller positive x than the solution with y(0)=1.",
+        "C": "The solution with y(0)=1 is always larger than the solution with y(0)=2 for every x.",
+        "D": "Neither solution satisfies the given differential equation."
+      },
+      "correct_option": "B",
+      "answer": "The solution with y(0)=2 becomes unbounded at a smaller positive x than the solution with y(0)=1.",
+      "explanation": "Separating gives -1/y = x^{3}+C ⇒ y = -1/(x^{3}+C). For y(0)=1, C = -1, giving y = 1/(1 - x^{3}) which blows up at x=1. For y(0)=2, C = -0.5, giving y = 1/(0.5 - x^{3}) which blows up at x = (0.5)^{1/3}≈0.794, a smaller positive value. Hence option B is correct; the other statements are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-30",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. How much salt remains after 20 minutes?",
+      "options": {
+        "A": "2.5 kg",
+        "B": "2.74 kg",
+        "C": "3.0 kg",
+        "D": "3.5 kg"
+      },
+      "correct_option": "B",
+      "answer": "2.74 kg",
+      "explanation": "Let S(t) be the amount of salt (kg). dS/dt = - (outflow rate/volume)·S = -(3/100)S. Solving: S = 5 e^{-(3/100)t}=5 e^{-0.03 t}. At t=20 min, S = 5 e^{-0.6} ≈5·0.5488 ≈2.744 kg, which rounds to 2.74 kg. Option B matches this value; the others result from incorrect rate or forgetting the exponential decay.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-31",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following forms represents a separable first‑order differential equation?",
+      "options": {
+        "A": "dy/dx = (x + y)^{2}",
+        "B": "dy/dx = f(x)\\,g(y)",
+        "C": "dy/dx = \\sin(x + y)",
+        "D": "dy/dx = \\frac{x y}{x + y}"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = f(x)\\,g(y)",
+      "explanation": "A separable equation can be written as a product of a function of x and a function of y, i.e., dy/dx = f(x)g(y). This allows rewriting as dy/g(y) = f(x)dx. Option B has exactly that form. Options A, C, and D involve sums or ratios that prevent separation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-32",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "In the method of separation of variables, the step that moves all terms containing y to one side and all terms containing x to the other side is called:",
+      "options": {
+        "A": "Integration",
+        "B": "Substitution",
+        "C": "Separation",
+        "D": "Linearization"
+      },
+      "correct_option": "C",
+      "answer": "Separation",
+      "explanation": "The core idea of the method is to 'separate' the variables: rewrite the equation so that a function of y (with dy) appears on one side and a function of x (with dx) on the other. This step is called separation. Integration follows later. Hence option C is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}

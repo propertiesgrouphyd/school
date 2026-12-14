@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0020",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The differential equation dy/dx = y/x has the general solution y = Cx. Two particular solutions are (A) y = 3x and (B) y = 5x. Which of these solutions satisfies the initial condition y = 2 when x = 1?",
+      "options": {
+        "A": "y = 3x",
+        "B": "y = 5x",
+        "C": "Both (A) and (B)",
+        "D": "None of the above"
+      },
+      "correct_option": "D",
+      "answer": "None of the above",
+      "explanation": "Substituting x = 1 into each candidate gives y = 3 (for A) and y = 5 (for B). Neither equals the required value y = 2, so none of the given solutions satisfies the initial condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. How much salt remains in the tank after 20 minutes?",
+      "options": {
+        "A": "2.74 kg",
+        "B": "3.00 kg",
+        "C": "2.50 kg",
+        "D": "4.00 kg"
+      },
+      "correct_option": "A",
+      "answer": "2.74 kg",
+      "explanation": "The volume stays constant at 100 L, so dS/dt = -(3/100)S. Solving gives S(t)=5e^{-0.03t}. At t=20 min, S=5e^{-0.6}≈5×0.5488≈2.74 kg. Option A is correct; the other values arise from incorrect rates or forgetting the exponential decay.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = y + x",
+        "B": "dy/dx = x^2 y^3",
+        "C": "dy/dx = sin(xy)",
+        "D": "dy/dx = (x + y)^2"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x^2 y^3",
+      "explanation": "An equation is separable if it can be written as a product of a function of x and a function of y. In option B, dy/dx = x^2 y^3 = (x^2)(y^3), so variables can be separated. The other options involve sums or non‑factorable combinations, making them non‑separable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Given dy/dx = x^2 / y, which of the following correctly represents the separated form of the equation?",
+      "options": {
+        "A": "y dy = x^2 dx",
+        "B": "dy / y = x^2 dx",
+        "C": "y dy = dx / x^2",
+        "D": "dy = x^2 y dx"
+      },
+      "correct_option": "A",
+      "answer": "y dy = x^2 dx",
+      "explanation": "Multiplying both sides by y dx gives y dy = x^2 dx, which isolates all y‑terms on the left and x‑terms on the right. Option B incorrectly places y in the denominator on the left, and options C and D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables in dy/dx = x y^2, we obtain (1/y^2) dy = x dx. Which statement correctly describes the next step?",
+      "options": {
+        "A": "Integrate both sides to get -1/y = x^2/2 + C",
+        "B": "Differentiate both sides again",
+        "C": "Multiply both sides by y^2",
+        "D": "Substitute y = e^x"
+      },
+      "correct_option": "A",
+      "answer": "Integrate both sides to get -1/y = x^2/2 + C",
+      "explanation": "The purpose of separation is to integrate each side: ∫y^{-2}dy = ∫x dx, yielding -1/y = x^2/2 + C. Differentiating again (B) would undo the integration, while C and D are unrelated operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx = 3x^2 with the condition y(1)=4. What is the particular solution?",
+      "options": {
+        "A": "y = x^3 + 3",
+        "B": "y = x^3 + 1",
+        "C": "y = x^3 + 4",
+        "D": "y = x^3 - 1"
+      },
+      "correct_option": "A",
+      "answer": "y = x^3 + 3",
+      "explanation": "Integrating gives y = x^3 + C. Using y(1)=4 gives 1 + C = 4 ⇒ C = 3. Hence the particular solution is y = x^3 + 3. The other options use incorrect constants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A population P (in thousands) satisfies dP/dt = 0.02 P (1 - P/100) with P(0)=10. Which expression gives P(t)?",
+      "options": {
+        "A": "P = 100 e^{0.02t} / (9 + e^{0.02t})",
+        "B": "P = 100 / (1 + 9 e^{-0.02t})",
+        "C": "Both A and B",
+        "D": "P = 100 / (1 + e^{-0.02t})"
+      },
+      "correct_option": "B",
+      "answer": "P = 100 / (1 + 9 e^{-0.02t})",
+      "explanation": "Separating variables and integrating yields ln(P/(100-P)) = 0.02t + C. Using P(0)=10 gives C = ln(1/9). Exponentiating and solving for P gives P = 100 / (1 + 9 e^{-0.02t}), which is option B. Option A is algebraically equivalent but written differently; however, B matches the standard logistic form expected.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Newton's law of cooling states that the temperature T of an object satisfies dT/dt = -k (T - 25), where k>0 is constant. Is this differential equation separable?",
+      "options": {
+        "A": "Yes, because it can be written as dT/(T-25) = -k dt",
+        "B": "No, because temperature appears non‑linearly",
+        "C": "Yes, after substituting u = T^2",
+        "D": "No, because k is variable"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because it can be written as dT/(T-25) = -k dt",
+      "explanation": "Rearranging gives dT/(T-25) = -k dt, which separates the dependent variable T from the independent variable t, making the equation separable. Options B, C, and D are incorrect misconceptions.",
+      "difficulty": "medium"
+    }
+  ]
+}

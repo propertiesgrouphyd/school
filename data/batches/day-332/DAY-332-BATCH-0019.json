@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following first‑order differential equations is separable?",
+      "options": {
+        "A": "dy/dx = x + y",
+        "B": "dy/dx = x \\* y",
+        "C": "dy/dx = sin x + cos y",
+        "D": "dy/dx = x^2 + y^2"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x \\* y",
+      "explanation": "An equation is separable if it can be written as a product of a function of x and a function of y. dy/dx = x·y can be rewritten as dy/y = x dx, so it is separable. Options A, C and D involve sums of x‑ and y‑terms and cannot be expressed as a product, hence they are not separable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Given the differential equation dy/dx = x^2 / y, which of the following represents the correctly separated form?",
+      "options": {
+        "A": "y dy = x^2 dx",
+        "B": "dy = (x^2 / y) dx",
+        "C": "dy/dx = y / x^2",
+        "D": "y dy/dx = x^2"
+      },
+      "correct_option": "A",
+      "answer": "y dy = x^2 dx",
+      "explanation": "To separate variables, multiply both sides by y and by dx: y dy = x^2 dx. Option B is the original equation, not separated. Option C incorrectly inverts the fraction. Option D multiplies only by y, leaving dy/dx, which is not the separated form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables, the next step is to integrate both sides. Which statement correctly describes this step?",
+      "options": {
+        "A": "Only the left‑hand side needs to be integrated because the right‑hand side already contains the constant of integration.",
+        "B": "Both sides are integrated with respect to the same variable, usually x.",
+        "C": "Each side is integrated with respect to its own variable, treating the other variable as a constant.",
+        "D": "Integration is unnecessary if the equation is already in separated form."
+      },
+      "correct_option": "C",
+      "answer": "Each side is integrated with respect to its own variable, treating the other variable as a constant.",
+      "explanation": "When variables are separated, the left side involves only y (integrated with respect to y) and the right side involves only x (integrated with respect to x). Option A is false because both sides require integration. Option B is incorrect because the variables differ. Option D ignores the essential integration step.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx = 3x^2 and use the initial condition y(1) = 5 to find the particular solution. What is the value of the constant of integration C?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "answer": "4",
+      "explanation": "Integrating dy/dx = 3x^2 gives y = x^3 + C. Substituting x = 1 and y = 5 yields 5 = 1^3 + C ⇒ C = 4. Options A, B, and D do not satisfy the initial condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A population P(t) satisfies the separable differential equation dP/dt = 0.02 P with initial population P(0) = 500. What is the population after 10 time units (rounded to the nearest whole number)?",
+      "options": {
+        "A": "550",
+        "B": "600",
+        "C": "611",
+        "D": "650"
+      },
+      "correct_option": "C",
+      "answer": "611",
+      "explanation": "Separate: dP/P = 0.02 dt → ∫ dP/P = ∫ 0.02 dt → ln P = 0.02 t + C. Using P(0)=500 gives C = ln 500. Hence P(t) = 500 e^{0.02 t}. At t = 10, P = 500 e^{0.2} ≈ 500 × 1.2214 ≈ 610.7, which rounds to 611. Options A, B, and D are far from the correct value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "In a cooling experiment, the temperature T(t) of an object satisfies one of the following differential equations. Which equation cannot be solved by the method of separation of variables?",
+      "options": {
+        "A": "dT/dt = -k (T - 20)",
+        "B": "dT/dt = -k (T + t)",
+        "C": "dT/dt = -k T^2",
+        "D": "dT/dt = -k \\sqrt{T}"
+      },
+      "correct_option": "B",
+      "answer": "dT/dt = -k (T + t)",
+      "explanation": "An equation is separable only if it can be written as a product of a function of T and a function of t. Options A, C, and D can be rearranged to dT/(function of T) = -k dt, thus separable. Option B contains the sum (T + t), which prevents separation, so it is not solvable by this method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "For the equation dy/dx = x^2 / y, a student writes the intermediate step y·dy/dx = x^2. Which statement about this step is correct?",
+      "options": {
+        "A": "It correctly separates the variables.",
+        "B": "Multiplying both sides by y is allowed, but dy/dx must also be multiplied by dx to complete separation.",
+        "C": "The step leads directly to the integrated form y dy = x^2 dx.",
+        "D": "The step is incorrect because dy/dx is not multiplied by y in the separation process."
+      },
+      "correct_option": "D",
+      "answer": "The step is incorrect because dy/dx is not multiplied by y in the separation process.",
+      "explanation": "To separate variables, we multiply both sides by y and by dx: y dy = x^2 dx. Writing y·dy/dx = x^2 leaves dy/dx unchanged and does not achieve separation; the differential dx is missing. Hence the step is incorrect. Options A, B, and C misinterpret the algebraic manipulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for dy/dx = x / y, we obtain y dy = x dx. Integrating gives (1/2) y^2 = (1/2) x^2 + C. Why is the constant of integration placed only on the right‑hand side?",
+      "options": {
+        "A": "Because constants can appear only on the side containing the independent variable.",
+        "B": "Because the left side already contains a constant term.",
+        "C": "Because any constant added to the left side can be moved to the right side and combined into a single constant C.",
+        "D": "Because the integration rule forces the constant to be on the right."
+      },
+      "correct_option": "C",
+      "answer": "Because any constant added to the left side can be moved to the right side and combined into a single constant C.",
+      "explanation": "When both sides are integrated, each side could acquire its own constant (C1 on the left, C2 on the right). Subtracting C1 from both sides yields a single constant C = C2 – C1 on the right. Hence we conventionally write the constant only on one side. Options A, B, and D are misconceptions about the placement of the integration constant.",
+      "difficulty": "medium"
+    }
+  ]
+}

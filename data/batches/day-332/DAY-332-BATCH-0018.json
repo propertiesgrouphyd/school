@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-33",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "In solving a separable first‑order differential equation, what does the instruction “integrate both sides” specifically refer to?",
+      "options": {
+        "A": "Apply integration to each side of the equation after the variables have been separated",
+        "B": "Differentiate each side of the equation again",
+        "C": "Substitute the given initial condition directly into the differential equation",
+        "D": "Multiply both sides by an integrating factor"
+      },
+      "correct_option": "A",
+      "answer": "Apply integration to each side of the equation after the variables have been separated",
+      "explanation": "After separating the variables (e.g., writing f(y)dy = g(x)dx), the next step is to integrate the left‑hand side with respect to y and the right‑hand side with respect to x. This step yields the implicit or explicit solution. The other options describe unrelated operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-34",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The differential equation dy/dx = 3y has the solution y = Ce^{3x}. Using the initial condition y(0) = 2, what is the value of the constant C?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "e^{2}",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "Substituting x = 0 and y = 2 into y = Ce^{3·0} gives 2 = C·1, so C = 2. The other numbers do not satisfy the initial condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-35",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A population P(t) satisfies dP/dt = 0.3 P with P(0) = 5. What is P(2)?",
+      "options": {
+        "A": "5 e^{0.6}",
+        "B": "5 e^{0.3}",
+        "C": "5 + 0.6",
+        "D": "5 × 0.6"
+      },
+      "correct_option": "A",
+      "answer": "5 e^{0.6}",
+      "explanation": "Integrating gives ln P = 0.3t + C ⇒ P = Ce^{0.3t}. Using P(0)=5 gives C=5. Hence P(2)=5 e^{0.3·2}=5 e^{0.6}. The other options either use the wrong exponent or treat the relationship linearly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-36",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = (x^{2}+y)/x",
+        "B": "dy/dx = x y^{2}",
+        "C": "dy/dx = sin x + cos y",
+        "D": "dy/dx = (x+y)/(x y)"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x y^{2}",
+      "explanation": "Equation B can be written as dy/y^{2} = x dx, separating y‑terms on the left and x‑terms on the right. The others mix x and y in a way that cannot be expressed as a product of a function of x and a function of y.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-37",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Which statement about separating variables in a first‑order differential equation is incorrect?",
+      "options": {
+        "A": "All terms containing y must be moved to one side of the equation.",
+        "B": "It is permissible to change the sign of a term when moving it across the equality sign.",
+        "C": "After separation, each side contains only one variable and its differential.",
+        "D": "The method works only when the equation can be written as a product of a function of x and a function of y."
+      },
+      "correct_option": "B",
+      "answer": "It is permissible to change the sign of a term when moving it across the equality sign.",
+      "explanation": "When separating variables, you move terms without altering their signs; changing a sign would modify the equation’s meaning. Options A, C, and D correctly describe the process.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-38",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables in dy/dx = 2x y, we obtain dy/y = 2x dx. Which integral expression correctly represents the next step?",
+      "options": {
+        "A": "∫ (1/y) dy = ∫ 2x dx",
+        "B": "∫ y dy = ∫ 2x dx",
+        "C": "∫ dy = ∫ 2x y dx",
+        "D": "∫ (1/y) dy = ∫ x^{2} dx"
+      },
+      "correct_option": "A",
+      "answer": "∫ (1/y) dy = ∫ 2x dx",
+      "explanation": "The separated form dy/y = 2x dx leads to integrating the left side with respect to y (∫1/y dy) and the right side with respect to x (∫2x dx). Options B, C, and D either integrate the wrong expressions or use an incorrect integrand on the right.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-39",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "When solving a separable differential equation, which of the following approaches yields the correct particular solution?",
+      "options": {
+        "A": "Apply the initial condition before performing any integration.",
+        "B": "Integrate first to obtain the general solution, then use the initial condition to find the constant.",
+        "C": "Both A and B always give the same result.",
+        "D": "The initial condition is unnecessary for obtaining the particular solution."
+      },
+      "correct_option": "B",
+      "answer": "Integrate first to obtain the general solution, then use the initial condition to find the constant.",
+      "explanation": "The standard procedure is to integrate after separating variables, producing a family of solutions containing an arbitrary constant. The given initial condition is then substituted to determine that constant. Applying the condition before integration is generally impossible because the constant is not yet present. Hence only option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-40",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "For the differential equation dy/dx = x^{2}/y with the condition y(1) = 2, find y when x = 3.",
+      "options": {
+        "A": "8/√3",
+        "B": "(8√3)/3",
+        "C": "4√3",
+        "D": "16/3"
+      },
+      "correct_option": "B",
+      "answer": "(8√3)/3",
+      "explanation": "Separate variables: y dy = x^{2}dx. Integrate: (1/2) y^{2} = (1/3) x^{3} + C. Using y(1)=2 gives (1/2)(4) = (1/3)(1) + C ⇒ 2 = 1/3 + C ⇒ C = 5/3. For x = 3: (1/2) y^{2} = (1/3)(27) + 5/3 = 9 + 5/3 = 32/3. Multiply by 2: y^{2} = 64/3 ⇒ y = 8/√3 = (8√3)/3. Option B matches this value. The other options are numerically different.",
+      "difficulty": "hard"
+    }
+  ]
+}
