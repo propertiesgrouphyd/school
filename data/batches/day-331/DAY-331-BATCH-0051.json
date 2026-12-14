@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0051",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Consider the curve given parametrically by \\(x = t^{2},\\; y = t^{3}\\) for \\(0\\le t\\le 2\\). Which of the following integral expressions correctly gives the area enclosed between the curve and the \\(x\\)-axis?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{0}^{2} y\\,dx\\)",
+        "B": "\\(\\displaystyle \\int_{0}^{2} x\\,dy\\)",
+        "C": "\\(\\displaystyle \\int_{0}^{2} y\\,\\frac{dx}{dt}\\,dt\\)",
+        "D": "\\(\\displaystyle \\int_{0}^{2} x\\,\\frac{dy}{dt}\\,dt\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\int_{0}^{2} y\\,dx\\)",
+      "explanation": "For a parametric curve the area with the \\(x\\)-axis is \\(\\int y\\,dx\\). Substituting \\(dx/dt=2t\\) and \\(y=t^{3}\\) gives \\(\\int_{0}^{2} t^{3}(2t)dt=\\int_{0}^{2}2t^{4}dt\\), which is the correct expression. Options B, C and D either use the wrong differential or duplicate the same expression in a non‑standard form.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region bounded by the curves \\(y = x^{3}\\) and \\(y = \\sqrt{x}\\) in the first quadrant is reflected about the line \\(y = x\\). Which statement about the total area of the original region and its reflected counterpart is true?",
+      "options": {
+        "A": "The total area is twice the area of the original region.",
+        "B": "The total area equals the area of the original region.",
+        "C": "The total area is zero because the regions cancel each other out.",
+        "D": "The total area is half the area of the original region."
+      },
+      "correct_option": "A",
+      "answer": "The total area is twice the area of the original region.",
+      "explanation": "The original region and its mirror image about \\(y = x\\) are congruent and do not overlap. Therefore the combined area is exactly twice the area of one region. Options B, C and D contradict this geometric fact.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To evaluate the area bounded by the curves \\(xy = 1\\) and \\(x = y^{2}\\), which change of variables is most convenient?",
+      "options": {
+        "A": "\\(u = x,\\; v = y\\)",
+        "B": "\\(u = xy,\\; v = \\dfrac{x}{y}\\)",
+        "C": "\\(u = x^{2},\\; v = y^{2}\\)",
+        "D": "\\(u = \\dfrac{y}{x},\\; v = x\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(u = xy,\\; v = \\dfrac{x}{y}\\)",
+      "explanation": "With \\(u = xy\\) and \\(v = x/y\\) the two given curves become \\(u = 1\\) and \\(v = 1\\), turning the region into a rectangle in the \\(uv\\)-plane, which makes the integral straightforward. The other choices do not simplify both curves simultaneously.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Which of the following statements correctly describes how to obtain the area of a region bounded by a parametric curve \\((x(t),y(t))\\) and the \\(x\\)-axis?",
+      "options": {
+        "A": "Integrate \\(y\\,dx\\) over the appropriate parameter interval.",
+        "B": "Integrate \\(x\\,dy\\) over the appropriate parameter interval.",
+        "C": "Integrate \\(\\dfrac{x\\,dy - y\\,dx}{2}\\) over the appropriate parameter interval.",
+        "D": "Integrate \\(\\sqrt{1+(dy/dx)^{2}}\\,dx\\) over the appropriate parameter interval."
+      },
+      "correct_option": "A",
+      "answer": "Integrate \\(y\\,dx\\) over the appropriate parameter interval.",
+      "explanation": "The signed area between a parametric curve and the \\(x\\)-axis is given by \\(\\int y\\,dx\\). Option B gives the area with respect to the \\(y\\)-axis, C gives the area of a closed loop (shoelace formula), and D is the formula for arc length, not area.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Which pair of statements correctly distinguishes the integral used for (i) the area under a single curve \\(y=f(x)\\) and (ii) the area between two curves \\(y=f(x)\\) and \\(y=g(x)\\) (with \\(f\\ge g\\) on \\([a,b]\\))?",
+      "options": {
+        "A": "(i) \\(\\int_{a}^{b} f(x)\\,dx\\); (ii) \\(\\int_{a}^{b} g(x)\\,dx\\)",
+        "B": "(i) \\(\\int_{a}^{b} f(x)\\,dx\\); (ii) \\(\\int_{a}^{b} \\bigl[f(x)-g(x)\\bigr]\\,dx\\)",
+        "C": "(i) \\(\\int_{a}^{b} \\bigl[f(x)-g(x)\\bigr]\\,dx\\); (ii) \\(\\int_{a}^{b} f(x)\\,dx\\)",
+        "D": "Both (i) and (ii) are given by \\(\\int_{a}^{b} f(x)\\,dx\\)"
+      },
+      "correct_option": "B",
+      "answer": "(i) \\(\\int_{a}^{b} f(x)\\,dx\\); (ii) \\(\\int_{a}^{b} \\bigl[f(x)-g(x)\\bigr]\\,dx\\)",
+      "explanation": "The area under a single curve above the \\(x\\)-axis is \\(\\int f(x)dx\\). When two curves bound a region, the vertical distance \\(f(x)-g(x)\\) is integrated. Option A omits the subtraction, C swaps the definitions, and D is incorrect for the second case.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region bounded by \\(y = x^{2}\\) and its reflection about the line \\(y = x\\) (i.e., \\(x = y^{2}\\)) is symmetric about \\(y = x\\). What is the total area of this region?",
+      "options": {
+        "A": "\\(\\dfrac{2}{3}\\)",
+        "B": "\\(\\dfrac{1}{3}\\)",
+        "C": "\\(\\dfrac{1}{2}\\)",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{2}{3}\\)",
+      "explanation": "Area between the curves from \\(0\\) to \\(1\\) is \\(\\int_{0}^{1}(\\sqrt{x}-x^{2})dx = \\frac{1}{3}\\). By symmetry the total area (original plus reflected) is twice this, giving \\(\\frac{2}{3}\\). Options B, C, D are either the half‑area or unrelated values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "Find the area bounded by \\(y = \\ln x\\), \\(x = 1\\) and \\(x = e\\). Which substitution makes the integral simplest?",
+      "options": {
+        "A": "Use \\(u = \\ln x\\)",
+        "B": "Use \\(u = x\\)",
+        "C": "Use \\(u = e^{x}\\)",
+        "D": "Use \\(u = \\frac{1}{x}\\)"
+      },
+      "correct_option": "A",
+      "answer": "Use \\(u = \\ln x\\)",
+      "explanation": "With \\(u = \\ln x\\) we have \\(du = \\frac{1}{x}dx\\) and \\(dx = e^{u}du\\). The integral becomes \\(\\int_{0}^{1} u\\,e^{u}du\\) which evaluates to 1, giving the area. Direct integration without substitution is also possible but the substitution clarifies the antiderivative. Options B, C, D do not simplify the logarithmic expression.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A tank is formed by rotating the curve \\(y = \\sqrt{x}\\) for \\(0\\le x\\le 4\\) about the \\(x\\)-axis. Which integral correctly represents the volume of water the tank can hold?",
+      "options": {
+        "A": "\\(\\displaystyle \\pi\\int_{0}^{4} (\\sqrt{x})^{2}\\,dx\\)",
+        "B": "\\(\\displaystyle 2\\pi\\int_{0}^{4} x\\sqrt{x}\\,dx\\)",
+        "C": "\\(\\displaystyle \\pi\\int_{0}^{4} x^{2}\\,dx\\)",
+        "D": "\\(\\displaystyle \\pi\\int_{0}^{4} \\left(\\frac{1}{\\sqrt{x}}\\right)^{2}\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\pi\\int_{0}^{4} (\\sqrt{x})^{2}\\,dx\\)",
+      "explanation": "By the disc method, the radius at a given \\(x\\) is \\(y = \\sqrt{x}\\). The cross‑sectional area is \\(\\pi y^{2}=\\pi x\\). Hence the volume is \\(\\pi\\int_{0}^{4} x\\,dx = 8\\pi\\). Option A expresses this correctly. Option B is the shell method applied incorrectly, C uses the wrong radius, and D inverts the function.",
+      "difficulty": "medium"
+    }
+  ]
+}

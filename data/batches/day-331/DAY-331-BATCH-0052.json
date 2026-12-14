@@ -1,0 +1,78 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-331-97",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The curve is given parametrically by x = t^2, y = t^3 where 0 \\le t \\le 2. The area enclosed between this curve and the x‑axis is to be found. Which of the following integrals correctly represents this area?",
+      "options": {
+        "A": "\\int_{0}^{2} t^{3}\\,\\frac{dx}{dt}\\,dt",
+        "B": "\\int_{0}^{2} t^{3}\\,\\frac{dy}{dt}\\,dt",
+        "C": "\\int_{0}^{2} t^{2}\\,\\frac{dx}{dt}\\,dt",
+        "D": "\\int_{0}^{2} t^{2}\\,\\frac{dy}{dt}\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{2} t^{3}\\,\\frac{dx}{dt}\\,dt",
+      "explanation": "For a parametric curve, the area between the curve and the x‑axis is given by \\(A = \\int y\\,dx = \\int_{t_1}^{t_2} y\\,\\frac{dx}{dt}\\,dt\\). Here y = t^3 and dx/dt = 2t, so the correct integral is \\(\\int_{0}^{2} t^{3}(2t)\\,dt = \\int_{0}^{2} 2t^{4}\\,dt\\). Option B uses dy instead of dx, while C and D replace y with x, leading to incorrect expressions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-331-98",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The parametric equations x = cosθ, y = sinθ for 0 \\le θ \\le \\frac{\\pi}{2} trace the first‑quadrant arc of the unit circle. Using symmetry of the circle, what is the total area enclosed by the entire circle?",
+      "options": {
+        "A": "π",
+        "B": "2π",
+        "C": "\\frac{\\pi}{2}",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "π",
+      "explanation": "The arc described is one quarter of the unit circle. The area of the quarter‑circle is \\(\\frac{1}{4}\\pi r^{2}=\\frac{\\pi}{4}\\). By symmetry the whole circle consists of four such equal parts, so the total area is \\(4\\times\\frac{\\pi}{4}=\\pi\\). Options B, C and D give values that do not correspond to the area of a unit circle.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-331-99",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "The region bounded by the curves y = \\sqrt{x} and y = x^{2} is to be evaluated. Which choice of variable leads to the simplest integral for its area?",
+      "options": {
+        "A": "Integrate with respect to x using \\(\\int (\\sqrt{x} - x^{2})\\,dx\\)",
+        "B": "Integrate with respect to y using \\(\\int (\\sqrt{y} - y^{2})\\,dy\\)",
+        "C": "Use polar coordinates",
+        "D": "Use a parametric representation"
+      },
+      "correct_option": "B",
+      "answer": "Integrate with respect to y using \\(\\int (\\sqrt{y} - y^{2})\\,dy\\)",
+      "explanation": "Writing the curves as x = y^{2} (from y = \\sqrt{x}) and x = \\sqrt{y} (from y = x^{2}) expresses both boundaries as functions of y. The area then becomes \\(\\int_{0}^{1} (\\sqrt{y} - y^{2})\\,dy\\), which involves only elementary powers of y and avoids the square‑root of x that appears in option A. Polar coordinates or a parametric form do not simplify this particular region, so options C and D are less convenient.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-331-100",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "The curve y = \\sqrt{1 - x^{2}} (the upper half of the unit circle) is transformed by the linear change of variables x = 2u, y = v. What is the area of the region bounded by the transformed curve in the uv‑plane?",
+      "options": {
+        "A": "\\frac{\\pi}{2}",
+        "B": "π",
+        "C": "2π",
+        "D": "4π"
+      },
+      "correct_option": "B",
+      "answer": "π",
+      "explanation": "The original region (upper half of the unit circle) has area \\(\\frac{1}{2}\\pi r^{2}=\\frac{\\pi}{2}\\). The transformation matrix is \\(\\begin{pmatrix}2 & 0\\\\0 & 1\\end{pmatrix}\\) whose determinant (absolute scaling factor) is |2·1| = 2. Hence the area scales by a factor of 2: \\(2 \\times \\frac{\\pi}{2}=π\\). Options A, C and D correspond to incorrect scaling or omission of the original half‑circle factor.",
+      "difficulty": "hard"
+    }
+  ]
+}
