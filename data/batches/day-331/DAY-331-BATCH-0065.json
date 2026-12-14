@@ -1,0 +1,78 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01422",
+      "learning_point": "Identify order",
+      "question": "Consider the differential equation \\(\\frac{d^{2}y}{dx^{2}} + \\left(\\frac{dy}{dx}\\right)^{2} = \\sin x\\). What is the order of this differential equation?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "Order is not defined"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "The order of a differential equation is the highest order derivative that appears in it. Here the highest derivative is \\(\\frac{d^{2}y}{dx^{2}}\\), which is a second‑order derivative, so the order is 2. Options A and C give incorrect orders, and D is irrelevant because the order is well defined.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01422",
+      "learning_point": "Identify degree",
+      "question": "Given the differential equation \\(\\sqrt{\\frac{dy}{dx}} + y = x\\), what is the degree of this differential equation after removing radicals and fractions, if possible?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "Degree is not defined"
+      },
+      "correct_option": "D",
+      "answer": "Degree is not defined",
+      "explanation": "Degree is defined only when the differential equation can be expressed as a polynomial in its derivatives after clearing fractions and radicals. The presence of the square‑root of \\(dy/dx\\) makes the equation non‑polynomial, and it cannot be rewritten as a polynomial in the derivative. Hence the degree is undefined. Options A‑C assume a defined degree, which is incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01422",
+      "learning_point": "Understand ordinary differential equations",
+      "question": "Which of the following statements correctly distinguishes an ordinary differential equation (ODE) from a partial differential equation (PDE)?",
+      "options": {
+        "A": "An ODE involves derivatives with respect to more than one independent variable, while a PDE involves only one independent variable.",
+        "B": "An ODE contains derivatives of an unknown function with respect to a single independent variable, whereas a PDE contains derivatives with respect to two or more independent variables.",
+        "C": "An ODE always has constant coefficients, while a PDE never does.",
+        "D": "An ODE is always linear, while a PDE is always nonlinear."
+      },
+      "correct_option": "B",
+      "answer": "An ODE contains derivatives of an unknown function with respect to a single independent variable, whereas a PDE contains derivatives with respect to two or more independent variables.",
+      "explanation": "By definition, an ordinary differential equation involves derivatives with respect to only one independent variable (e.g., \\(x\\)). A partial differential equation involves partial derivatives with respect to two or more independent variables (e.g., \\(x\\) and \\(t\\)). Options A, C, and D give incorrect or overly restrictive characterizations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01422",
+      "learning_point": "Form differential equations from families of curves",
+      "question": "The family of curves \\(y = C_{1}e^{2x} + C_{2}e^{-2x}\\) contains two arbitrary constants \\(C_{1}\\) and \\(C_{2}\\). Which differential equation of the lowest possible order is satisfied by every curve of this family?",
+      "options": {
+        "A": "y'' - 4y = 0",
+        "B": "y'' + 4y = 0",
+        "C": "y' - 2y = 0",
+        "D": "y'' = 0"
+      },
+      "correct_option": "A",
+      "answer": "y'' - 4y = 0",
+      "explanation": "Differentiate the given family twice: \\(y' = 2C_{1}e^{2x} - 2C_{2}e^{-2x}\\) and \\(y'' = 4C_{1}e^{2x} + 4C_{2}e^{-2x}\\). Since \\(y = C_{1}e^{2x} + C_{2}e^{-2x}\\), we have \\(y'' = 4y\\), which rearranges to \\(y'' - 4y = 0\\). This second‑order equation eliminates the two constants, making it the required differential equation. Options B, C, and D do not satisfy the given family.",
+      "difficulty": "hard"
+    }
+  ]
+}
