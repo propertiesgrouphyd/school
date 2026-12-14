@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Which of the following expressions correctly represents the general solution of the first‑order linear differential equation dy/dx + P(x) y = Q(x)?",
+      "options": {
+        "A": "y = e^{-\\int P(x)dx}\\left(\\int Q(x) e^{\\int P(x)dx} dx + C\\right)",
+        "B": "y = e^{\\int P(x)dx}\\left(\\int Q(x) e^{-\\int P(x)dx} dx + C\\right)",
+        "C": "y = \\int Q(x) dx + C",
+        "D": "y = \\frac{1}{P(x)}\\int Q(x) dx + C"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{-\\int P(x)dx}\\left(\\int Q(x) e^{\\int P(x)dx} dx + C\\right)",
+      "explanation": "For a first‑order linear ODE dy/dx + P(x) y = Q(x), the integrating factor is μ(x)=e^{\\int P(x)dx}. Multiplying the equation by μ gives d/dx[μ y]=μ Q. Integrating and solving for y yields y = μ^{-1}\\left(\\int μ Q dx + C\\right), which is exactly option A. The other options either use the wrong sign in the exponent or omit the integrating factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve the differential equation dy/dx + 2y = 4 with the initial condition y(0)=1. Which of the following is the correct particular solution?",
+      "options": {
+        "A": "y = 2 + e^{-2x}",
+        "B": "y = 2 - e^{-2x}",
+        "C": "y = 4 - 2e^{-2x}",
+        "D": "y = 4 + 2e^{-2x}"
+      },
+      "correct_option": "B",
+      "answer": "y = 2 - e^{-2x}",
+      "explanation": "The integrating factor is μ=e^{2x}. Multiplying gives d/dx(e^{2x}y)=4e^{2x}. Integrating: e^{2x}y = 2e^{2x}+C ⇒ y = 2 + Ce^{-2x}. Using y(0)=1 gives 1 = 2 + C ⇒ C = -1. Hence y = 2 - e^{-2x}, which is option B. The other options have incorrect signs or constants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A cup of coffee cools according to Newton's law: dT/dt + 0.1 T = 0.1·25, with T(0)=90°C. What is the temperature T after t minutes?",
+      "options": {
+        "A": "T = 25 + 65 e^{-0.1 t}",
+        "B": "T = 25 - 65 e^{-0.1 t}",
+        "C": "T = 90 e^{-0.1 t} + 25",
+        "D": "T = 90 e^{0.1 t} - 25"
+      },
+      "correct_option": "A",
+      "answer": "T = 25 + 65 e^{-0.1 t}",
+      "explanation": "The equation is linear with P=0.1, Q=0.1·25. Integrating factor μ=e^{0.1 t}. Solution: T = 25 + C e^{-0.1 t}. Using T(0)=90 gives C = 65. Hence T = 25 + 65 e^{-0.1 t} (option A). Options B, C, D either change the sign of the exponential term or misuse the constants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx + (\\sin x) y = x^2",
+        "C": "dy/dx = y \\cos x",
+        "D": "d^2y/dx^2 + 3 dy/dx + 2y = 0"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + (\\sin x) y = x^2",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B matches this form with P(x)=sin x and Q(x)=x^2. Option A is nonlinear because of y^2, option C is nonlinear (product y·cos x), and option D is second order, not first order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "What is the integrating factor for the equation dy/dx + \\frac{2}{x} y = \\sin x ?",
+      "options": {
+        "A": "x^2",
+        "B": "e^{2x}",
+        "C": "2x",
+        "D": "1/x^2"
+      },
+      "correct_option": "A",
+      "answer": "x^2",
+      "explanation": "The integrating factor μ(x)=e^{\\int (2/x)dx}=e^{2\\ln|x|}=|x|^2 = x^2 (for x>0). Option A is correct. Option B uses the wrong integrand, option C is not an exponential, and option D is the reciprocal of the correct factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "For the differential equation dy/dx + 3y = 6x, which expression correctly gives its general solution?",
+      "options": {
+        "A": "y = 2x - 2 + C e^{-3x}",
+        "B": "y = 2x + 2 + C e^{3x}",
+        "C": "y = 2x - 2 + C e^{3x}",
+        "D": "y = 2x + 2 + C e^{-3x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2x - 2 + C e^{-3x}",
+      "explanation": "Integrating factor μ=e^{3x}. Multiplying gives d/dx(e^{3x}y)=6x e^{3x}. Integrate: e^{3x}y = (2x - 2) e^{3x} + C ⇒ y = 2x - 2 + C e^{-3x}. Option A matches this result. The other options have incorrect signs or the exponential factor in the wrong direction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider dy/dx + y = e^{-x} with the initial condition y(0)=2. Which statement correctly compares the two possible orders of applying the initial condition?",
+      "options": {
+        "A": "Determining the constant after writing the general solution and substituting the initial condition yields the same particular solution as solving for the constant before simplifying the expression.",
+        "B": "Finding the constant before simplifying the general solution gives a different particular solution than substituting the initial condition later.",
+        "C": "The initial condition can only be applied after the solution is fully simplified; applying it earlier leads to an incorrect answer.",
+        "D": "Applying the initial condition before finding the integrating factor changes the integrating factor itself."
+      },
+      "correct_option": "A",
+      "answer": "Determining the constant after writing the general solution and substituting the initial condition yields the same particular solution as solving for the constant before simplifying the expression.",
+      "explanation": "For linear ODEs, the constant C appears linearly in the general solution. Whether we substitute the initial condition immediately after obtaining the unsimplified form or after simplifying, the algebraic value of C is the same, leading to identical particular solutions. Options B, C, and D describe misconceptions that do not occur for first‑order linear equations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Find the particular solution of (x+1) dy/dx + y = x^2 satisfying y(1)=2.",
+      "options": {
+        "A": "y = \\frac{x^3 + 11}{3\\,(x+1)}",
+        "B": "y = \\frac{x^3 - 11}{3\\,(x+1)}",
+        "C": "y = \\frac{x^3 + 9}{3\\,(x+1)}",
+        "D": "y = \\frac{x^3 + 11}{3\\,x}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{x^3 + 11}{3\\,(x+1)}",
+      "explanation": "Rewrite as dy/dx + \\frac{1}{x+1} y = \\frac{x^2}{x+1}. The integrating factor μ = e^{\\int \\frac{1}{x+1}dx}=x+1. Multiplying gives d/dx[(x+1) y] = x^2. Integrate: (x+1) y = \\frac{x^3}{3} + C. Using y(1)=2: (2)·2 = \\frac{1}{3} + C ⇒ C = \\frac{11}{3}. Hence y = (\\frac{x^3}{3} + \\frac{11}{3})/(x+1) = \\frac{x^3 + 11}{3(x+1)}. Option A is correct; the others have wrong constants or denominators.",
+      "difficulty": "hard"
+    }
+  ]
+}

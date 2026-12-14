@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-17",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "Consider the differential equation dy/dx + (2/x) y = sin x. Which of the following is the correct integrating factor?",
+      "options": {
+        "A": "e^{\\int (2/x)dx} = x^2",
+        "B": "e^{\\int \\sin x\\,dx} = -\\cos x",
+        "C": "e^{\\int (2/x + \\sin x)dx}",
+        "D": "e^{\\int \\sin x\\,dx}"
+      },
+      "correct_option": "A",
+      "answer": "e^{\\int (2/x)dx} = x^2",
+      "explanation": "For a first‑order linear ODE dy/dx + P(x) y = Q(x), the integrating factor is \\(\\mu(x)=e^{\\int P(x)dx}\\). Here P(x)=2/x, so \\(\\mu(x)=e^{\\int 2/x\\,dx}=e^{2\\ln x}=x^2\\). Options B, C, and D use the wrong function inside the integral, leading to incorrect factors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-18",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Given the equation dy/dx + 3y = 6x, after multiplying by the appropriate integrating factor, which expression represents the general solution?",
+      "options": {
+        "A": "y = 2x - \\frac{2}{3} + Ce^{-3x}",
+        "B": "y = 2x + \\frac{2}{3} + Ce^{-3x}",
+        "C": "y = 2x - \\frac{2}{3} + Ce^{3x}",
+        "D": "y = 2x + \\frac{2}{3} + Ce^{3x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2x - \\frac{2}{3} + Ce^{-3x}",
+      "explanation": "The integrating factor is \\(\\mu=e^{\\int 3dx}=e^{3x}\\). Multiplying gives d/dx(y e^{3x}) = 6x e^{3x}. Integrating, \\(y e^{3x}=2x e^{3x}-\\frac{2}{3}e^{3x}+C\\). Dividing by \\(e^{3x}\\) yields \\(y = 2x - \\frac{2}{3} + Ce^{-3x}\\). Options B, C, and D have sign or exponent errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-19",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "For the differential equation dy/dx - (2/x) y = x^2 with the initial condition y(1)=3, which of the following statements is true?",
+      "options": {
+        "A": "The solution satisfying the initial condition is y = x^3 + 2x^2.",
+        "B": "The solution satisfying the initial condition is y = x^3 - 2x^2.",
+        "C": "The solution satisfying the initial condition is y = x^3 + x^2.",
+        "D": "The solution satisfying the initial condition is y = x^3 + 3x^2."
+      },
+      "correct_option": "A",
+      "answer": "The solution satisfying the initial condition is y = x^3 + 2x^2.",
+      "explanation": "The integrating factor is \\(\\mu = x^{-2}\\). Multiplying gives d/dx(y x^{-2}) = 1, so \\(y x^{-2}=x + C\\) and \\(y = x^3 + C x^2\\). Using y(1)=3 gives \\(1 + C = 3\\) ⇒ C=2. Hence \\(y = x^3 + 2x^2\\). Options B, C, and D result from incorrect constants.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-20",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. How much salt remains in the tank after 20 minutes?",
+      "options": {
+        "A": "2.74 kg",
+        "B": "3.5 kg",
+        "C": "4.0 kg",
+        "D": "5.0 kg"
+      },
+      "correct_option": "A",
+      "answer": "2.74 kg",
+      "explanation": "Let y(t) be the amount of salt (kg). The rate equation is dy/dt = - (3/100) y. Solving gives y = 5 e^{-(3/100)t} = 5 e^{-0.03 t}. At t = 20 min, y = 5 e^{-0.6} ≈ 5 × 0.5488 = 2.744 kg, rounded to 2.74 kg. Options B‑D ignore the exponential decay or use incorrect rates.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-21",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx + (3x) y = \\sin x",
+        "C": "y \\; dy/dx = x",
+        "D": "d^2y/dx^2 + y = 0"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + (3x) y = \\sin x",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B matches this form with P(x)=3x and Q(x)=\\sin x. Option A is nonlinear because of y^2, C is not linear (product of y and dy/dx), and D is second order.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-22",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For a first‑order linear ODE dy/dx + P(x) y = Q(x), the integrating factor is:",
+      "options": {
+        "A": "e^{\\int P(x)dx}",
+        "B": "e^{\\int Q(x)dx}",
+        "C": "\\int P(x)dx",
+        "D": "1/P(x)"
+      },
+      "correct_option": "A",
+      "answer": "e^{\\int P(x)dx}",
+      "explanation": "The integrating factor is defined as \\(\\mu(x)=e^{\\int P(x)dx}\\). It converts the left side into the derivative of \\(\\mu y\\). Options B, C, and D are common misconceptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-23",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "In solving dy/dx + 4y = 8, the expression y = 2 + C e^{-4x} represents:",
+      "options": {
+        "A": "Only a particular solution",
+        "B": "The general solution",
+        "C": "The complementary (homogeneous) solution only",
+        "D": "The integrating factor"
+      },
+      "correct_option": "B",
+      "answer": "The general solution",
+      "explanation": "The term 2 is the particular solution of the non‑homogeneous equation, while C e^{-4x} is the complementary (homogeneous) solution. Their sum gives the general solution. Option A omits the homogeneous part, C omits the particular part, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-24",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx + y = 0 with the initial condition y(0)=5. What is the value of y at x = 2?",
+      "options": {
+        "A": "5 e^{-2}",
+        "B": "5 e^{2}",
+        "C": "5",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "5 e^{-2}",
+      "explanation": "The ODE gives y = C e^{-x}. Using y(0)=5 gives C=5, so y = 5 e^{-x}. At x=2, y = 5 e^{-2}. Options B, C, and D are incorrect due to sign error, forgetting the exponential decay, or assuming zero.",
+      "difficulty": "easy"
+    }
+  ]
+}

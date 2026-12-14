@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-009",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider the differential equation dy/dx + 3y = 6x with the initial condition y(0)=4. Which of the following expressions correctly represents the particular solution after applying the initial condition?",
+      "options": {
+        "A": "y = 2x - 2/3 + (14/3) e^{-3x}",
+        "B": "y = 2x + 2/3 + (10/3) e^{-3x}",
+        "C": "y = 2x - 2/3 + (10/3) e^{-3x}",
+        "D": "y = 2x + 2/3 + (14/3) e^{-3x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2x - 2/3 + (14/3) e^{-3x}",
+      "explanation": "The integrating factor is μ = e^{∫3dx}=e^{3x}. Multiplying gives d/dx(y e^{3x}) = 6x e^{3x}. Integrating, y e^{3x}=2x e^{3x} - (2/3) e^{3x}+C, so y = 2x - 2/3 + C e^{-3x}. Using y(0)=4 gives C = 14/3. Hence the correct particular solution is option A. The other options either have wrong constants or wrong signs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-010",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Solve the differential equation dy/dx + (2/x) y = sin x / x^2 with the condition y(π)=0 and find y at x = 2π.",
+      "options": {
+        "A": "-1/(2π^2)",
+        "B": "1/(2π^2)",
+        "C": "-1/π^2",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "-1/(2π^2)",
+      "explanation": "The integrating factor is μ = e^{∫2/x dx}=x^2. Multiplying gives d/dx(x^2 y)=sin x. Integrating, x^2 y = -cos x + C, so y = (-cos x + C)/x^2. Using y(π)=0 gives C = -1. Thus y = (-cos x -1)/x^2. At x=2π, cos 2π = 1, so y = (-1-1)/(4π^2)= -2/(4π^2)= -1/(2π^2). Option A is correct; the other values arise from sign or arithmetic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-011",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx - 3y = sin x",
+        "C": "d^2y/dx^2 + 2 dy/dx + y = 0",
+        "D": "dy/dx + (y^2)/x = x^2"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx - 3y = sin x",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B fits this form with P(x) = -3 and Q(x)=sin x. Option A is nonlinear because of y^2, option C is second order, and option D contains y^2 making it nonlinear. Hence B is the only correct choice.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-012",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the equation dy/dx + (4/x) y = x^3, what is the integrating factor?",
+      "options": {
+        "A": "x^4",
+        "B": "e^{4x}",
+        "C": "x^2",
+        "D": "x e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "x^4",
+      "explanation": "The integrating factor μ = e^{∫(4/x)dx}=e^{4 ln x}=x^4. Option A matches this result. Option B would be the factor for a constant coefficient 4, option C corresponds to ∫2/x, and option D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-013",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "The differential equation dy/dx - (2/x) y = x^2 is solved. Which of the following expressions represents its general solution?",
+      "options": {
+        "A": "y = x^3 + C x^2",
+        "B": "y = x^3 + C/x^2",
+        "C": "y = x^2 + C x^3",
+        "D": "y = x^3 - C x^2"
+      },
+      "correct_option": "A",
+      "answer": "y = x^3 + C x^2",
+      "explanation": "Integrating factor μ = e^{∫-2/x dx}=x^{-2}. Multiplying gives d/dx(y x^{-2}) = 1. Integrating, y x^{-2}=x + C ⇒ y = x^3 + C x^2. Option A matches this form. Options B, C, D either invert the constant term or change the sign, which are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-014",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx + y = e^{-x} with the initial condition y(0)=2. What is the particular solution?",
+      "options": {
+        "A": "y = (x+2) e^{-x}",
+        "B": "y = (x-2) e^{-x}",
+        "C": "y = (2 - x) e^{-x}",
+        "D": "y = (x+2) e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = (x+2) e^{-x}",
+      "explanation": "Integrating factor μ = e^{∫1 dx}=e^{x}. Multiplying gives d/dx(y e^{x}) = 1. Integrating, y e^{x}=x + C ⇒ y = (x + C) e^{-x}. Using y(0)=2 gives C=2, so y = (x+2) e^{-x}. Option A is correct; the other options have incorrect signs or the exponential factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-015",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of pure water. Salt solution of concentration 0.5 kg/L enters at 3 L/min, and the well‑mixed solution leaves at the same rate. How many kilograms of salt are in the tank after 10 minutes?",
+      "options": {
+        "A": "≈ 13 kg",
+        "B": "≈ 15 kg",
+        "C": "≈ 10 kg",
+        "D": "≈ 20 kg"
+      },
+      "correct_option": "A",
+      "answer": "≈ 13 kg",
+      "explanation": "Let S(t) be the amount of salt. dS/dt = 0.5·3 – (S/100)·3 = 1.5 – 0.03S. This linear ODE has integrating factor e^{0.03t}. Solving gives S(t)=50(1‑e^{-0.03t}). At t=10 min, e^{-0.3}≈0.7408, so S≈50(1‑0.7408)=12.96 kg ≈ 13 kg. Option A matches; the other values result from arithmetic mistakes or ignoring the exponential decay.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-016",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Newton’s law of cooling states that the rate of change of an object’s temperature T is proportional to the difference between T and the ambient temperature T_a. Which differential equation correctly models this situation?",
+      "options": {
+        "A": "dT/dt = -k (T - T_a)",
+        "B": "dT/dt = -k (T - T_a)^2",
+        "C": "d^2T/dt^2 + k dT/dt = 0",
+        "D": "dT/dt = k (T_a - T)^2"
+      },
+      "correct_option": "A",
+      "answer": "dT/dt = -k (T - T_a)",
+      "explanation": "Newton’s law gives a first‑order linear ODE: the derivative of T is proportional to (T - T_a). Writing the proportionality constant as -k (k>0) yields dT/dt = -k (T - T_a), which is linear in T. Options B and D involve the square of the temperature difference, making them nonlinear, and option C is a second‑order equation, so they are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

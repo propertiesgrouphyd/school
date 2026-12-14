@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-41",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + 3y = x",
+        "B": "dy/dx = y^2 + x",
+        "C": "d^2y/dx^2 + y = 0",
+        "D": "dy/dx + sin(y) = x"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx + 3y = x",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option A fits this form with P(x)=3 and Q(x)=x. Option B is nonlinear because of y^2, Option C is second order, and Option D contains sin(y) making it nonlinear. Hence A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-42",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the equation dy/dx + (2/x) y = sin x, what is the integrating factor?",
+      "options": {
+        "A": "x^2",
+        "B": "e^{2x}",
+        "C": "1/x^2",
+        "D": "e^{\\ln x}"
+      },
+      "correct_option": "A",
+      "answer": "x^2",
+      "explanation": "The integrating factor μ(x)=e^{\\int (2/x)dx}=e^{2\\ln x}=e^{\\ln x^2}=x^2. Options B and C are incorrect because they do not arise from the integral of 2/x. Option D simplifies to x, not x^2. Hence the correct integrating factor is x^2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-43",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "The general solution of a first‑order linear differential equation dy/dx + P(x) y = Q(x) is:",
+      "options": {
+        "A": "y = e^{-\\int P dx}\\left(\\int Q e^{\\int P dx}dx + C\\right)",
+        "B": "y = \\int Q dx + C",
+        "C": "y = e^{\\int P dx}\\left(\\int Q e^{-\\int P dx}dx + C\\right)",
+        "D": "y = \\frac{\\int Q e^{\\int P dx}dx}{e^{\\int P dx}}"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{-\\int P dx}\\left(\\int Q e^{\\int P dx}dx + C\\right)",
+      "explanation": "Multiplying the equation by the integrating factor μ=e^{\\int P dx} gives (μ y)' = μ Q. Integrating yields μ y = \\int μ Q dx + C, so y = μ^{-1}(\\int μ Q dx + C) = e^{-\\int P dx}(\\int Q e^{\\int P dx}dx + C). Options B, C and D are not the complete general solution derived from the integrating factor method.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-44",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx + y = e^{x} with the initial condition y(0)=2. What is y(x)?",
+      "options": {
+        "A": "\\frac{1}{2}e^{x}+\\frac{3}{2}e^{-x}",
+        "B": "e^{x}+2e^{-x}",
+        "C": "\\frac{1}{2}e^{x}-\\frac{3}{2}e^{-x}",
+        "D": "e^{x}-e^{-x}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{2}e^{x}+\\frac{3}{2}e^{-x}",
+      "explanation": "Integrating factor μ=e^{x}. Then (e^{x}y)' = e^{2x}. Integrate: e^{x}y = \\frac{1}{2}e^{2x}+C ⇒ y = \\frac{1}{2}e^{x}+Ce^{-x}. Using y(0)=2 gives 2 = \\frac{1}{2}+C ⇒ C=\\frac{3}{2}. Hence y = \\frac{1}{2}e^{x}+\\frac{3}{2}e^{-x}. Other options do not satisfy the ODE or the initial condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-45",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. How much salt remains after t minutes?",
+      "options": {
+        "A": "5e^{-0.03t} \\text{ kg}",
+        "B": "5e^{-0.03t}+3t \\text{ kg}",
+        "C": "5e^{0.03t} \\text{ kg}",
+        "D": "\\frac{5}{1+0.03t} \\text{ kg}"
+      },
+      "correct_option": "A",
+      "answer": "5e^{-0.03t} \\text{ kg}",
+      "explanation": "Let S(t) be the amount of salt. dS/dt = - (outflow rate/volume)·S = -(3/100)S = -0.03S. Solving gives S = 5e^{-0.03t}. Option A matches this solution. Options B, C, D are incorrect forms of the solution.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-46",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following models a linear first‑order differential equation for Newton’s law of cooling?",
+      "options": {
+        "A": "\\frac{dT}{dt} = -k\\,(T - T_{env})",
+        "B": "\\frac{dT}{dt} = -k\\,(T - T_{env})^{2}",
+        "C": "\\frac{d^{2}T}{dt^{2}} + k\\frac{dT}{dt}=0",
+        "D": "\\frac{dT}{dt}=k\\sin T"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{dT}{dt} = -k\\,(T - T_{env})",
+      "explanation": "Newton’s law of cooling is linear: dT/dt + kT = kT_{env}, which is of the form dy/dx + P(x)y = Q(x). Option A matches this linear form. Option B is nonlinear (quadratic), Option C is second order, and Option D is nonlinear because of sin T. Hence A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-47",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "A student solving dy/dx + (1/x) y = x writes the integrating factor as 1 + \\ln x. What is wrong with this?",
+      "options": {
+        "A": "The integrating factor should be e^{\\int (1/x)dx}=x, not 1+\\ln x.",
+        "B": "The integrating factor is \\ln x, not 1+\\ln x.",
+        "C": "The integrating factor is 1/x, not 1+\\ln x.",
+        "D": "No integrating factor is needed for this equation."
+      },
+      "correct_option": "A",
+      "answer": "The integrating factor should be e^{\\int (1/x)dx}=x, not 1+\\ln x.",
+      "explanation": "The integrating factor μ(x)=e^{\\int P(x)dx}. Here P(x)=1/x, so μ=e^{\\ln x}=x. Adding 1 to \\ln x is a common algebraic mistake; the correct factor is simply x. Therefore option A correctly identifies the error.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-48",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Which step correctly leads to the general solution of dy/dx + P(x) y = Q(x)?",
+      "options": {
+        "A": "Multiply by μ=e^{\\int P dx}, integrate to obtain μ y = \\int μ Q dx + C, then divide by μ.",
+        "B": "Integrate P(x) directly and set y = \\int P dx + C.",
+        "C": "Assume y = C e^{\\int P dx} without further integration.",
+        "D": "Differentiate the integrating factor again before integrating the right‑hand side."
+      },
+      "correct_option": "A",
+      "answer": "Multiply by μ=e^{\\int P dx}, integrate to obtain μ y = \\int μ Q dx + C, then divide by μ.",
+      "explanation": "The integrating factor method requires multiplying the ODE by μ, recognizing the left side as the derivative of μ y, integrating both sides, and finally solving for y by dividing by μ. Options B, C, and D describe incorrect or incomplete procedures. Hence A is the correct reasoning step.",
+      "difficulty": "medium"
+    }
+  ]
+}

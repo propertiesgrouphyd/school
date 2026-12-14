@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Solve the differential equation \\(\\frac{dy}{dx} + \\frac{2}{x}y = \\frac{\\sin x}{x^{2}}\\) using an integrating factor.",
+      "options": {
+        "A": "y = (cos x + C)/x^{2}",
+        "B": "y = (-cos x + C)/x^{2}",
+        "C": "y = (sin x + C)/x^{2}",
+        "D": "y = (-sin x + C)/x^{2}"
+      },
+      "correct_option": "B",
+      "answer": "y = (-cos x + C)/x^{2}",
+      "explanation": "The integrating factor is \\(\\mu = e^{\\int 2/x\\,dx}=x^{2}\\). Multiplying the equation by \\(x^{2}\\) gives \\(\\frac{d}{dx}(x^{2}y)=\\sin x\\). Integrating, \\(x^{2}y = -\\cos x + C\\), so \\(y = (-\\cos x + C)/x^{2}\\). Option B matches this solution; the other options have incorrect signs or functions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^{2} = x",
+        "B": "dy/dx + (3/x)\\,y = \\sin x",
+        "C": "y\\,dy/dx + y = x",
+        "D": "d^{2}y/dx^{2} + y = 0"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + (3/x)\\,y = \\sin x",
+      "explanation": "A first‑order linear DE has the form \\(dy/dx + P(x) y = Q(x)\\). Option B fits this pattern with \\(P(x)=3/x\\) and \\(Q(x)=\\sin x\\). Option A is nonlinear because of \\(y^{2}\\); option C is not first order; option D is second order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the equation \\(\\frac{dy}{dx} + \\frac{1}{x}y = x\\), which expression is the correct integrating factor?",
+      "options": {
+        "A": "x",
+        "B": "e^{x^{2}/2}",
+        "C": "e^{-1/x}",
+        "D": "x^{x}"
+      },
+      "correct_option": "A",
+      "answer": "x",
+      "explanation": "The integrating factor is \\(\\mu = e^{\\int P(x)dx}\\) where \\(P(x)=1/x\\). Thus \\(\\mu = e^{\\ln x}=x\\). Options B, C, and D arise from incorrect integrations of \\(P(x)\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Find the general solution of \\(\\frac{dy}{dx} - \\frac{2}{x}y = x^{3}\\) using an integrating factor.",
+      "options": {
+        "A": "y = \\frac{x^{4}}{2} + C x^{2}",
+        "B": "y = x^{4} + C x",
+        "C": "y = \\frac{x^{2}}{2} + C x^{-2}",
+        "D": "y = x^{3} + C x^{-2}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{x^{4}}{2} + C x^{2}",
+      "explanation": "Here \\(P(x) = -2/x\\); the integrating factor is \\(\\mu = e^{\\int -2/x dx}=x^{-2}\\). Multiplying gives \\(\\frac{d}{dx}(x^{-2}y)=x\\). Integrating: \\(x^{-2}y = \\frac{x^{2}}{2}+C\\) → \\(y = \\frac{x^{4}}{2}+C x^{2}\\). Option A matches; the others are algebraic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "For the differential equation \\(\\frac{dy}{dx}+\\frac{3}{x}y=6x^{2}\\), the solution that satisfies the initial condition \\(y(1)=2\\) is:",
+      "options": {
+        "A": "y = x^{3} + x^{-3}",
+        "B": "y = x^{3} - x^{-3}",
+        "C": "y = x^{3} + 2x^{-3}",
+        "D": "y = x^{3} - 2x^{-3}"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{3} + x^{-3}",
+      "explanation": "The integrating factor is \\(\\mu = x^{3}\\). After integration, the general solution is \\(y = x^{3} + C x^{-3}\\). Applying \\(y(1)=2\\) gives \\(2 = 1 + C\\) → \\(C = 1\\). Hence \\(y = x^{3} + x^{-3}\\). Option A reflects this; the others use wrong signs or constants.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. After \\(t\\) minutes, the amount of salt \\(S(t)\\) (in kg) is:",
+      "options": {
+        "A": "S(t) = 5\\,e^{-0.03 t}",
+        "B": "S(t) = 5\\,e^{-0.03 t} + 3t",
+        "C": "S(t) = 5\\,e^{-0.03 t} - 3t",
+        "D": "S(t) = 5\\,e^{-0.03 t} + 5"
+      },
+      "correct_option": "A",
+      "answer": "S(t) = 5\\,e^{-0.03 t}",
+      "explanation": "Let \\(S\\) be the salt amount. Rate of change: \\(dS/dt = - (3/100) S\\). Solving gives \\(S = S_0 e^{-0.03 t}\\) with \\(S_0 = 5\\) kg. Option A is the correct expression; the other options add extraneous terms.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following is a first‑order linear differential equation?",
+      "options": {
+        "A": "dy/dx + 2y = \\sin x",
+        "B": "dy/dx + y^{2} = x",
+        "C": "y\\,dy/dx = x",
+        "D": "d^{2}y/dx^{2} + y = 0"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx + 2y = \\sin x",
+      "explanation": "A first‑order linear DE has the form \\(dy/dx + P(x) y = Q(x)\\). Option A fits with \\(P(x)=2\\) and \\(Q(x)=\\sin x\\). Options B and C are nonlinear; D is second order.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "What is the integrating factor for the equation \\(\\frac{dy}{dx}+\\frac{4}{x}y=0\\)?",
+      "options": {
+        "A": "x^{4}",
+        "B": "x^{2}",
+        "C": "e^{4x}",
+        "D": "4x"
+      },
+      "correct_option": "A",
+      "answer": "x^{4}",
+      "explanation": "The integrating factor is \\(\\mu = e^{\\int 4/x\\,dx}=e^{4\\ln x}=x^{4}\\). Option A is correct; the others result from incorrect integration or omission of the exponential.",
+      "difficulty": "easy"
+    }
+  ]
+}
