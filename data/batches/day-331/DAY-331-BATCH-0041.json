@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-331-9",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Consider the curve given parametrically by \\(x = t^{3} - 3t,\\; y = t^{2}\\) for \\(t\\) ranging from \\(-1\\) to \\(2\\). Which of the following integrals correctly represents the area enclosed between the curve and the \\(x\\)-axis?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{-1}^{2} y\\,\\frac{dx}{dt}\\,dt\\)",
+        "B": "\\(\\displaystyle \\int_{-1}^{2} y\\,\\frac{dy}{dt}\\,dt\\)",
+        "C": "\\(\\displaystyle \\int_{-1}^{2} x\\,\\frac{dy}{dt}\\,dt\\)",
+        "D": "\\(\\displaystyle \\int_{-1}^{2} (x\\,dy - y\\,dx)\\,dt\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\int_{-1}^{2} y\\,\\frac{dx}{dt}\\,dt\\)",
+      "explanation": "For a parametric curve, the area between the curve and the \\(x\\)-axis is given by \\(\\int y\\,dx\\). Substituting \\(dx = \\frac{dx}{dt}\\,dt\\) gives the integral \\(\\int y\\,\\frac{dx}{dt}\\,dt\\). Options B and C use the wrong differential, and D represents the signed area of a closed loop, not the area with respect to the \\(x\\)-axis.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-331-10",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curve \\(y = \\sqrt{4 - x^{2}}\\) (upper half of a circle of radius 2) is rotated 90° about the origin to give the curve \\(x = \\sqrt{4 - y^{2}}\\). The region bounded by the original curve, its rotated image, and the coordinate axes is symmetric about the line \\(y = x\\). What is the total area of this region?",
+      "options": {
+        "A": "2π",
+        "B": "π",
+        "C": "4",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "π",
+      "explanation": "In the first quadrant the two curves together form a quarter of the circle of radius 2. The area of a full circle is \\(πr^{2}=4π\\); a quarter of it is \\(4π/4 = π\\). Symmetry about \\(y = x\\) confirms that no extra area is added. Hence the correct answer is \\(π\\). Options A, C and D correspond to incorrect fractions of the circle.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-331-11",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area enclosed by the curve defined by \\(x = e^{t},\\; y = t\\) for \\(0 \\le t \\le 1\\), which choice of variable makes the integral simplest?",
+      "options": {
+        "A": "Use \\(x\\) as the variable and integrate with respect to \\(x\\).",
+        "B": "Use \\(y\\) as the variable and integrate with respect to \\(y\\).",
+        "C": "Use the parameter \\(t\\) directly and evaluate \\(\\int_{0}^{1} y\\,\\frac{dx}{dt}\\,dt\\).",
+        "D": "Convert to polar coordinates."
+      },
+      "correct_option": "C",
+      "answer": "Use the parameter \\(t\\) directly and evaluate \\(\\int_{0}^{1} y\\,\\frac{dx}{dt}\\,dt\\).",
+      "explanation": "The curve is already given parametrically. The area formula \\(\\int y\\,dx\\) becomes \\(\\int_{0}^{1} t\\,\\frac{d}{dt}(e^{t})\\,dt = \\int_{0}^{1} t e^{t}\\,dt\\), which is straightforward. Switching to \\(x\\) or \\(y\\) would require inverting the exponential or dealing with implicit functions, and polar coordinates are unnecessary.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-331-12",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Which statement correctly explains why area integrals are useful in solving physical application problems?",
+      "options": {
+        "A": "They allow conversion of a volume problem into a line integral.",
+        "B": "When multiplied by a density function, they give the exact mass of a lamina.",
+        "C": "They can only be applied to rectangular regions.",
+        "D": "They replace differential equations entirely."
+      },
+      "correct_option": "B",
+      "answer": "When multiplied by a density function, they give the exact mass of a lamina.",
+      "explanation": "The area integral \\(\\int\\!\\rho(x,y)\\,dA\\) computes the total mass of a thin plate (lamina) with surface density \\(\\rho\\). Option A confuses area with volume, C is false because area integrals work for any shape, and D is incorrect because integrals complement, not replace, differential equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-331-13",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Which expression correctly gives the area of a region bounded by a curve expressed in parametric form \\(x = f(t),\\; y = g(t)\\) between \\(t = a\\) and \\(t = b\\)?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{a}^{b} f(t)\\,g'(t)\\,dt\\)",
+        "B": "\\(\\displaystyle \\int_{a}^{b} g(t)\\,f'(t)\\,dt\\)",
+        "C": "\\(\\displaystyle \\int_{a}^{b} [f(t) + g(t)]\\,dt\\)",
+        "D": "\\(\\displaystyle \\int_{a}^{b} |f'(t)\\,g'(t)|\\,dt\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\displaystyle \\int_{a}^{b} g(t)\\,f'(t)\\,dt\\)",
+      "explanation": "The area under a parametric curve is given by \\(\\int y\\,dx\\). Substituting \\(dx = f'(t)\\,dt\\) and \\(y = g(t)\\) yields \\(\\int_{a}^{b} g(t)\\,f'(t)\\,dt\\). Option A swaps the roles of \\(x\\) and \\(y\\), C adds the functions incorrectly, and D takes an absolute product that does not represent area.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-331-14",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "Find the area enclosed by the curves \\(y = x^{3}\\) and \\(y = x\\) in the first quadrant, using symmetry about the line \\(y = x\\).",
+      "options": {
+        "A": "1/4",
+        "B": "1/8",
+        "C": "1/6",
+        "D": "1/12"
+      },
+      "correct_option": "A",
+      "answer": "1/4",
+      "explanation": "The two curves intersect at \\(x = 0\\) and \\(x = 1\\). The required area is \\(\\int_{0}^{1} (x - x^{3})\\,dx = \\left[\\frac{x^{2}}{2} - \\frac{x^{4}}{4}\\right]_{0}^{1} = \\frac{1}{2} - \\frac{1}{4} = \\frac{1}{4}\\). Symmetry about \\(y = x\\) confirms that the same area would be obtained if the roles of \\(x\\) and \\(y\\) were interchanged. Options B, C, D are results of incorrect integration limits or missing the symmetry factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-331-15",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "Consider the region bounded by \\(y = \\ln x\\), the \\(x\\)-axis, and the vertical lines \\(x = 1\\) and \\(x = e\\). Which change of variable simplifies the area integral the most?",
+      "options": {
+        "A": "u = x",
+        "B": "u = \\ln x",
+        "C": "u = e^{x}",
+        "D": "u = 1/x"
+      },
+      "correct_option": "B",
+      "answer": "u = \\ln x",
+      "explanation": "The area is \\(\\int_{1}^{e} \\ln x\\,dx\\). Setting \\(u = \\ln x\\) gives \\(x = e^{u}\\) and \\(dx = e^{u} du\\). The integral becomes \\(\\int_{0}^{1} u e^{u} du\\), which is straightforward to evaluate by integration by parts. Options A leaves the integral unchanged, C and D lead to more complicated expressions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-331-16",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A lamina occupies the region defined by the inequality \\((x - y)^{2} + (2x + 3y)^{2} \\le 25\\). To find its area, which strategy is most appropriate?",
+      "options": {
+        "A": "Integrate directly in \\(x\\) and \\(y\\) using the given inequality.",
+        "B": "Rotate the coordinate axes to eliminate the cross term and then use polar coordinates.",
+        "C": "Introduce the substitution \\(u = x - y,\\; v = 2x + 3y\\) and compute the Jacobian determinant.",
+        "D": "Approximate the region by a rectangle."
+      },
+      "correct_option": "C",
+      "answer": "Introduce the substitution \\(u = x - y,\\; v = 2x + 3y\\) and compute the Jacobian determinant.",
+      "explanation": "The inequality becomes \\(u^{2} + v^{2} \\le 25\\), i.e., a circle of radius 5 in the \\((u,v)\\)-plane. The area in \\((u,v)\\) is \\(π·5^{2}=25π\\). The Jacobian \\(J = \\begin{vmatrix} \\partial u/\\partial x & \\partial u/\\partial y \\\\ \\partial v/\\partial x & \\partial v/\\partial y \\end{vmatrix} = \\begin{vmatrix} 1 & -1 \\\\ 2 & 3 \\end{vmatrix} = 5\\). Hence the original area is \\(\\frac{25π}{|J|}=5π\\). Option C captures this method; A is algebraically messy, B is unnecessary because the substitution already diagonalises the form, and D gives only an estimate.",
+      "difficulty": "medium"
+    }
+  ]
+}

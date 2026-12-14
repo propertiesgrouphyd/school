@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "To find the area bounded by the curve y = √x, the x‑axis and the vertical lines x = 0 and x = 4, a student makes the substitution x = u² (so that u = √x). Which of the following integrals correctly represents the area after this substitution?",
+      "options": {
+        "A": "∫₀² 2u² du",
+        "B": "∫₀² u du",
+        "C": "∫₀⁴ √x dx",
+        "D": "∫₀⁴ x^{1/2} dx"
+      },
+      "correct_option": "A",
+      "answer": "∫₀² 2u² du",
+      "explanation": "With x = u², dx = 2u du and √x = u. The area = ∫_{u=0}^{2} u·(2u) du = ∫₀² 2u² du, which evaluates to 16/3. Options B uses the wrong integrand, C and D are the original integral without transformation; while they give the same numerical value, the question asks for the integral after the substitution, making A the correct choice.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region enclosed by the curves y = x² and y = 4 – x² is symmetric about which line, and how does this symmetry help in evaluating its area?",
+      "options": {
+        "A": "Symmetric about the y‑axis; compute the area for x ≥ 0 and double it.",
+        "B": "Symmetric about the x‑axis; compute the area for y ≥ 0 and double it.",
+        "C": "Symmetric about the line y = x; compute the area in the first quadrant only.",
+        "D": "No symmetry can be used; the full integral must be evaluated directly."
+      },
+      "correct_option": "A",
+      "answer": "Symmetric about the y‑axis; compute the area for x ≥ 0 and double it.",
+      "explanation": "Both curves are even functions of x, so the region they bound is mirror‑symmetric about the y‑axis. Hence the total area equals twice the area from x = 0 to the intersection point (x = 1). Using this symmetry reduces the integral limits and computation effort. Options B, C, and D describe incorrect symmetry or ignore the available simplification.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area enclosed by the circle r = 2 sin θ, which choice of variables gives the simplest integral?",
+      "options": {
+        "A": "Use polar coordinates: (1/2)∫₀^π (2 sin θ)² dθ",
+        "B": "Use Cartesian coordinates: ∫_{-2}^{2} √(4 – x²) dx",
+        "C": "Use the substitution x = 2 sin θ in a Cartesian integral",
+        "D": "Use parametric form x = 2 sin θ, y = 2 cos θ and integrate with respect to θ"
+      },
+      "correct_option": "A",
+      "answer": "Use polar coordinates: (1/2)∫₀^π (2 sin θ)² dθ",
+      "explanation": "The given curve is already expressed in polar form, so the area formula A = (1/2)∫ r² dθ applies directly, leading to a simple integral. Option B requires converting to Cartesian and dealing with a square‑root integrand. Option C mixes variables incorrectly, and option D uses a parametric representation that does not directly give the area without additional Jacobian factors. Hence A is the most convenient choice.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area enclosed by the curve y = ln x, the x‑axis, and the vertical lines x = 1 and x = e.",
+      "options": {
+        "A": "½",
+        "B": "1",
+        "C": "e",
+        "D": "e – 1"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "The required area is ∫₁^{e} ln x dx. Integrating by parts gives x ln x – x evaluated from 1 to e: (e·1 – e) – (1·0 – 1) = (e – e) – (0 – 1) = 1. Hence the area equals 1 square unit. Options A, C, and D are common mis‑calculations: forgetting the subtraction of x, mixing up limits, or evaluating the integral incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Which integral correctly gives the area of the region bounded above by y = 4 – x² and below by y = x²?",
+      "options": {
+        "A": "∫_{-1}^{1} [(4 – x²) – x²] dx",
+        "B": "∫_{0}^{2} (4 – x²) dx",
+        "C": "∫_{-2}^{2} (x²) dx",
+        "D": "∫_{-1}^{1} (4 – 2x²) dx"
+      },
+      "correct_option": "A",
+      "answer": "∫_{-1}^{1} [(4 – x²) – x²] dx",
+      "explanation": "The curves intersect where 4 – x² = x² ⇒ x² = 2 ⇒ x = ±√2 ≈ ±1.414. However, the simplest symmetric limits are –1 to 1 if we consider the region where the upper curve exceeds the lower one; the correct integrand is the difference of the upper and lower functions, giving option A. Option D incorrectly simplifies the difference before integration, and options B and C use wrong limits or only one of the curves.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The graph of y = sin x between x = 0 and x = π is symmetric about which line, and how can this symmetry be used to compute the area under the curve?",
+      "options": {
+        "A": "Symmetric about x = π/2; area = 2∫₀^{π/2} sin x dx",
+        "B": "Symmetric about the y‑axis; area = 2∫₀^{π} sin x dx",
+        "C": "Symmetric about the line y = x; area = ∫₀^{π} sin x dx",
+        "D": "No symmetry; the area must be evaluated over the whole interval directly"
+      },
+      "correct_option": "A",
+      "answer": "Symmetric about x = π/2; area = 2∫₀^{π/2} sin x dx",
+      "explanation": "The sine curve on [0, π] is mirror‑symmetric about the vertical line x = π/2. Therefore the total area equals twice the area from 0 to π/2. Option B confuses symmetry about the y‑axis, which does not apply here. Option C mentions the line y = x, which is irrelevant. Option D ignores the existing symmetry. Hence A correctly describes the symmetry and its use.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "In the context of setting up an area integral, what is meant by a \"convenient variable\" and how does it differ from simply choosing x or y as the variable of integration?",
+      "options": {
+        "A": "A convenient variable is one that simplifies the integrand or limits; choosing x versus y depends on which gives a single‑valued function over the region.",
+        "B": "A convenient variable is always the one that appears in the original equation; it never changes the limits.",
+        "C": "Choosing a convenient variable means converting the problem to polar coordinates regardless of the curve shape.",
+        "D": "A convenient variable is the one that makes the Jacobian equal to 1; otherwise the integral is invalid."
+      },
+      "correct_option": "A",
+      "answer": "A convenient variable is one that simplifies the integrand or limits; choosing x versus y depends on which gives a single‑valued function over the region.",
+      "explanation": "The term \"convenient variable\" refers to selecting the variable (x, y, or a transformed variable) that leads to the simplest expression for the integrand and limits, often by ensuring the region can be described as a single‑valued function of that variable. Option B is false because the original variable may not lead to the simplest form. Option C is too restrictive; polar coordinates are useful only for certain symmetries. Option D misstates the role of the Jacobian, which is relevant in coordinate transformations but not the definition of convenience.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area enclosed by the ellipse \\(\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1\\).",
+      "options": {
+        "A": "12π",
+        "B": "6π",
+        "C": "9π",
+        "D": "4π"
+      },
+      "correct_option": "B",
+      "answer": "6π",
+      "explanation": "For an ellipse \\(\\frac{x^{2}}{a^{2}}+\\frac{y^{2}}{b^{2}}=1\\), the area is \\(πab\\). Here a = 3 (since a² = 9) and b = 2 (since b² = 4). Thus area = π·3·2 = 6π. Option A would correspond to a = 3, b = 4, which is not the given ellipse. Options C and D are also incorrect values.",
+      "difficulty": "easy"
+    }
+  ]
+}

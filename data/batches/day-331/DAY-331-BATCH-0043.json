@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The region bounded by the parametric curve x = t, y = t^2 and the line y = t for 0 \\le t \\le 1 is to be found. Which of the following integrals correctly represents the area of this region?",
+      "options": {
+        "A": "\\int_{0}^{1} (t - t^{2})\\,dt",
+        "B": "\\int_{0}^{1} (t^{2} - t)\\,dt",
+        "C": "\\int_{0}^{1} (t + t^{2})\\,dt",
+        "D": "\\int_{0}^{1} (t^{2} + t)\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{1} (t - t^{2})\\,dt",
+      "explanation": "The area between two curves given parametrically is A = \\int (y_{upper} - y_{lower})\\,dx. Here y_{upper}=t, y_{lower}=t^{2} and dx/dt = 1, so A = \\int_{0}^{1} (t - t^{2})\\,dt. Option A matches this expression. Options B and D have the wrong sign, and option C adds the functions instead of subtracting, giving an incorrect area.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "A region is bounded by the parabola x = y^{2} and the vertical line x = 4. The region is symmetric about the x‑axis. To find its total area, which of the following approaches is most appropriate?",
+      "options": {
+        "A": "Compute the area for y \\ge 0 using \\int_{0}^{2} (4 - y^{2})\\,dy and double the result.",
+        "B": "Compute the area for y \\ge 0 using \\int_{0}^{2} (y^{2} - 4)\\,dy and double the result.",
+        "C": "Compute the area for x \\ge 0 using \\int_{0}^{4} (\\sqrt{x} - (-\\sqrt{x}))\\,dx.",
+        "D": "Compute the area for x \\ge 0 using \\int_{0}^{4} (\\sqrt{x} + \\sqrt{x})\\,dx."
+      },
+      "correct_option": "A",
+      "answer": "Compute the area for y \\ge 0 using \\int_{0}^{2} (4 - y^{2})\\,dy and double the result.",
+      "explanation": "Because the region is symmetric about the x‑axis, it suffices to find the area in the upper half (y from 0 to 2, where x=4 gives y=\\pm2) and then double it. The horizontal width at a given y is 4 - y^{2}, giving option A. Option B has the subtraction reversed, yielding a negative integrand. Options C and D integrate with respect to x and misuse the symmetry, leading to incorrect expressions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "When finding the area bounded by the curve y = e^{x} and the line y = 1 + x, a student chooses to integrate with respect to y using x = \\ln y. Which statement about this choice is correct?",
+      "options": {
+        "A": "It is convenient because the limits become y = 1 to y = e, simplifying the integral.",
+        "B": "It is inconvenient because expressing x as a function of y leads to a more complicated integrand.",
+        "C": "It is the only possible method; integrating with respect to x is not allowed.",
+        "D": "It gives the same integral as integrating with respect to x, so the choice does not matter."
+      },
+      "correct_option": "B",
+      "answer": "It is inconvenient because expressing x as a function of y leads to a more complicated integrand.",
+      "explanation": "While the substitution x = \\ln y is possible, the resulting integrand becomes (\\ln y - (y-1)) which is algebraically messier than the original integrand (e^{x} - (1+x)) when integrating with respect to x. Hence the choice is not convenient. Option A ignores the complexity of the integrand, C is false because integration with respect to x is perfectly valid, and D is false because the forms of the integrals differ and one is simpler than the other.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A region in the xy‑plane is bounded by the curve given parametrically by x = 2\\cos\\theta, y = 3\\sin\\theta \\;(0 \\le \\theta \\le \\pi/2) and the coordinate axes. What is the area of this region?",
+      "options": {
+        "A": "\\frac{3\\pi}{4}",
+        "B": "\\frac{3\\pi}{2}",
+        "C": "\\frac{3\\pi}{8}",
+        "D": "\\frac{3\\pi}{6}"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{3\\pi}{2}",
+      "explanation": "The parametric equations describe the first‑quadrant portion of an ellipse with semi‑axes a=2 and b=3. The area of a full ellipse is \\pi a b = 6\\pi; the first quadrant occupies one quarter, giving (6\\pi)/4 = 3\\pi/2. Direct computation using A = \\int y\\,dx also yields \\frac{3\\pi}{2}. Options A, C, and D correspond to incorrect fractions of the full ellipse area.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Two students attempt to set up the integral for the area enclosed between the curve y = \\sqrt{x} and the line y = x/2 for 0 \\le x \\le 4. Student A writes \\displaystyle A = \\int_{0}^{4} (\\sqrt{x} - x/2)\\,dx. Student B writes \\displaystyle A = \\int_{0}^{2} (\\sqrt{2y} - y)\\,dy. Which statement is correct?",
+      "options": {
+        "A": "Both integrals are correct and give the same value.",
+        "B": "Only Student A’s integral is correct.",
+        "C": "Only Student B’s integral is correct.",
+        "D": "Neither integral is correct."
+      },
+      "correct_option": "B",
+      "answer": "Only Student A’s integral is correct.",
+      "explanation": "The area is naturally expressed as \\int_{0}^{4} (\\sqrt{x} - x/2)\\,dx, which correctly subtracts the lower line from the upper curve over the x‑interval. Student B’s attempt changes variables incorrectly; solving x = 2y gives y = x/2, but then the upper curve becomes y = \\sqrt{2y}, which is not a function of y on the chosen limits, making the integral invalid. Hence only Student A’s setup is correct. Options A and C are false because Student B’s integral is wrong, and D is false because Student A’s integral is right.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "In a JEE‑Advanced problem, the area of the region bounded by the curve x = y^{3} and the line x = 8 is required. Using symmetry about the x‑axis, the correct value of the area is",
+      "options": {
+        "A": "16",
+        "B": "24",
+        "C": "32",
+        "D": "48"
+      },
+      "correct_option": "C",
+      "answer": "32",
+      "explanation": "The intersection occurs at y^{3}=8 \\Rightarrow y=2, so the region extends from y=-2 to y=2. Width at a given y is 8 - y^{3}. The area is \\int_{-2}^{2} (8 - y^{3})\\,dy = 8\\times4 - \\int_{-2}^{2} y^{3}\\,dy = 32 - 0 = 32. Symmetry makes the odd term vanish. Options A, B, and D are numerically incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "When evaluating the area of a region described by the parametric equations x = f(t), y = g(t), which of the following choices of variable is generally most convenient?",
+      "options": {
+        "A": "Use t as the variable of integration.",
+        "B": "Convert to Cartesian coordinates and integrate with respect to x.",
+        "C": "Convert to Cartesian coordinates and integrate with respect to y.",
+        "D": "Use the arc length parameter s."
+      },
+      "correct_option": "A",
+      "answer": "Use t as the variable of integration.",
+      "explanation": "The area formula for a parametric curve is A = \\int y\\,dx = \\int g(t)\\,f'(t)\\,dt, so integrating directly with respect to the parameter t avoids solving for y as a function of x or vice‑versa. Options B and C require inversion of the parametric equations, which is often cumbersome, and D is unrelated to area computation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Why is it advantageous to use a change of variables (such as polar coordinates) when computing the area of a region bounded by a curve like r = 2\\sin\\theta?",
+      "options": {
+        "A": "Because the new variables convert the region into a rectangle, making integration straightforward.",
+        "B": "Because the Jacobian determinant is always 1, simplifying calculations.",
+        "C": "Because the curve is naturally expressed in the new coordinates, leading to simpler limits and integrand.",
+        "D": "Because polar coordinates eliminate the need for integration altogether."
+      },
+      "correct_option": "C",
+      "answer": "Because the curve is naturally expressed in the new coordinates, leading to simpler limits and integrand.",
+      "explanation": "The curve r = 2\\sin\\theta is already given in polar form; the area can be computed as (1/2)\\int r^{2}\\,d\\theta with simple limits (0 to \\pi). This makes the integral easy. Option A is false because the region is not a rectangle in polar coordinates. Option B is false; the Jacobian in polar coordinates is r, not 1. Option D is incorrect because integration is still required.",
+      "difficulty": "easy"
+    }
+  ]
+}

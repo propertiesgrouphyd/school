@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the curve given parametrically by \\(x = t^{2},\\; y = t^{3}\\), the area between the curve and the \\(x\\)-axis from \\(t = 0\\) to \\(t = 1\\) can be expressed as which integral?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{0}^{1} t^{3}\\,dt\\)",
+        "B": "\\(\\displaystyle \\int_{0}^{1} 2t^{4}\\,dt\\)",
+        "C": "\\(\\displaystyle \\int_{0}^{1} t^{4}\\,dt\\)",
+        "D": "\\(\\displaystyle \\int_{0}^{1} 2t^{3}\\,dt\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\displaystyle \\int_{0}^{1} 2t^{4}\\,dt\\)",
+      "explanation": "The area under a parametric curve is \\(\\int y\\,dx\\). Here \\(dx/dt = 2t\\), so \\(y\\,dx = t^{3}(2t)dt = 2t^{4}dt\\). Integrating from 0 to 1 gives \\(\\int_{0}^{1}2t^{4}dt\\). Options A, C and D miss either the factor 2 or the correct power of \\(t\\).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "When finding the area enclosed by the curve \\(y = \\cos x\\) between \\(x = -\\frac{\\pi}{2}\\) and \\(x = \\frac{\\pi}{2}\\), which symmetry can be used to simplify the calculation?",
+      "options": {
+        "A": "Symmetry about the \\(y\\)-axis",
+        "B": "Symmetry about the \\(x\\)-axis",
+        "C": "Symmetry about the line \\(y = x\\)",
+        "D": "Symmetry about the origin"
+      },
+      "correct_option": "A",
+      "answer": "Symmetry about the \\(y\\)-axis",
+      "explanation": "The function \\(\\cos x\\) is even, i.e., \\(\\cos(-x)=\\cos x\\). Hence the region from \\(-\\pi/2\\) to \\(\\pi/2\\) is symmetric about the \\(y\\)-axis, allowing us to compute \\(2\\int_{0}^{\\pi/2}\\cos x\\,dx\\). The other options describe symmetries that do not hold for \\(\\cos x\\) on this interval.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area bounded by the curve \\(y = e^{x}\\) and the line \\(x = 0\\), which choice of variable makes the integral simplest?",
+      "options": {
+        "A": "Integrate with respect to \\(x\\)",
+        "B": "Integrate with respect to \\(y\\)",
+        "C": "Use polar coordinates",
+        "D": "Convert the curve to a parametric form"
+      },
+      "correct_option": "B",
+      "answer": "Integrate with respect to \\(y\\)",
+      "explanation": "Writing \\(x = \\ln y\\) expresses the curve as a function of \\(y\\). The area then becomes \\(\\int_{y=1}^{y=e} \\ln y\\,dy\\), which avoids the exponential function inside the integral. Integrating with respect to \\(x\\) would require \\(\\int e^{x}dx\\) and then subtracting the vertical line, which is less convenient. Polar coordinates and a parametric form are unnecessary for this simple region.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "The area of the region bounded by the parabola \\(y = x^{2}\\) and the line \\(y = 4\\) is required. Which integral correctly represents this area?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{-2}^{2} (4 - x^{2})\\,dx\\)",
+        "B": "\\(\\displaystyle \\int_{0}^{4} (\\sqrt{y} - (-\\sqrt{y}))\\,dy\\)",
+        "C": "\\(\\displaystyle \\int_{-2}^{2} (x^{2} - 4)\\,dx\\)",
+        "D": "\\(\\displaystyle \\int_{0}^{2} (4 - x^{2})\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\int_{-2}^{2} (4 - x^{2})\\,dx\\)",
+      "explanation": "The curves intersect where \\(x^{2}=4\\), i.e., \\(x=\\pm2\\). For each \\(x\\) in \\([-2,2]\\), the vertical distance between the line \\(y=4\\) (upper) and the parabola \\(y=x^{2}\\) (lower) is \\(4 - x^{2}\\). Hence the area is \\(\\int_{-2}^{2}(4 - x^{2})dx\\). Option B uses a correct idea but mixes limits; option C reverses the subtraction; option D integrates only over half the region.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "One arch of a cycloid is given parametrically by \\(x = t - \\sin t,\\; y = 1 - \\cos t\\) for \\(0 \\le t \\le 2\\pi\\). Which integral correctly represents the area under this arch?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{0}^{2\\pi} (1 - \\cos t)\\,dt\\)",
+        "B": "\\(\\displaystyle \\int_{0}^{2\\pi} (1 - \\cos t)^{2}\\,dt\\)",
+        "C": "\\(\\displaystyle \\int_{0}^{2\\pi} (1 - \\sin t)\\,dt\\)",
+        "D": "\\(\\displaystyle \\int_{0}^{2\\pi} (t - \\sin t)\\,dt\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\displaystyle \\int_{0}^{2\\pi} (1 - \\cos t)^{2}\\,dt\\)",
+      "explanation": "Area under a parametric curve is \\(\\int y\\,dx\\). Here \\(dx/dt = 1 - \\cos t\\). Thus \\(y\\,dx = (1 - \\cos t)(1 - \\cos t)dt = (1 - \\cos t)^{2}dt\\). Integrating from 0 to \\(2\\pi\\) gives option B. Options A and C miss the factor \\(dx/dt\\); option D integrates \\(x\\) instead of the product \\(y\\,dx\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region bounded by the curve \\(y = \\sqrt{1 - x^{2}}\\) (upper half of the unit circle) and the \\(x\\)-axis is to be found. Which integral correctly uses symmetry to compute the total area of the whole circle?",
+      "options": {
+        "A": "\\(\\displaystyle 2\\int_{-1}^{1} \\sqrt{1 - x^{2}}\\,dx\\)",
+        "B": "\\(\\displaystyle 4\\int_{0}^{1} \\sqrt{1 - x^{2}}\\,dx\\)",
+        "C": "\\(\\displaystyle \\int_{-1}^{1} \\sqrt{1 - x^{2}}\\,dx\\)",
+        "D": "\\(\\displaystyle 2\\int_{0}^{\\pi} \\tfrac{1}{2}\\sin \\theta\\,d\\theta\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\displaystyle 4\\int_{0}^{1} \\sqrt{1 - x^{2}}\\,dx\\)",
+      "explanation": "The integral \\(\\int_{-1}^{1}\\sqrt{1 - x^{2}}dx\\) gives the area of the upper half of the circle. Because the circle is symmetric about both axes, the total area is four times the area of the quarter in the first quadrant, i.e., \\(4\\int_{0}^{1}\\sqrt{1 - x^{2}}dx\\). Option A would give twice the upper half (i.e., the whole circle) but double‑counts; option C gives only the upper half; option D mixes polar coordinates incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "A student tries to find the area between \\(y = \\ln x\\) and the \\(x\\)-axis from \\(x = 1\\) to \\(x = e\\) by integrating with respect to \\(y\\). Which statement is true?",
+      "options": {
+        "A": "This is the most convenient method.",
+        "B": "The limits of integration become \\(y = 0\\) to \\(y = 1\\).",
+        "C": "The integral becomes \\(\\displaystyle \\int_{0}^{1} e^{y}\\,dy\\).",
+        "D": "The method leads to a more complicated integral than integrating with respect to \\(x\\)."
+      },
+      "correct_option": "D",
+      "answer": "The method leads to a more complicated integral than integrating with respect to \\(x\\).",
+      "explanation": "Writing \\(x = e^{y}\\) and integrating with respect to \\(y\\) gives \\(\\int_{0}^{1} e^{y}\\,dy\\), which indeed evaluates to \\(e - 1\\). However, integrating directly with respect to \\(x\\) as \\(\\int_{1}^{e} \\ln x\\,dx\\) is equally simple and avoids the extra step of changing variables. Hence the student's approach is not more convenient; it is more work. Options A, B, and C describe the process correctly but do not address the comparative difficulty.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A tank has a cross‑section bounded by the curve \\(y = x^{2}\\) and the line \\(y = 9\\). Water is filled up to a height \\(y = 4\\). Using integration, which expression gives the area of the water‑filled region (per unit depth of the tank)?",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{-2}^{2} (4 - x^{2})\\,dx\\)",
+        "B": "\\(\\displaystyle \\int_{-3}^{3} (9 - x^{2})\\,dx\\)",
+        "C": "\\(\\displaystyle \\int_{-3}^{3} (4 - x^{2})\\,dx\\)",
+        "D": "\\(\\displaystyle \\int_{-2}^{2} (9 - x^{2})\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\int_{-2}^{2} (4 - x^{2})\\,dx\\)",
+      "explanation": "The water reaches the horizontal line \\(y = 4\\). The parabola meets this line where \\(x^{2}=4\\), i.e., \\(x = \\pm2\\). For \\(-2 \\le x \\le 2\\), the vertical distance between the water surface (y=4) and the parabola (y=x^{2}) is \\(4 - x^{2}\\). Hence the area is \\(\\int_{-2}^{2}(4 - x^{2})dx\\). Options B and D use the wrong height (9) and limits; option C uses the wrong limits for the water level.",
+      "difficulty": "medium"
+    }
+  ]
+}

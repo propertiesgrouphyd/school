@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For a curve given parametrically by \\(x = f(t),\\; y = g(t)\\) with \\(t\\) ranging from \\(a\\) to \\(b\\), which of the following expressions correctly gives the area enclosed by the curve and the \\(x\\)-axis?",
+      "options": {
+        "A": "\\(A = \\int_{a}^{b} g(t)\\,\\frac{dx}{dt}\\,dt\\)",
+        "B": "\\(A = \\int_{a}^{b} f(t)\\,\\frac{dy}{dt}\\,dt\\)",
+        "C": "\\(A = \\int_{a}^{b} \\bigl(f(t)+g(t)\\bigr)\\,dt\\)",
+        "D": "\\(A = \\int_{a}^{b} \\sqrt{\\left(\\frac{dx}{dt}\\right)^2+\\left(\\frac{dy}{dt}\\right)^2}\\,dt\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(A = \\int_{a}^{b} g(t)\\,\\frac{dx}{dt}\\,dt\\)",
+      "explanation": "For a parametric curve, the elemental area with respect to the \\(x\\)-axis is \\(dA = y\\,dx\\). Substituting \\(dx = \\frac{dx}{dt}\\,dt\\) gives \\(A = \\int y\\,dx = \\int_{a}^{b} g(t)\\,\\frac{dx}{dt}\\,dt\\). Option B would give the area with respect to the \\(y\\)-axis, C is not a valid area formula, and D is the arc‑length integral, not an area.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curve \\(y = \\sqrt{1 - x^{2}}\\) (upper half of the unit circle) is symmetric about the \\(y\\)-axis. To find the area bounded by this curve and the \\(x\\)-axis from \\(x = -1\\) to \\(x = 1\\), which method correctly exploits the symmetry?",
+      "options": {
+        "A": "Integrate from \\(0\\) to \\(1\\) and double the result.",
+        "B": "Integrate directly from \\(-1\\) to \\(1\\) without using symmetry.",
+        "C": "Convert to polar coordinates and integrate over \\(0 \\le \\theta \\le \\pi\\).",
+        "D": "Use the formula for the area of a full circle and take half of it."
+      },
+      "correct_option": "A",
+      "answer": "Integrate from \\(0\\) to \\(1\\) and double the result.",
+      "explanation": "Because the region is symmetric about the \\(y\\)-axis, the area on \\([-1,0]\\) equals that on \\([0,1]\\). Computing \\(2\\int_{0}^{1}\\sqrt{1-x^{2}}\\,dx\\) is simpler than integrating over the whole interval. Option B works but does not use symmetry; C is unnecessary; D would give the area of a semicircle, which is the same result but the question asks for the method that explicitly uses symmetry.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "Find the area bounded by \\(y = e^{x}\\), the \\(x\\)-axis, \\(x = 0\\) and \\(x = \\ln 2\\). Which substitution makes the integral easiest to evaluate?",
+      "options": {
+        "A": "Let \\(u = e^{x}\\).",
+        "B": "Let \\(u = x^{2}\\).",
+        "C": "Let \\(u = \\ln x\\).",
+        "D": "Let \\(u = e^{2x}\\)."
+      },
+      "correct_option": "A",
+      "answer": "Let \\(u = e^{x}\\).",
+      "explanation": "With \\(u = e^{x}\\), \\(du = e^{x}dx\\) and the limits change from \\(x=0\\) (\\(u=1\\)) to \\(x=\\ln 2\\) (\\(u=2\\)). The area integral \\(\\int_{0}^{\\ln 2} e^{x}\\,dx\\) becomes \\(\\int_{1}^{2} du\\), which is trivial. The other substitutions do not simplify the integrand.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A water tank has a cross‑section bounded below by \\(y = \\sqrt{x}\\) and above by the horizontal line \\(y = 2\\). Find the area of the cross‑section.",
+      "options": {
+        "A": "\\(\\displaystyle \\int_{0}^{4} \\bigl(2 - \\sqrt{x}\\bigr)\\,dx\\)",
+        "B": "\\(\\displaystyle \\int_{0}^{2} \\bigl(2 - y^{2}\\bigr)\\,dy\\)",
+        "C": "\\(\\displaystyle \\int_{0}^{4} \\bigl(\\sqrt{x} - 2\\bigr)\\,dx\\)",
+        "D": "\\(\\displaystyle \\int_{2}^{4} \\bigl(2 - \\sqrt{x}\\bigr)\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\int_{0}^{4} \\bigl(2 - \\sqrt{x}\\bigr)\\,dx\\)",
+      "explanation": "The curves intersect where \\(\\sqrt{x}=2\\) i.e., \\(x=4\\). For \\(0 \\le x \\le 4\\), the upper curve is \\(y=2\\) and the lower curve is \\(y=\\sqrt{x}\\). Hence the area is \\(\\int_{0}^{4} (2-\\sqrt{x})\\,dx\\). Option B uses the wrong variable of integration, C gives a negative integrand, and D starts the integral at the wrong lower limit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "When computing the area enclosed by the parametric curve \\(x = t^{3} - 3t,\\; y = t^{2} + 1\\) for \\(t\\) from \\(-1\\) to \\(1\\), which of the following mistakes will give an incorrect (negative) result?",
+      "options": {
+        "A": "Using \\(\\int_{-1}^{1} y\\,\\frac{dx}{dt}\\,dt\\) without taking the absolute value of \\(\\frac{dx}{dt}\\).",
+        "B": "Applying the formula \\(\\frac{1}{2}\\oint (x\\,dy - y\\,dx)\\) but forgetting the factor \\(\\frac{1}{2}\\).",
+        "C": "Evaluating the integral with the limits reversed (from \\(1\\) to \\(-1\\)).",
+        "D": "Replacing \\(dx/dt\\) by \\(dy/dt\\) in the integrand."
+      },
+      "correct_option": "A",
+      "answer": "Using \\(\\int_{-1}^{1} y\\,\\frac{dx}{dt}\\,dt\\) without taking the absolute value of \\(\\frac{dx}{dt}\\).",
+      "explanation": "For a closed curve, the area formula \\(A = \\int y\\,dx\\) must be applied to the absolute value of \\(dx\\) when \\(dx/dt\\) changes sign, otherwise the contributions where \\(dx/dt < 0\\) subtract from the total, yielding a negative or reduced area. Options B, C, and D are either harmless (missing factor 1/2 changes magnitude but not sign) or lead to a completely different integral, not specifically the sign error described.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "A region is symmetric with respect to the \\(y\\)-axis. Which statement about setting up its area integral is correct?",
+      "options": {
+        "A": "Integrate from \\(0\\) to the positive bound and double the result.",
+        "B": "Integrate from the negative bound to the positive bound without any extra factor.",
+        "C": "Integrate only over the positive side; no doubling is needed.",
+        "D": "Use polar coordinates because symmetry guarantees a radial description."
+      },
+      "correct_option": "A",
+      "answer": "Integrate from \\(0\\) to the positive bound and double the result.",
+      "explanation": "When a region is symmetric about the \\(y\\)-axis, the area on the left side equals the area on the right side. Therefore, computing the integral over \\([0, a]\\) and multiplying by 2 gives the total area. Option B gives the same numerical value but does not explicitly use the symmetry advantage; the question asks for the correct reasoning that exploits symmetry. Options C and D are incorrect approaches for this specific symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area enclosed by the ellipse \\(\\frac{x^{2}}{9}+\\frac{y^{2}}{4}=1\\), which of the following methods yields the simplest integral?",
+      "options": {
+        "A": "Apply the transformation \\(x = 3r\\cos\\theta,\\; y = 2r\\sin\\theta\\) with \\(0\\le r\\le1,\\;0\\le\\theta\\le2\\pi\\).",
+        "B": "Integrate with respect to \\(x\\) using \\(y = \\pm 2\\sqrt{1-\\frac{x^{2}}{9}}\\).",
+        "C": "Convert directly to polar coordinates \\(x = r\\cos\\theta,\\; y = r\\sin\\theta\\).",
+        "D": "Use the substitution \\(u = x^{2}\\) in the Cartesian integral."
+      },
+      "correct_option": "A",
+      "answer": "Apply the transformation \\(x = 3r\\cos\\theta,\\; y = 2r\\sin\\theta\\) with \\(0\\le r\\le1,\\;0\\le\\theta\\le2\\pi\\).",
+      "explanation": "The given transformation maps the unit circle in \\((r,\\theta)\\) to the ellipse, making the Jacobian constant \\(J = 6r\\). The area becomes \\(\\int_{0}^{2\\pi}\\int_{0}^{1}6r\\,dr\\,d\\theta = 6\\pi\\), which is the well‑known area \\(\\pi\\times3\\times2 = 6\\pi\\). Option B leads to a more complicated integral with square roots, C does not account for the different semi‑axes, and D does not simplify the radical expression.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A parabola is given by \\(y^{2}=4ax\\) with \\(a>0\\). Find the area of the region bounded by the parabola and the line \\(x = a\\).",
+      "options": {
+        "A": "\\(\\displaystyle \\frac{8a^{2}}{3}\\)",
+        "B": "\\(\\displaystyle \\frac{4a^{2}}{3}\\)",
+        "C": "\\(\\displaystyle \\frac{2a^{2}}{3}\\)",
+        "D": "\\(\\displaystyle \\frac{16a^{2}}{3}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\frac{8a^{2}}{3}\\)",
+      "explanation": "From \\(y^{2}=4ax\\) we have \\(y = \\pm 2\\sqrt{ax}\\). The line \\(x = a\\) cuts the parabola at \\(y = \\pm 2a\\). The required area is \\(\\int_{0}^{a} (2\\cdot 2\\sqrt{ax})\\,dx = 4\\int_{0}^{a}\\sqrt{ax}\\,dx\\). Let \\(u = x\\); then \\(\\sqrt{ax}=\\sqrt{a}\\,\\sqrt{x}\\). The integral becomes \\(4\\sqrt{a}\\int_{0}^{a} \\sqrt{x}\\,dx = 4\\sqrt{a}\\left[\\frac{2}{3}x^{3/2}\\right]_{0}^{a}=4\\sqrt{a}\\cdot\\frac{2}{3}a^{3/2}=\\frac{8a^{2}}{3}\\). Hence option A is correct. The other options result from arithmetic errors in evaluating the integral.",
+      "difficulty": "hard"
+    }
+  ]
+}
