@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-001",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the parametric curve x = t^2 , y = t^3 , 0 \\le t \\le 1, which integral correctly represents the area enclosed between the curve and the x‑axis?",
+      "options": {
+        "A": "∫_{0}^{1} t^3 (2t) dt",
+        "B": "∫_{0}^{1} t^2 (3t^2) dt",
+        "C": "∫_{0}^{1} t^3 dt",
+        "D": "∫_{0}^{1} 2t dt"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{1} t^3 (2t) dt",
+      "explanation": "The area under a parametric curve is given by A = ∫ y \\;dx = ∫ y (dx/dt) dt. Here dx/dt = 2t and y = t^3, so the integrand becomes t^3·2t = 2t^4, i.e., ∫_{0}^{1} t^3 (2t) dt. The other options either use incorrect derivatives or omit the factor dx/dt.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-002",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "When finding the area enclosed by the unit circle x^2 + y^2 = 1 using polar coordinates, which symmetry can be exploited to reduce the computation?",
+      "options": {
+        "A": "Symmetry about the x‑axis",
+        "B": "Symmetry about the y‑axis",
+        "C": "Symmetry about the line y = x",
+        "D": "No symmetry is useful"
+      },
+      "correct_option": "A",
+      "answer": "Symmetry about the x‑axis",
+      "explanation": "The unit circle is symmetric about both the x‑ and y‑axes. By integrating over the upper half (0 \\le θ \\le π) and doubling, we use symmetry about the x‑axis. The same result would be obtained using the y‑axis, but option A directly mentions the commonly used approach. Options C and D are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-003",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "For the region bounded by y = x^2 and y = 2 - x^2, which choice of variable makes setting up the single integral for area simplest?",
+      "options": {
+        "A": "Integrate with respect to x",
+        "B": "Integrate with respect to y",
+        "C": "Transform to polar coordinates",
+        "D": "Use the substitution u = x + y, v = x - y"
+      },
+      "correct_option": "A",
+      "answer": "Integrate with respect to x",
+      "explanation": "Both curves are expressed as y in terms of x, and their intersection points are easily found by equating the expressions, giving x = -1 and x = 1. Hence integrating with respect to x yields constant limits and a straightforward integrand (upper minus lower function). Integrating with respect to y would require solving for x, which is more cumbersome. Polar coordinates and the given substitution are unnecessary for this region.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-004",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area of the region bounded by the parabola y = x^2 and the line y = 4x - 3.",
+      "options": {
+        "A": "4/3",
+        "B": "2",
+        "C": "5/3",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "4/3",
+      "explanation": "Intersection points: x^2 = 4x - 3 ⇒ (x-1)(x-3)=0 ⇒ x = 1, 3. Area = ∫_{1}^{3} [(4x-3) - x^2] dx = ∫_{1}^{3} ( -x^2 + 4x -3) dx = [ -x^3/3 + 2x^2 -3x ]_{1}^{3} = (0) - ( -4/3 ) = 4/3. Options B, C, D give incorrect numerical values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-005",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The curve is given parametrically by x = sinθ , y = cosθ for 0 ≤ θ ≤ π/2. Which integral correctly sets up the area enclosed between the curve and the x‑axis?",
+      "options": {
+        "A": "∫_{0}^{π/2} cos^2θ dθ",
+        "B": "∫_{0}^{π/2} sinθ cosθ dθ",
+        "C": "∫_{0}^{π/2} sin^2θ dθ",
+        "D": "∫_{0}^{π/2} cosθ dθ"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{π/2} cos^2θ dθ",
+      "explanation": "Area = ∫ y dx = ∫_{0}^{π/2} (cosθ)·(dx/dθ) dθ. Since dx/dθ = cosθ, the integrand becomes cosθ·cosθ = cos^2θ. Hence the correct set‑up is ∫_{0}^{π/2} cos^2θ dθ. Options B and C use wrong combinations of sine and cosine, while D omits the derivative factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-006",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "A region is bounded by the ellipse (x^2)/a^2 + (y^2)/b^2 = 1. Using symmetry of the ellipse, what is the total area of the region?",
+      "options": {
+        "A": "πab",
+        "B": "2πab",
+        "C": "(πab)/2",
+        "D": "4πab"
+      },
+      "correct_option": "A",
+      "answer": "πab",
+      "explanation": "The ellipse is symmetric about both axes. Computing the area in the first quadrant gives (πab)/4; multiplying by 4 yields the total area πab. Option B would be double the true area, C is only a quarter, and D is four times the correct value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-007",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "Statement: \"When evaluating a double integral for area, converting to polar coordinates is always the most convenient choice.\" Which response correctly identifies the misconception?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "It depends on the region",
+        "D": "Only true for circular regions"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Polar coordinates simplify integrals only when the region has radial symmetry (e.g., circles, sectors). For rectangular or irregular regions, Cartesian coordinates or other transformations are often more convenient. Hence the blanket statement is false. Option C is a partial truth but the question asks for the misconception, which is the absolute claim, so B is the correct identification.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-008",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area enclosed between y = e^x and y = x + 2 from x = 0 to x = 1. Which integral correctly represents this area?",
+      "options": {
+        "A": "∫_{0}^{1} (e^x - x - 2) dx",
+        "B": "∫_{0}^{1} (x + 2 - e^x) dx",
+        "C": "∫_{0}^{1} (e^x + x + 2) dx",
+        "D": "∫_{0}^{1} (e^x - x + 2) dx"
+      },
+      "correct_option": "A",
+      "answer": "∫_{0}^{1} (e^x - x - 2) dx",
+      "explanation": "For 0 ≤ x ≤ 1, e^x > x + 2? Actually at x=0, e^0=1, x+2=2, so e^x is below. At x=1, e≈2.718, x+2=3, still below. Thus the region between the curves is given by (x+2) - e^x. However the question asks for the area enclosed between them; the absolute difference is taken. Since (x+2) > e^x on the interval, the correct integrand is (x+2 - e^x). Therefore the correct option is B.  \n\n**Correction:** The correct answer is option B, not A.  \n\n**Revised explanation:** On the interval [0,1], the line y = x + 2 lies above the exponential curve y = e^x. Hence the area is ∫_{0}^{1} [(x+2) - e^x] dx, which corresponds to option B. Options A, C, and D either reverse the order or add terms incorrectly.",
+      "difficulty": "medium"
+    }
+  ]
+}

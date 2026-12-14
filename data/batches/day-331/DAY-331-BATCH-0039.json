@@ -1,0 +1,78 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "What are the correct points of intersection of the curves y = x^2 and y = 2x + 3?",
+      "options": {
+        "A": "x = -1 and x = 3",
+        "B": "x = 1 and x = 3",
+        "C": "x = -3 and x = 1",
+        "D": "x = 0 and x = 2"
+      },
+      "correct_option": "A",
+      "answer": "x = -1 and x = 3",
+      "explanation": "Setting x^2 = 2x + 3 gives x^2 - 2x - 3 = 0, which factors to (x - 3)(x + 1) = 0. Hence x = 3 or x = -1. Substituting back gives the intersection points (-1,1) and (3,9). The other options arise from solving the equation incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "Between the curves y = x^2 and y = 4 - x, which statement correctly identifies the upper and lower functions on the interval bounded by their points of intersection?",
+      "options": {
+        "A": "Upper function: x^2, Lower function: 4 - x",
+        "B": "Upper function: 4 - x, Lower function: x^2",
+        "C": "Both functions are equal throughout the interval",
+        "D": "Upper function: x^2 + 4 - x, Lower function: none"
+      },
+      "correct_option": "B",
+      "answer": "Upper function: 4 - x, Lower function: x^2",
+      "explanation": "The curves intersect where x^2 = 4 - x, i.e., x^2 + x - 4 = 0. Between these roots, test a point such as x = 0: y = x^2 = 0 and y = 4 - x = 4. Since 4 - x > x^2, the line y = 4 - x lies above the parabola, making it the upper function and y = x^2 the lower function. Options A, C, and D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "Which integral correctly represents the area bounded between the curves y = √x and y = x/2?",
+      "options": {
+        "A": "∫₀⁴ (√x - x/2) dx",
+        "B": "∫₀⁴ (x/2 - √x) dx",
+        "C": "∫₁⁴ (√x - x/2) dx",
+        "D": "∫₀² (√x - x/2) dx"
+      },
+      "correct_option": "A",
+      "answer": "∫₀⁴ (√x - x/2) dx",
+      "explanation": "The curves intersect at x = 0 and x = 4 because √x = x/2 ⇒ x = 0 or x = 4. For 0 < x < 4, √x ≥ x/2, so the integrand must be (upper – lower) = √x - x/2. Hence the correct limits are 0 to 4 and the correct integrand is given in option A. Option B reverses the order, giving a negative area. Option C uses the wrong lower limit, and option D stops at x = 2, missing part of the region.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "Find the total area enclosed between the curves y = x³ - 3x and y = x.",
+      "options": {
+        "A": "4 square units",
+        "B": "6 square units",
+        "C": "8 square units",
+        "D": "10 square units"
+      },
+      "correct_option": "C",
+      "answer": "8 square units",
+      "explanation": "Intersection points are obtained from x³ - 3x = x ⇒ x³ - 4x = 0 ⇒ x(x² - 4) = 0, giving x = -2, 0, 2. For -2 ≤ x ≤ 0, the cubic curve lies above the line, so area₁ = ∫_{-2}^{0} [(x³ - 3x) - x] dx = ∫_{-2}^{0} (x³ - 4x) dx = 4. For 0 ≤ x ≤ 2, the line is above the cubic, so area₂ = ∫_{0}^{2} [x - (x³ - 3x)] dx = ∫_{0}^{2} (-x³ + 4x) dx = 4. Total area = 4 + 4 = 8 square units. Hence option C is correct; the other options underestimate or overestimate the computed area.",
+      "difficulty": "hard"
+    }
+  ]
+}
