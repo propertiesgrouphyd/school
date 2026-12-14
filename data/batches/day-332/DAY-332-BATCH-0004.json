@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-25",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Consider the differential equation \\(\\frac{dy}{dx}=3x^{2}\\). Which of the following expressions represents its general solution?",
+      "options": {
+        "A": "y = x^{3} + C",
+        "B": "y = x^{3}",
+        "C": "y = x^{3} - C",
+        "D": "y = 3x^{2} + C"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{3} + C",
+      "explanation": "Integrating \\(\\frac{dy}{dx}=3x^{2}\\) gives \\(y = \\int 3x^{2}dx = x^{3} + C\\). The constant \\(C\\) makes it a family of curves, i.e., the general solution. Options B and C miss the arbitrary constant, and D integrates incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-26",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A tank contains a solution whose concentration \\(y\\) (in kg/L) satisfies the differential equation \\(\\frac{dy}{dx}=2y\\). If the concentration at time \\(x=0\\) is 5 kg/L, which function gives the particular solution?",
+      "options": {
+        "A": "y = 5e^{2x}",
+        "B": "y = e^{2x}",
+        "C": "y = 5e^{x}",
+        "D": "y = e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 5e^{2x}",
+      "explanation": "Solving \\(\\frac{dy}{dx}=2y\\) yields the general solution \\(y = Ce^{2x}\\). Using the initial condition \\(y(0)=5\\) gives \\(C=5\\). Hence the particular solution is \\(y = 5e^{2x}\\). The other options either lack the correct constant or have the wrong exponent.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-27",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Which of the following statements is true about the function \\(y = \\sin x + C\\) with respect to the differential equation \\(\\frac{dy}{dx}=\\cos x\\)?",
+      "options": {
+        "A": "It is a solution for any constant \\(C\\) because its derivative equals \\(\\cos x\\).",
+        "B": "It is not a solution because the constant \\(C\\) must be zero.",
+        "C": "It is a solution only when \\(C = 0\\).",
+        "D": "It cannot be a solution because \\(\\sin x\\) is not differentiable."
+      },
+      "correct_option": "A",
+      "answer": "It is a solution for any constant \\(C\\) because its derivative equals \\(\\cos x\\).",
+      "explanation": "Differentiating \\(y = \\sin x + C\\) gives \\(dy/dx = \\cos x\\), which matches the right‑hand side of the ODE. The constant \\(C\\) disappears after differentiation, so any value of \\(C\\) yields a valid solution. Options B and C incorrectly restrict \\(C\\), and D is false because \\(\\sin x\\) is differentiable everywhere.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-28",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation \\(\\frac{dy}{dx}=y\\) satisfies the initial condition \\(y(1)=e\\). Which of the following is the correct particular solution?",
+      "options": {
+        "A": "y = e^{x}",
+        "B": "y = e^{x-1}",
+        "C": "y = e^{x+1}",
+        "D": "y = e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{x}",
+      "explanation": "Integrating \\(\\frac{dy}{dx}=y\\) gives the general solution \\(y = Ce^{x}\\). Applying the condition \\(y(1)=e\\) leads to \\(Ce^{1}=e\\) → \\(C=1\\). Hence the particular solution is \\(y = e^{x}\\). Options B, C, and D either shift the exponent incorrectly or change the growth rate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-29",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Which statement correctly distinguishes a general solution from a particular solution of a first‑order differential equation?",
+      "options": {
+        "A": "A general solution contains one or more arbitrary constants, while a particular solution is obtained by assigning specific values to those constants using given conditions.",
+        "B": "A general solution satisfies the differential equation only for a specific initial condition, whereas a particular solution works for all possible conditions.",
+        "C": "Both general and particular solutions contain arbitrary constants, but the particular solution has a larger number of constants.",
+        "D": "A particular solution is the same as the general solution; the terms are interchangeable."
+      },
+      "correct_option": "A",
+      "answer": "A general solution contains one or more arbitrary constants, while a particular solution is obtained by assigning specific values to those constants using given conditions.",
+      "explanation": "The hallmark of a general solution is the presence of arbitrary constant(s) representing an entire family of curves. When initial or boundary conditions are applied, those constants are fixed, yielding a particular solution. Options B, C, and D misrepresent the relationship between the two concepts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-30",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "For the differential equation \\(\\frac{dy}{dx}= (y-2)^{2}\\), the general solution is \\(y = 2 - \\frac{1}{x + C}\\). If the condition \\(y(0)=3\\) is imposed, what is the particular solution?",
+      "options": {
+        "A": "y = 2 - \\frac{1}{x - 1}",
+        "B": "y = 2 - \\frac{1}{x + 1}",
+        "C": "y = 2 - \\frac{1}{x}",
+        "D": "y = 2 + \\frac{1}{x - 1}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2 - \\frac{1}{x - 1}",
+      "explanation": "Insert \\(x=0\\) and \\(y=3\\) into the general solution: \\(3 = 2 - \\frac{1}{C}\\) → \\(1 = -\\frac{1}{C}\\) → \\(C = -1\\). Substituting \\(C = -1\\) gives \\(y = 2 - \\frac{1}{x - 1}\\). Options B, C, and D either use the wrong sign for \\(C\\) or change the sign before the fraction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-31",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Which of the following functions is NOT a solution of the differential equation \\(\\frac{dy}{dx}=2x\\)?",
+      "options": {
+        "A": "y = x^{2} + C",
+        "B": "y = x^{2}",
+        "C": "y = x^{2} - 5",
+        "D": "y = x^{2} + \\sin x"
+      },
+      "correct_option": "D",
+      "answer": "y = x^{2} + \\sin x",
+      "explanation": "Differentiating each option: \\(d/dx (x^{2}+C)=2x\\) (satisfies), \\(d/dx (x^{2})=2x\\) (satisfies), \\(d/dx (x^{2}-5)=2x\\) (satisfies). For \\(y = x^{2}+\\sin x\\), the derivative is \\(2x+\\cos x\\), which does not equal \\(2x\\). Hence it is not a solution. The other three satisfy the ODE.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-32",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation \\(\\frac{dy}{dx}=3\\) has the condition \\(y(2)=7\\). What is the particular solution?",
+      "options": {
+        "A": "y = 3x + 1",
+        "B": "y = 3x + 2",
+        "C": "y = 3x",
+        "D": "y = 3x - 1"
+      },
+      "correct_option": "A",
+      "answer": "y = 3x + 1",
+      "explanation": "Integrating gives the general solution \\(y = 3x + C\\). Applying \\(y(2)=7\\): \\(7 = 3(2) + C \\Rightarrow C = 1\\). Thus the particular solution is \\(y = 3x + 1\\). Options B, C, and D use incorrect constants.",
+      "difficulty": "easy"
+    }
+  ]
+}

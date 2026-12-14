@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-1",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "What is the general solution of a first‑order differential equation?",
+      "options": {
+        "A": "A particular solution that satisfies the differential equation",
+        "B": "The family of all solutions containing an arbitrary constant",
+        "C": "The solution that satisfies a given initial condition",
+        "D": "The solution obtained by integrating the equation twice"
+      },
+      "correct_option": "B",
+      "answer": "The family of all solutions containing an arbitrary constant",
+      "explanation": "The general solution of a differential equation represents the complete set of solutions and includes one or more arbitrary constants. It is a family of curves, and any particular solution can be obtained by assigning specific values to those constants. Options A, C and D describe particular or specific procedures, not the general solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-2",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A particular solution of a differential equation is:",
+      "options": {
+        "A": "The set of all possible solutions of the equation",
+        "B": "A solution that still contains an arbitrary constant",
+        "C": "A specific solution obtained by assigning a value to the arbitrary constant",
+        "D": "A solution that does not satisfy the differential equation"
+      },
+      "correct_option": "C",
+      "answer": "A specific solution obtained by assigning a value to the arbitrary constant",
+      "explanation": "A particular solution is derived from the general solution by fixing the arbitrary constant(s) using additional information such as initial or boundary conditions. Option A describes the general solution, B is incorrect because a particular solution has no free constants, and D is false because a solution must satisfy the equation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-3",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Which of the following steps correctly verifies whether a given function y = f(x) is a solution of the differential equation dy/dx = y?",
+      "options": {
+        "A": "Substitute f(x) into the right‑hand side and check equality with its derivative",
+        "B": "Differentiate f(x) twice and compare with the original equation",
+        "C": "Integrate the right‑hand side and compare the result with f(x)",
+        "D": "Check whether f(x) is a constant function"
+      },
+      "correct_option": "A",
+      "answer": "Substitute f(x) into the right‑hand side and check equality with its derivative",
+      "explanation": "To verify a solution, we compute dy/dx from the proposed function and substitute the function itself into the right‑hand side of the equation. If both sides are identical for all x in the domain, the function is a solution. Options B, C, and D describe unrelated procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-4",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "Given the differential equation dy/dx = 3x² with the initial condition y(1) = 5, what is the particular solution?",
+      "options": {
+        "A": "y = x³ + 2",
+        "B": "y = x³ + 4",
+        "C": "y = x³ + 5",
+        "D": "y = x³ + 3"
+      },
+      "correct_option": "B",
+      "answer": "y = x³ + 4",
+      "explanation": "Integrating dy/dx = 3x² gives y = x³ + C. Applying the initial condition y(1)=5 yields 1 + C = 5, so C = 4. Hence the particular solution is y = x³ + 4. The other options use incorrect constants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-5",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Consider the differential equation dy/dx = 2y. Which of the following expressions represents its general solution?",
+      "options": {
+        "A": "y = Ce^{2x}",
+        "B": "y = 2Ce^{x}",
+        "C": "y = Ce^{x/2}",
+        "D": "y = 2x + C"
+      },
+      "correct_option": "A",
+      "answer": "y = Ce^{2x}",
+      "explanation": "Separating variables gives dy/y = 2dx, integrating yields ln|y| = 2x + ln|C|, so y = Ce^{2x}. This contains the arbitrary constant C, characteristic of a general solution. Options B, C, and D do not satisfy the differential equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-6",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A tank initially contains 100 L of water with 5 kg of dissolved salt. Fresh water enters at 2 L/min and the well‑mixed solution leaves at the same rate. The amount of salt S(t) (in kg) satisfies dS/dt = -(2/100)S. Which expression gives the particular solution that satisfies the initial condition?",
+      "options": {
+        "A": "S(t) = 5 e^{-0.02t}",
+        "B": "S(t) = 5 e^{-0.02t} + 2",
+        "C": "S(t) = 5 e^{-0.02t} - 2",
+        "D": "S(t) = 5 e^{0.02t}"
+      },
+      "correct_option": "A",
+      "answer": "S(t) = 5 e^{-0.02t}",
+      "explanation": "Separating variables gives dS/S = -(2/100)dt, integrating yields ln S = -0.02t + C. Exponentiating gives S = Ce^{-0.02t}. Using S(0)=5 kg gives C=5, so the particular solution is S = 5 e^{-0.02t}. Options B, C add extraneous constants, and D has the wrong sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-7",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Statement: \"If y = x² is substituted into dy/dx = 2x and the equation is satisfied, then y = x² is the general solution of the differential equation.\" Which response correctly identifies the misconception?",
+      "options": {
+        "A": "True, because any function that satisfies the differential equation is the general solution.",
+        "B": "False, because a general solution must contain an arbitrary constant.",
+        "C": "False, because the derivative of x² is not 2x.",
+        "D": "True, because a particular solution is also a general solution."
+      },
+      "correct_option": "B",
+      "answer": "False, because a general solution must contain an arbitrary constant.",
+      "explanation": "A general solution represents the whole family of solutions and includes one or more arbitrary constants. y = x² satisfies the equation but lacks any constant, so it is only a particular solution. Hence the statement is false for the reason given in option B. Options A and D misinterpret the definition, and C is factually incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-8",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "For the differential equation dy/dx = y with the initial condition y(0) = 3, which reasoning correctly leads to the particular solution?",
+      "options": {
+        "A": "Integrate to obtain ln y = x + C, apply the condition to find C = ln 3, giving y = 3e^{x}.",
+        "B": "Integrate to obtain y = x + C, apply the condition to find C = 3, giving y = x + 3.",
+        "C": "Differentiate the equation again to obtain d²y/dx² = dy/dx and solve.",
+        "D": "No solution exists because the equation is non‑linear."
+      },
+      "correct_option": "A",
+      "answer": "Integrate to obtain ln y = x + C, apply the condition to find C = ln 3, giving y = 3e^{x}.",
+      "explanation": "Separating variables gives dy/y = dx. Integrating yields ln y = x + C. Exponentiating gives y = Ce^{x}. Using y(0)=3 gives C = 3, so the particular solution is y = 3e^{x}. Option B integrates incorrectly, C is unnecessary, and D is false because the equation has a well‑known exponential solution.",
+      "difficulty": "medium"
+    }
+  ]
+}

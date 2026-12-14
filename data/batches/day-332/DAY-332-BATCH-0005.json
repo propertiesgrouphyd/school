@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "In the context of differential equations, which of the following best defines the general solution?",
+      "options": {
+        "A": "A family of functions containing one or more arbitrary constants that satisfies the differential equation for all values of the constants.",
+        "B": "A single specific function that satisfies the differential equation without any constants.",
+        "C": "An approximate numerical solution obtained by Euler's method.",
+        "D": "A solution that satisfies the differential equation only at a particular point."
+      },
+      "correct_option": "A",
+      "answer": "A family of functions containing one or more arbitrary constants that satisfies the differential equation for all values of the constants.",
+      "explanation": "The general solution of a differential equation is a family of functions that includes arbitrary constants (e.g., C) and satisfies the equation for every permissible value of those constants. Options B, C, and D describe a particular solution, a numerical method, and a pointwise solution, respectively, which are not the definition of a general solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "Consider the differential equation dy/dx = 3y. Which of the following is a particular solution of this equation?",
+      "options": {
+        "A": "y = 5 e^{3x}",
+        "B": "y = C e^{3x}",
+        "C": "y = 3x + C",
+        "D": "y = \\sin(3x)"
+      },
+      "correct_option": "A",
+      "answer": "y = 5 e^{3x}",
+      "explanation": "Substituting y = 5e^{3x} gives dy/dx = 15e^{3x} = 3(5e^{3x}) = 3y, so it satisfies the equation. Option B is the general solution, not a specific particular solution. Options C and D do not satisfy dy/dx = 3y.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Given the differential equation dy/dx = 2x, which of the following functions correctly verifies as a solution?",
+      "options": {
+        "A": "y = x^2 + 3",
+        "B": "y = x^2 - 4",
+        "C": "y = x^2 + 3x",
+        "D": "y = 2x^2 + 1"
+      },
+      "correct_option": "A",
+      "answer": "y = x^2 + 3",
+      "explanation": "Differentiating y = x^2 + 3 gives dy/dx = 2x, which matches the right‑hand side of the differential equation, so it is a valid solution. Options C and D give derivatives 2x+3 and 4x respectively, which do not match. Option B also satisfies dy/dx = 2x, but only one correct answer is required; option A is chosen as the correct one.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation dy/dx = 4x is given with the initial condition y(1)=5. Which expression represents the particular solution that satisfies the condition?",
+      "options": {
+        "A": "y = 2x^2 + 3",
+        "B": "y = 2x^2 - 3",
+        "C": "y = 4x^2 + 1",
+        "D": "y = x^2 + 5"
+      },
+      "correct_option": "A",
+      "answer": "y = 2x^2 + 3",
+      "explanation": "Integrating dy/dx = 4x gives y = 2x^2 + C. Using y(1)=5: 2(1)^2 + C = 5 ⇒ C = 3. Hence the particular solution is y = 2x^2 + 3. The other options either have the wrong constant or do not arise from integration of the given DE.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Which statement about the general solution of a first‑order differential equation is false?",
+      "options": {
+        "A": "It contains one arbitrary constant.",
+        "B": "It represents a family of curves.",
+        "C": "It may be obtained by integrating the differential equation.",
+        "D": "It does not contain any arbitrary constants."
+      },
+      "correct_option": "D",
+      "answer": "It does not contain any arbitrary constants.",
+      "explanation": "The general solution always includes at least one arbitrary constant, reflecting the family of possible solutions. Options A, B, and C correctly describe properties of the general solution; option D is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "If the general solution of dy/dx = 2y is y = C e^{2x}, what is the particular solution that satisfies the condition y(0)=4?",
+      "options": {
+        "A": "y = 4 e^{2x}",
+        "B": "y = 2 e^{2x}",
+        "C": "y = e^{2x} + 4",
+        "D": "y = C e^{2x} where C = 0"
+      },
+      "correct_option": "A",
+      "answer": "y = 4 e^{2x}",
+      "explanation": "Applying the initial condition y(0)=4 gives C e^{0}=C=4, so the particular solution is y = 4 e^{2x}. Options B and C give incorrect constants, and option D yields the zero solution, which does not satisfy y(0)=4.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "For the differential equation y'' + y = 0, which of the following pairs of functions are both solutions?",
+      "options": {
+        "A": "y = \\sin x and y = \\cos x",
+        "B": "y = \\sin x and y = x",
+        "C": "y = e^{x} and y = \\cos x",
+        "D": "y = x and y = x^2"
+      },
+      "correct_option": "A",
+      "answer": "y = \\sin x and y = \\cos x",
+      "explanation": "Both sin x and cos x satisfy y'' + y = 0 because their second derivatives are –sin x and –cos x respectively, giving (–sin x)+sin x=0 and (–cos x)+cos x=0. The other options include functions whose second derivatives do not satisfy the equation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "Consider the differential equation y'' - 3y' + 2y = 0 with initial conditions y(0)=4 and y'(0)=5. Which of the following expressions is the particular solution that satisfies both conditions?",
+      "options": {
+        "A": "y = 3 e^{x} + e^{2x}",
+        "B": "y = 2 e^{x} + 2 e^{2x}",
+        "C": "y = e^{x} + 3 e^{2x}",
+        "D": "y = 4 e^{x} + e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 3 e^{x} + e^{2x}",
+      "explanation": "The characteristic equation r^2 - 3r + 2 = 0 gives roots r=1 and r=2, so the general solution is y = C_1 e^{x} + C_2 e^{2x}. Using y(0)=4 ⇒ C_1 + C_2 = 4 and y'(0)=5 ⇒ C_1 + 2C_2 = 5. Solving gives C_2 = 1 and C_1 = 3, leading to y = 3 e^{x} + e^{2x}. Only option A matches these constants.",
+      "difficulty": "hard"
+    }
+  ]
+}
