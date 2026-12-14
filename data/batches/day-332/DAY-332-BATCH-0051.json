@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0051",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Two students solve the differential equation dy/dx + 3y = 6x. Student A applies the initial condition y(0)=2 before simplifying the equation, while Student B first finds the general solution and then applies the same initial condition. Which statement is true about their final particular solutions?",
+      "options": {
+        "A": "Both students obtain the same particular solution.",
+        "B": "Student A obtains a different particular solution because the initial condition was applied too early.",
+        "C": "Student B obtains a different particular solution because the integrating factor changes after applying the condition.",
+        "D": "Neither student can obtain a correct particular solution without solving the equation numerically."
+      },
+      "correct_option": "A",
+      "answer": "Both students obtain the same particular solution.",
+      "explanation": "The integrating factor method yields the general solution y = 2x - 2/3 + C e^{-3x}. Applying y(0)=2 gives C = 8/3, leading to the particular solution y = 2x - 2/3 + (8/3) e^{-3x}. Whether the initial condition is used before or after simplifying, the same constant C is obtained, so both students arrive at the identical particular solution.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water flows into the tank at 3 L/min and the well‑mixed solution flows out at the same rate. After 10 minutes, how much salt (in kg) remains in the tank?",
+      "options": {
+        "A": "3.7 kg (approximately)",
+        "B": "4.0 kg (approximately)",
+        "C": "2.5 kg (approximately)",
+        "D": "5.0 kg"
+      },
+      "correct_option": "A",
+      "answer": "3.7 kg (approximately)",
+      "explanation": "The volume stays constant at 100 L, so the rate of change of salt y(t) satisfies dy/dt = -(3/100) y. Solving gives y(t) = 5 e^{-0.03t}. At t = 10 min, y = 5 e^{-0.3} ≈ 5 × 0.7408 ≈ 3.704 kg, which rounds to 3.7 kg. Options B, C, and D do not match this calculation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx + 2y = sin x",
+        "C": "y·dy/dx = x",
+        "D": "d^2y/dx^2 + y = 0"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + 2y = sin x",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B fits this form with P(x)=2 and Q(x)=sin x. Option A is nonlinear because of y^2, option C is nonlinear (product of y and dy/dx), and option D is second order, not first order.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "Find the integrating factor for the differential equation dy/dx + (2/x) y = sin x.",
+      "options": {
+        "A": "x",
+        "B": "x^2",
+        "C": "e^{2x}",
+        "D": "1/x^2"
+      },
+      "correct_option": "B",
+      "answer": "x^2",
+      "explanation": "The integrating factor μ(x) = e^{∫(2/x)dx} = e^{2 ln x} = x^2. Option B is correct. Option A would be the factor for ∫(1/x)dx, option C is unrelated, and option D is the reciprocal of the correct factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Which expression correctly represents the general solution of the differential equation dy/dx + y = e^{x}?",
+      "options": {
+        "A": "y = Ce^{-x} + \\frac{1}{2}e^{x}",
+        "B": "y = Ce^{x} + \\frac{1}{2}e^{-x}",
+        "C": "y = Ce^{-x} + e^{x}",
+        "D": "y = Ce^{x} + e^{-x}"
+      },
+      "correct_option": "A",
+      "answer": "y = Ce^{-x} + \\frac{1}{2}e^{x}",
+      "explanation": "The integrating factor is μ = e^{x}. Multiplying gives d/dx (y e^{x}) = e^{2x}. Integrating, y e^{x} = (1/2) e^{2x} + C, so y = (1/2) e^{x} + C e^{-x}. Option A matches this form. The other options either have the wrong exponent signs or miss the factor 1/2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve the differential equation dy/dx - 4y = 0 with the initial condition y(0) = 3.",
+      "options": {
+        "A": "y = 3e^{4x}",
+        "B": "y = 3e^{-4x}",
+        "C": "y = 12e^{4x}",
+        "D": "y = 3e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 3e^{4x}",
+      "explanation": "The equation is separable: dy/y = 4dx ⇒ ln|y| = 4x + C ⇒ y = Ce^{4x}. Using y(0)=3 gives C = 3, so y = 3e^{4x}. Option A is correct; the other options have incorrect signs or coefficients.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Find the particular solution of dy/dx + (1/x) y = x^{2}, given that y(1) = 2.",
+      "options": {
+        "A": "y = \\frac{x^{3}}{4} + \\frac{7}{4x}",
+        "B": "y = \\frac{x^{3}}{3} + \\frac{5}{3x}",
+        "C": "y = \\frac{x^{3}}{4} - \\frac{7}{4x}",
+        "D": "y = \\frac{x^{3}}{2} + \\frac{7}{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{x^{3}}{4} + \\frac{7}{4x}",
+      "explanation": "Integrating factor μ = x. Multiplying gives d/dx (x y) = x^{3}. Integrate: x y = x^{4}/4 + C. Hence y = x^{3}/4 + C/x. Apply y(1)=2: 2 = 1/4 + C ⇒ C = 7/4. Therefore y = x^{3}/4 + (7/4)·1/x, which is option A. The other options have incorrect constants or signs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "A coffee cup cools in a room where the ambient temperature rises linearly with time as T_a(t)=20+0.5t (°C). The temperature T(t) of the coffee satisfies Newton's law of cooling: dT/dt = -k\\big(T - T_a(t)\\big). Which of the following differential equations correctly represents this situation?",
+      "options": {
+        "A": "dT/dt + kT = k(20+0.5t)",
+        "B": "dT/dt - kT = -k(20+0.5t)",
+        "C": "d^{2}T/dt^{2} + k dT/dt = 0",
+        "D": "dT/dt = -kT^{2} + k(20+0.5t)"
+      },
+      "correct_option": "A",
+      "answer": "dT/dt + kT = k(20+0.5t)",
+      "explanation": "Newton's law gives dT/dt = -k(T - (20+0.5t)) ⇒ dT/dt = -kT + k(20+0.5t). Rearranging yields dT/dt + kT = k(20+0.5t), which is a first‑order linear ODE (option A). Option B has the sign of the constant term wrong, option C is second order, and option D is nonlinear because of T^{2}.",
+      "difficulty": "medium"
+    }
+  ]
+}
