@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0038",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Consider the following differential equations: (i) dy/dx = (x + y)/(x - y) and (ii) dy/dx = (x^2 + y)/(x - y^2). Which statement correctly identifies which equations are homogeneous?",
+      "options": {
+        "A": "Equation (i) is homogeneous, equation (ii) is not.",
+        "B": "Equation (ii) is homogeneous, equation (i) is not.",
+        "C": "Both equations are homogeneous.",
+        "D": "Neither equation is homogeneous."
+      },
+      "correct_option": "A",
+      "answer": "Equation (i) is homogeneous, equation (ii) is not.",
+      "explanation": "A first‑order ODE dy/dx = f(x,y) is homogeneous if f(tx,ty)=f(x,y) for all non‑zero t, i.e., f depends only on the ratio y/x. For (i), (x+y)/(x-y) = (1+ y/x)/(1- y/x) depends only on y/x, so it is homogeneous. In (ii), (x^2 + y)/(x - y^2) does not reduce to a function of y/x alone, so it is not homogeneous.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "To solve dy/dx = (x + y)/(x - y) by converting it into a separable equation, which substitution should be used?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "The right‑hand side is a function of the ratio y/x: (x+y)/(x-y) = (1+ y/x)/(1- y/x). Substituting v = y/x (so y = vx) transforms the equation into one involving v and x only, making it separable. The other substitutions do not exploit the homogeneity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After substituting v = y/x in dy/dx = (x + y)/(x - y), which of the following expresses the resulting separable differential equation?",
+      "options": {
+        "A": "(1 - v)/(1 + v^2) dv = dx/x",
+        "B": "(1 + v)/(1 - v^2) dv = dx/x",
+        "C": "(1 + v^2)/(1 - v) dv = dx/x",
+        "D": "(v - 1)/(v + 1) dv = dx/x"
+      },
+      "correct_option": "A",
+      "answer": "(1 - v)/(1 + v^2) dv = dx/x",
+      "explanation": "With y = vx, dy/dx = v + x dv/dx. The original RHS becomes (1+v)/(1-v). Equating gives v + x dv/dx = (1+v)/(1-v) ⇒ x dv/dx = (1+v)/(1-v) - v = (1+v^2)/(1-v). Rearranging yields (1 - v)/(1 + v^2) dv = dx/x, which is separable. Options B‑D are algebraic mis‑arrangements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "The implicit general solution of dy/dx = (x + y)/(x - y) is:",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+        "B": "arctan(y/x) + (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+        "C": "ln|x| - arctan(y/x) = (1/2) ln(1 + (y/x)^2) + C",
+        "D": "(1/2) ln(1 + (y/x)^2) - arctan(y/x) = ln|x| + C"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+      "explanation": "From the separable form (1 - v)/(1 + v^2) dv = dx/x, integrate: ∫(1 - v)/(1 + v^2) dv = ∫dx/x ⇒ arctan v - (1/2)ln(1+v^2) = ln|x| + C, where v = y/x. Substituting back gives the stated implicit solution. The other options have sign errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which statement correctly defines a homogeneous first‑order differential equation?",
+      "options": {
+        "A": "An equation of the form dy/dx = f(y/x), where f is a function of the ratio y/x alone.",
+        "B": "An equation where dy/dx = f(x) + g(y).",
+        "C": "An equation that can be written as dy/dx = (ax + by)/(cx + dy) with a,b,c,d constants.",
+        "D": "An equation that is linear in y and its derivatives."
+      },
+      "correct_option": "A",
+      "answer": "An equation of the form dy/dx = f(y/x), where f is a function of the ratio y/x alone.",
+      "explanation": "Homogeneous first‑order ODEs have the property that the right‑hand side depends only on y/x (or equivalently on a ratio of the variables). Option A captures this definition. Option B describes a separable but not necessarily homogeneous form, C is a specific linear‑fractional case that may not be homogeneous, and D describes linear equations, not homogeneity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the differential equation dy/dx = (3x + 3y)/(2x - 2y), which substitution will reduce it to a separable form?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "The RHS simplifies to (3/2)*(x + y)/(x - y), which depends only on y/x. Hence the substitution v = y/x (or y = vx) makes the equation separable. The other substitutions do not exploit the homogeneity of the expression.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "Reduce the homogeneous equation dy/dx = (x + 2y)/(2x - y) to a separable form using an appropriate substitution. Which of the following represents the separable equation obtained?",
+      "options": {
+        "A": "(2 - v)/(1 + v^2) dv = dx/x",
+        "B": "(1 + v)/(2 - v^2) dv = dx/x",
+        "C": "(1 - v^2)/(2 + v) dv = dx/x",
+        "D": "(v + 2)/(1 - v) dv = dx/x"
+      },
+      "correct_option": "A",
+      "answer": "(2 - v)/(1 + v^2) dv = dx/x",
+      "explanation": "Let v = y/x ⇒ y = vx, dy/dx = v + x dv/dx. RHS becomes (1 + 2v)/(2 - v). Equating gives x dv/dx = (1 + v^2)/(2 - v). Rearranging yields (2 - v)/(1 + v^2) dv = dx/x, which is separable. The other options arise from algebraic mistakes in the reduction process.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "A particle moves such that its trajectory satisfies dy/dx = (x + y)/(x - y). If the particle passes through the point (1,0), which implicit relation between x and y describes its path?",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x|",
+        "B": "arctan(y/x) + (1/2) ln(1 + (y/x)^2) = ln|x|",
+        "C": "ln|x| - arctan(y/x) = (1/2) ln(1 + (y/x)^2)",
+        "D": "(1/2) ln(1 + (y/x)^2) - arctan(y/x) = ln|x|"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x|",
+      "explanation": "The general implicit solution is arctan(y/x) - (1/2)ln(1+(y/x)^2) = ln|x| + C. Applying the condition (x=1, y=0) gives C = 0 because arctan0 = 0 and ln(1)=0. Hence the particular solution reduces to option A. The other options have incorrect signs or misplaced constants.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-97",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Consider the differential equation \\(\\dfrac{dy}{dx}=\\dfrac{x^{2}+y^{2}}{xy}\\). Which statement correctly identifies its form?",
+      "options": {
+        "A": "It is a linear first‑order differential equation.",
+        "B": "It is a homogeneous first‑order differential equation.",
+        "C": "It is a separable differential equation.",
+        "D": "It is a non‑homogeneous differential equation."
+      },
+      "correct_option": "B",
+      "answer": "It is a homogeneous first‑order differential equation.",
+      "explanation": "A first‑order equation is homogeneous if the right‑hand side can be expressed as a function of \\(y/x\\) (or \\(x/y\\)) only. Here \\(\\dfrac{x^{2}+y^{2}}{xy}=\\dfrac{x}{y}+\\dfrac{y}{x}=f\\left(\\dfrac{y}{x}\\right)\\). Both numerator and denominator are of the same total degree (2), so the equation is homogeneous. It is not linear because the term \\(y^{2}\\) appears, and it is not directly separable without substitution.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-98",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "The equation \\(\\dfrac{dy}{dx}=\\dfrac{x+y}{x-y}\\) is homogeneous. Which substitution will correctly convert it into a separable equation?",
+      "options": {
+        "A": "v = y + x",
+        "B": "v = \\dfrac{y}{x}",
+        "C": "v = \\dfrac{x}{y}",
+        "D": "v = y - x"
+      },
+      "correct_option": "B",
+      "answer": "v = \\dfrac{y}{x}",
+      "explanation": "For a homogeneous first‑order equation, the standard substitution is \\(y = vx\\) (or \\(v = y/x\\)). Substituting \\(y = vx\\) gives \\(dy/dx = v + x\\,dv/dx\\). Replacing \\(y\\) and \\(dy/dx\\) in the original equation leads to an equation where the variables separate, i.e., \\(x\\,dv/dx = \\frac{1+v}{1-v} - v\\). The other options do not produce a function of \\(v\\) alone and therefore do not make the equation separable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-99",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After applying the substitution \\(y = vx\\) to the homogeneous equation \\(\\dfrac{dy}{dx}=\\dfrac{x+y}{x-y}\\), which of the following expressions correctly represents the separable form?",
+      "options": {
+        "A": "(1+v)/(1-v)\\;dv = \\dfrac{dx}{x}",
+        "B": "(1-v)/(1+v^{2})\\;dv = \\dfrac{dx}{x}",
+        "C": "(1+v^{2})/(1-v)\\;dv = \\dfrac{dx}{x}",
+        "D": "(1-v^{2})/(1+v)\\;dv = \\dfrac{dx}{x}"
+      },
+      "correct_option": "B",
+      "answer": "(1-v)/(1+v^{2})\\;dv = \\dfrac{dx}{x}",
+      "explanation": "With \\(y=vx\\), we have \\(dy/dx = v + x\\,dv/dx\\). Substituting into the original equation gives:\n\\[v + x\\frac{dv}{dx}=\\frac{1+v}{1-v}\\]\nRearranging, \\[x\\frac{dv}{dx}=\\frac{1+v}{1-v}-v=\\frac{1+v^{2}}{1-v}\\].\nThus, \\[\\frac{1-v}{1+v^{2}}\\,dv = \\frac{dx}{x}\\], which is the separable form. Options A, C and D are algebraic manipulations that do not follow from the correct reduction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-100",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Solve the homogeneous differential equation \\(\\dfrac{dy}{dx}=\\dfrac{x^{2}+y^{2}}{xy}\\). Which of the following gives the correct implicit solution?",
+      "options": {
+        "A": "y^{2}=2x^{2}\\bigl(\\ln|x|+C\\bigr)",
+        "B": "y = x\\bigl(\\ln|x|+C\\bigr)",
+        "C": "y^{2}=x^{2}\\bigl(\\ln|x|+C\\bigr)",
+        "D": "y^{2}=2x\\bigl(\\ln|x|+C\\bigr)"
+      },
+      "correct_option": "A",
+      "answer": "y^{2}=2x^{2}\\bigl(\\ln|x|+C\\bigr)",
+      "explanation": "The given equation can be written as \\(\\dfrac{dy}{dx}=\\dfrac{x}{y}+\\dfrac{y}{x}\\). Using the substitution \\(v=\\dfrac{y}{x}\\) (so \\(y=vx\\) and \\(dy/dx=v+x\\,dv/dx\\)) we obtain:\n\\[v + x\\frac{dv}{dx}=\\frac{1}{v}+v\\]\n\\[x\\frac{dv}{dx}=\\frac{1}{v}\\]\n\\[v\\,dv = \\frac{dx}{x}\\]\nIntegrating gives \\(\\frac{1}{2}v^{2}=\\ln|x|+C\\). Re‑substituting \\(v=y/x\\) yields \\(\\frac{1}{2}\\left(\\frac{y}{x}\\right)^{2}=\\ln|x|+C\\), or \\(y^{2}=2x^{2}(\\ln|x|+C)\\). Options B, C and D either miss the factor 2 or have incorrect powers of \\(x\\).",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-1",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y = x^2",
+        "B": "dy/dx = y^2 + x",
+        "C": "d^2y/dx^2 + 3 dy/dx + 2y = 0",
+        "D": "dy/dx + sin(y) = x"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx + y = x^2",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option A fits this form with P(x)=1 and Q(x)=x^2. Options B and D contain nonlinear terms (y^2, sin(y)), and C is second order, so they are not first‑order linear.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-2",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the equation dy/dx + (2/x) y = sin x, what is the integrating factor?",
+      "options": {
+        "A": "x^2",
+        "B": "e^{-\\cos x}",
+        "C": "e^{x^2/2}",
+        "D": "e"
+      },
+      "correct_option": "A",
+      "answer": "x^2",
+      "explanation": "The integrating factor μ(x)=e^{\\int P(x)dx} where P(x)=2/x. \\int 2/x dx = 2\\ln x, so μ = e^{2\\ln x}=x^2. Options B, C, D correspond to different P(x) values and are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-3",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "The first‑order linear ODE dy/dx + (3/x) y = x^2 has integrating factor x^3. What is its general solution?",
+      "options": {
+        "A": "y = \\frac{1}{6}x^3 + \\frac{C}{x^3}",
+        "B": "y = \\frac{1}{4}x^4 + \\frac{C}{x^3}",
+        "C": "y = \\frac{1}{4}x^4 + Cx^{-3}",
+        "D": "y = \\frac{1}{4}x^4 + Cx^3"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{1}{6}x^3 + \\frac{C}{x^3}",
+      "explanation": "Multiplying by μ=x^3 gives d/dx(x^3 y)=x^5. Integrating: x^3 y = x^6/6 + C, so y = x^3/6 + C/x^3. Option A expresses this correctly. The other options arise from algebraic mistakes in integration or handling the constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-4",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx + y = e^x with the initial condition y(0)=2. What is the particular solution?",
+      "options": {
+        "A": "y = \\frac{1}{2}e^{x} + \\frac{3}{2}e^{-x}",
+        "B": "y = e^{x} + 2e^{-x}",
+        "C": "y = \\frac{1}{2}e^{x} - \\frac{3}{2}e^{-x}",
+        "D": "y = e^{x} - e^{-x}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{1}{2}e^{x} + \\frac{3}{2}e^{-x}",
+      "explanation": "Integrating factor μ=e^{x}. Then d/dx(e^{x}y)=e^{2x}. Integrate: e^{x}y = \\frac{1}{2}e^{2x}+C ⇒ y = \\frac{1}{2}e^{x}+Ce^{-x}. Using y(0)=2 gives C=3/2. Hence option A is correct; the others mis‑apply the constant or sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-5",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of water with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. How much salt remains after 20 minutes?",
+      "options": {
+        "A": "2.74 kg (approximately)",
+        "B": "3.5 kg",
+        "C": "4.0 kg",
+        "D": "5.0 kg"
+      },
+      "correct_option": "A",
+      "answer": "2.74 kg (approximately)",
+      "explanation": "The amount of salt S satisfies dS/dt = -(3/100)S. Solution: S(t)=5e^{-0.03t}. At t=20, S=5e^{-0.6}≈5×0.5488≈2.74 kg. Options B‑D ignore the exponential decay or assume no change, so they are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-6",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Newton’s law of cooling states that the temperature T of an object satisfies dT/dt = -k (T - T_{env}). Which of the following forms of this equation is a first‑order linear differential equation?",
+      "options": {
+        "A": "dT/dt + kT = kT_{env}",
+        "B": "dT/dt = -k (T - T_{env})^{2}",
+        "C": "d^{2}T/dt^{2} + k dT/dt = 0",
+        "D": "dT/dt = k\\sin T"
+      },
+      "correct_option": "A",
+      "answer": "dT/dt + kT = kT_{env}",
+      "explanation": "Rearranging gives dT/dt + kT = kT_{env}, which matches the linear form dy/dx + P(x)y = Q(x). Options B and D contain nonlinear terms (square, sine), and C is second order, so they are not first‑order linear.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-7",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For dy/dx + (1/x) y = x, a student writes the integrating factor as μ = 1 + \\int (1/x)dx = 1 + \\ln x. Which statement correctly identifies the error?",
+      "options": {
+        "A": "The integrating factor must be the exponential of the integral, not an additive expression.",
+        "B": "The integral of 1/x is x, not \\ln x.",
+        "C": "The integrating factor should be x, not 1+\\ln x.",
+        "D": "There is no error; the factor 1+\\ln x is correct."
+      },
+      "correct_option": "A",
+      "answer": "The integrating factor must be the exponential of the integral, not an additive expression.",
+      "explanation": "For a linear ODE, μ = e^{\\int P(x)dx}. Here P(x)=1/x, so μ = e^{\\ln x}=x. Adding the integral to 1 is incorrect. Options B and C misstate the integral, and D ignores the fundamental definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-8",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Why does the general solution of a first‑order linear differential equation always contain an arbitrary constant C after applying an integrating factor?",
+      "options": {
+        "A": "Because integrating (d/dx)(μ y) introduces a constant of integration.",
+        "B": "Because the integrating factor μ itself contains an arbitrary constant.",
+        "C": "Because the original equation is homogeneous.",
+        "D": "Because the particular solution is always zero."
+      },
+      "correct_option": "A",
+      "answer": "Because integrating (d/dx)(μ y) introduces a constant of integration.",
+      "explanation": "After multiplying by the integrating factor, the equation becomes d/dx(μ y)=μ Q(x). Integrating both sides yields μ y = \\int μ Q(x)dx + C, where C is the constant of integration. This constant persists in the final expression for y. Options B‑D describe unrelated reasons and are incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

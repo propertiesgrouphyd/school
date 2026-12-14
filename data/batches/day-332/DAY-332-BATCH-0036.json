@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-73",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which of the following differential equations is a homogeneous first‑order equation?",
+      "options": {
+        "A": "dy/dx = (x + y)/(x - y)",
+        "B": "dy/dx = (2x + 3)/(x^2 + y)",
+        "C": "dy/dx = (x^2 - y^2)/(x + y)",
+        "D": "dy/dx = (3x + 2y + 5)/(x - y)"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = (x + y)/(x - y)",
+      "explanation": "A homogeneous first‑order ODE can be written as dy/dx = f(y/x) or dy/dx = f(x, y) where the numerator and denominator are homogeneous functions of the same degree. In option A both numerator (x + y) and denominator (x - y) are first‑degree homogeneous functions, so the equation is homogeneous. Options B, C and D contain terms of different degrees or constant terms, so they are not homogeneous.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-74",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the equation dy/dx = (x + y)/(x - y), which substitution makes the equation separable?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "Putting y = vx (i.e., v = y/x) gives dy/dx = v + x dv/dx. Substituting in the original equation yields v + x dv/dx = (1+v)/(1‑v), which can be rearranged to x dv/dx = (1‑v^2)/(2v). This is separable in v and x. The other substitutions do not lead to a separable form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-75",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After using the substitution v = y/x in dy/dx = (x^2 + y^2)/(2xy), which of the following equations correctly represents the separable form?",
+      "options": {
+        "A": "(2v)/(1 - v^2) dv = dx/x",
+        "B": "(1 - v^2)/(2v) dv = dx/x",
+        "C": "(2v)/(1 + v^2) dv = dx/x",
+        "D": "(1 + v^2)/(2v) dv = dx/x"
+      },
+      "correct_option": "A",
+      "answer": "(2v)/(1 - v^2) dv = dx/x",
+      "explanation": "With y = vx, dy/dx = v + x dv/dx. The right‑hand side becomes (1+v^2)/(2v). Equating and simplifying gives x dv/dx = (1 - v^2)/(2v) ⇒ (2v)/(1 - v^2) dv = dx/x, which is separable. Options B, C and D are algebraic rearrangements that are not equivalent to the correct separable form.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-76",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Solve dy/dx = (x + y)/(x - y). Which of the following implicit relations represents the general solution?",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln(x^2 + y^2) = C",
+        "B": "arctan(y/x) + (1/2) ln(x^2 + y^2) = C",
+        "C": "ln|y - x| = C·(x + y)",
+        "D": "(y - x)^2 = C·(x + y)"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln(x^2 + y^2) = C",
+      "explanation": "Using v = y/x, we obtain v + x dv/dx = (1+v)/(1‑v). After separation and integration: ∫(1‑v)/(1+v^2) dv = ∫dx/x → arctan v - (1/2)ln(1+v^2) = ln|x| + C. Re‑substituting v = y/x and simplifying gives arctan(y/x) - (1/2)ln(x^2 + y^2) = C. Options B, C and D do not satisfy the differential equation upon differentiation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-77",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "The differential equation dy/dx = (2x + 3y)/(x - y) is homogeneous. Which statement correctly justifies this?",
+      "options": {
+        "A": "Both numerator and denominator are first‑degree homogeneous functions of x and y.",
+        "B": "The presence of the constant 2 makes it non‑homogeneous.",
+        "C": "Only equations without any constant terms can be homogeneous.",
+        "D": "Homogeneity depends on the degree of dy/dx, not on the numerator or denominator."
+      },
+      "correct_option": "A",
+      "answer": "Both numerator and denominator are first‑degree homogeneous functions of x and y.",
+      "explanation": "A first‑order ODE is homogeneous if the right‑hand side can be expressed as a function of y/x, which requires the numerator and denominator to be homogeneous functions of the same degree. In (2x + 3y) and (x - y) each term is of degree 1, so the ratio depends only on y/x. Options B, C and D reflect common misconceptions about constants and the definition of homogeneity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-78",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For dy/dx = (y - x)/(y + x), which substitution is most appropriate to convert the equation into a separable form?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "Let y = vx (v = y/x). Then dy/dx = v + x dv/dx and the right‑hand side becomes (v - 1)/(v + 1). This leads to x dv/dx = -(v^2 + 1)/(v + 1), which separates as (v + 1)/(v^2 + 1) dv = -dx/x. The other substitutions do not produce a ratio that depends solely on the new variable, so they fail to give a separable equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-79",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "For the equation dy/dx = (x^2 + y^2)/(2xy), which substitution yields a simpler separable differential equation?",
+      "options": {
+        "A": "v = y/x gives a simpler separable form",
+        "B": "v = x/y gives a simpler separable form",
+        "C": "Both substitutions lead to equally complex separable equations",
+        "D": "Neither substitution makes the equation separable"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x gives a simpler separable form",
+      "explanation": "Using v = y/x results in the separable equation (2v)/(1 - v^2) dv = dx/x, which is straightforward to integrate. If we choose v = x/y, the algebra leads to a more cumbersome expression (2)/(v - v^3) dv = dx/x). Hence v = y/x is the preferred substitution. Options C and D are incorrect because at least one substitution does produce a simple separable form.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-80",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "In a competitive exam, you are asked to solve dy/dx = (x + y)/(x - y). Which of the following represents the correct implicit solution?",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln(x^2 + y^2) = C",
+        "B": "arctan(y/x) + (1/2) ln(x^2 + y^2) = C",
+        "C": "ln|y - x| = C·(x + y)",
+        "D": "(y^2 - x^2) = C·(x + y)"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln(x^2 + y^2) = C",
+      "explanation": "The standard method uses the substitution v = y/x, leading to the separable form (1‑v)/(1+v^2) dv = dx/x. Integration gives arctan v - (1/2)ln(1+v^2) = ln|x| + C. Re‑substituting v = y/x and simplifying yields arctan(y/x) - (1/2)ln(x^2 + y^2) = C, which matches option A. Options B, C and D either have the wrong sign or do not satisfy the original differential equation when differentiated.",
+      "difficulty": "hard"
+    }
+  ]
+}
