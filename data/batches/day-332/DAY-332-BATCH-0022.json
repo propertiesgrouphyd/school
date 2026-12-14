@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-65",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank initially contains 100 L of water in which 5 kg of salt is dissolved. Fresh water enters the tank at a rate of 3 L min⁻¹ and the well‑mixed solution leaves the tank at the same rate. Assuming perfect mixing, what is the amount of salt (in kg) present in the tank after 10 minutes?",
+      "options": {
+        "A": "≈ 3.70 kg",
+        "B": "≈ 4.50 kg",
+        "C": "≈ 2.50 kg",
+        "D": "5 kg"
+      },
+      "correct_option": "A",
+      "answer": "≈ 3.70 kg",
+      "explanation": "The rate of change of salt S(t) is dS/dt = –(3 L/min)(S/100 L) = –0.03 S. Solving gives S = S₀e^{-0.03t}. With S₀=5 kg and t=10 min, S = 5e^{-0.3} ≈ 3.70 kg. Options B, C and D ignore the exponential decay or assume no change.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-66",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable, i.e., can be written in the form f(y) dy = g(x) dx?",
+      "options": {
+        "A": "dy/dx = (x² + y) / x",
+        "B": "dy/dx = y·sin(x)",
+        "C": "dy/dx = (x + y) / (x·y)",
+        "D": "dy/dx = e^{x+y}"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = y·sin(x)",
+      "explanation": "For B we can rewrite as dy/y = sin(x)dx, which separates y and x. A, C, and D involve terms where y and x are mixed and cannot be expressed as a product of a function of y and a function of x alone.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-67",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "A student tries to solve dy/dx = x y by writing dy = x y dx and then integrating both sides directly to obtain y = (1/2) x² y + C. Which step in this reasoning is incorrect?",
+      "options": {
+        "A": "Writing dy = x y dx is incorrect.",
+        "B": "Integrating both sides without separating variables is incorrect.",
+        "C": "The constant of integration should be added to the left side only.",
+        "D": "The differential equation is not first‑order."
+      },
+      "correct_option": "B",
+      "answer": "Integrating both sides without separating variables is incorrect.",
+      "explanation": "The equation must first be separated: dy/y = x dx. Only after separation can each side be integrated. Direct integration of dy = x y dx treats y as a constant, which is invalid. Options A, C and D are not the core error.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-68",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables in the equation dy/dx = (2x)/(y), a student obtains  y dy = 2x dx and integrates to get (1/2) y² = x² + C. Which of the following statements about the constant C is true?",
+      "options": {
+        "A": "C must be zero because the integration was definite.",
+        "B": "C represents an arbitrary constant that can take any real value.",
+        "C": "C is equal to the initial value of y.",
+        "D": "C must be positive because y² is always non‑negative."
+      },
+      "correct_option": "B",
+      "answer": "C represents an arbitrary constant that can take any real value.",
+      "explanation": "When integrating indefinite integrals, an arbitrary constant C appears on the side of integration. Its value is determined later by an initial condition; it can be any real number. Options A, C and D misinterpret the role of C.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-69",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The differential equation dy/dx = y·cos x has general solution y = C e^{sin x}. Two particular solutions satisfy the initial conditions (i) y(0)=2 and (ii) y(π)=3. Which statement correctly compares the constants C for these two solutions?",
+      "options": {
+        "A": "Both solutions have the same constant C because the equation is autonomous.",
+        "B": "The constant for (i) is larger than that for (ii).",
+        "C": "The constant for (i) is smaller than that for (ii).",
+        "D": "The constants cannot be compared without solving both."
+      },
+      "correct_option": "C",
+      "answer": "The constant for (i) is smaller than that for (ii).",
+      "explanation": "For (i): sin0=0 ⇒ y(0)=C·e⁰=C=2. For (ii): sinπ=0 ⇒ y(π)=C·e⁰=C=3. Hence C₁=2 < C₂=3, so the constant for (i) is smaller. Option A is false because the equation is not autonomous; B reverses the inequality; D is unnecessary because we can compute directly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-70",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "In a certain chemical reaction, the concentration C(t) (mol L⁻¹) of a reactant satisfies dC/dt = -k C², where k is a positive constant. If initially C(0)=0.5 mol L⁻¹ and after 10 seconds C=0.2 mol L⁻¹, find the value of k (in s⁻¹·mol⁻¹).",
+      "options": {
+        "A": "0.025",
+        "B": "0.05",
+        "C": "0.15",
+        "D": "0.30"
+      },
+      "correct_option": "D",
+      "answer": "0.30",
+      "explanation": "Separate: dC/C² = -k dt ⇒ 1/C = kt + 1/C₀. With C₀=0.5 ⇒ 1/C₀=2. At t=10, C=0.2 ⇒ 1/0.2=5 = k·10 + 2 ⇒ k·10 = 3 ⇒ k = 0.3 s⁻¹·mol⁻¹. Options A‑C are obtained by algebraic errors; D is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-71",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations can be solved by the method of separation of variables?",
+      "options": {
+        "A": "dy/dx = x + y",
+        "B": "dy/dx = (y^2)·e^{x}",
+        "C": "dy/dx = (x^2)/(y) + 1",
+        "D": "dy/dx = sin(x)·cos(y)"
+      },
+      "correct_option": "D",
+      "answer": "dy/dx = sin(x)·cos(y)",
+      "explanation": "Equation D can be written as dy/cos(y) = sin(x)dx, separating y‑terms from x‑terms. The other equations contain additive terms that prevent separation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-72",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "In the equation dy/dx = (3x^2)/(2y), after separating variables the student writes 2y dy = 3x^2 dx. Which of the following correctly describes the next step?",
+      "options": {
+        "A": "Integrate both sides to obtain y^2 = x^3 + C.",
+        "B": "Integrate both sides to obtain y^2 = x^3 + C, then solve for y as √(x^3 + C).",
+        "C": "Integrate both sides to obtain y = (3/2) x^2 + C.",
+        "D": "No integration is needed because the variables are already separated."
+      },
+      "correct_option": "B",
+      "answer": "Integrate both sides to obtain y^2 = x^3 + C, then solve for y as √(x^3 + C).",
+      "explanation": "Integrating 2y dy gives y^2, and integrating 3x^2 dx gives x^3. Hence y^2 = x^3 + C, and solving for y yields y = ±√(x^3 + C). Option A stops short of solving for y; C integrates incorrectly; D ignores the need for integration.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "When solving a separable first‑order differential equation dy/dx = f(x)g(y), after separating variables, which of the following correctly represents the step of integrating both sides?",
+      "options": {
+        "A": "∫ dy = ∫ f(x)g(y) dx",
+        "B": "∫ g(y) dy = ∫ f(x) dx + C",
+        "C": "∫ f(x) dx = ∫ dy/g(y) + C",
+        "D": "∫ dy/g(y) = ∫ f(x) dx"
+      },
+      "correct_option": "B",
+      "answer": "∫ g(y) dy = ∫ f(x) dx + C",
+      "explanation": "Separating gives g(y)dy = f(x)dx. Integrating each side yields ∫g(y)dy = ∫f(x)dx + C. Option B states this correctly; the other options either mix variables incorrectly or place the constant on the wrong side.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Given the differential equation dy/dx = 3x^2 and the initial condition y(1)=5, what is the particular solution?",
+      "options": {
+        "A": "y = x^3 + 2",
+        "B": "y = x^3 + 4",
+        "C": "y = x^3 + 5",
+        "D": "y = x^3 + 3"
+      },
+      "correct_option": "B",
+      "answer": "y = x^3 + 4",
+      "explanation": "Integrating dy/dx = 3x^2 gives y = x^3 + C. Using y(1)=5: 5 = 1 + C ⇒ C = 4. Hence y = x^3 + 4, which is option B.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A population P(t) satisfies dP/dt = 0.02 P with P(0)=500. What is the population after 10 time units (rounded to one decimal place)?",
+      "options": {
+        "A": "610.0",
+        "B": "610.7",
+        "C": "620.0",
+        "D": "600.0"
+      },
+      "correct_option": "B",
+      "answer": "610.7",
+      "explanation": "The solution is P = 500 e^{0.02t}. At t=10, P = 500 e^{0.2} ≈ 500 × 1.2214 = 610.7 (rounded). Option B matches this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = (x + y)^2",
+        "B": "dy/dx = x sin(y)",
+        "C": "dy/dx = (x^2 + 1)/(y^2 + 1)",
+        "D": "dy/dx = e^{x+y}"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x sin(y)",
+      "explanation": "dy/dx = x sin(y) can be written as dy/ sin(y) = x dx, separating y‑terms from x‑terms. The other equations mix x and y in a way that cannot be separated into a product of a function of x and a function of y.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Which statement reflects a common misconception when separating variables in a first‑order differential equation?",
+      "options": {
+        "A": "Treating dy and dx as algebraic quantities that can be cancelled directly.",
+        "B": "Moving all terms involving y to one side and all terms involving x to the other before integrating.",
+        "C": "Introducing an arbitrary constant after integration.",
+        "D": "Checking the obtained solution by differentiating it back into the original equation."
+      },
+      "correct_option": "A",
+      "answer": "Treating dy and dx as algebraic quantities that can be cancelled directly.",
+      "explanation": "The symbols dy and dx are not ordinary numbers; they represent infinitesimal changes. Cancelling them as if they were fractions is a misconception. The other options describe correct practices in solving separable equations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "Why is it sufficient to add a single constant of integration after integrating the separated sides of a differential equation?",
+      "options": {
+        "A": "Because the constant can be absorbed into the other side’s integral.",
+        "B": "Because both sides are integrated independently, each producing its own constant, which can be combined into a single constant.",
+        "C": "Because the constant appears only when integrating with respect to x.",
+        "D": "Because the constant is only needed for the dependent variable."
+      },
+      "correct_option": "B",
+      "answer": "Because both sides are integrated independently, each producing its own constant, which can be combined into a single constant.",
+      "explanation": "When we integrate each side, we obtain two constants, say C₁ and C₂. Their difference (C₁‑C₂) is itself an arbitrary constant, so we denote it by a single constant C. Hence only one constant appears in the final relation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "For the differential equation dy/dx = 2y, the general solution is y = Ce^{2x}. Which pair correctly matches the particular solution with the given initial conditions? (i) y(0)=3, (ii) y(0)=‑2",
+      "options": {
+        "A": "(i) y = 3e^{2x}, (ii) y = -2e^{2x}",
+        "B": "(i) y = e^{2x} + 3, (ii) y = e^{2x} - 2",
+        "C": "(i) y = 3e^{x}, (ii) y = -2e^{x}",
+        "D": "(i) y = 3e^{2x}, (ii) y = 2e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "(i) y = 3e^{2x}, (ii) y = -2e^{2x}",
+      "explanation": "Using y = Ce^{2x}, condition (i) gives C = 3, so y = 3e^{2x}. Condition (ii) gives C = -2, so y = -2e^{2x}. Option A lists both correctly; the other options either add constants incorrectly or use the wrong exponent.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank contains 100 L of pure water. Brine with concentration 0.5 kg/L flows in at 3 L/min, and the well‑mixed solution flows out at the same rate. Let S(t) be the amount of salt (kg) in the tank at time t minutes. Which expression gives S(t)?",
+      "options": {
+        "A": "S(t) = 0.5·100·(1 - e^{-0.03t})",
+        "B": "S(t) = 0.5·t·e^{-0.03t}",
+        "C": "S(t) = 50(1 - e^{-0.03t})",
+        "D": "S(t) = 50 e^{-0.03t}"
+      },
+      "correct_option": "C",
+      "answer": "S(t) = 50(1 - e^{-0.03t})",
+      "explanation": "Rate in = 0.5 kg/L × 3 L/min = 1.5 kg/min. Rate out = (S/100) × 3 = 0.03S. The ODE is dS/dt = 1.5 – 0.03S. Solving gives S = (1.5/0.03)(1 – e^{-0.03t}) = 50(1 – e^{-0.03t}). Option C matches this solution.",
+      "difficulty": "hard"
+    }
+  ]
+}

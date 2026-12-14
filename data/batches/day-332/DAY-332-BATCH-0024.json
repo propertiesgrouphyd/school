@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0024",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = (x^2 + y)/x",
+        "B": "dy/dx = x*y^2",
+        "C": "dy/dx = (x + y)/(x - y)",
+        "D": "dy/dx = sin(x) + cos(y)"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x*y^2",
+      "explanation": "An equation is separable if it can be written as a product of a function of x and a function of y. dy/dx = x*y^2 can be rewritten as dy/y^2 = x dx, separating the variables. The other options mix x and y in a way that cannot be expressed as a simple product, so they are not separable.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "For the differential equation dy/dx = (3x^2)/(2y), which step correctly separates the variables?",
+      "options": {
+        "A": "dy/dx = (3x^2)/(2y)",
+        "B": "2y dy = 3x^2 dx",
+        "C": "y dy = (3/2) x^2 dx",
+        "D": "dy = (3x^2)/(2y) dx"
+      },
+      "correct_option": "B",
+      "answer": "2y dy = 3x^2 dx",
+      "explanation": "Multiplying both sides by 2y and dx gives 2y dy = 3x^2 dx, which places all y‑terms on the left and all x‑terms on the right, achieving separation. Options A and D leave the variables mixed, and option C has an incorrect coefficient.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables in 2y dy = 3x^2 dx, which expression correctly represents the integration of both sides?",
+      "options": {
+        "A": "2\\int y\\,dy = 3\\int x^2\\,dx",
+        "B": "\\int 2y\\,dy = \\int 3x^2\\,dx",
+        "C": "\\int y\\,dy = \\int 3x^2\\,dx",
+        "D": "\\int 2y\\,dy = 3\\int x^2\\,dx"
+      },
+      "correct_option": "B",
+      "answer": "\\int 2y\\,dy = \\int 3x^2\\,dx",
+      "explanation": "The integral sign applies to the entire left‑hand side and the entire right‑hand side. Thus we write \\int 2y dy on the left and \\int 3x^2 dx on the right. Option A incorrectly places the constant outside the integral, and options C and D miss the factor 2 on the left or 3 on the right respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx = xy with the initial condition y=2 when x=1. Which of the following is the correct particular solution?",
+      "options": {
+        "A": "y = 2 e^{(x^2 -1)/2}",
+        "B": "y = 2 e^{(x^2 +1)/2}",
+        "C": "y = e^{x^2/2}",
+        "D": "y = 2 e^{x^2}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2 e^{(x^2 -1)/2}",
+      "explanation": "Separating gives dy/y = x dx, integrating gives ln y = x^2/2 + C, so y = C' e^{x^2/2}. Using y(1)=2 gives C' = 2 e^{-1/2}. Substituting back yields y = 2 e^{(x^2 -1)/2}. The other options either miss the constant or have incorrect exponents.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank contains 100 L of solution with concentration 0.5 kg/L. Fresh water enters at 5 L/min and the well‑mixed solution leaves at the same rate. What is the concentration after 20 minutes?",
+      "options": {
+        "A": "0.5 e^{-1} kg/L",
+        "B": "0.5 e^{-0.5} kg/L",
+        "C": "0.5 e^{-2} kg/L",
+        "D": "0.5 e^{-0.05} kg/L"
+      },
+      "correct_option": "A",
+      "answer": "0.5 e^{-1} kg/L",
+      "explanation": "The concentration C satisfies dC/dt = -(5/100)C = -0.05C. Solving gives C = 0.5 e^{-0.05 t}. For t = 20 min, exponent = -0.05*20 = -1, so C = 0.5 e^{-1}. Options B, C, D use incorrect exponent values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "A biologist models population P with dP/dt = k P (1 - P/N). Is this differential equation separable?",
+      "options": {
+        "A": "Yes, because it can be written as f(P) g(t) = 0",
+        "B": "No, because the variables are multiplied",
+        "C": "Yes, because it can be rearranged to place all P terms on one side and t on the other",
+        "D": "No, because it is a second‑order equation"
+      },
+      "correct_option": "C",
+      "answer": "Yes, because it can be rearranged to place all P terms on one side and t on the other",
+      "explanation": "The logistic equation can be written as dP/[P(1-P/N)] = k dt, which separates the dependent variable P from the independent variable t. Hence it is separable. Option A misstates the form, B is incorrect, and D is wrong because the equation is first order.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "A student writes dy/dx = (x + y) and then separates as dy = (x + y) dx, integrating both sides as \\int dy = \\int (x + y) dx. What is the main misconception?",
+      "options": {
+        "A": "The equation is already separated, so no further step is needed",
+        "B": "The student kept y inside the integral on the right side; variables must be separated before integrating",
+        "C": "The integration limits were omitted",
+        "D": "The differential notation was misused"
+      },
+      "correct_option": "B",
+      "answer": "The student kept y inside the integral on the right side; variables must be separated before integrating",
+      "explanation": "To integrate, the variables must be completely separated: dy/(x + y) = dx, or another appropriate manipulation. Keeping y inside the integral on the right prevents separation. Option A is false because the equation is not yet separated; C and D are not the core issue.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for dy/dx = x^2 / y, we obtain y dy = x^2 dx. Which of the following correctly represents the integrated form?",
+      "options": {
+        "A": "(1/2) y^2 = (1/3) x^3 + C",
+        "B": "y^2 = (1/3) x^3 + C",
+        "C": "(1/2) y^2 = x^3 + C",
+        "D": "y = (1/3) x^3 + C"
+      },
+      "correct_option": "A",
+      "answer": "(1/2) y^2 = (1/3) x^3 + C",
+      "explanation": "Integrating gives \\int y dy = (1/2) y^2 and \\int x^2 dx = (1/3) x^3. Adding the constant of integration C yields (1/2) y^2 = (1/3) x^3 + C. Options B, C, and D miss the correct coefficients.",
+      "difficulty": "medium"
+    }
+  ]
+}

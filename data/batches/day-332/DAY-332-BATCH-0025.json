@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider the differential equation dy/dx = y/x. Solving by separation gives y = Cx. If the initial condition is y(1)=2, the particular solution is y = 2x. If instead the initial condition is y(1)=3, the particular solution is y = 3x. Which statement correctly compares the two solutions for x > 0?",
+      "options": {
+        "A": "Both solutions have the same slope.",
+        "B": "The solution with y(1)=3 always lies above the solution with y(1)=2 for x > 0.",
+        "C": "The two solutions intersect at x = 0.",
+        "D": "The solution with y(1)=2 grows faster than the one with y(1)=3 for x > 0."
+      },
+      "correct_option": "B",
+      "answer": "The solution with y(1)=3 always lies above the solution with y(1)=2 for x > 0.",
+      "explanation": "Both solutions are straight lines passing through the origin with slopes equal to the constant C. The line y = 3x (C = 3) has a larger slope than y = 2x (C = 2), so for any positive x, 3x > 2x. Hence the solution corresponding to the initial condition y(1)=3 stays above the other one for x > 0. Options A, C, and D are incorrect because the slopes differ, the lines intersect only at the origin (x = 0), and the larger‑C line grows faster, not the smaller‑C line.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank initially contains 100 L of pure water. A salt solution of concentration 0.5 kg/L enters the tank at 2 L/min, and the well‑mixed solution leaves at the same rate. How much salt (in kilograms) is in the tank after 10 minutes?",
+      "options": {
+        "A": "8.5 kg",
+        "B": "9.1 kg",
+        "C": "10 kg",
+        "D": "12 kg"
+      },
+      "correct_option": "B",
+      "answer": "9.1 kg",
+      "explanation": "Let S(t) be the amount of salt (kg). The rate of change is dS/dt = (0.5 kg/L)(2 L/min) – (S/100 L)(2 L/min) = 1 – 0.02S. Solving the separable ODE gives S(t) = 50(1 – e^{-t/50}). At t = 10 min, S = 50(1 – e^{-0.2}) ≈ 50(0.1813) ≈ 9.06 kg, which rounds to 9.1 kg. Options A, C, and D are not consistent with the correct calculation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = (x + y)^2",
+        "B": "dy/dx = y/x + sin x",
+        "C": "dy/dx = y^2 e^x",
+        "D": "dy/dx = x^2 + y"
+      },
+      "correct_option": "C",
+      "answer": "dy/dx = y^2 e^x",
+      "explanation": "An equation is separable if it can be written as a product of a function of x and a function of y. For option C, dy/dx = y^2 e^x can be rewritten as dy/y^2 = e^x dx, separating the variables. Options A, B, and D cannot be expressed as a product of a pure function of x and a pure function of y.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "For the differential equation dy/dx = x^2 y, which step correctly separates the variables?",
+      "options": {
+        "A": "dy = x^2 y dx",
+        "B": "dy/y = x^2 dx",
+        "C": "y dy = x^2 dx",
+        "D": "dy = x^2 dx / y"
+      },
+      "correct_option": "B",
+      "answer": "dy/y = x^2 dx",
+      "explanation": "Dividing both sides by y gives (1/y) dy = x^2 dx, which places all y‑terms on the left and all x‑terms on the right— the proper separation of variables. Option A leaves y on the right, C multiplies incorrectly, and D is algebraically equivalent to A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables in dy/dx = xy, we obtain (1/y) dy = x dx. Which of the following represents the correct next step?",
+      "options": {
+        "A": "Integrate both sides to get ∫(1/y) dy = ∫ x dx",
+        "B": "Differentiate both sides again",
+        "C": "Multiply both sides by y",
+        "D": "Substitute y = x^2"
+      },
+      "correct_option": "A",
+      "answer": "Integrate both sides to get ∫(1/y) dy = ∫ x dx",
+      "explanation": "Once the variables are separated, the standard procedure is to integrate each side: ∫(1/y) dy = ∫ x dx, leading to ln|y| = x^2/2 + C. Options B, C, and D do not follow the method for solving separable equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx = 3x^2 with the initial condition y(1) = 4. What is y as a function of x?",
+      "options": {
+        "A": "y = x^3 + 1",
+        "B": "y = x^3 + 3",
+        "C": "y = 3x^3 + 4",
+        "D": "y = x^3 - 3"
+      },
+      "correct_option": "B",
+      "answer": "y = x^3 + 3",
+      "explanation": "Integrating dy = 3x^2 dx gives y = x^3 + C. Applying y(1)=4 yields 1 + C = 4, so C = 3. Hence y = x^3 + 3. The other options either have the wrong constant or incorrect coefficient.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A bacterial population grows continuously at a rate proportional to its size. The population doubles every 5 hours. Starting with 1,000 cells, what is the approximate population after 8 hours?",
+      "options": {
+        "A": "2,500 cells",
+        "B": "3,000 cells",
+        "C": "3,030 cells",
+        "D": "3,500 cells"
+      },
+      "correct_option": "C",
+      "answer": "3,030 cells",
+      "explanation": "For continuous growth, P = P₀ e^{kt}. Doubling in 5 h gives 2 = e^{5k} ⇒ k = ln2 /5. After 8 h: P = 1000·e^{k·8} = 1000·e^{(ln2/5)·8} = 1000·2^{8/5} ≈ 1000·3.030 = 3,030 cells. Options A, B, and D are not consistent with this calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "A tank initially holds 200 L of water. Salt is added at a constant rate of 4 kg/min, while the well‑mixed solution leaks out at 2 L/min. Which differential equation correctly models the amount of salt S(t) (in kg) in the tank?",
+      "options": {
+        "A": "dS/dt = 4 - (2S)/(200 - 2t)",
+        "B": "dS/dt = (4/200) - (S/t)",
+        "C": "dS/dt = 4 - S/100",
+        "D": "dS/dt = 4 - (S)/(200 - 2t)"
+      },
+      "correct_option": "C",
+      "answer": "dS/dt = 4 - S/100",
+      "explanation": "Option C simplifies the outflow term by assuming the volume remains constant at 200 L, giving a rate out of (S/200)·2 = S/100. This yields dS/dt = 4 - S/100, which is separable because it can be written as dS/(4 - S/100) = dt. Options A and D involve the time‑varying volume (200‑2t) and are not separable; option B is algebraically incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}
