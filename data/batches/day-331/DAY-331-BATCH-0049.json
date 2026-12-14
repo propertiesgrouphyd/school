@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the parametric curve x = t^2 , y = t^3 (0 \\le t \\le 1), which expression correctly sets up the area between the curve and the x‑axis using a single integral?",
+      "options": {
+        "A": "\\int_{0}^{1} t^{3}\\, (2t)\\, dt",
+        "B": "\\int_{0}^{1} t^{2}\\, (3t^{2})\\, dt",
+        "C": "\\int_{0}^{1} t^{3}\\, dt",
+        "D": "\\int_{0}^{1} t^{2}\\, dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{1} t^{3}\\, (2t)\\, dt",
+      "explanation": "For a parametric curve, area = \\int y\\,dx = \\int_{t_1}^{t_2} y(t)\\,\\frac{dx}{dt}\\,dt. Here y = t^3 and dx/dt = 2t, giving \\int_{0}^{1} t^3(2t)dt. Options B, C, D either use wrong derivatives or omit dx/dt, so they are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curve x = a\\cos\\theta , y = b\\sin\\theta (0 \\le \\theta \\le \\pi/2) traces a quarter of an ellipse. Using symmetry, what is the total area of the ellipse?",
+      "options": {
+        "A": "\\pi a b",
+        "B": "2\\pi a b",
+        "C": "\\frac{\\pi a b}{2}",
+        "D": "\\pi a^{2} b^{2}"
+      },
+      "correct_option": "A",
+      "answer": "\\pi a b",
+      "explanation": "A quarter of the ellipse has area (1/4)\\pi a b. By symmetry the full ellipse consists of four such quarters, so total area = 4 \\times (1/4)\\pi a b = \\pi a b. Options B, C, D are algebraic mis‑calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "Find the area enclosed by the curve y = \\ln x between x = 1 and x = e by choosing a convenient substitution.",
+      "options": {
+        "A": "e - 1",
+        "B": "e - 2",
+        "C": "1",
+        "D": "\\frac{e}{2}"
+      },
+      "correct_option": "C",
+      "answer": "1",
+      "explanation": "Area = \\int_{1}^{e} \\ln x\\,dx. Using integration by parts (or u = \\ln x, dv = dx) gives [x\\ln x - x]_{1}^{e} = (e\\cdot1 - e) - (1\\cdot0 - 1) = 1. The convenient variable is u = \\ln x, which simplifies the integral. Only option C equals 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A park is bounded by y = x^{2} and the line y = 4. After rotating the entire region 90° clockwise about the origin, what is the area of the rotated park?",
+      "options": {
+        "A": "\\frac{32}{3}",
+        "B": "\\frac{16}{3}",
+        "C": "8",
+        "D": "\\frac{4\\pi}{3}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{32}{3}",
+      "explanation": "Rotation about the origin is a rigid motion; it does not change area. Original area = \\int_{-2}^{2} (4 - x^{2})dx = [4x - x^{3}/3]_{-2}^{2} = 32/3. Hence the rotated region also has area 32/3. Options B, C, D are incorrect values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "When computing the area enclosed by the parametric curve x = \\cos t , y = \\sin t for 0 \\le t \\le 2\\pi, a student writes A = \\int_{0}^{2\\pi} y\\,\\frac{dx}{dt}\\,dt. Why is this approach incorrect?",
+      "options": {
+        "A": "Because \\frac{dx}{dt} becomes zero at some points, making the integral undefined.",
+        "B": "Because the integral gives signed area; the absolute value must be taken to obtain total area.",
+        "C": "Because the limits should be 0 to \\pi, not 0 to 2\\pi.",
+        "D": "Because y must be expressed as a function of x before integration."
+      },
+      "correct_option": "B",
+      "answer": "Because the integral gives signed area; the absolute value must be taken to obtain total area.",
+      "explanation": "For a closed curve, \\int y\\,dx yields the signed (oriented) area, which can cancel when the curve traverses in opposite directions. To obtain the actual area, one must take the absolute value or split the integral where the orientation changes. Option B identifies this misconception; the other options are unrelated to the error.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region bounded by the hyperbola xy = 1 and the vertical lines x = 1 and x = 2 is reflected about the line y = x. Which statement about the area of the reflected region is true?",
+      "options": {
+        "A": "It is equal to the original area.",
+        "B": "It is double the original area.",
+        "C": "It is half the original area.",
+        "D": "It is zero because the region collapses."
+      },
+      "correct_option": "A",
+      "answer": "It is equal to the original area.",
+      "explanation": "Reflection about the line y = x is a rigid transformation; it preserves distances and therefore area. Hence the reflected region has exactly the same area as the original. Options B, C, D contradict the property of reflections.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "For the cardioid r = 1 + \\cos\\theta, which coordinate system gives a simpler integral for its area?",
+      "options": {
+        "A": "Cartesian coordinates",
+        "B": "Polar coordinates",
+        "C": "Both are equally simple",
+        "D": "Neither; the area cannot be expressed in closed form"
+      },
+      "correct_option": "B",
+      "answer": "Polar coordinates",
+      "explanation": "The cardioid is naturally described in polar form. Its area is (1/2)\\int_{0}^{2\\pi} (1+\\cos\\theta)^{2} d\\theta, which is straightforward. Converting to Cartesian leads to a complicated implicit equation. Hence polar coordinates are the convenient choice. Options A, C, D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "The region bounded by y = \\sqrt{4 - x^{2}} and the x‑axis (a semicircle of radius 2) is rotated about the x‑axis. What is the volume of the solid obtained?",
+      "options": {
+        "A": "\\frac{16}{3}\\pi",
+        "B": "\\frac{32}{3}\\pi",
+        "C": "\\frac{64}{3}\\pi",
+        "D": "8\\pi"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{32}{3}\\pi",
+      "explanation": "Rotating a semicircle of radius 2 about the x‑axis produces a full sphere of radius 2. Volume of a sphere = (4/3)\\pi r^{3} = (4/3)\\pi (2)^{3} = (32/3)\\pi. Option B matches this value; the others are miscalculations.",
+      "difficulty": "hard"
+    }
+  ]
+}

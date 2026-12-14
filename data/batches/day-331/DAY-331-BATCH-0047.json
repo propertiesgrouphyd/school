@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the curve given parametrically by x = t^2, y = t^3 with t ranging from 0 to 1, which integral correctly represents the area between the curve and the x‑axis?",
+      "options": {
+        "A": "\\int_{0}^{1} t^3 \\cdot 2t\\,dt",
+        "B": "\\int_{0}^{1} t^2 \\cdot 3t^2\\,dt",
+        "C": "\\int_{0}^{1} t^3\\,dt",
+        "D": "\\int_{0}^{1} t^2\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{1} t^3 \\cdot 2t\\,dt",
+      "explanation": "The area under a parametric curve is given by \\int y\\,dx. Here dx/dt = 2t, so the integral becomes \\int_{0}^{1} (t^3)(2t)dt = \\int_{0}^{1}2t^4dt. Option A expresses this correctly. The other options either use wrong derivatives or omit dx altogether.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curve (x^2 + y^2)^2 = a^2 (x^2 - y^2) is symmetric about which axes, allowing the area to be found by integrating over a single quadrant and multiplying?",
+      "options": {
+        "A": "Both the x‑ and y‑axes",
+        "B": "Only the x‑axis",
+        "C": "Only the y‑axis",
+        "D": "No symmetry; the whole region must be integrated"
+      },
+      "correct_option": "A",
+      "answer": "Both the x‑ and y‑axes",
+      "explanation": "Replacing (x,y) by (-x,y) or (x,-y) leaves the equation unchanged, so the figure is symmetric about both axes. Hence one can compute the area in the first quadrant and multiply by 4. Options B, C, and D ignore this double symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area bounded by y = e^x, y = e^{-x} and the line x = 0, which choice of variable leads to the simplest integral?",
+      "options": {
+        "A": "Integrate directly with respect to x",
+        "B": "Make the substitution u = e^x",
+        "C": "Convert to polar coordinates",
+        "D": "Integrate with respect to y"
+      },
+      "correct_option": "B",
+      "answer": "Make the substitution u = e^x",
+      "explanation": "Setting u = e^x transforms y = e^x into y = u and y = e^{-x} into y = 1/u, turning the region into a simple rectangle in the (u,y)‑plane, yielding an easy integral. Direct integration (A) gives a more complicated expression, while polar coordinates (C) are not suited, and integrating with respect to y (D) does not simplify the bounds.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area of the region enclosed by the parabola x = y^2 and the line x = 2y + 3.",
+      "options": {
+        "A": "32/3",
+        "B": "16/3",
+        "C": "8",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "32/3",
+      "explanation": "Intersection points are obtained from y^2 = 2y + 3 ⇒ y = 3 or y = -1. The area = ∫_{-1}^{3}[(2y+3) - y^2]dy = [ -y^3/3 + y^2 + 3y ]_{-1}^{3} = 9 - (-5/3) = 32/3. Hence option A is correct; the other numbers result from arithmetic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The area between y = x^2 and y = 2x + 3 from x = -1 to x = 2 is given by which integral?",
+      "options": {
+        "A": "\\int_{-1}^{2}[(2x+3)-x^2]\\,dx",
+        "B": "\\int_{-1}^{2}[x^2-(2x+3)]\\,dx",
+        "C": "\\int_{-1}^{2}[x^2+(2x+3)]\\,dx",
+        "D": "\\int_{-1}^{2}[(2x+3)\\cdot x^2]\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{-1}^{2}[(2x+3)-x^2]\\,dx",
+      "explanation": "The upper curve is y = 2x + 3 and the lower curve is y = x^2 on the interval [-1,2]. Area = ∫ (upper - lower) dx, which is option A. Options B and C use wrong signs, and D multiplies the functions, which is not the area formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "When finding the area enclosed by y = sin x between x = 0 and x = π, which symmetry can be exploited to simplify the calculation?",
+      "options": {
+        "A": "Symmetry about the line x = π/2",
+        "B": "Symmetry about the y‑axis",
+        "C": "No symmetry can be used",
+        "D": "Symmetry about the x‑axis"
+      },
+      "correct_option": "A",
+      "answer": "Symmetry about the line x = π/2",
+      "explanation": "The sine curve is symmetric about x = π/2 on [0,π]; the area from 0 to π/2 equals that from π/2 to π, so compute one half and double. The y‑axis (B) is not a symmetry line for this interval, and the x‑axis (D) is not relevant because the curve is above it. Hence A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "In area integration, what is the primary benefit of selecting the variable of integration that aligns with the region's axis of symmetry?",
+      "options": {
+        "A": "It reduces the integral to a single‑variable expression over a simpler interval",
+        "B": "It eliminates the need for limits of integration",
+        "C": "It converts the area problem into a volume problem",
+        "D": "It guarantees the integrand is always positive"
+      },
+      "correct_option": "A",
+      "answer": "It reduces the integral to a single‑variable expression over a simpler interval",
+      "explanation": "Choosing a variable that follows the symmetry often lets you integrate over a reduced interval (e.g., a quarter of the region) and then multiply, simplifying limits and the integrand. It does not remove limits (B), nor change the dimension of the problem (C), and positivity of the integrand is not ensured (D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "A rectangular plate of area 5 cm² undergoes the linear transformation (x, y) → (2x, 3y). What is the area of the transformed plate?",
+      "options": {
+        "A": "30 cm²",
+        "B": "15 cm²",
+        "C": "10 cm²",
+        "D": "5 cm²"
+      },
+      "correct_option": "A",
+      "answer": "30 cm²",
+      "explanation": "The transformation scales lengths by factors 2 (in x) and 3 (in y). Area scales by the product 2·3 = 6. Thus new area = 5 cm² × 6 = 30 cm². Options B, C, D ignore the scaling factor.",
+      "difficulty": "easy"
+    }
+  ]
+}

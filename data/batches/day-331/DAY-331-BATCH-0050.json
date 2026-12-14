@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the parametric curve x = t, y = t^2 (0 \\le t \\le 1), which integral correctly gives the area under the curve and above the x‑axis?",
+      "options": {
+        "A": "\\(\\int_{0}^{1} t^2 \\; dt\\)",
+        "B": "\\(\\int_{0}^{1} t^2 \\frac{dx}{dt}\\; dt\\)",
+        "C": "\\(\\int_{0}^{1} t \\frac{dy}{dt}\\; dt\\)",
+        "D": "\\(\\int_{0}^{1} \\frac{dx}{dt}\\; dt\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int_{0}^{1} t^2 \\frac{dx}{dt}\\; dt\\)",
+      "explanation": "For a parametric curve, the area under the curve is given by \\(A = \\int y\\,dx = \\int_{t_1}^{t_2} y\\frac{dx}{dt}\\,dt\\). Here \\(y = t^2\\) and \\(dx/dt = 1\\), so the correct integral is \\(\\int_{0}^{1} t^2 \\cdot 1\\,dt\\), which is option B. Option A omits the required \\(dx/dt\\) factor, while C and D use incorrect expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curve \\(x = a\\cos^3\\theta,\\; y = a\\sin^3\\theta\\) (an astroid) is symmetric about which axes, allowing the total area to be obtained by integrating over the first quadrant and multiplying by a factor?",
+      "options": {
+        "A": "Symmetry about the x‑axis only",
+        "B": "Symmetry about the y‑axis only",
+        "C": "Symmetry about both the x‑ and y‑axes",
+        "D": "The curve has no symmetry"
+      },
+      "correct_option": "C",
+      "answer": "Symmetry about both the x‑ and y‑axes",
+      "explanation": "An astroid described by \\(x = a\\cos^3\\theta, y = a\\sin^3\\theta\\) is symmetric with respect to both the x‑axis and the y‑axis. Hence the area in the first quadrant can be multiplied by 4 to obtain the total area. Options A and B consider only one axis, and D is incorrect because the curve is highly symmetric.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "When the transformation \\(u = x + y,\\; v = x - y\\) is applied to a region bounded by a curve \\(y = f(x)\\), which new variable typically simplifies the area integral the most?",
+      "options": {
+        "A": "Integrate with respect to \\(x\\)",
+        "B": "Integrate with respect to \\(y\\)",
+        "C": "Integrate with respect to \\(u\\)",
+        "D": "Integrate with respect to \\(v\\)"
+      },
+      "correct_option": "C",
+      "answer": "Integrate with respect to \\(u\\)",
+      "explanation": "The transformation combines \\(x\\) and \\(y\\) into \\(u = x + y\\), which often linearises the boundary equations, making the Jacobian simple and the integral easier. While \\(v\\) can also be useful, for the given form the variable \\(u\\) directly captures the sum that appears in many boundary expressions, thus simplifying the integral. Options A and B ignore the benefit of the transformation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area of the region bounded by the parabola \\(y^{2}=4ax\\) and the line \\(x = a\\) (where \\(a>0\\)).",
+      "options": {
+        "A": "\\(\\dfrac{8}{3}a^{2}\\)",
+        "B": "\\(\\dfrac{4}{3}a^{2}\\)",
+        "C": "\\(\\dfrac{16}{3}a^{2}\\)",
+        "D": "\\(\\dfrac{2}{3}a^{2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\dfrac{8}{3}a^{2}\\)",
+      "explanation": "From \\(y^{2}=4ax\\) we have \\(y = \\pm 2\\sqrt{ax}\\). Between \\(x=0\\) and \\(x=a\\) the vertical distance between the two branches is \\(4\\sqrt{ax}\\). The area is \\(\\int_{0}^{a}4\\sqrt{ax}\\,dx = 4\\sqrt{a}\\int_{0}^{a}\\sqrt{x}\\,dx = 4\\sqrt{a}\\left[\\frac{2}{3}x^{3/2}\\right]_{0}^{a}=\\frac{8}{3}a^{2}\\). Option A matches this result; the other options are incorrect multiples.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The cycloid is given parametrically by \\(x = t - \\sin t,\\; y = 1 - \\cos t\\) for \\(0 \\le t \\le 2\\pi\\). Which integral correctly represents the area under one arch of the cycloid?",
+      "options": {
+        "A": "\\(\\int_{0}^{2\\pi} (1-\\cos t)\\, dt\\)",
+        "B": "\\(\\int_{0}^{2\\pi} (1-\\cos t)^{2}\\, dt\\)",
+        "C": "\\(\\int_{0}^{2\\pi} (t-\\sin t)(1-\\cos t)\\, dt\\)",
+        "D": "\\(\\int_{0}^{2\\pi} (t-\\sin t)\\, dt\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int_{0}^{2\\pi} (1-\\cos t)^{2}\\, dt\\)",
+      "explanation": "Area under a parametric curve is \\(A = \\int y\\,dx = \\int_{t_1}^{t_2} y\\frac{dx}{dt}\\,dt\\). Here \\(y = 1-\\cos t\\) and \\(dx/dt = 1-\\cos t\\). Hence the integrand becomes \\((1-\\cos t)^{2}\\). Option B reflects this; the other options miss either the Jacobian factor or multiply unrelated terms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "A region is bounded by the curve \\(y = \\sqrt{1 - x^{2}}\\) and the x‑axis from \\(x = -1\\) to \\(x = 1\\). Using symmetry, which integral gives the total area of the region?",
+      "options": {
+        "A": "2\\int_{0}^{1} \\sqrt{1 - x^{2}}\\, dx",
+        "B": "\\int_{-1}^{1} \\sqrt{1 - x^{2}}\\, dx",
+        "C": "4\\int_{0}^{1} \\sqrt{1 - x^{2}}\\, dx",
+        "D": "2\\int_{-1}^{0} \\sqrt{1 - x^{2}}\\, dx"
+      },
+      "correct_option": "A",
+      "answer": "2\\int_{0}^{1} \\sqrt{1 - x^{2}}\\, dx",
+      "explanation": "The curve is the upper half of the unit circle, symmetric about the y‑axis. Hence the area from \\(-1\\) to \\(1\\) equals twice the area from \\(0\\) to \\(1\\). Option A captures this symmetry. Option B computes the same value but does not explicitly use symmetry; however, the instruction asks for the expression that *uses* symmetry, making A the intended answer. Options C and D either over‑multiply or use the wrong interval.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "When converting the double integral \\(\\iint_{R} f(x,y)\\, dA\\) to polar coordinates, which statement is correct?",
+      "options": {
+        "A": "The Jacobian determinant is \\(r\\), so \\(dA = r\\, dr\\, d\\theta\\).",
+        "B": "The Jacobian determinant is \\(r^{2}\\), so \\(dA = r^{2}\\, dr\\, d\\theta\\).",
+        "C": "No Jacobian factor is needed because \\(x\\) and \\(y\\) are replaced directly.",
+        "D": "The Jacobian determinant is \\(1/r\\), so \\(dA = \\frac{1}{r}\\, dr\\, d\\theta\\)."
+      },
+      "correct_option": "A",
+      "answer": "The Jacobian determinant is \\(r\\), so \\(dA = r\\, dr\\, d\\theta\\).",
+      "explanation": "In polar coordinates \\(x = r\\cos\\theta, y = r\\sin\\theta\\). The Jacobian of the transformation is \\(\\frac{\\partial(x,y)}{\\partial(r,\\theta)} = r\\). Therefore the area element becomes \\(dA = r\\, dr\\, d\\theta\\). Option B is a common misconception (confusing with the Jacobian for spherical coordinates). Options C and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Between the curves \\(y = e^{x}\\) and \\(y = x + 2\\) on the interval \\(0 \\le x \\le 1\\), which integral correctly represents the area enclosed by them?",
+      "options": {
+        "A": "\\(\\int_{0}^{1} (e^{x} - x - 2)\\, dx\\)",
+        "B": "\\(\\int_{0}^{1} (x + 2 - e^{x})\\, dx\\)",
+        "C": "\\(\\int_{0}^{1} (e^{x} + x + 2)\\, dx\\)",
+        "D": "\\(\\int_{0}^{1} e^{x}\\, dx\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\int_{0}^{1} (x + 2 - e^{x})\\, dx\\)",
+      "explanation": "For \\(0 \\le x \\le 1\\), the line \\(y = x + 2\\) lies above the exponential \\(y = e^{x}\\) (since at \\(x=0\\), \\(2 > 1\\) and at \\(x=1\\), \\(3 > e\\)). The area between them is therefore \\(\\int_{0}^{1} [(x+2) - e^{x}]\\,dx\\). Option B expresses this correctly. Option A reverses the order, giving a negative value; C adds the functions; D omits the second curve.",
+      "difficulty": "medium"
+    }
+  ]
+}

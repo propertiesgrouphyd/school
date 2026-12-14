@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0046",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "For the parametric curve given by x = t^2 - 1, y = t^3 - t with t ranging from -1 to 2, which of the following expressions correctly sets up the integral for the area enclosed by the curve?",
+      "options": {
+        "A": "∫_{-1}^{2} (t^3 - t)(2t) dt",
+        "B": "∫_{-1}^{2} (t^2 - 1)(3t^2 - 1) dt",
+        "C": "∫_{-1}^{2} |(t^3 - t)(2t)| dt",
+        "D": "∫_{-1}^{2} (t^2 - 1)(2t) dt"
+      },
+      "correct_option": "A",
+      "answer": "∫_{-1}^{2} (t^3 - t)(2t) dt",
+      "explanation": "The area for a parametric curve is given by A = ∫ y dx = ∫_{t1}^{t2} y(t)·(dx/dt) dt. Here dx/dt = 2t, so the integrand becomes (t^3 - t)(2t). Option A matches this expression. Options B and D use incorrect derivatives, and C adds an unnecessary absolute value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The curves x = y^2 and y = x^2 intersect at (0,0) and (1,1). Using the symmetry of the region about the line y = x, which integral correctly represents the total area enclosed by the two curves?",
+      "options": {
+        "A": "2 ∫_{0}^{1} (√x - x^2) dx",
+        "B": "∫_{0}^{1} (√x - x^2) dx",
+        "C": "2 ∫_{0}^{1} (x^2 - √x) dx",
+        "D": "∫_{0}^{1} (x^2 + √x) dx"
+      },
+      "correct_option": "A",
+      "answer": "2 ∫_{0}^{1} (√x - x^2) dx",
+      "explanation": "The region is symmetric about y = x, so the total area is twice the area in the first quadrant where the upper curve is y = √x and the lower curve is y = x^2. Hence the correct expression is 2∫_{0}^{1}(√x - x^2)dx. Options B omits the factor 2, C reverses the order of subtraction, and D adds the curves instead of subtracting.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To evaluate the area of the region bounded by xy = 1, xy = 4, y = x and y = 2x, which substitution makes the integral simplest?",
+      "options": {
+        "A": "u = xy, v = y/x",
+        "B": "u = x + y, v = x - y",
+        "C": "u = x^2 + y^2, v = arctan(y/x)",
+        "D": "u = x, v = y"
+      },
+      "correct_option": "A",
+      "answer": "u = xy, v = y/x",
+      "explanation": "The curves xy = constant become u = constant, and the lines y = kx become v = k, turning the region into a rectangle in the (u,v)‑plane. This makes the Jacobian constant and the integral straightforward. The other choices do not convert all four boundaries into simple constant lines.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "An ellipse (x^2)/a^2 + (y^2)/b^2 = 1 is transformed by X = x + y, Y = x - y. What is the area of the transformed figure?",
+      "options": {
+        "A": "πab",
+        "B": "2πab",
+        "C": "(1/2)πab",
+        "D": "4πab"
+      },
+      "correct_option": "B",
+      "answer": "2πab",
+      "explanation": "The linear transformation has matrix [[1,1],[1,-1]] whose determinant is -2; the absolute value 2 scales all areas by a factor of 2. The original ellipse area is πab, so the transformed area is 2·πab = 2πab. Options A, C, D use incorrect scaling factors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "Which statement correctly distinguishes the formula for area in Cartesian coordinates from that in parametric form?",
+      "options": {
+        "A": "In Cartesian form, A = ∫ (y_top - y_bottom) dx; in parametric form, A = ∫ y (dx/dt) dt.",
+        "B": "In Cartesian form, A = ∫ (x_right - x_left) dy; in parametric form, A = ∫ x (dy/dt) dt.",
+        "C": "Both forms use A = ∫ (y_top - y_bottom) dx, but the limits differ.",
+        "D": "Parametric form always requires squaring the derivative, A = ∫ y (dx/dt)^2 dt."
+      },
+      "correct_option": "A",
+      "answer": "In Cartesian form, A = ∫ (y_top - y_bottom) dx; in parametric form, A = ∫ y (dx/dt) dt.",
+      "explanation": "The Cartesian method integrates vertical slices, while the parametric method uses the relationship A = ∫ y dx = ∫ y (dx/dt) dt. Option B swaps variables, C is false, and D incorrectly squares the derivative.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "Find the area under y = sin x between x = 0 and x = π by exploiting symmetry about x = π/2.",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "π",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "The curve is symmetric about x = π/2, so total area = 2·∫_{0}^{π/2} sin x dx = 2·[−cos x]_{0}^{π/2} = 2·(1) = 2. Options B, C, D are incorrect values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "The curve r = 2 sin θ (a circle) is best handled in which coordinate system, and what is its area?",
+      "options": {
+        "A": "Polar coordinates; area = π",
+        "B": "Cartesian coordinates; area = 2π",
+        "C": "Polar coordinates; area = π/2",
+        "D": "Cartesian coordinates; area = 4"
+      },
+      "correct_option": "A",
+      "answer": "Polar coordinates; area = π",
+      "explanation": "Using polar coordinates, area = (1/2)∫_{0}^{π} (2 sin θ)^2 dθ = 2∫_{0}^{π} sin^2θ dθ = 2·(π/2) = π. Polar form makes the integral simple; Cartesian conversion would be cumbersome. Options B, C, D give wrong values or coordinate choices.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Consider the region bounded by y = e^x, y = e^{‑x} and the vertical lines x = –1 and x = 1. What is the exact area of this region?",
+      "options": {
+        "A": "2(e + e^{‑1} – 2)",
+        "B": "e – e^{‑1}",
+        "C": "4",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "2(e + e^{‑1} – 2)",
+      "explanation": "For x∈[‑1,0], e^{‑x}>e^x, and for x∈[0,1], e^x>e^{‑x}. Hence area = ∫_{‑1}^{0}(e^{‑x}‑e^x)dx + ∫_{0}^{1}(e^x‑e^{‑x})dx = 2(e + e^{‑1} – 2). Options B, C, D are not the result of the correct piecewise integration.",
+      "difficulty": "medium"
+    }
+  ]
+}

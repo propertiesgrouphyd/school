@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "The curve is given parametrically by x = t^2, y = t^3 for 0 \\le t \\le 2. Which integral correctly represents the area enclosed between the curve and the x‑axis?",
+      "options": {
+        "A": "\\int_{0}^{2} 2t^{4}\\,dt",
+        "B": "\\int_{0}^{2} 3t^{4}\\,dt",
+        "C": "\\int_{0}^{2} t^{3}\\,dt",
+        "D": "\\int_{0}^{2} 2t\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{2} 2t^{4}\\,dt",
+      "explanation": "For a parametric curve, area = \\int y\\,dx = \\int y\\frac{dx}{dt}\\,dt. Here dx/dt = 2t and y = t^{3}, so the integrand is t^{3}\\cdot 2t = 2t^{4}. Hence the correct integral is \\int_{0}^{2} 2t^{4}dt. The other options either use the wrong derivative or omit y altogether.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The region bounded by y = x^{2} and y = \\sqrt{x} in the first quadrant is symmetric about the line y = x. Which expression gives the total area of the region using this symmetry?",
+      "options": {
+        "A": "2\\int_{0}^{1}(\\sqrt{x}-x^{2})\\,dx",
+        "B": "\\int_{0}^{1}(\\sqrt{x}-x^{2})\\,dx",
+        "C": "2\\int_{0}^{1}(x-x^{4})\\,dx",
+        "D": "\\int_{0}^{1}(x-x^{4})\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "2\\int_{0}^{1}(\\sqrt{x}-x^{2})\\,dx",
+      "explanation": "The area between the curves from x=0 to x=1 is \\int_{0}^{1}(\\sqrt{x}-x^{2})dx. Because the region is symmetric about y = x, the total area is twice this value, giving 2\\int_{0}^{1}(\\sqrt{x}-x^{2})dx. Options B, C and D either omit the symmetry factor or use incorrect integrands.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "To find the area of the region bounded by the circle x^{2}+y^{2}=4 and the line y = x, which choice of variable makes the integration simplest?",
+      "options": {
+        "A": "Cartesian coordinates (x, y)",
+        "B": "Polar coordinates (r, \\theta)",
+        "C": "Rectangular coordinates",
+        "D": "Parametric form with a parameter t"
+      },
+      "correct_option": "B",
+      "answer": "Polar coordinates (r, \\theta)",
+      "explanation": "In polar coordinates the circle becomes r = 2 and the line y = x corresponds to \\theta = \\pi/4. This converts the region into simple constant limits for r and \\theta, making the integral straightforward. Using Cartesian coordinates leads to more complicated limits, which is a common mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "Find the area of the region enclosed by the parabola y^{2}=4ax and the line x = a (a>0). Which integral correctly represents this area?",
+      "options": {
+        "A": "\\int_{0}^{a} 4\\sqrt{a x}\\,dx",
+        "B": "\\int_{0}^{a} 2\\sqrt{a x}\\,dx",
+        "C": "\\int_{0}^{a} 4 a x\\,dx",
+        "D": "\\int_{0}^{a} \\sqrt{a x}\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{a} 4\\sqrt{a x}\\,dx",
+      "explanation": "From y^{2}=4ax we get y = \\pm 2\\sqrt{a x}. The vertical distance between the upper and lower branches is 4\\sqrt{a x}. Integrating this distance from x=0 to x=a gives the area: \\int_{0}^{a}4\\sqrt{a x}\\,dx. The other options miss the factor 4 or use an incorrect integrand.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Set up area integrals",
+      "question": "One arch of the cycloid is traced by x = t - \\sin t, y = 1 - \\cos t, 0 \\le t \\le 2\\pi. Which integral correctly gives the area under this arch?",
+      "options": {
+        "A": "\\int_{0}^{2\\pi} (1-\\cos t)(1-\\cos t)\\,dt",
+        "B": "\\int_{0}^{2\\pi} (t-\\sin t)(\\sin t)\\,dt",
+        "C": "\\frac{1}{2}\\int_{0}^{2\\pi}[(t-\\sin t)(\\sin t)-(1-\\cos t)(1-\\cos t)]\\,dt",
+        "D": "\\int_{0}^{2\\pi}[(t-\\sin t)(\\sin t)+(1-\\cos t)(1-\\cos t)]\\,dt"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{2\\pi} (1-\\cos t)(1-\\cos t)\\,dt",
+      "explanation": "The area under a parametric curve is given by \\int y\\,dx = \\int y\\frac{dx}{dt}\\,dt. Here dx/dt = 1-\\cos t and y = 1-\\cos t, so the integrand is (1-\\cos t)^{2}. Option A reflects this. Options B, C, D either use the wrong derivative or combine terms incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Use symmetry",
+      "question": "The area under y = \\sin x from x = 0 to x = \\pi can be evaluated using symmetry about x = \\pi/2. Which expression uses this symmetry to compute the area?",
+      "options": {
+        "A": "2\\int_{0}^{\\pi/2} \\sin x\\,dx",
+        "B": "\\int_{0}^{\\pi} \\sin x\\,dx",
+        "C": "2\\int_{0}^{\\pi/2} \\cos x\\,dx",
+        "D": "\\int_{0}^{\\pi/2} \\sin x\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "2\\int_{0}^{\\pi/2} \\sin x\\,dx",
+      "explanation": "Since \\sin x is symmetric about x = \\pi/2, the area from 0 to \\pi equals twice the area from 0 to \\pi/2. Hence the correct expression is 2\\int_{0}^{\\pi/2}\\sin x\\,dx. Option B gives the same numerical value but does not explicitly use symmetry; options C and D are incorrect because they involve cosine or omit the symmetry factor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Choose convenient variables",
+      "question": "When finding the area enclosed by the circle x^{2}+y^{2}=9, which coordinate system is most convenient?",
+      "options": {
+        "A": "Cartesian coordinates",
+        "B": "Polar coordinates",
+        "C": "Cylindrical coordinates",
+        "D": "Spherical coordinates"
+      },
+      "correct_option": "B",
+      "answer": "Polar coordinates",
+      "explanation": "In polar coordinates the circle becomes r = 3, and the area is simply \\int_{0}^{2\\pi}\\int_{0}^{3} r\\,dr\\,d\\theta, which is much easier than setting up Cartesian limits. Cylindrical and spherical coordinates are unnecessary for a planar problem.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01421",
+      "learning_point": "Solve application problems",
+      "question": "The area of the region between y = e^{x} and y = e^{-x} from x = 0 to x = 1 is given by which integral?",
+      "options": {
+        "A": "\\int_{0}^{1} (e^{x} - e^{-x})\\,dx",
+        "B": "\\int_{0}^{1} (e^{-x} - e^{x})\\,dx",
+        "C": "\\int_{0}^{1} (e^{x} + e^{-x})\\,dx",
+        "D": "\\int_{0}^{1} e^{2x}\\,dx"
+      },
+      "correct_option": "A",
+      "answer": "\\int_{0}^{1} (e^{x} - e^{-x})\\,dx",
+      "explanation": "The upper curve is y = e^{x} and the lower curve is y = e^{-x} on [0,1]. The area is the integral of (upper - lower) dx, giving \\int_{0}^{1}(e^{x} - e^{-x})dx. Options B and C use the wrong combination of functions, and D integrates an unrelated function.",
+      "difficulty": "easy"
+    }
+  ]
+}
