@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "The curves y = x^2 and y = 2x + 3 intersect at which of the following pairs of points?",
+      "options": {
+        "A": "(3,9) and (-1,1)",
+        "B": "(3,6) and (-1,2)",
+        "C": "(2,4) and (-2,0)",
+        "D": "(0,0) and (1,3)"
+      },
+      "correct_option": "A",
+      "answer": "(3,9) and (-1,1)",
+      "explanation": "Set x^2 = 2x + 3 ⇒ x^2 - 2x - 3 = 0 ⇒ (x-3)(x+1)=0, so x = 3 or -1. Substituting back gives y = 9 and y = 1 respectively. Hence the intersection points are (3,9) and (-1,1). The other options do not satisfy both equations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "In the region bounded by the curves y = x^2 and y = 4 - x^2, which function serves as the upper curve between the points of intersection?",
+      "options": {
+        "A": "y = x^2",
+        "B": "y = 4 - x^2",
+        "C": "y = 0",
+        "D": "y = 2x"
+      },
+      "correct_option": "B",
+      "answer": "y = 4 - x^2",
+      "explanation": "The curves intersect when x^2 = 4 - x^2 ⇒ 2x^2 = 4 ⇒ x = ±√2. For any x in (‑√2, √2), 4 - x^2 > x^2, so y = 4 - x^2 lies above y = x^2. Therefore it is the upper function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "To find the area enclosed between y = √x and y = x/2, which pair of limits should be used for integration with respect to x?",
+      "options": {
+        "A": "0 to 2",
+        "B": "0 to 4",
+        "C": "1 to 4",
+        "D": "2 to 4"
+      },
+      "correct_option": "B",
+      "answer": "0 to 4",
+      "explanation": "Intersection points satisfy √x = x/2 ⇒ x = x^2/4 ⇒ x(x-4)=0, giving x = 0 and x = 4. Hence the correct limits are from 0 to 4. Using 0 to 2 would miss part of the region.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "What is the area of the region bounded by y = x + 2 and y = x^2 between their points of intersection?",
+      "options": {
+        "A": "9/2",
+        "B": "5",
+        "C": "7/2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "9/2",
+      "explanation": "Intersection: x^2 = x + 2 ⇒ (x-2)(x+1)=0 ⇒ x = -1, 2. For -1 ≤ x ≤ 2, the line y = x + 2 is above the parabola y = x^2. Area = ∫_{-1}^{2} [(x+2) - x^2] dx = ∫ (-x^2 + x + 2) dx = [ -x^3/3 + x^2/2 + 2x ]_{-1}^{2} = 10/3 - ( -7/6 ) = 27/6 = 9/2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "The curves y = x^3 - 3x and y = x intersect at which of the following sets of points?",
+      "options": {
+        "A": "(0,0), (2,2), (-2,-2)",
+        "B": "(0,0), (1,1), (-1,-1)",
+        "C": "(0,0), (3,3), (-3,-3)",
+        "D": "(1,0), (0,1), (-1,0)"
+      },
+      "correct_option": "A",
+      "answer": "(0,0), (2,2), (-2,-2)",
+      "explanation": "Set x^3 - 3x = x ⇒ x^3 - 4x = 0 ⇒ x(x^2 - 4) = 0 ⇒ x = 0, ±2. Substituting gives the points (0,0), (2,2) and (-2,-2). The other options list points that do not satisfy both equations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "Consider the region enclosed by the curves y = x^3 and y = x. Which of the following correctly identifies the upper and lower functions in the interval 0 ≤ x ≤ 1?",
+      "options": {
+        "A": "Upper: y = x, Lower: y = x^3",
+        "B": "Upper: y = x^3, Lower: y = x",
+        "C": "Both functions are equal",
+        "D": "Upper: y = x^2, Lower: y = x^3"
+      },
+      "correct_option": "A",
+      "answer": "Upper: y = x, Lower: y = x^3",
+      "explanation": "For 0 ≤ x ≤ 1, x^3 ≤ x (e.g., at x = 0.5, 0.125 ≤ 0.5). Hence the line y = x lies above the cubic y = x^3, making it the upper curve and the cubic the lower curve. This identification is essential before setting up the integral for area.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "What are the limits of integration when calculating the area between y = x^2 and y = 4?",
+      "options": {
+        "A": "-2 to 2",
+        "B": "0 to 4",
+        "C": "-4 to 4",
+        "D": "0 to 2"
+      },
+      "correct_option": "A",
+      "answer": "-2 to 2",
+      "explanation": "Intersection points satisfy x^2 = 4 ⇒ x = ±2. Therefore the region is bounded between x = -2 and x = 2, giving the limits of integration as -2 to 2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "Find the area of the region bounded by the x‑axis, the line y = x and the vertical line x = 3.",
+      "options": {
+        "A": "9/2",
+        "B": "3",
+        "C": "6",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "9/2",
+      "explanation": "The region is a right triangle with base 3 (from x = 0 to x = 3) and height 3 (y = x at x = 3). Area = (1/2)·base·height = (1/2)·3·3 = 9/2.",
+      "difficulty": "easy"
+    }
+  ]
+}

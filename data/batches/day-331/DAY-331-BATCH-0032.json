@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "To determine the area between two curves, the first step is to locate their points of intersection. For the curves y = x^2 and y = 2x, what are the points of intersection?",
+      "options": {
+        "A": "(0,0) and (2,4)",
+        "B": "(0,0) and (2,2)",
+        "C": "(1,1) and (2,4)",
+        "D": "(0,0) and (1,2)"
+      },
+      "correct_option": "A",
+      "answer": "(0,0) and (2,4)",
+      "explanation": "Set the equations equal: x^2 = 2x ⇒ x(x‑2)=0, giving x = 0 or x = 2. Substituting back, the points are (0,0) and (2,4). These are the limits needed for the integral. Options B, C, and D give incorrect x‑values or y‑values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "When finding the area between the curves y = x^3 and y = x on the interval [0,1], which function is the upper curve and which is the lower curve?",
+      "options": {
+        "A": "Upper: y = x, Lower: y = x^3",
+        "B": "Upper: y = x^3, Lower: y = x",
+        "C": "Both curves are equal on the whole interval",
+        "D": "Upper: y = x^3, Lower: y = 0"
+      },
+      "correct_option": "A",
+      "answer": "Upper: y = x, Lower: y = x^3",
+      "explanation": "For 0 ≤ x ≤ 1, x is greater than x^3 (e.g., at x = 0.5, x = 0.5 while x^3 = 0.125). Hence y = x lies above y = x^3, making it the upper function. Options B, C, and D misidentify the relative positions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "To compute the area bounded by y = √x and y = x/2, what are the correct limits of integration?",
+      "options": {
+        "A": "0 to 4",
+        "B": "0 to 2",
+        "C": "1 to 4",
+        "D": "2 to 8"
+      },
+      "correct_option": "A",
+      "answer": "0 to 4",
+      "explanation": "Set √x = x/2 ⇒ 2√x = x ⇒ let t = √x, then 2t = t^2 ⇒ t(t‑2)=0 ⇒ t = 0 or 2. Hence √x = 0 gives x = 0 and √x = 2 gives x = 4. These are the intersection points, so the limits are 0 and 4. The other options use incorrect intersection values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "Find the area of the region bounded by y = x + 2 and y = x^2 between their points of intersection.",
+      "options": {
+        "A": "10/3",
+        "B": "8/3",
+        "C": "12/3",
+        "D": "14/3"
+      },
+      "correct_option": "A",
+      "answer": "10/3",
+      "explanation": "Intersection: x + 2 = x^2 ⇒ x^2 – x – 2 = 0 ⇒ (x‑2)(x+1)=0 ⇒ x = 2 (relevant) and x = –1 (outside the given interval). On [0,2], y = x + 2 is above y = x^2. Area = ∫₀²[(x+2) – x^2]dx = ∫₀²(-x^2 + x + 2)dx = [-x^3/3 + x^2/2 + 2x]₀² = (-8/3 + 2 + 4) = 10/3. Options B‑D give incorrect evaluations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "The curves y = x^2 and y = 4 – x intersect at two points. Which pair of points correctly represents these intersections?",
+      "options": {
+        "A": "((‑1 + √17)/2 , (‑1 + √17)²/4) and ((‑1 ‑ √17)/2 , (‑1 ‑ √17)²/4)",
+        "B": "(1,3) and (2,2)",
+        "C": "(‑2,4) and (4,0)",
+        "D": "(0,0) and (4,0)"
+      },
+      "correct_option": "A",
+      "answer": "((‑1 + √17)/2 , (‑1 + √17)²/4) and ((‑1 ‑ √17)/2 , (‑1 ‑ √17)²/4)",
+      "explanation": "Set x^2 = 4 – x ⇒ x^2 + x – 4 = 0. Using the quadratic formula, x = [‑1 ± √(1+16)]/2 = (‑1 ± √17)/2. Substituting each x back into y = x^2 gives the y‑coordinates shown in option A. The other options are not solutions of the equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "Consider the region bounded by y = sin x and y = x/2 for 0 ≤ x ≤ π. Which function is the upper curve on the sub‑interval 0 ≤ x ≤ 1.9 (approximately)?",
+      "options": {
+        "A": "y = sin x",
+        "B": "y = x/2",
+        "C": "Both are equal",
+        "D": "Neither; the region is unbounded"
+      },
+      "correct_option": "A",
+      "answer": "y = sin x",
+      "explanation": "The curves intersect where sin x = x/2, which occurs near x ≈ 1.895. For x values smaller than this intersection (0 to about 1.9), sin x > x/2, making sin x the upper curve. Option B would be correct only after the intersection point. Options C and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "The area between y = x^2 and y = 2x – x^2 is to be evaluated. Which of the following pairs gives the correct limits of integration?",
+      "options": {
+        "A": "x = 0 to x = 1",
+        "B": "x = –1 to x = 2",
+        "C": "x = –2 to x = 2",
+        "D": "x = 0 to x = 2"
+      },
+      "correct_option": "A",
+      "answer": "x = 0 to x = 1",
+      "explanation": "Set the curves equal: x^2 = 2x – x^2 ⇒ 2x^2 – 2x = 0 ⇒ 2x(x‑1)=0, giving x = 0 or x = 1. These are the true intersection points, so the limits are 0 and 1. Options B, C, and D use points that are not intersections, a common mistake when students forget to solve for equality.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "Find the area of the region bounded by y = e^x and y = x + 1 between x = 0 and x = 1.",
+      "options": {
+        "A": "e – 2.5",
+        "B": "e – 1.5",
+        "C": "2.5 – e",
+        "D": "1.5 – e"
+      },
+      "correct_option": "A",
+      "answer": "e – 2.5",
+      "explanation": "The upper curve on [0,1] is e^x (since e^x > x+1 for 0 < x ≤ 1). Area = ∫₀¹ (e^x – (x+1)) dx = [e^x – (x^2/2 + x)]₀¹ = (e – (1/2 + 1)) – (1 – 0) = e – 1.5 – 1 = e – 2.5. Option A matches this result; the other options have signs or constants reversed.",
+      "difficulty": "medium"
+    }
+  ]
+}
