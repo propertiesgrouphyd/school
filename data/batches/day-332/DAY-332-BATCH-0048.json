@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Solve the differential equation \\(\\frac{dy}{dx}+\\frac{2}{x}y=\\frac{\\sin x}{x^{2}}\\). Which of the following expresses the general solution?",
+      "options": {
+        "A": "y = (C - cos x)/x^2",
+        "B": "y = (C + cos x)/x^2",
+        "C": "y = (C - sin x)/x^2",
+        "D": "y = (C + sin x)/x^2"
+      },
+      "correct_option": "A",
+      "answer": "y = (C - cos x)/x^2",
+      "explanation": "The integrating factor is \\(\\mu= e^{\\int 2/x\\,dx}=x^{2}\\). Multiplying gives \\(x^{2}dy/dx+2xy = \\sin x\\) which is \\(d/dx(x^{2}y)=\\sin x\\). Integrating: \\(x^{2}y = -\\cos x + C\\). Hence \\(y = (C-\\cos x)/x^{2}\\). Options B, C and D arise from sign or function errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "A student is given the following differential equations. Which one is a first‑order linear differential equation?",
+      "options": {
+        "A": "\\(\\frac{dy}{dx}+y^{2}=x\\)",
+        "B": "\\(\\frac{dy}{dx}+\\frac{3}{x}y=\\sin x\\)",
+        "C": "\\(\\frac{d^{2}y}{dx^{2}}+y=0\\)",
+        "D": "\\(\\frac{dy}{dx}=y\\tan x\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\frac{dy}{dx}+\\frac{3}{x}y=\\sin x\\)",
+      "explanation": "A first‑order linear ODE has the form \\(dy/dx+P(x)y=Q(x)\\). Option B fits this pattern with \\(P(x)=3/x\\) and \\(Q(x)=\\sin x\\). Option A is nonlinear because of \\(y^{2}\\); C is second order; D is separable but not linear because \\(y\\) multiplies \\(\\tan x\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the equation \\(\\frac{dy}{dx}+\\frac{3}{x}y=x^{2}\\), what is the integrating factor?",
+      "options": {
+        "A": "\\(e^{\\int 3\\,dx}=e^{3x}\\)",
+        "B": "\\(e^{\\int \\frac{3}{x}\\,dx}=x^{3}\\)",
+        "C": "\\(e^{\\int x^{2}\\,dx}=e^{x^{3}/3}\\)",
+        "D": "\\(x^{3}e^{x}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(e^{\\int \\frac{3}{x}\\,dx}=x^{3}\\)",
+      "explanation": "The integrating factor is \\(\\mu=e^{\\int P(x)dx}\\) where \\(P(x)\\) is the coefficient of \\(y\\). Here \\(P(x)=3/x\\), so \\(\\mu=e^{\\int 3/x\\,dx}=e^{3\\ln x}=x^{3}\\). Options A and C use the wrong integrand, and D multiplies the correct factor by an extra \\(e^{x}\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "After multiplying the differential equation \\(\\frac{dy}{dx}+\\frac{1}{x}y=\\frac{1}{x^{2}}\\) by its integrating factor, the left‑hand side becomes the derivative of which expression?",
+      "options": {
+        "A": "\\(\\frac{d}{dx}\\left(\\frac{y}{x}\\right)\\)",
+        "B": "\\(\\frac{d}{dx}\\left(yx^{2}\\right)\\)",
+        "C": "\\(\\frac{d}{dx}\\left(xy\\right)\\)",
+        "D": "\\(\\frac{d}{dx}\\left(ye^{x}\\right)\\)"
+      },
+      "correct_option": "C",
+      "answer": "\\(\\frac{d}{dx}\\left(xy\\right)\\)",
+      "explanation": "The integrating factor is \\(\\mu=e^{\\int 1/x\\,dx}=x\\). Multiplying gives \\(x\\frac{dy}{dx}+y = \\frac{1}{x}\\), which is \\(\\frac{d}{dx}(xy)=\\frac{1}{x}\\). Hence the left side is the derivative of \\(xy\\). Options A, B, D correspond to incorrect factors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider the differential equation \\(\\frac{dy}{dx}+\\frac{2}{x}y=0\\). Which of the following is the solution that satisfies the initial condition \\(y(1)=5\\)?",
+      "options": {
+        "A": "\\(y=\\frac{3}{x^{2}}\\)",
+        "B": "\\(y=\\frac{5}{x^{2}}\\)",
+        "C": "\\(y=3x^{2}\\)",
+        "D": "\\(y=5x^{2}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(y=\\frac{5}{x^{2}}\\)",
+      "explanation": "The ODE is separable: \\(dy/dx = -2y/x\\) → \\(\\ln y = -2\\ln x + C\\) → \\(y = C/x^{2}\\). Using \\(y(1)=5\\) gives \\(C=5\\). Thus \\(y=5/x^{2}\\). Option A uses the wrong constant, C and D are not of the form \\(C/x^{2}\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "The solution of \\(\\frac{dy}{dx}+\\frac{y}{x}=x^{2}\\) satisfying \\(y(1)=2\\) is:",
+      "options": {
+        "A": "\\(y=\\frac{x^{4}+7}{4x}\\)",
+        "B": "\\(y=\\frac{x^{4}-7}{4x}\\)",
+        "C": "\\(y=\\frac{x^{4}+7}{2x}\\)",
+        "D": "\\(y=\\frac{x^{3}}{4}+\\frac{7}{4}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(y=\\frac{x^{4}+7}{4x}\\)",
+      "explanation": "Integrating factor \\(\\mu=e^{\\int 1/x dx}=x\\). Multiply: \\(x dy/dx + y = x^{3}\\) → \\(d/dx(xy)=x^{3}\\). Integrate: \\(xy = x^{4}/4 + C\\). Hence \\(y = x^{3}/4 + C/x\\). Apply \\(y(1)=2\\): \\(2 = 1/4 + C\\) → \\(C = 7/4\\). Substituting gives \\(y = x^{3}/4 + (7/4)/x = (x^{4}+7)/(4x)\\). Option A matches; B has wrong sign, C wrong denominator, D omits the division by \\(x\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which statement correctly defines a first‑order linear differential equation?",
+      "options": {
+        "A": "It can be written in the form \\(\\frac{dy}{dx}+P(x)\\,y=Q(x)\\).",
+        "B": "It must contain a \\(y^{2}\\) term.",
+        "C": "It is always separable.",
+        "D": "It involves a second derivative."
+      },
+      "correct_option": "A",
+      "answer": "It can be written in the form \\(\\frac{dy}{dx}+P(x)\\,y=Q(x)\\).",
+      "explanation": "A first‑order linear ODE has the general form \\(dy/dx+P(x)y=Q(x)\\) where \\(P\\) and \\(Q\\) are functions of \\(x\\) only. Option B describes a nonlinear term, C is not necessary, and D refers to higher order equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "The integrating factor for a first‑order linear differential equation \\(\\frac{dy}{dx}+P(x)\\,y=Q(x)\\) is:",
+      "options": {
+        "A": "\\(e^{\\int Q(x)\\,dx}\\)",
+        "B": "\\(e^{\\int P(x)\\,dx}\\)",
+        "C": "\\(\\int P(x)\\,dx\\)",
+        "D": "\\(P(x)\\,e^{x}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(e^{\\int P(x)\\,dx}\\)",
+      "explanation": "The integrating factor is defined as \\(\\mu(x)=e^{\\int P(x)dx}\\). It depends only on the coefficient of \\(y\\), not on \\(Q(x)\\). Options A, C, and D are incorrect forms.",
+      "difficulty": "easy"
+    }
+  ]
+}

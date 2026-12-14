@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0046",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider the differential equation dy/dx + y = e^x. Let y_1 be the solution satisfying y(0)=0 and y_2 be the solution satisfying y(0)=2. Which statement correctly compares y_1 and y_2 for all x?",
+      "options": {
+        "A": "y_2 - y_1 = 2 e^{-x} for every x.",
+        "B": "y_1 and y_2 differ by the constant 2 for every x.",
+        "C": "y_1 and y_2 are identical functions.",
+        "D": "y_2 grows faster than y_1 for all x."
+      },
+      "correct_option": "A",
+      "answer": "y_2 - y_1 = 2 e^{-x} for every x.",
+      "explanation": "The general solution of dy/dx + y = e^x is y = (1/2) e^x + C e^{-x}. Using y(0)=0 gives C = -1/2, while y(0)=2 gives C = 3/2. Their difference is (3/2 - (-1/2)) e^{-x} = 2 e^{-x}. Hence option A is correct; the other statements are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A hot object cools in an environment of constant temperature 20°C. Its temperature T(t) satisfies Newton's law: dT/dt + k T = k·20. If T(0)=80°C and after 10 minutes T=50°C, what is the value of the cooling constant k (in min⁻¹)?",
+      "options": {
+        "A": "0.0693",
+        "B": "0.10",
+        "C": "0.05",
+        "D": "0.20"
+      },
+      "correct_option": "A",
+      "answer": "0.0693",
+      "explanation": "The solution of the linear equation is T = 20 + C e^{-kt}. From T(0)=80, C = 60. Using T(10)=50 gives 50 = 20 + 60 e^{-10k} → 30 = 60 e^{-10k} → e^{-10k}=0.5 → -10k = ln 0.5 → k = (ln 2)/10 ≈ 0.0693. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx + 2y = sin x",
+        "C": "d²y/dx² + 3 dy/dx = 0",
+        "D": "y dy/dx = x"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + 2y = sin x",
+      "explanation": "A first‑order linear equation has the form dy/dx + P(x) y = Q(x). Option B matches this form with P(x)=2 and Q(x)=sin x. Options A and D are nonlinear (contain y^2 or y·dy/dx), and C is second order.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "Find the integrating factor for the differential equation dy/dx + (2/x) y = x^3 (x>0).",
+      "options": {
+        "A": "x",
+        "B": "x^2",
+        "C": "e^{2x}",
+        "D": "1/x^2"
+      },
+      "correct_option": "B",
+      "answer": "x^2",
+      "explanation": "The integrating factor μ(x) = e^{∫(2/x)dx} = e^{2 ln x} = x^2. Hence option B is correct; the other options correspond to different integrals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "What is the general solution of the first‑order linear differential equation dy/dx + 4y = 8?",
+      "options": {
+        "A": "y = C e^{4x} + 2",
+        "B": "y = C e^{-4x} + 2",
+        "C": "y = C e^{-4x} - 2",
+        "D": "y = C e^{4x} - 2"
+      },
+      "correct_option": "B",
+      "answer": "y = C e^{-4x} + 2",
+      "explanation": "Integrating factor μ = e^{∫4dx}=e^{4x}. Multiplying and integrating gives e^{4x} y = 2 e^{4x} + C ⇒ y = 2 + C e^{-4x}. Option B matches this expression.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx - y = e^{2x} with the initial condition y(0)=3. Which of the following is the particular solution?",
+      "options": {
+        "A": "y = e^{2x} + 2 e^{x}",
+        "B": "y = e^{2x} - 2 e^{x}",
+        "C": "y = e^{2x} + e^{x}",
+        "D": "y = 2 e^{2x} + e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{2x} + 2 e^{x}",
+      "explanation": "The integrating factor is μ = e^{-x}. After multiplying, (e^{-x} y)' = e^{x}. Integrating gives e^{-x} y = e^{x} + C ⇒ y = e^{2x} + C e^{x}. Using y(0)=3 gives 3 = 1 + C ⇒ C = 2. Hence the solution is y = e^{2x} + 2 e^{x}, option A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of water with 20 kg of dissolved salt. Fresh water containing 0.1 kg/L of salt flows in at 5 L/min, and the well‑mixed solution flows out at the same rate. How much salt (in kg, to one decimal place) is in the tank after 10 minutes?",
+      "options": {
+        "A": "16.1 kg",
+        "B": "15.0 kg",
+        "C": "12.0 kg",
+        "D": "20.0 kg"
+      },
+      "correct_option": "A",
+      "answer": "16.1 kg",
+      "explanation": "Let S(t) be the amount of salt. dS/dt = 5·0.1 – 5·S/100 = 0.5 – 0.05 S. Solving gives S = 10 + C e^{-0.05 t}. With S(0)=20, C=10. At t=10, S = 10 + 10 e^{-0.5} ≈ 10 + 10·0.6065 = 16.065 ≈ 16.1 kg. Option A is correct; the other values ignore the exponential decay or the inflow rate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following equations represents a first‑order linear differential equation?",
+      "options": {
+        "A": "dP/dt = k P^2 - 5",
+        "B": "dP/dt + 3P = 7",
+        "C": "d²P/dt² + 2 dP/dt = 0",
+        "D": "P dP/dt = 4"
+      },
+      "correct_option": "B",
+      "answer": "dP/dt + 3P = 7",
+      "explanation": "A first‑order linear equation has the form dP/dt + a(t) P = b(t). Option B fits this pattern with a(t)=3 and b(t)=7. Option A is nonlinear (P^2), C is second order, and D is nonlinear (product of P and its derivative).",
+      "difficulty": "medium"
+    }
+  ]
+}

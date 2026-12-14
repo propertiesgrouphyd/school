@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear differential equation?",
+      "options": {
+        "A": "dy/dx + y^2 = x",
+        "B": "dy/dx - (2/x) y = sin x",
+        "C": "d^2y/dx^2 + 3 dy/dx + y = 0",
+        "D": "dy/dx = y \\* tan x"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx - (2/x) y = sin x",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B fits this form with P(x) = -2/x and Q(x) = sin x. Option A is nonlinear because of y^2, Option C is second order, and Option D is nonlinear (product of y and tan x).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "Find the integrating factor for the differential equation dy/dx + (3/x) y = x^2.",
+      "options": {
+        "A": "x^2",
+        "B": "x^3",
+        "C": "e^{3x}",
+        "D": "1/x^3"
+      },
+      "correct_option": "B",
+      "answer": "x^3",
+      "explanation": "The integrating factor μ(x) = e^{∫(3/x)dx} = e^{3 ln x} = x^3. Options A, C, and D are obtained from incorrect integrations or mis‑applications of the formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "For the equation dy/dx + (3/x) y = x^2, which expression represents its general solution?",
+      "options": {
+        "A": "y = (x^6)/6 + C x^3",
+        "B": "y = (x^6)/6 + C / x^3",
+        "C": "y = (x^3)/6 + C x^3",
+        "D": "y = (x^3)/6 + C / x^3"
+      },
+      "correct_option": "D",
+      "answer": "y = (x^3)/6 + C / x^3",
+      "explanation": "Multiplying by the integrating factor x^3 gives d/dx (x^3 y) = x^5. Integrating: x^3 y = x^6/6 + C ⇒ y = x^3/6 + C/x^3. Option D matches this; the other options misplace powers of x or the constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Given dy/dx + (3/x) y = x^2 with the initial condition y(1) = 2, what is the particular solution?",
+      "options": {
+        "A": "y = x^3/6 + (11/6) x^3",
+        "B": "y = x^3/6 + (11/6)/x^3",
+        "C": "y = x^3/6 - (11/6)/x^3",
+        "D": "y = x^3/6"
+      },
+      "correct_option": "B",
+      "answer": "y = x^3/6 + (11/6)/x^3",
+      "explanation": "From the general solution y = x^3/6 + C/x^3, substitute x = 1, y = 2: 2 = 1/6 + C ⇒ C = 11/6. Hence the particular solution is y = x^3/6 + (11/6)/x^3. Options A and C have incorrect signs or powers, D ignores the constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 5 kg of salt dissolved in 100 L of water. Fresh water flows in at 3 L/min and the well‑mixed solution flows out at the same rate. After 20 minutes, how much salt (in kg) remains in the tank?",
+      "options": {
+        "A": "2.74 kg",
+        "B": "3.00 kg",
+        "C": "4.00 kg",
+        "D": "5.00 kg"
+      },
+      "correct_option": "A",
+      "answer": "2.74 kg",
+      "explanation": "Let y(t) be the amount of salt. The ODE is dy/dt = -(3/100) y. Solving gives y = 5 e^{-0.03 t}. At t = 20 min, y = 5 e^{-0.6} ≈ 5 × 0.5488 = 2.744 kg ≈ 2.74 kg. Options B‑D correspond to incorrect calculations or ignoring the outflow.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following real‑world situations is correctly modeled by a first‑order linear differential equation?",
+      "options": {
+        "A": "Population growth where the rate is proportional to the square of the population.",
+        "B": "Newton’s law of cooling, where the rate of temperature change is proportional to the difference between the object’s temperature and the ambient temperature.",
+        "C": "Projectile motion with air resistance proportional to the square of the velocity.",
+        "D": "A second‑order chemical reaction where the rate depends on the product of two reactant concentrations."
+      },
+      "correct_option": "B",
+      "answer": "Newton’s law of cooling, where the rate of temperature change is proportional to the difference between the object’s temperature and the ambient temperature.",
+      "explanation": "Newton’s law of cooling gives dT/dt = -k (T - T_env), which is linear in T (first‑order). Options A, C, and D involve nonlinear or higher‑order relationships, so they are not first‑order linear ODEs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the differential equation dy/dx - (2/x) y = sin x, what is the integrating factor?",
+      "options": {
+        "A": "x^2",
+        "B": "x^{-2}",
+        "C": "e^{-2x}",
+        "D": "1/x"
+      },
+      "correct_option": "B",
+      "answer": "x^{-2}",
+      "explanation": "Writing the equation in standard form dy/dx + P(x) y = Q(x) gives P(x) = -2/x. The integrating factor μ = e^{∫P(x)dx} = e^{∫-2/x dx} = e^{-2 ln x} = x^{-2}. Options A and D arise from sign errors, and C uses an incorrect integral of P(x).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "After multiplying the linear ODE dy/dx + P(x) y = Q(x) by its integrating factor μ(x), what is the essential next step to obtain the general solution?",
+      "options": {
+        "A": "Integrate μ(x) Q(x) with respect to x and then divide by μ(x).",
+        "B": "Directly integrate Q(x) with respect to x.",
+        "C": "Differentiate μ(x) y with respect to x and set the result equal to zero.",
+        "D": "Integrate μ(x) Q(x) with respect to x, add the constant of integration, and finally divide the whole expression by μ(x)."
+      },
+      "correct_option": "D",
+      "answer": "Integrate μ(x) Q(x) with respect to x, add the constant of integration, and finally divide the whole expression by μ(x).",
+      "explanation": "Multiplying gives d/dx[μ(x) y] = μ(x) Q(x). Integrating both sides yields μ(x) y = ∫ μ(x) Q(x) dx + C. Solving for y requires dividing by μ(x). Option A omits the constant of integration, B ignores the integrating factor, and C misstates the process.",
+      "difficulty": "medium"
+    }
+  ]
+}

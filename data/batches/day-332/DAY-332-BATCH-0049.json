@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Which of the following expressions gives the general solution of the first‑order linear differential equation dy/dx + P(x) y = Q(x)?",
+      "options": {
+        "A": "y = e^{-\\int P(x)dx}\\left(\\int Q(x) e^{\\int P(x)dx}dx + C\\right)",
+        "B": "y = e^{\\int P(x)dx}\\left(\\int Q(x) e^{-\\int P(x)dx}dx + C\\right)",
+        "C": "y = \\int Q(x)dx + C",
+        "D": "y = -\\int P(x)dx + C"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{-\\int P(x)dx}\\left(\\int Q(x) e^{\\int P(x)dx}dx + C\\right)",
+      "explanation": "For a first‑order linear ODE dy/dx + P(x) y = Q(x), the integrating factor is μ(x)=e^{\\int P(x)dx}. Multiplying the equation by μ gives d/dx[μ y]=μ Q. Integrating and solving for y yields y = μ^{-1}\\left(\\int μ Q dx + C\\right) = e^{-\\int P dx}\\left(\\int Q e^{\\int P dx}dx + C\\right). Options B, C and D do not follow this derivation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve the differential equation dy/dx + 2y = 4 with the initial condition y(0)=1. Which of the following is the particular solution?",
+      "options": {
+        "A": "y = 2 - e^{-2x}",
+        "B": "y = 2 + e^{-2x}",
+        "C": "y = 2 - 2e^{-2x}",
+        "D": "y = 2 + 2e^{-2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2 - e^{-2x}",
+      "explanation": "The integrating factor is μ=e^{2x}. Multiplying gives d/dx(e^{2x}y)=4e^{2x}. Integrating: e^{2x}y = 2e^{2x}+C ⇒ y = 2 + Ce^{-2x}. Using y(0)=1 gives 1 = 2 + C ⇒ C = -1. Hence y = 2 - e^{-2x}. The other options either have the wrong sign or magnitude for the constant term.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank contains 100 L of water. Salt is added at a rate of 3 kg min⁻¹ and the well‑mixed solution drains at 2 L min⁻¹, keeping the volume constant. Let y(t) be the amount of salt (kg) at time t minutes. The governing equation is dy/dt + 0.02y = 3 with y(0)=5 kg. What is the amount of salt after 10 minutes (to one decimal place)?",
+      "options": {
+        "A": "31.3 kg",
+        "B": "45.0 kg",
+        "C": "150.0 kg",
+        "D": "5.0 kg"
+      },
+      "correct_option": "A",
+      "answer": "31.3 kg",
+      "explanation": "Integrating factor μ=e^{0.02t}. Solution: y = e^{-0.02t}\\left(\\int 3e^{0.02t}dt + C\\right) = 150 + Ce^{-0.02t}. Using y(0)=5 gives C = -145. Thus y(10)=150 -145e^{-0.2}≈150-145(0.8187)=31.3 kg. Options B, C, D are inconsistent with the calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following differential equations is a first‑order linear equation?",
+      "options": {
+        "A": "dy/dx + y^{2} = x",
+        "B": "dy/dx + \\sin x\\; y = e^{x}",
+        "C": "d^{2}y/dx^{2} + y = 0",
+        "D": "dy/dx = \\frac{y^{2}}{x} + x^{2}"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx + \\sin x\\; y = e^{x}",
+      "explanation": "A first‑order linear ODE has the form dy/dx + P(x) y = Q(x). Option B matches this form with P(x)=\\sin x and Q(x)=e^{x}. Option A is nonlinear because of y^{2}. Option C is second order. Option D contains y^{2}, making it nonlinear.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the differential equation dy/dx + 3y = x, which of the following is the correct integrating factor?",
+      "options": {
+        "A": "e^{3x}",
+        "B": "3e^{3x}",
+        "C": "e^{x/3}",
+        "D": "e^{-3x}"
+      },
+      "correct_option": "A",
+      "answer": "e^{3x}",
+      "explanation": "The integrating factor μ(x)=e^{\\int 3dx}=e^{3x}. Option B incorrectly multiplies by 3, C uses the reciprocal of the coefficient, and D uses a negative exponent, all of which are wrong.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "In solving dy/dx + (2/x) y = \\sin x, the integrating factor is μ = x^{2}. After multiplying and integrating, which expression correctly represents the general solution?",
+      "options": {
+        "A": "y = x^{-2}\\left(\\int x^{2}\\sin x\\,dx + C\\right)",
+        "B": "y = x^{2}\\left(\\int x^{-2}\\sin x\\,dx + C\\right)",
+        "C": "y = \\int \\sin x\\,dx + C x^{-2}",
+        "D": "y = \\int x^{2}\\sin x\\,dx + C x^{2}"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{-2}\\left(\\int x^{2}\\sin x\\,dx + C\\right)",
+      "explanation": "Multiplying by μ gives d/dx(x^{2}y)=x^{2}\\sin x. Integrating: x^{2}y = \\int x^{2}\\sin x dx + C, so y = x^{-2}(\\int x^{2}\\sin x dx + C). Options B, C, D misplace the factor x^{2} or omit it.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Consider the equation dy/dx + y = e^{x}. For the two initial conditions (i) y(0)=0 and (ii) y(0)=2, which solution yields the larger value at x=1?",
+      "options": {
+        "A": "The solution with y(0)=0 is larger at x=1.",
+        "B": "The solution with y(0)=2 is larger at x=1.",
+        "C": "Both solutions give the same value at x=1.",
+        "D": "It cannot be determined without solving the equations."
+      },
+      "correct_option": "B",
+      "answer": "The solution with y(0)=2 is larger at x=1.",
+      "explanation": "General solution: y = Ce^{-x} + \\frac{1}{2}e^{x}. For y(0)=0, C = -\\frac{1}{2}, giving y_{1}=\\frac{1}{2}(e^{x}-e^{-x}). For y(0)=2, C = \\frac{3}{2}, giving y_{2}=\\frac{3}{2}e^{-x}+\\frac{1}{2}e^{x}. At x=1, y_{1}\\approx1.175, y_{2}\\approx1.911, so the second solution is larger. Options A, C, D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "Find the particular solution of dy/dx - \\frac{2}{x} y = x^{3} satisfying y(1)=0.",
+      "options": {
+        "A": "y = \\frac{x^{4} - x^{2}}{2}",
+        "B": "y = \\frac{x^{4} + x^{2}}{2}",
+        "C": "y = \\frac{x^{4}}{2}",
+        "D": "y = -\\frac{x^{2}}{2}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\frac{x^{4} - x^{2}}{2}",
+      "explanation": "Integrating factor μ = e^{\\int -2/x dx}=x^{-2}. Multiplying gives d/dx(y/x^{2}) = x. Integrate: y/x^{2}=\\frac{x^{2}}{2}+C ⇒ y = \\frac{x^{4}}{2}+C x^{2}. Using y(1)=0 gives 0 = \\frac{1}{2}+C ⇒ C = -\\frac{1}{2}. Hence y = \\frac{x^{4} - x^{2}}{2}. Options B, C, D do not satisfy the initial condition.",
+      "difficulty": "hard"
+    }
+  ]
+}

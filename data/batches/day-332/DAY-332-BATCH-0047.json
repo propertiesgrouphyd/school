@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For the differential equation \\(\\dfrac{dy}{dx}+\\dfrac{3}{x}y = x^{2}\\), which of the following is the correct integrating factor?",
+      "options": {
+        "A": "x^{3}",
+        "B": "3x",
+        "C": "e^{3x}",
+        "D": "\\ln(x^{3})"
+      },
+      "correct_option": "A",
+      "answer": "x^{3}",
+      "explanation": "For a first‑order linear ODE of the form \\(dy/dx+P(x)y=Q(x)\\), the integrating factor is \\(\\mu(x)=e^{\\int P(x)dx}\\). Here \\(P(x)=3/x\\), so \\(\\int P(x)dx = \\int 3/x\\,dx = 3\\ln x\\). Hence \\(\\mu(x)=e^{3\\ln x}=x^{3}\\). Option A is therefore correct. Option B treats the integral as a product, Option C uses \\(e^{3x}\\) which would correspond to \\(P(x)=3\\), and Option D is the logarithm itself, not the exponential of the integral.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "Consider the equation \\(\\dfrac{dy}{dx}+\\dfrac{2}{x}y = x^{3}\\). Which expression correctly represents its general solution?",
+      "options": {
+        "A": "y = \\dfrac{x^{4}}{6} + \\dfrac{C}{x^{2}}",
+        "B": "y = \\dfrac{x^{6}}{6} + \\dfrac{C}{x^{2}}",
+        "C": "y = \\dfrac{x^{4}}{6} + Cx^{2}",
+        "D": "y = \\dfrac{x^{6}}{6} + Cx^{2}"
+      },
+      "correct_option": "A",
+      "answer": "y = \\dfrac{x^{4}}{6} + \\dfrac{C}{x^{2}}",
+      "explanation": "First compute the integrating factor: \\(\\mu(x)=e^{\\int 2/x\\,dx}=e^{2\\ln x}=x^{2}\\). Multiplying the ODE by \\(x^{2}\\) gives \\(x^{2}\\dfrac{dy}{dx}+2xy = x^{5}\\), i.e., \\(\\dfrac{d}{dx}(x^{2}y)=x^{5}\\). Integrating, \\(x^{2}y = \\dfrac{x^{6}}{6}+C\\). Dividing by \\(x^{2}\\) yields \\(y = \\dfrac{x^{4}}{6}+\\dfrac{C}{x^{2}}\\). Option A matches this result. The other options arise from algebraic mistakes such as integrating \\(x^{5}\\) incorrectly or not dividing by the integrating factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve \\(\\dfrac{dy}{dx}+y = e^{-x}\\) with the initial condition \\(y(0)=2\\). Which of the following is the particular solution?",
+      "options": {
+        "A": "y = e^{-x}(x+2)",
+        "B": "y = e^{-x}(x-2)",
+        "C": "y = e^{x}(x+2)",
+        "D": "y = e^{-x}(2 - x)"
+      },
+      "correct_option": "A",
+      "answer": "y = e^{-x}(x+2)",
+      "explanation": "Here \\(P(x)=1\\) so the integrating factor is \\(\\mu=e^{\\int 1dx}=e^{x}\\). Multiplying gives \\(\\dfrac{d}{dx}(e^{x}y)=1\\). Integrating, \\(e^{x}y = x + C\\) ⇒ \\(y = e^{-x}(x+C)\\). Apply \\(y(0)=2\\): \\(2 = e^{0}(0+C)\\) ⇒ \\(C=2\\). Hence \\(y = e^{-x}(x+2)\\). Option A is correct. Options B and D have the wrong sign for the constant term, and Option C uses the wrong integrating factor (\\(e^{x}\\) instead of \\(e^{-x}\\)).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Solve standard applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. After \\(t\\) minutes, the amount of salt \\(S(t)\\) (in kg) is given by which expression?",
+      "options": {
+        "A": "S(t) = 5\\,e^{-0.03t}",
+        "B": "S(t) = 5\\,e^{-0.3t}",
+        "C": "S(t) = 5\\,e^{0.03t}",
+        "D": "S(t) = 5\\,(1- e^{-0.03t})"
+      },
+      "correct_option": "A",
+      "answer": "S(t) = 5\\,e^{-0.03t}",
+      "explanation": "Let \\(S(t)\\) be the salt mass. The rate of change is \\(dS/dt = -\\frac{3}{100}S\\) because the outflow concentration is \\(S/100\\) kg/L and 3 L/min leaves. This linear ODE has solution \\(S(t)=S_0 e^{- (3/100) t}=5 e^{-0.03 t}\\). Option A matches this solution. Option B uses a ten‑times larger exponent, Option C has the wrong sign (growth instead of decay), and Option D represents the amount that would have entered, not the remaining salt.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Identify linear differential equations",
+      "question": "Which of the following equations is a first‑order linear differential equation?",
+      "options": {
+        "A": "\\dfrac{dy}{dx}+\\dfrac{2}{x}y = \\sin x",
+        "B": "\\dfrac{dy}{dx}=y^{2}+x",
+        "C": "\\dfrac{d^{2}y}{dx^{2}}+3\\dfrac{dy}{dx}+2y=0",
+        "D": "\\dfrac{dy}{dx}+\\sin(y)=x"
+      },
+      "correct_option": "A",
+      "answer": "\\dfrac{dy}{dx}+\\dfrac{2}{x}y = \\sin x",
+      "explanation": "A first‑order linear ODE has the form \\(dy/dx + P(x) y = Q(x)\\) where \\(P\\) and \\(Q\\) depend only on \\(x\\). Option A fits this pattern with \\(P(x)=2/x\\) and \\(Q(x)=\\sin x\\). Option B is nonlinear because of \\(y^{2}\\). Option C is second order. Option D is nonlinear due to \\(\\sin(y)\\). Hence only A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Find integrating factor",
+      "question": "For a first‑order linear ODE \\(\\dfrac{dy}{dx}+P(x)\\,y = Q(x)\\), the integrating factor \\(\\mu(x)\\) is:",
+      "options": {
+        "A": "e^{\\int P(x)\\,dx}",
+        "B": "\\int P(x)\\,dx",
+        "C": "P(x)\\,e^{x}",
+        "D": "e^{P(x)}"
+      },
+      "correct_option": "A",
+      "answer": "e^{\\int P(x)\\,dx}",
+      "explanation": "The integrating factor is defined as \\(\\mu(x)=\\exp\\big(\\int P(x)dx\\big)\\). This factor converts the left‑hand side into the derivative of \\(\\mu y\\). Options B, C, and D are common misconceptions: the integral itself (B) is not exponentiated, multiplying by \\(e^{x}\\) (C) is unrelated, and exponentiating \\(P(x)\\) directly (D) ignores the integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Construct general solution",
+      "question": "The expression \\(y = e^{-\\int P(x)dx}\\bigg(\\int e^{\\int P(x)dx} Q(x)dx + C\\bigg)\\) represents:",
+      "options": {
+        "A": "The general solution of a first‑order linear differential equation",
+        "B": "Only a particular solution of the equation",
+        "C": "The integrating factor itself",
+        "D": "The solution of the associated homogeneous equation"
+      },
+      "correct_option": "A",
+      "answer": "The general solution of a first‑order linear differential equation",
+      "explanation": "For \\(dy/dx + P(x) y = Q(x)\\), after multiplying by the integrating factor \\(\\mu = e^{\\int P dx}\\) and integrating, we obtain \\(y = \\mu^{-1}\\big(\\int \\mu Q dx + C\\big)\\). This formula contains the arbitrary constant \\(C\\), so it gives the general solution (both homogeneous and particular parts). Option B omits the constant, Option C confuses the formula with the integrating factor, and Option D would lack the particular integral term.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01426",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve the differential equation \\(\\dfrac{dy}{dx} - 4y = 0\\) with the initial condition \\(y(0)=3\\). What is the solution?",
+      "options": {
+        "A": "y = 3\\,e^{4x}",
+        "B": "y = 3\\,e^{-4x}",
+        "C": "y = e^{4x}",
+        "D": "y = 3\\,e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 3\\,e^{4x}",
+      "explanation": "Rewrite as \\(dy/dx = 4y\\). Separate variables: \\(dy/y = 4dx\\) → \\(\\ln|y| = 4x + C\\) → \\(y = Ce^{4x}\\). Apply \\(y(0)=3\\): \\(3 = C e^{0}\\) ⇒ \\(C=3\\). Hence \\(y = 3 e^{4x}\\). Option A matches this. Option B has the wrong sign in the exponent, Option C lacks the constant determined by the initial condition, and Option D uses an exponent of \\(x\\) instead of \\(4x\\).",
+      "difficulty": "easy"
+    }
+  ]
+}
