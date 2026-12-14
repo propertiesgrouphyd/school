@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Which of the following best describes the general solution of a first‑order differential equation dy/dx = f(x)?",
+      "options": {
+        "A": "A single function y = g(x) that satisfies the equation for all x.",
+        "B": "A family of functions y = g(x) + C, where C is an arbitrary constant.",
+        "C": "A particular function that satisfies the equation only for a specific value of x.",
+        "D": "An implicit relation that does not involve any constants."
+      },
+      "correct_option": "B",
+      "answer": "A family of functions y = g(x) + C, where C is an arbitrary constant.",
+      "explanation": "The general solution of a differential equation contains an arbitrary constant, representing an entire family of curves that satisfy the equation. Option B captures this definition; the other options describe a single or particular solution or omit the constant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "Given the differential equation dy/dx = 3y, which of the following functions is a particular solution that satisfies the condition y(0)=2?",
+      "options": {
+        "A": "y = 2e^{3x}",
+        "B": "y = e^{3x}",
+        "C": "y = 2e^{-3x}",
+        "D": "y = 3e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2e^{3x}",
+      "explanation": "Solving dy/dx = 3y gives y = Ce^{3x}. Applying y(0)=2 yields C=2, so the particular solution is y = 2e^{3x}. The other options either have the wrong constant or the wrong exponent sign.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Consider the differential equation d²y/dx² - 4 dy/dx + 4y = 0. Which statement about the functions below is correct?\n(i) y₁ = e^{2x}\n(ii) y₂ = x e^{2x}",
+      "options": {
+        "A": "Both y₁ and y₂ satisfy the differential equation.",
+        "B": "Only y₁ satisfies the differential equation.",
+        "C": "Only y₂ satisfies the differential equation.",
+        "D": "Neither y₁ nor y₂ satisfies the differential equation."
+      },
+      "correct_option": "A",
+      "answer": "Both y₁ and y₂ satisfy the differential equation.",
+      "explanation": "Substituting y₁ = e^{2x} gives 4e^{2x} - 8e^{2x} + 4e^{2x}=0. For y₂ = x e^{2x}, differentiation yields y'' - 4y' + 4y = 0 as well. Hence both are solutions, confirming option A. The other options are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "For the differential equation dy/dx = (y/x) + x with the initial condition y(1)=2, the particular solution is:",
+      "options": {
+        "A": "y = x^{2} + x",
+        "B": "y = x^{2} - x",
+        "C": "y = x^{2} + 2x",
+        "D": "y = x^{2}"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{2} + x",
+      "explanation": "Rewrite as dy/dx - y/x = x. The integrating factor is μ = x^{-1}. Then d/dx(y/x)=1 ⇒ y/x = x + C ⇒ y = x^{2} + Cx. Using y(1)=2 gives C=1, so y = x^{2}+x. Only option A matches this result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "In the context of first‑order differential equations, the term 'general solution' refers to:",
+      "options": {
+        "A": "A solution that contains an arbitrary constant representing a family of curves.",
+        "B": "A single curve that passes through a given point.",
+        "C": "The solution obtained after applying specific initial conditions.",
+        "D": "An approximate numerical solution."
+      },
+      "correct_option": "A",
+      "answer": "A solution that contains an arbitrary constant representing a family of curves.",
+      "explanation": "The general solution includes one or more arbitrary constants, representing all possible solutions of the differential equation. Options B, C, and D describe particular or approximate solutions, not the general form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A particular solution of a differential equation is:",
+      "options": {
+        "A": "A solution that includes an arbitrary constant.",
+        "B": "A solution obtained after assigning specific values to the arbitrary constants using given conditions.",
+        "C": "Any function that approximately satisfies the equation.",
+        "D": "The general solution before applying any conditions."
+      },
+      "correct_option": "B",
+      "answer": "A solution obtained after assigning specific values to the arbitrary constants using given conditions.",
+      "explanation": "A particular solution results from fixing the arbitrary constants in the general solution by using initial or boundary conditions. Option B captures this; the other options describe the general solution or approximations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Which statement correctly distinguishes between 'solving a differential equation' and 'verifying a solution'?",
+      "options": {
+        "A": "Solving finds a function that satisfies the equation; verifying checks whether a given function satisfies it.",
+        "B": "Verifying finds the general solution; solving checks a specific function.",
+        "C": "Both processes are identical; they involve substituting the function into the equation.",
+        "D": "Verification is only needed for linear equations, while solving applies to all."
+      },
+      "correct_option": "A",
+      "answer": "Solving finds a function that satisfies the equation; verifying checks whether a given function satisfies it.",
+      "explanation": "Solving involves deriving the solution(s) of the DE, while verification is the act of substituting a proposed function into the DE to see if it holds true. Options B, C, and D misrepresent these roles.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "If dy/dx = 5 and y(0)=3, the particular solution is:",
+      "options": {
+        "A": "y = 5x + 3",
+        "B": "y = 5x - 3",
+        "C": "y = 5x",
+        "D": "y = 3x + 5"
+      },
+      "correct_option": "A",
+      "answer": "y = 5x + 3",
+      "explanation": "Integrating dy/dx =5 gives y =5x + C. Applying the initial condition y(0)=3 yields C=3, so the particular solution is y =5x +3. Only option A matches this result.",
+      "difficulty": "easy"
+    }
+  ]
+}

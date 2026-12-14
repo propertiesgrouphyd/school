@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "In the context of first‑order differential equations, the term \"general solution\" refers to:",
+      "options": {
+        "A": "A solution containing all possible particular solutions expressed with one or more arbitrary constants.",
+        "B": "A single specific function that satisfies the equation without any constants.",
+        "C": "The solution obtained after applying given initial conditions.",
+        "D": "The solution that only works for linear equations."
+      },
+      "correct_option": "A",
+      "answer": "A solution containing all possible particular solutions expressed with one or more arbitrary constants.",
+      "explanation": "The general solution of a differential equation includes arbitrary constant(s) and therefore represents an entire family of curves. Options B, C, and D describe particular or restricted cases, not the general solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "Given the differential equation dy/dx = 3x^2 and the condition y(1)=5, which of the following is the particular solution?",
+      "options": {
+        "A": "y = x^3 + 2",
+        "B": "y = x^3 + 5",
+        "C": "y = x^3 + 4",
+        "D": "y = x^3 + 3"
+      },
+      "correct_option": "C",
+      "answer": "y = x^3 + 4",
+      "explanation": "Integrating dy/dx = 3x^2 gives y = x^3 + C. Using y(1)=5 yields 1 + C = 5, so C = 4. Hence the particular solution is y = x^3 + 4. The other options use incorrect constants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Consider the differential equation dy/dx = y. Does the function y = e^x satisfy this equation?",
+      "options": {
+        "A": "It satisfies the differential equation for all x.",
+        "B": "It satisfies the differential equation only at x = 0.",
+        "C": "It does not satisfy the differential equation.",
+        "D": "It satisfies the differential equation only for x < 0."
+      },
+      "correct_option": "A",
+      "answer": "It satisfies the differential equation for all x.",
+      "explanation": "For y = e^x, dy/dx = e^x, which equals y. Hence the equality holds for every x, so the function is a solution everywhere. The other statements are false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation dy/dx = 2y is given with the initial condition y(0)=3. What is the particular solution?",
+      "options": {
+        "A": "y = 3e^{x}",
+        "B": "y = 3e^{2x}",
+        "C": "y = e^{2x}",
+        "D": "y = 6e^{2x}"
+      },
+      "correct_option": "B",
+      "answer": "y = 3e^{2x}",
+      "explanation": "Solving dy/dx = 2y gives y = Ce^{2x}. Using y(0)=3 gives C = 3, so the particular solution is y = 3e^{2x}. Options A, C, and D either use the wrong exponent or constant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Which of the following statements about the general solution of a differential equation is FALSE?",
+      "options": {
+        "A": "It contains one or more arbitrary constants.",
+        "B": "It represents a family of curves.",
+        "C": "It is obtained after applying initial conditions.",
+        "D": "Differentiating it can be used to verify the original equation."
+      },
+      "correct_option": "C",
+      "answer": "It is obtained after applying initial conditions.",
+      "explanation": "The general solution is found before any initial or boundary conditions are applied; applying such conditions yields a particular solution. Statements A, B, and D are true, making C the false statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "Why is y = sin x considered a particular solution of the differential equation dy/dx = cos x with the condition y(π/2)=1?",
+      "options": {
+        "A": "Because it satisfies both the differential equation and the given condition, fixing the constant.",
+        "B": "Because it contains an arbitrary constant that can be adjusted later.",
+        "C": "Because any function that satisfies the differential equation is automatically a particular solution.",
+        "D": "Because sin x does not satisfy the differential equation."
+      },
+      "correct_option": "A",
+      "answer": "Because it satisfies both the differential equation and the given condition, fixing the constant.",
+      "explanation": "Integrating dy/dx = cos x gives y = sin x + C. Applying y(π/2)=1 gives sin(π/2)+C = 1 ⇒ 1 + C = 1 ⇒ C = 0, so the solution reduces to y = sin x, a particular solution. Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "For the differential equation dy/dx = y^2, which of the following candidate functions satisfies the equation? (i) y = -1/(x+1)   (ii) y = 1/(x-2)",
+      "options": {
+        "A": "Both (i) and (ii) satisfy the equation.",
+        "B": "Only (i) satisfies the equation.",
+        "C": "Only (ii) satisfies the equation.",
+        "D": "Neither (i) nor (ii) satisfies the equation."
+      },
+      "correct_option": "B",
+      "answer": "Only (i) satisfies the equation.",
+      "explanation": "For (i), y = -(x+1)^{-1}; dy/dx = (x+1)^{-2} and y^2 = (x+1)^{-2}, so the equation holds. For (ii), y = (x-2)^{-1}; dy/dx = - (x-2)^{-2} while y^2 = (x-2)^{-2}, differing by a sign, so it does not satisfy the equation. Hence only (i) is valid.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation dy/dx = 3x^2 is given with the initial condition y(2)=10. What is the value of y at x = 5?",
+      "options": {
+        "A": "127",
+        "B": "133",
+        "C": "122",
+        "D": "130"
+      },
+      "correct_option": "A",
+      "answer": "127",
+      "explanation": "Integrating gives y = x^3 + C. Using y(2)=10 ⇒ 8 + C = 10 ⇒ C = 2. Thus y = x^3 + 2, and y(5) = 125 + 2 = 127. The other options result from incorrect constants or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

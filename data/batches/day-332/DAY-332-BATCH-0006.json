@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-41",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "What best describes the general solution of a first‑order differential equation?",
+      "options": {
+        "A": "A single function that satisfies the equation",
+        "B": "A family of functions containing an arbitrary constant",
+        "C": "The particular solution that satisfies given initial conditions",
+        "D": "The derivative of the solution function"
+      },
+      "correct_option": "B",
+      "answer": "A family of functions containing an arbitrary constant",
+      "explanation": "The general solution of a differential equation includes an arbitrary constant (or constants) and therefore represents a whole family of functions. Option B captures this; the other options describe a specific solution, a derivative, or a single function, which are not the general solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-42",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A particular solution of a differential equation is:",
+      "options": {
+        "A": "The solution containing an arbitrary constant",
+        "B": "Any solution that satisfies the differential equation and a given set of initial or boundary conditions",
+        "C": "The general solution without constants",
+        "D": "A function that does not satisfy the differential equation"
+      },
+      "correct_option": "B",
+      "answer": "Any solution that satisfies the differential equation and a given set of initial or boundary conditions",
+      "explanation": "A particular solution is obtained by fixing the arbitrary constant(s) in the general solution using extra conditions such as initial or boundary values. Option B states this precisely; the other options mischaracterize the role of constants or the definition of a solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-43",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Which statement correctly describes how to verify that a proposed function is a solution of a differential equation?",
+      "options": {
+        "A": "Substitute the function into the differential equation and check that the equality holds for all values in its domain",
+        "B": "It is enough to check the equality at a single point",
+        "C": "The constant of integration can be ignored during verification",
+        "D": "Verification is unnecessary if the function looks plausible"
+      },
+      "correct_option": "A",
+      "answer": "Substitute the function into the differential equation and check that the equality holds for all values in its domain",
+      "explanation": "Verification requires substituting the candidate solution into the original differential equation and confirming the identity for every admissible x. Checking at one point or ignoring constants does not guarantee correctness, and skipping verification is unsafe. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-44",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "Given dy/dx = 3y with the initial condition y(0)=2, which function is the particular solution?",
+      "options": {
+        "A": "y = 2e^{3x}",
+        "B": "y = e^{3x}",
+        "C": "y = 2e^{x}",
+        "D": "y = 3e^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2e^{3x}",
+      "explanation": "Integrating dy/dx = 3y gives ln|y| = 3x + C ⇒ y = Ce^{3x}. Using y(0)=2 gives C=2, so the particular solution is y = 2e^{3x}. Option A matches this; the others either have wrong constants or exponents.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-45",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Find the general solution of the differential equation dy/dx = 2x.",
+      "options": {
+        "A": "y = x^{2}+C",
+        "B": "y = 2x + C",
+        "C": "y = x^{2}",
+        "D": "y = Ce^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{2}+C",
+      "explanation": "Integrating 2x with respect to x gives y = ∫2x dx = x^{2}+C, where C is the arbitrary constant. This represents the family of all solutions, i.e., the general solution. Options B, C, and D are incorrect forms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-46",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A tank problem leads to dy/dt = 5 - y/10 with the condition y(0)=20 (y in litres). Which expression gives the particular solution?",
+      "options": {
+        "A": "y = 50 - 30e^{-t/10}",
+        "B": "y = 5t + C",
+        "C": "y = 20e^{t/10}",
+        "D": "y = 10 - 5e^{-t/10}"
+      },
+      "correct_option": "A",
+      "answer": "y = 50 - 30e^{-t/10}",
+      "explanation": "Solving dy/dt + (1/10)y = 5 gives the integrating factor e^{t/10}. The solution is y = 50 + Ce^{-t/10}. Using y(0)=20 gives 20 = 50 + C ⇒ C = -30, so y = 50 - 30e^{-t/10}. Option A matches; the others are unrelated forms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-47",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Statement: \"If y = x^{2}+C satisfies dy/dx = 2x, then any value of C is acceptable, so we do not need to substitute back into the differential equation.\" Which response is correct?",
+      "options": {
+        "A": "The statement is true",
+        "B": "The statement is false because verification requires substitution into the differential equation",
+        "C": "The constant C must be zero for the solution to be valid",
+        "D": "Verification is required only for particular solutions, not for the general solution"
+      },
+      "correct_option": "B",
+      "answer": "The statement is false because verification requires substitution into the differential equation",
+      "explanation": "Even though dy/dx = 2x holds for y = x^{2}+C after differentiation, verification still involves substituting the expression back into the original DE to ensure the equality holds for all x. The statement neglects this step, making it false. Options C and D misinterpret the role of constants and verification.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-48",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "For the differential equation dy/dx = y with the initial condition y(0)=3, which step is essential to obtain the particular solution?",
+      "options": {
+        "A": "Integrate to get ln|y| = x + C and then apply the initial condition to find C",
+        "B": "Differentiate the equation again to obtain a second‑order equation",
+        "C": "Set the constant C to zero directly without using the initial condition",
+        "D": "No integration is needed; the solution can be read off immediately"
+      },
+      "correct_option": "A",
+      "answer": "Integrate to get ln|y| = x + C and then apply the initial condition to find C",
+      "explanation": "Separating variables gives dy/y = dx, integrating yields ln|y| = x + C, i.e., y = Ce^{x}. Applying y(0)=3 gives C=3, so the particular solution is y = 3e^{x}. Thus step A is required; the other options are incorrect procedures.",
+      "difficulty": "medium"
+    }
+  ]
+}
