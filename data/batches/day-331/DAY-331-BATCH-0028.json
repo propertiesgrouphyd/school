@@ -1,0 +1,150 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-331-9",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "Consider the following pairs of curves. Which pair intersects at exactly two distinct points within the interval [0, π]?",
+      "options": {
+        "A": "y = sin x and y = cos x",
+        "B": "y = x^2 and y = 2x",
+        "C": "y = e^x and y = x + 1",
+        "D": "y = ln x and y = x - 2"
+      },
+      "correct_option": "B",
+      "answer": "y = x^2 and y = 2x",
+      "explanation": "Setting the two equations equal gives x^2 = 2x ⇒ x(x‑2)=0, so x = 0 or x = 2. Both solutions lie in [0, π] (π≈3.14), giving exactly two intersection points. The other pairs either intersect once, not at all, or outside the interval.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-331-10",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "For the region bounded by the curves y = x^2 and y = 4 - x, which of the following correctly identifies the upper and lower functions on the interval between their points of intersection?",
+      "options": {
+        "A": "Upper: y = x^2, Lower: y = 4 - x",
+        "B": "Upper: y = 4 - x, Lower: y = x^2",
+        "C": "Upper: y = x^2, Lower: y = x",
+        "D": "Upper: y = 4 - x, Lower: y = x"
+      },
+      "correct_option": "B",
+      "answer": "Upper: y = 4 - x, Lower: y = x^2",
+      "explanation": "Equating the curves gives x^2 = 4 - x ⇒ x^2 + x - 4 = 0, whose solutions are x = 1 and x = 2. For any x in (1,2), substituting shows 4 - x > x^2, so y = 4 - x lies above y = x^2. Hence the upper function is 4 - x and the lower is x^2.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-331-11",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "What are the limits of integration when computing the area between y = x^2 and y = 2x using the formula ∫ (upper – lower) dx?",
+      "options": {
+        "A": "0 to 1",
+        "B": "0 to 2",
+        "C": "-1 to 1",
+        "D": "1 to 2"
+      },
+      "correct_option": "B",
+      "answer": "0 to 2",
+      "explanation": "The intersection points are obtained from x^2 = 2x ⇒ x(x‑2)=0, giving x = 0 and x = 2. These are the limits over which the region is bounded, so the integral is evaluated from 0 to 2.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-331-12",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "The area enclosed between the curves y = x^2 and y = 2x is:",
+      "options": {
+        "A": "4/3",
+        "B": "2",
+        "C": "8/3",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "4/3",
+      "explanation": "Using the limits 0 to 2, area = ∫₀² (2x – x²) dx = [x² – x³/3]₀² = (4 – 8/3) = 4/3 square units. The other numbers result from incorrect integration or limits.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-331-13",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Find points of intersection",
+      "question": "The points where two distinct curves intersect are called:",
+      "options": {
+        "A": "Roots of the equation obtained by equating the two functions",
+        "B": "Critical points",
+        "C": "Inflection points",
+        "D": "Asymptotes"
+      },
+      "correct_option": "A",
+      "answer": "Roots of the equation obtained by equating the two functions",
+      "explanation": "Intersection points satisfy f(x) = g(x). Solving this equation yields the x‑coordinates (roots) where the curves meet. Critical points, inflection points, and asymptotes are unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-331-14",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Determine upper and lower functions",
+      "question": "Between x = 0 and x = 4, which function lies above the other: y = √x or y = x/2?",
+      "options": {
+        "A": "y = √x is upper, y = x/2 lower",
+        "B": "y = x/2 is upper, y = √x lower",
+        "C": "Both are equal for all x in the interval",
+        "D": "They intersect only at x = 0"
+      },
+      "correct_option": "A",
+      "answer": "y = √x is upper, y = x/2 lower",
+      "explanation": "For 0 < x < 4, compare √x with x/2. Squaring both sides gives x < (x²)/4 ⇒ 4x < x² ⇒ x(x‑4) > 0, which holds for 0 < x < 4. Hence √x > x/2 throughout the interval, making √x the upper curve. They are equal at x = 0 and x = 4.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-331-15",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Set correct limits",
+      "question": "To find the total area enclosed between y = x^3 and y = x, which limits of integration should be used?",
+      "options": {
+        "A": "-1 to 0",
+        "B": "0 to 1",
+        "C": "-1 to 1",
+        "D": "0 to 2"
+      },
+      "correct_option": "C",
+      "answer": "-1 to 1",
+      "explanation": "Setting x^3 = x gives x(x²‑1)=0 ⇒ x = -1, 0, 1. The curves intersect at x = -1, 0, 1, forming a closed region from x = -1 to x = 1. The total bounded area is obtained by integrating from -1 to 1 (splitting at 0 if needed).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-331-16",
+      "learning_unit_id": "LU-01420",
+      "learning_point": "Calculate bounded areas",
+      "question": "A region is bounded above by y = 4 – x² and below by y = x. What is the area of this region?",
+      "options": {
+        "A": "11.68 square units",
+        "B": "9.50 square units",
+        "C": "13.20 square units",
+        "D": "7.00 square units"
+      },
+      "correct_option": "A",
+      "answer": "11.68 square units",
+      "explanation": "Intersection points satisfy 4 – x² = x ⇒ x² + x – 4 = 0 ⇒ x = (-1 ± √17)/2 ≈ -2.5615 and 1.5615. The area is ∫_{a}^{b} [(4 – x²) – x] dx = [4x – x³/3 – x²/2]_{a}^{b} ≈ 11.68. The other options result from incorrect limits or arithmetic errors.",
+      "difficulty": "medium"
+    }
+  ]
+}

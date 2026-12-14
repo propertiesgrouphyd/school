@@ -1,0 +1,78 @@
+{
+  "day": 331,
+  "batch_id": "DAY-331-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-331-97",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Calculate area under a curve",
+      "question": "The area enclosed between the curve y = x^3 - 3x, the x‑axis, and the vertical lines x = -2 and x = 2 is:",
+      "options": {
+        "A": "0",
+        "B": "4",
+        "C": "5",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "answer": "5",
+      "explanation": "Many students think the area is given directly by the definite integral ∫_{-2}^{2}(x^3-3x)dx, which equals 0 because the function is odd. However, area must be taken as the integral of the absolute value of the function. Computing 2[∫_{0}^{√3}(3x-x^3)dx + ∫_{√3}^{2}(x^3-3x)dx] gives 5 square units. Hence the correct area is 5, not 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-331-98",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Determine limits of integration",
+      "question": "The area enclosed between the curves y = x^2 and y = 2x is to be evaluated using a definite integral with respect to x. What are the correct limits of integration?",
+      "options": {
+        "A": "0 to 2",
+        "B": "-2 to 2",
+        "C": "0 to 1",
+        "D": "1 to 2"
+      },
+      "correct_option": "A",
+      "answer": "0 to 2",
+      "explanation": "The curves intersect where x^2 = 2x ⇒ x(x-2)=0, giving x = 0 and x = 2. These are the points where the region starts and ends, so the integral must be taken from x = 0 to x = 2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-331-99",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Handle areas below the x-axis",
+      "question": "Consider the curve y = x^2 - 4. The area bounded by the curve and the x‑axis between x = -3 and x = 3 is required. Which of the following expressions correctly represents this area?",
+      "options": {
+        "A": "∫_{-3}^{3} (x^2 -4) dx",
+        "B": "∫_{-3}^{3} |x^2 -4| dx",
+        "C": "2∫_{0}^{3} (x^2 -4) dx",
+        "D": "∫_{-2}^{2} (x^2 -4) dx"
+      },
+      "correct_option": "B",
+      "answer": "∫_{-3}^{3} |x^2 -4| dx",
+      "explanation": "Between x = -2 and x = 2 the curve lies below the x‑axis, so the signed integral would cancel positive and negative parts. The true geometric area requires the absolute value of the function, giving ∫_{-3}^{3}|x^2-4|dx. Options A, C, and D either ignore the sign change or use incorrect limits.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-331-100",
+      "learning_unit_id": "LU-01419",
+      "learning_point": "Interpret signed area",
+      "question": "The signed area enclosed by the curve y = sin x between x = 0 and x = 2π is:",
+      "options": {
+        "A": "0",
+        "B": "2",
+        "C": "-2",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "The signed area is the value of the definite integral ∫_{0}^{2π} sin x dx. Since the integral of sin x over a full period is zero (the positive area from 0 to π cancels the negative area from π to 2π), the signed area equals 0. Hence option A is correct.",
+      "difficulty": "hard"
+    }
+  ]
+}
