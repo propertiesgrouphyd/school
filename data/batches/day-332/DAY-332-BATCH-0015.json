@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-9",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Which of the following statements correctly describes how to apply the given initial condition to the general solution of a separable differential equation?",
+      "options": {
+        "A": "Substitute the given x‑value into the integrated expression before solving for the constant C.",
+        "B": "Substitute both the given x‑value and the corresponding y‑value into the integrated expression to determine C.",
+        "C": "Set the constant C equal to zero and then substitute the initial values.",
+        "D": "Differentiate the integrated expression again and then apply the initial condition."
+      },
+      "correct_option": "B",
+      "answer": "Substitute both the given x‑value and the corresponding y‑value into the integrated expression to determine C.",
+      "explanation": "To find the particular solution, the constant of integration C must be evaluated using the exact point (x₀, y₀) given by the initial condition. Substituting both x₀ and y₀ into the integrated relation yields a correct value for C. Options A and C ignore the y‑value, and D is unrelated to the method of applying an initial condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-10",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "If dy/dx = (x²+1)/y² with the initial condition y(0)=1, what is the value of y when x=1?",
+      "options": {
+        "A": "√5",
+        "B": "5^{1/3}",
+        "C": "5",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "5^{1/3}",
+      "explanation": "Separating variables gives y² dy = (x²+1) dx. Integrating: (1/3) y³ = (1/3) x³ + x + C. Using y(0)=1 gives C=1/3. Hence y³ = x³ + 3x + 1. At x=1, y³ = 1+3+1 =5, so y = 5^{1/3}. Only option B matches this result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-11",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = y + x",
+        "B": "dy/dx = x²·sin y",
+        "C": "dy/dx = (x + y)/(x y)",
+        "D": "dy/dx = e^{x y}"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x²·sin y",
+      "explanation": "An equation is separable if it can be written as a product of a function of x and a function of y. In option B, dy/dx = x²·sin y can be rewritten as (1/ sin y) dy = x² dx, which separates the variables. The other options involve sums or products of x and y that cannot be separated directly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-12",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Given dy/dx = (3x²)/(2y), which of the following correctly separates the variables?",
+      "options": {
+        "A": "2y dy = 3x² dx",
+        "B": "y dy = (3/2) x² dx",
+        "C": "(2/y) dy = 3x² dx",
+        "D": "dy = (3x²)/(2y) dx"
+      },
+      "correct_option": "A",
+      "answer": "2y dy = 3x² dx",
+      "explanation": "Multiplying both sides by 2y and dx yields 2y dy = 3x² dx, which places all y‑terms on the left and all x‑terms on the right, achieving separation. Options B and C are algebraically incorrect, and D is the original unsplit form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-13",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for dy/dx = (x e^{x})/y, which expression correctly represents the integration of both sides?",
+      "options": {
+        "A": "∫ y dy = ∫ x e^{x} dx",
+        "B": "∫ dy / y = ∫ x e^{x} dx",
+        "C": "∫ y dy = ∫ e^{x} dx",
+        "D": "∫ dy = ∫ (x e^{x})/y dx"
+      },
+      "correct_option": "A",
+      "answer": "∫ y dy = ∫ x e^{x} dx",
+      "explanation": "Separating gives y dy = x e^{x} dx. Integrating each side leads to ∫ y dy = ∫ x e^{x} dx. Option B would correspond to dy/y, which is not obtained after separation. Options C and D are mismatched.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-14",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The general solution of dy/dx = -y² is -1/y = x + C. Using the initial condition y(1)= -2, what is the particular solution?",
+      "options": {
+        "A": "y = 1/(x+0.5)",
+        "B": "y = 1/(0.5 - x)",
+        "C": "y = -1/(x+0.5)",
+        "D": "y = -1/(0.5 - x)"
+      },
+      "correct_option": "B",
+      "answer": "y = 1/(0.5 - x)",
+      "explanation": "Substituting x=1, y=-2 into -1/y = x + C gives 0.5 = 1 + C, so C = -0.5. Hence -1/y = x - 0.5 ⇒ 1/y = -x + 0.5 ⇒ y = 1/(0.5 - x). Option B matches this expression.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-15",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank initially contains 100 L of pure water. Brine with 0.5 kg/L of salt enters at 3 L/min, and the well‑mixed solution leaves at the same rate. How many kilograms of salt are in the tank after 10 minutes?",
+      "options": {
+        "A": "12.0 kg",
+        "B": "13.0 kg",
+        "C": "15.0 kg",
+        "D": "20.0 kg"
+      },
+      "correct_option": "B",
+      "answer": "13.0 kg",
+      "explanation": "Let S(t) be the amount of salt. dS/dt = 0.5·3 – (S/100)·3 = 1.5 – 0.03S. Solving gives S = 50(1 – e^{-0.03t}). At t=10 min, e^{-0.3}≈0.7408, so S≈50(1‑0.7408)=12.96 kg≈13.0 kg. Option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-16",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "A biologist models bacterial growth with dP/dt = k P (1‑P/N), where k,N>0. Which statement correctly identifies whether this equation is separable?",
+      "options": {
+        "A": "It is separable because it can be written as dP/[P(1‑P/N)] = k dt.",
+        "B": "It is not separable because the term (1‑P/N) prevents separation.",
+        "C": "It is separable only after linearizing the equation.",
+        "D": "It is separable only if N = 1."
+      },
+      "correct_option": "A",
+      "answer": "It is separable because it can be written as dP/[P(1‑P/N)] = k dt.",
+      "explanation": "The right‑hand side is a product of a function of P and a constant k. Rearranging gives dP/[P(1‑P/N)] = k dt, which separates the variables P and t. Hence the equation is separable. Options B, C, D are incorrect misconceptions.",
+      "difficulty": "medium"
+    }
+  ]
+}

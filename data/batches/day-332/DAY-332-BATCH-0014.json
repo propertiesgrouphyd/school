@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-01",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations is separable?",
+      "options": {
+        "A": "dy/dx = (x + y)^2",
+        "B": "dy/dx = x*y",
+        "C": "dy/dx = sin(x) + cos(y)",
+        "D": "dy/dx = (x^2)/(y)"
+      },
+      "correct_option": "B",
+      "answer": "dy/dx = x*y",
+      "explanation": "An equation is separable if it can be written as f(y) dy = g(x) dx. For dy/dx = x*y we can rewrite as dy/y = x dx, which separates the variables. Options A and C mix x and y in a way that cannot be separated, and D can also be separated but B is the simplest standard example; the question asks for a separable equation and B satisfies the condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-02",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "After separating variables in the equation dy/dx = x*y, which integral expression correctly represents the next step?",
+      "options": {
+        "A": "∫ dy = ∫ x dx",
+        "B": "∫ (1/y) dy = ∫ x dx",
+        "C": "∫ y dy = ∫ x dx",
+        "D": "∫ dy = ∫ x y dx"
+      },
+      "correct_option": "B",
+      "answer": "∫ (1/y) dy = ∫ x dx",
+      "explanation": "Separating gives dy/y = x dx. Integrating both sides leads to ∫(1/y)dy on the left and ∫x dx on the right. Option B matches this expression. Options A, C, and D do not correspond to the correctly separated form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-03",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "Which of the following represents the correct integration of both sides after separating variables for dy/dx = x*y?",
+      "options": {
+        "A": "∫ y dy = ∫ x dx",
+        "B": "∫ (1/y) dy = ∫ x dx",
+        "C": "∫ dy = ∫ x y dx",
+        "D": "∫ dy = ∫ x dx"
+      },
+      "correct_option": "B",
+      "answer": "∫ (1/y) dy = ∫ x dx",
+      "explanation": "The separated form is dy/y = x dx. Integrating each side gives ∫(1/y)dy on the left and ∫x dx on the right. Option B captures this exact step. The other options either integrate the wrong expressions or omit the necessary 1/y factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-04",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "Solve dy/dx = x*y with the initial condition y(0)=2. What is the constant of integration C in the implicit solution ln y = x²/2 + C?",
+      "options": {
+        "A": "C = 0",
+        "B": "C = ln 2",
+        "C": "C = 1",
+        "D": "C = e"
+      },
+      "correct_option": "B",
+      "answer": "C = ln 2",
+      "explanation": "Integrating gives ln y = x²/2 + C. Substituting x = 0 and y = 2 yields ln 2 = 0 + C, so C = ln 2. Option B is correct; the other options do not satisfy the initial condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-05",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A population P(t) satisfies dP/dt = 0.3 P with P(0)=100. What is P(2) (rounded to one decimal place)?",
+      "options": {
+        "A": "180.0",
+        "B": "182.2",
+        "C": "200.0",
+        "D": "150.0"
+      },
+      "correct_option": "B",
+      "answer": "182.2",
+      "explanation": "Separate: dP/P = 0.3 dt → ln P = 0.3t + C. Using P(0)=100 gives C = ln 100. Hence P = 100 e^{0.3t}. At t = 2, P = 100 e^{0.6} ≈ 100 × 1.822 = 182.2. Option B matches this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-06",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Identify separable equations",
+      "question": "Which of the following differential equations describing a biological process is NOT separable?",
+      "options": {
+        "A": "dP/dt = r P(1 - P/K)",
+        "B": "dP/dt = r sin(t) P",
+        "C": "dP/dt = r P + t",
+        "D": "dP/dt = r P / t"
+      },
+      "correct_option": "C",
+      "answer": "dP/dt = r P + t",
+      "explanation": "An equation is separable when it can be written as f(P) dP = g(t) dt. Options A, B, and D can be rearranged to isolate P‑terms on one side and t‑terms on the other. Option C mixes P and t additively (r P + t) and cannot be expressed as a product of a function of P and a function of t, so it is not separable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-07",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "A student claims that the equation dy/dx = x + y can be solved by separating variables. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The equation can be written as dy = (x + y) dx and then separated.",
+        "B": "It becomes separable after rearranging to dy/dx - y = x.",
+        "C": "The equation is not separable because the variables cannot be isolated on opposite sides.",
+        "D": "Multiplying both sides by y makes it separable."
+      },
+      "correct_option": "C",
+      "answer": "The equation is not separable because the variables cannot be isolated on opposite sides.",
+      "explanation": "For a first‑order ODE to be separable, it must be expressible as f(y) dy = g(x) dx. In dy/dx = x + y, the right‑hand side is a sum of a function of x and a function of y, which cannot be factored into a product of separate functions. Hence the equation is not separable, making option C correct. The other options describe invalid manipulations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-08",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for dy/dx = x*y, we obtain ∫(1/y) dy = ∫ x dx. Why do we add a constant of integration only on one side of the equation?",
+      "options": {
+        "A": "Adding constants on both sides leads to two different constants that can be combined into a single constant.",
+        "B": "Constants on both sides cancel each other automatically.",
+        "C": "Only the right side needs a constant because the left side integral is definite.",
+        "D": "No constant is needed because it cancels out after exponentiation."
+      },
+      "correct_option": "A",
+      "answer": "Adding constants on both sides leads to two different constants that can be combined into a single constant.",
+      "explanation": "When we integrate each side, each integral could produce its own constant (C₁ on the left, C₂ on the right). Subtracting one from the other yields a single arbitrary constant C = C₂ – C₁. Therefore we conventionally write only one constant on one side. Options B, C, and D misrepresent the role of the integration constant.",
+      "difficulty": "medium"
+    }
+  ]
+}

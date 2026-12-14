@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-81",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "What is meant by the *general solution* of a differential equation?",
+      "options": {
+        "A": "A family of functions containing arbitrary constants that satisfies the differential equation.",
+        "B": "A single function that satisfies the differential equation without any constants.",
+        "C": "The solution obtained after applying initial or boundary conditions.",
+        "D": "A numerical approximation of the solution."
+      },
+      "correct_option": "A",
+      "answer": "A family of functions containing arbitrary constants that satisfies the differential equation.",
+      "explanation": "The general solution of a differential equation is a set of functions that includes one or more arbitrary constants. Substituting any specific values for those constants yields a particular solution. Options B, C and D describe a particular solution, a conditioned solution, and a numerical method respectively, which are not the definition of a general solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-82",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "Which statement correctly defines a *particular solution* of a differential equation?",
+      "options": {
+        "A": "A solution obtained by assigning specific values to the arbitrary constants in the general solution, satisfying any given initial or boundary conditions.",
+        "B": "A family of solutions that still contains arbitrary constants.",
+        "C": "The set of all possible solutions of the differential equation.",
+        "D": "An approximate solution obtained using numerical methods."
+      },
+      "correct_option": "A",
+      "answer": "A solution obtained by assigning specific values to the arbitrary constants in the general solution, satisfying any given initial or boundary conditions.",
+      "explanation": "A particular solution is derived from the general solution by fixing the arbitrary constants using additional information such as initial or boundary conditions. Options B and C describe the general solution, while D refers to a numerical approximation, not a particular analytical solution.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-83",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "How do you verify whether a proposed function is a solution of a given differential equation?",
+      "options": {
+        "A": "Substitute the function into the differential equation and check if the equality holds for all values of the independent variable.",
+        "B": "Check whether the function contains arbitrary constants.",
+        "C": "Determine if the function satisfies the initial condition only.",
+        "D": "Compare the function with the graph of the differential equation."
+      },
+      "correct_option": "A",
+      "answer": "Substitute the function into the differential equation and check if the equality holds for all values of the independent variable.",
+      "explanation": "Verification is done by direct substitution: if after differentiation the left‑hand side equals the right‑hand side for every permissible value of the variable, the function is a solution. Presence of constants (B) or meeting an initial condition (C) alone does not guarantee a solution. Graphical comparison (D) is not a rigorous method.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-84",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "Given the differential equation \\(\\frac{dy}{dx}=3y\\) and the initial condition \\(y(0)=2\\), which of the following is the particular solution?",
+      "options": {
+        "A": "y = 2e^{3x}",
+        "B": "y = e^{3x}",
+        "C": "y = 2e^{x}",
+        "D": "y = e^{x}"
+      },
+      "correct_option": "A",
+      "answer": "y = 2e^{3x}",
+      "explanation": "Integrating \\(\\frac{dy}{y}=3dx\\) gives \\(\\ln y = 3x + C\\) or \\(y = Ce^{3x}\\). Applying the initial condition \\(y(0)=2\\) yields \\(C = 2\\). Hence the particular solution is \\(y = 2e^{3x}\\). Options B, C, and D either miss the constant or use the wrong exponent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-85",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Find the general solution of the differential equation \\(\\frac{dy}{dx}=2x\\).",
+      "options": {
+        "A": "y = x^{2} + C",
+        "B": "y = 2x + C",
+        "C": "y = x^{2}",
+        "D": "y = Ce^{2x}"
+      },
+      "correct_option": "A",
+      "answer": "y = x^{2} + C",
+      "explanation": "Integrating \\(\\frac{dy}{dx}=2x\\) gives \\(y = \\int 2x\\,dx = x^{2} + C\\). The constant \\(C\\) represents the arbitrary constant, making this the general solution. Option B integrates incorrectly, C omits the constant, and D is unrelated to the given first‑order linear equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-86",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A radioactive substance decays according to \\(\\frac{dy}{dt} = -ky\\) where \\(k>0\\). If the initial amount at \\(t=0\\) is 5 grams, which expression represents the particular solution?",
+      "options": {
+        "A": "y = 5e^{-kt}",
+        "B": "y = Ce^{-kt}",
+        "C": "y = e^{-kt}",
+        "D": "y = 5e^{kt}"
+      },
+      "correct_option": "A",
+      "answer": "y = 5e^{-kt}",
+      "explanation": "Solving the separable equation gives the general solution \\(y = Ce^{-kt}\\). Using the initial condition \\(y(0)=5\\) gives \\(C = 5\\). Hence the particular solution is \\(y = 5e^{-kt}\\). Option B is the general solution, C lacks the constant, and D has the wrong sign in the exponent.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-87",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "True or false: If a function satisfies a differential equation, it must be the general solution of that equation.",
+      "options": {
+        "A": "False – a function may satisfy the equation but represent only a particular solution after constants are fixed.",
+        "B": "True – any function that satisfies the equation automatically includes all possible constants.",
+        "C": "False – only constant functions can be general solutions.",
+        "D": "True – verification automatically yields the most general form."
+      },
+      "correct_option": "A",
+      "answer": "False – a function may satisfy the equation but represent only a particular solution after constants are fixed.",
+      "explanation": "A function that satisfies the differential equation can be a particular solution if the arbitrary constants have already been assigned specific values (often via initial conditions). The general solution retains those constants. Therefore the statement is false, making option A correct. Options B and D incorrectly equate any satisfying function with the most general form, while C is unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-88",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "For the differential equation \\(\\frac{dy}{dx}=y\\) with the initial condition \\(y(0)=3\\), which reasoning correctly leads to the particular solution?",
+      "options": {
+        "A": "Integrate to obtain \\(\\ln y = x + C\\), apply the condition to find \\(C = \\ln 3\\), giving \\(y = 3e^{x}\\).",
+        "B": "Integrate to obtain \\(y = x + C\\), then set \\(C = 3\\) to get \\(y = x + 3\\).",
+        "C": "Separate variables to get \\(\\frac{1}{y}dy = dx\\), integrate to \\(\\ln y = x + C\\), but the initial condition leads to \\(C = 0\\), so \\(y = e^{x}\\).",
+        "D": "Directly substitute \\(y = 3e^{x}\\) into the equation without integration."
+      },
+      "correct_option": "A",
+      "answer": "Integrate to obtain \\(\\ln y = x + C\\), apply the condition to find \\(C = \\ln 3\\), giving \\(y = 3e^{x}\\).",
+      "explanation": "Separating variables gives \\(\\frac{dy}{y}=dx\\). Integrating yields \\(\\ln y = x + C\\). Exponentiating gives \\(y = Ce^{x}\\). Using the initial condition \\(y(0)=3\\) gives \\(C = 3\\). Hence the particular solution is \\(y = 3e^{x}\\). Option B integrates incorrectly, C misapplies the constant, and D skips the necessary verification step.",
+      "difficulty": "medium"
+    }
+  ]
+}

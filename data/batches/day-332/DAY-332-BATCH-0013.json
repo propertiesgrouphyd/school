@@ -1,0 +1,78 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-97",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define general solution",
+      "question": "Which of the following statements correctly defines the *general solution* of a first‑order differential equation?",
+      "options": {
+        "A": "A single function that satisfies the differential equation without any arbitrary constants.",
+        "B": "A family of functions that contains one or more arbitrary constants and satisfies the differential equation.",
+        "C": "The particular solution that also satisfies a given initial condition.",
+        "D": "Only the trivial solution y = 0."
+      },
+      "correct_option": "B",
+      "answer": "A family of functions that contains one or more arbitrary constants and satisfies the differential equation.",
+      "explanation": "The general solution of a differential equation is the complete set of all possible solutions, expressed with one or more arbitrary constants (e.g., C). It represents a family of curves. Option A describes a particular solution, C mixes the idea of a particular solution with an initial condition, and D is a specific case that is not generally true.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-98",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Define particular solution",
+      "question": "A *particular solution* of a differential equation is:",
+      "options": {
+        "A": "Any function that contains arbitrary constants and satisfies the differential equation.",
+        "B": "A function that satisfies both the differential equation and the given initial/boundary conditions, containing no arbitrary constants.",
+        "C": "The derivative of the general solution.",
+        "D": "The complementary function obtained by solving the associated homogeneous equation."
+      },
+      "correct_option": "B",
+      "answer": "A function that satisfies both the differential equation and the given initial/boundary conditions, containing no arbitrary constants.",
+      "explanation": "A particular solution is obtained by fixing the arbitrary constants in the general solution using the supplied initial or boundary conditions, leaving a single specific function. Option A describes the general solution, C is unrelated, and D refers to a component used in solving linear equations, not the definition of a particular solution.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-99",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Verify solutions",
+      "question": "Consider the differential equation \\(\\frac{dy}{dx}=3x^{2}\\). Which of the following functions is **NOT** a solution of this equation?",
+      "options": {
+        "A": "y = x^{3} + C, where C is an arbitrary constant",
+        "B": "y = x^{3}",
+        "C": "y = 3x^{2} + C, where C is an arbitrary constant",
+        "D": "y = x^{3} - 5"
+      },
+      "correct_option": "C",
+      "answer": "y = 3x^{2} + C, where C is an arbitrary constant",
+      "explanation": "To verify a function, differentiate it and compare with the right‑hand side. For option C, \\(\\frac{d}{dx}(3x^{2}+C)=6x\\), which is not equal to \\(3x^{2}\\). Hence it does not satisfy the ODE. Options A, B, and D all differentiate to \\(3x^{2}\\) (the constant C or -5 disappears), so they are valid solutions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-100",
+      "learning_unit_id": "LU-01423",
+      "learning_point": "Use initial conditions",
+      "question": "The differential equation \\(\\frac{dy}{dx}=2y\\) is given with the initial condition \\(y(0)=5\\). What is the value of \\(y\\) at \\(x=1\\)?",
+      "options": {
+        "A": "5e^{2}",
+        "B": "10e",
+        "C": "5e",
+        "D": "e^{5}"
+      },
+      "correct_option": "A",
+      "answer": "5e^{2}",
+      "explanation": "Solve the ODE: \\(\\frac{dy}{dx}=2y\\) ⇒ \\(\\frac{dy}{y}=2dx\\). Integrating gives \\(\\ln|y|=2x+C\\) ⇒ \\(y=Ce^{2x}\\). Using the initial condition \\(y(0)=5\\) gives \\(C=5\\). Therefore \\(y(1)=5e^{2}\\). Option B would correspond to \\(y=5e^{2x}\\) evaluated at \\(x=1\\) incorrectly, C omits the factor 2 in the exponent, and D is unrelated.",
+      "difficulty": "hard"
+    }
+  ]
+}
