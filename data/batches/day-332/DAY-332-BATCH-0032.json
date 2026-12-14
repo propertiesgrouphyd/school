@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which of the following differential equations is a first‑order homogeneous equation?",
+      "options": {
+        "A": "dy/dx = (x + y)/(x - y)",
+        "B": "dy/dx = (x^2 + y)/x",
+        "C": "dy/dx = sin x + y",
+        "D": "dy/dx = (x + y^2)/x"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = (x + y)/(x - y)",
+      "explanation": "Option A is homogeneous because both numerator and denominator are first‑degree homogeneous functions of x and y (each term has total degree 1). In options B, C and D the terms have mixed degrees or non‑polynomial functions, so they are not homogeneous.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the homogeneous equation dy/dx = (x + y)/(x - y), which substitution makes the equation separable?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "For any first‑order homogeneous ODE we set y = vx (or v = y/x). This turns the equation into one involving v and x that can be separated. The other substitutions do not exploit the homogeneity and do not lead to a separable form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After substituting y = vx in a homogeneous first‑order ODE, which statement correctly describes the resulting equation?",
+      "options": {
+        "A": "The equation becomes dv/dx = function of x only.",
+        "B": "The equation becomes dv/dx = function of v only, making it separable.",
+        "C": "The substitution y = x + v converts the equation into a linear ODE.",
+        "D": "No substitution can make a homogeneous equation separable."
+      },
+      "correct_option": "B",
+      "answer": "The equation becomes dv/dx = function of v only, making it separable.",
+      "explanation": "When y = vx, dy/dx = v + x dv/dx. Substituting into a homogeneous ODE eliminates the explicit x‑dependence, leaving an equation where dv/dx is expressed as a function of v alone, which can be separated. Option A is false because the dependence on x disappears, not the opposite. Options C and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Find the implicit general solution of the homogeneous differential equation dy/dx = (x + y)/(x - y).",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+        "B": "arctan(y/x) + (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+        "C": "y = C x",
+        "D": "(y - x) = C (y + x)"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln(1 + (y/x)^2) = ln|x| + C",
+      "explanation": "Using y = vx, we obtain x dv/dx = (1+v^2)/(1‑v). Separating gives (1‑v)/(1+v^2) dv = dx/x. Integrating yields arctan v - (1/2) ln(1+v^2) = ln|x| + C, and replacing v = y/x gives option A. The other options do not satisfy the differential equation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Identify the homogeneous differential equation among the following.",
+      "options": {
+        "A": "dy/dx = (3x^2 + 2xy)/(x^2 - y^2)",
+        "B": "dy/dx = (x^2 + y)/x",
+        "C": "dy/dx = (e^x + y)/x",
+        "D": "dy/dx = (x^3 + y^2)/(x y)"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = (3x^2 + 2xy)/(x^2 - y^2)",
+      "explanation": "In option A both numerator and denominator are homogeneous functions of degree 2, so the ratio is homogeneous of degree 0, making the ODE homogeneous. Options B, C, and D contain terms of differing total degree or non‑polynomial functions, so they are not homogeneous.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "Given dy/dx = (2x + 3y)/(x - y), which substitution should be used to reduce it to a separable form?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "The right‑hand side is a ratio of homogeneous functions of degree 1, so the equation is homogeneous. The standard substitution v = y/x (or y = vx) converts it into a separable equation. The other substitutions do not exploit the homogeneity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "Which statement about reducing a homogeneous first‑order ODE using the substitution y = vx is correct?",
+      "options": {
+        "A": "The substitution always converts the equation into a separable equation in v and x.",
+        "B": "The substitution always converts the equation into a linear equation in v.",
+        "C": "The substitution eliminates the variable x completely.",
+        "D": "The substitution is unnecessary because the original equation is already separable."
+      },
+      "correct_option": "A",
+      "answer": "The substitution always converts the equation into a separable equation in v and x.",
+      "explanation": "For homogeneous first‑order ODEs, y = vx leads to an equation where dv/dx is expressed as a function of v alone, allowing separation of variables. It does not necessarily become linear (B), it does not remove x (C), and the original equation is generally not separable without the substitution (D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "In solving dy/dx = (x + y)/(x - y) by the substitution y = vx, which of the following steps is incorrect?",
+      "options": {
+        "A": "Substituting y = vx gives x dv/dx = (1+v^2)/(1‑v).",
+        "B": "Separating variables leads to (1‑v)/(1+v^2) dv = dx/x.",
+        "C": "Integrating the left side yields ln|v| + C = ln|x|.",
+        "D": "Replacing v by y/x gives the final implicit solution."
+      },
+      "correct_option": "C",
+      "answer": "Integrating the left side yields ln|v| + C = ln|x|.",
+      "explanation": "The integral of (1‑v)/(1+v^2) dv is arctan v – (1/2) ln(1+v^2), not ln|v|. Hence step C is mathematically incorrect. Steps A, B, and D follow the correct procedure.",
+      "difficulty": "medium"
+    }
+  ]
+}
