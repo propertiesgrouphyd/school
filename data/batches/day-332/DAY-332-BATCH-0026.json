@@ -1,0 +1,78 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-97",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Separate variables",
+      "question": "Consider the differential equation \\(\\frac{dy}{dx}=\\frac{x+y}{x}\\). A student rewrites it as \\(\\frac{dy}{dx}=1+\\frac{y}{x}\\) and then attempts to separate variables by writing \\(\\frac{dy}{1+\\frac{y}{x}}=dx\\). Which statement about this step is correct?",
+      "options": {
+        "A": "The equation is already separable, so the step is valid.",
+        "B": "The presence of \\(y/x\\) prevents direct separation; the step is invalid.",
+        "C": "Multiplying both sides by \\(x\\) gives \\(x\\frac{dy}{dx}=x+y\\), which is separable.",
+        "D": "The equation can be made separable by the substitution \\(v=\\frac{y}{x}\\)."
+      },
+      "correct_option": "B",
+      "answer": "The presence of \\(y/x\\) prevents direct separation; the step is invalid.",
+      "explanation": "A separable first‑order equation must be expressible as a product of a function of \\(x\\) and a function of \\(y\\). After rewriting, the right‑hand side contains the term \\(y/x\\), which couples the variables and cannot be written as \\(g(x)h(y)\\). Therefore the attempted separation \\(dy/(1+y/x)=dx\\) is not valid. Option B correctly identifies the mistake. Options A and C incorrectly claim separability, while D suggests a substitution that indeed works but does not justify the student's direct separation step.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-98",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Integrate both sides",
+      "question": "After separating variables for the equation \\(\\frac{dy}{dx}=\\frac{3x^{2}}{2y}\\), a student obtains \\(2y\\,dy = 3x^{2}\\,dx\\). Which of the following integral expressions correctly represents the next step?",
+      "options": {
+        "A": "\\(\\int 2y\\,dy = \\int 3x^{2}\\,dx\\)",
+        "B": "\\(\\int y\\,dy = \\int 3x\\,dx\\)",
+        "C": "\\(\\int 2\\,dy = \\int 3x^{2}\\,dx\\)",
+        "D": "\\(\\int 2y\\,dy = \\int 3\\,dx\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\int 2y\\,dy = \\int 3x^{2}\\,dx\\)",
+      "explanation": "Once the variables are separated as \\(2y\\,dy = 3x^{2}\\,dx\\), the proper way to proceed is to integrate each side with respect to its own variable. This gives \\(\\int 2y\\,dy\\) on the left and \\(\\int 3x^{2}\\,dx\\) on the right, which is option A. Options B, C, and D either change the integrands incorrectly or omit necessary factors, leading to wrong antiderivatives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-99",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Apply initial conditions",
+      "question": "The differential equation \\(\\frac{dy}{dx}=\\frac{y}{x}\\) has the general solution \\(y=Cx\\). Which particular solution satisfies the initial condition \\(y(2)=4\\)?",
+      "options": {
+        "A": "\\(y = 2x\\)",
+        "B": "\\(y = 4x\\)",
+        "C": "\\(y = x\\)",
+        "D": "\\(y = 0\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(y = 2x\\)",
+      "explanation": "Substituting the initial condition into the general solution: \\(4 = C\\times 2\\) gives \\(C = 2\\). Hence the particular solution is \\(y = 2x\\), which is option A. Option B would give \\(y(2)=8\\), option C gives \\(y(2)=2\\), and option D gives \\(y(2)=0\\); none of these satisfy the given condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-100",
+      "learning_unit_id": "LU-01424",
+      "learning_point": "Solve simple applications",
+      "question": "A tank initially contains 100 L of brine with 5 kg of dissolved salt. Fresh water enters at 3 L/min and the well‑mixed solution leaves at the same rate. Let \\(y(t)\\) be the amount of salt (kg) after \\(t\\) minutes. Which expression gives \\(y(t)\\)?",
+      "options": {
+        "A": "\\(y = 5\\,e^{-0.03t}\\)",
+        "B": "\\(y = 5\\,e^{-0.03t} + 3t\\)",
+        "C": "\\(y = (5 - 3t)\\,e^{-0.03t}\\)",
+        "D": "\\(y = 5\\,e^{-0.03t} + 5\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(y = 5\\,e^{-0.03t}\\)",
+      "explanation": "The rate of change of salt is \\(\\frac{dy}{dt}= -\\frac{3}{100}y\\) because the outflow carries salt at concentration \\(y/100\\) kg/L. This separable equation gives \\(\\frac{dy}{y}= -0.03\\,dt\\). Integrating and using \\(y(0)=5\\) yields \\(\\ln y = -0.03t + \\ln 5\\) → \\(y = 5e^{-0.03t}\\). Option A matches this result. Options B, C, and D add extraneous terms that do not satisfy the differential equation or the initial condition.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which of the following first‑order differential equations is homogeneous?",
+      "options": {
+        "A": "dy/dx = (x + y)/(x - y)",
+        "B": "dy/dx = (x^2 + y)/x",
+        "C": "dy/dx = x^2 + y^2",
+        "D": "dy/dx = sin(x) + y"
+      },
+      "correct_option": "A",
+      "answer": "dy/dx = (x + y)/(x - y)",
+      "explanation": "An equation is homogeneous of first order if it can be written as dy/dx = f(y/x) or M(x,y)dx + N(x,y)dy = 0 where M and N are homogeneous functions of the same degree. In option A both numerator and denominator are first‑degree homogeneous expressions, so the right‑hand side depends only on y/x. Options B, C and D contain terms of different degrees or additive non‑homogeneous terms, therefore they are not homogeneous.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the homogeneous equation dy/dx = (x + y)/(x - y), which substitution will convert it into a separable equation?",
+      "options": {
+        "A": "y = v x",
+        "B": "y = v + x",
+        "C": "y = v x^2",
+        "D": "y = v^2 x"
+      },
+      "correct_option": "A",
+      "answer": "y = v x",
+      "explanation": "In a homogeneous first‑order ODE we set y = v x (or v = y/x). This changes dy/dx to v + x dv/dx and the right‑hand side becomes a function of v alone, allowing separation of variables. The other substitutions do not produce a ratio of homogeneous functions and therefore do not lead to a separable form.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "When reducing dy/dx = (x + y)/(x - y) using the substitution y = v x, which of the following statements is a misconception?",
+      "options": {
+        "A": "dy/dx = v + x dv/dx",
+        "B": "After substitution the equation becomes v + x dv/dx = (1 + v)/(1 - v)",
+        "C": "The term x dv/dx can be cancelled directly with (1 - v) on the right‑hand side",
+        "D": "The resulting equation can be rearranged to separate the variables v and x"
+      },
+      "correct_option": "C",
+      "answer": "The term x dv/dx can be cancelled directly with (1 - v) on the right‑hand side",
+      "explanation": "After substitution we have v + x dv/dx = (1 + v)/(1 - v). The term x dv/dx is a product; it cannot be cancelled with the factor (1 - v) that appears only on the right‑hand side. Cancelling them would be algebraically incorrect and prevents proper separation. Statements A, B and D are valid steps in the reduction process.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "What is the implicit general solution of the homogeneous differential equation dy/dx = (x + y)/(x - y)?",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+        "B": "arctan(y/x) + (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+        "C": "ln|y| - (1/2) ln|x| = C",
+        "D": "y = C x"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+      "explanation": "Using y = v x, dy/dx = v + x dv/dx and substituting gives x dv/dx = (1 + v^2)/(1 - v). Separating variables leads to ∫(1 - v)/(1 + v^2) dv = ∫ dx/x, which integrates to arctan v - (1/2) ln(1 + v^2) = ln|x| + C. Re‑substituting v = y/x yields the implicit solution shown in option A. Options B, C and D do not satisfy the original differential equation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Consider the two differential equations:\n1) dy/dx = (2x + 3y)/(5x - y)\n2) dy/dx = (x^2 + y)/x\nWhich statement correctly classifies them?",
+      "options": {
+        "A": "Equation 1 is homogeneous, Equation 2 is not.",
+        "B": "Equation 2 is homogeneous, Equation 1 is not.",
+        "C": "Both equations are homogeneous.",
+        "D": "Neither equation is homogeneous."
+      },
+      "correct_option": "A",
+      "answer": "Equation 1 is homogeneous, Equation 2 is not.",
+      "explanation": "In Equation 1 both numerator and denominator are first‑degree homogeneous expressions, so the right‑hand side depends only on y/x, making it homogeneous. In Equation 2 the numerator contains a term x^2 (degree 2) and a term y (degree 1); the ratio is not a function of y/x alone, so it is not homogeneous. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "In the JEE‑Advanced level problem, the equation dy/dx = (x^2 + y^2)/(x y) is given. Which substitution will correctly reduce it to a separable form?",
+      "options": {
+        "A": "y = v x",
+        "B": "x = u y",
+        "C": "y = v \\sqrt{x}",
+        "D": "y = v x^2"
+      },
+      "correct_option": "A",
+      "answer": "y = v x",
+      "explanation": "The right‑hand side simplifies to (1 + (y/x)^2)/(y/x) = (1 + v^2)/v after setting v = y/x (i.e., y = v x). This expresses dy/dx solely in terms of v, allowing separation of variables. Substitutions B, C, and D do not lead to a ratio that depends only on a single variable and therefore do not make the equation separable, which is why they are not used in competitive exams.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After applying the substitution y = v x to a homogeneous first‑order differential equation, the resulting equation in v and x is:",
+      "options": {
+        "A": "A linear equation in v and x",
+        "B": "A separable equation in v and x",
+        "C": "An exact equation",
+        "D": "A Bernoulli equation"
+      },
+      "correct_option": "B",
+      "answer": "A separable equation in v and x",
+      "explanation": "The substitution y = v x transforms dy/dx into v + x dv/dx. Because the original equation depends only on the ratio y/x, the right‑hand side becomes a function of v alone. Rearranging gives x dv/dx = f(v), which can be written as (1/f(v)) dv = dx/x – a separable form. Hence the correct classification is a separable equation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "The general solution of dy/dx = (y - x)/(y + x) can be written as:",
+      "options": {
+        "A": "arctan(y/x) + (1/2) ln[1 + (y/x)^2] + ln|x| = C",
+        "B": "arctan(y/x) - (1/2) ln[1 + (y/x)^2] - ln|x| = C",
+        "C": "ln|y| + ln|x| = C",
+        "D": "y = C x"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) + (1/2) ln[1 + (y/x)^2] + ln|x| = C",
+      "explanation": "With y = v x, the equation becomes v + x dv/dx = (v - 1)/(v + 1). Simplifying gives x dv/dx = -(v^2 + 1)/(v + 1). Separating variables leads to -∫(v + 1)/(v^2 + 1) dv = ∫ dx/x, which integrates to -½ ln(1 + v^2) - arctan v = ln|x| + C. Multiplying by –1 and rearranging yields arctan v + (1/2) ln(1 + v^2) + ln|x| = C, where v = y/x. Option A matches this implicit solution; the other options do not satisfy the differential equation.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-332-17",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which of the following differential equations is homogeneous of the same degree in the variables x and y?",
+      "options": {
+        "A": "dy/dx = (x + y)/(x^2 - y)",
+        "B": "dy/dx = (2x^2 + 3y)/(x^2 - y^2)",
+        "C": "dy/dx = (x^2 + y^2)/(x y)",
+        "D": "dy/dx = (3x + 2y^2)/x"
+      },
+      "correct_option": "C",
+      "answer": "dy/dx = (x^2 + y^2)/(x y)",
+      "explanation": "A homogeneous first‑order ODE has the right‑hand side expressed as a ratio of two homogeneous functions of the same degree. In option C, both numerator (degree 2) and denominator (degree 2) are of the same degree, so the equation is homogeneous. The other options contain terms of differing degrees, making them non‑homogeneous.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-332-18",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the homogeneous differential equation dy/dx = (x + y)/(x - y), which substitution will convert it into a separable equation?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "A homogeneous equation can be reduced to separable form by setting y = vx (or v = y/x). Substituting v = y/x transforms the given equation into an expression involving only v and x, which can then be separated. The other substitutions do not exploit the homogeneity property.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-19",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "After substituting y = vx in dy/dx = (x + y)/(x - y), which of the following resulting equations is separable?",
+      "options": {
+        "A": "(1 - v)/(1 + v^2) dv = dx/x",
+        "B": "(1 + v)/(1 - v^2) dv = dx/x",
+        "C": "(v - 1)/(v^2 - 1) dv = dx/x",
+        "D": "(1 + v^2)/(1 - v) dv = dx/x"
+      },
+      "correct_option": "A",
+      "answer": "(1 - v)/(1 + v^2) dv = dx/x",
+      "explanation": "With y = vx, we obtain v + x dv/dx = (1+v)/(1‑v). Rearranging gives x dv/dx = (1+v^2)/(1‑v) and hence dv/dx = (1+v^2)/[x(1‑v)]. Multiplying both sides by (1‑v)/(1+v^2) yields the separable form (1‑v)/(1+v^2) dv = dx/x, which is option A. The other options arise from algebraic errors and are not separable.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-20",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Which of the following implicit expressions represents the general solution of the homogeneous differential equation dy/dx = (x + y)/(x - y)?",
+      "options": {
+        "A": "arctan(y/x) - (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+        "B": "arctan(y/x) + (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+        "C": "arctan(y/x) - (1/2) ln[1 - (y/x)^2] = ln|x| + C",
+        "D": "arctan(y/x) = ln|x| + C"
+      },
+      "correct_option": "A",
+      "answer": "arctan(y/x) - (1/2) ln[1 + (y/x)^2] = ln|x| + C",
+      "explanation": "Using the substitution v = y/x, the equation reduces to (1‑v)/(1+v^2) dv = dx/x. Integrating gives ∫(1‑v)/(1+v^2) dv = ∫dx/x → arctan v - (1/2) ln(1+v^2) = ln|x| + C. Re‑substituting v = y/x yields option A. Options B, C, and D contain sign or term errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-21",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "A first‑order differential equation that can be written as dy/dx = f(y/x) is called a:",
+      "options": {
+        "A": "Linear equation",
+        "B": "Separable equation",
+        "C": "Homogeneous equation",
+        "D": "Exact equation"
+      },
+      "correct_option": "C",
+      "answer": "Homogeneous equation",
+      "explanation": "When the right‑hand side depends only on the ratio y/x, the equation is homogeneous of degree zero. This is the defining property of a homogeneous first‑order differential equation. The other choices describe different classes of equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-22",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the homogeneous equation dy/dx = (x^2 + y^2)/(x y), which substitution is most appropriate to make the equation separable?",
+      "options": {
+        "A": "y = v x",
+        "B": "x = v y",
+        "C": "y = v + x",
+        "D": "y = v x^2"
+      },
+      "correct_option": "A",
+      "answer": "y = v x",
+      "explanation": "Because the right‑hand side is a ratio of homogeneous functions of the same degree (both degree 2), setting y = v x (or v = y/x) converts the equation into one involving only v and x, which can then be separated. The other substitutions do not exploit the homogeneity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-23",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "Reducing a homogeneous first‑order differential equation to a separable form primarily involves:",
+      "options": {
+        "A": "Substituting y = v x so that the equation becomes a function of v and x only",
+        "B": "Finding an integrating factor to make the equation exact",
+        "C": "Directly integrating both sides without any substitution",
+        "D": "Applying Laplace transforms to the equation"
+      },
+      "correct_option": "A",
+      "answer": "Substituting y = v x so that the equation becomes a function of v and x only",
+      "explanation": "The hallmark step for homogeneous equations is the substitution y = v x (or v = y/x), which rewrites the ODE in terms of v and x, allowing separation of variables. Integrating factors, direct integration, and Laplace transforms are techniques for other types of equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-24",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Solve the homogeneous differential equation dy/dx = (x + y)/x.",
+      "options": {
+        "A": "y = x ln|x| + C x",
+        "B": "y = x e^{C}",
+        "C": "y = \\ln|x| + C",
+        "D": "y = x^{2} + C"
+      },
+      "correct_option": "A",
+      "answer": "y = x ln|x| + C x",
+      "explanation": "Rewrite the equation as dy/dx = 1 + y/x. Using y = v x gives v + x dv/dx = 1 + v ⇒ x dv/dx = 1 ⇒ dv/dx = 1/x. Integrating gives v = ln|x| + C, so y = x v = x(ln|x| + C) = x ln|x| + C x. Options B, C, and D do not satisfy the original ODE.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 332,
+  "batch_id": "DAY-332-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-332-9",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "Which one of the following differential equations is homogeneous (i.e., can be expressed as a function of y/x only)?",
+      "options": {
+        "A": "dy/dx = (x + y)/(x - y)",
+        "B": "dy/dx = (x^2 + y)/(x y)",
+        "C": "dy/dx = (x^2 + y^2)/(x y)",
+        "D": "dy/dx = (x + y^2)/(x^2)"
+      },
+      "correct_option": "C",
+      "answer": "dy/dx = (x^2 + y^2)/(x y)",
+      "explanation": "For a first‑order equation to be homogeneous, the right‑hand side must be a function of the ratio y/x. In option C, both numerator and denominator are of degree 2, so the expression simplifies to a function of y/x. The other options contain terms of unequal degree, so they are not homogeneous.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-332-10",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the homogeneous differential equation dy/dx = (x + y)/(x - y), which substitution will convert it into a separable equation?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "Because the equation is homogeneous, the substitution v = y/x (or y = vx) reduces the right‑hand side to a function of v alone, making the resulting equation separable. Substitutions B, C, and D do not lead to a separable form for this equation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-332-11",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "The equation dy/dx = (x^2 + y^2)/(x y) can be reduced to a separable form by which substitution?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "Both numerator and denominator are of degree 2, so the equation is homogeneous. Setting v = y/x (y = vx) rewrites dy/dx in terms of v and x, yielding a separable differential equation. The other substitutions do not exploit the homogeneity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-332-12",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "Solve the homogeneous differential equation dy/dx = (x^2 + y^2)/(x y). Which of the following represents the general solution?",
+      "options": {
+        "A": "y^2 = 2 x^2 \\ln|x| + C x^2",
+        "B": "y = x (\\ln|x| + C)",
+        "C": "y^2 = x^2 (\\ln|x| + C)",
+        "D": "y = \\sqrt{2}\\, x \\sqrt{\\ln|x| + C}"
+      },
+      "correct_option": "A",
+      "answer": "y^2 = 2 x^2 \\ln|x| + C x^2",
+      "explanation": "Using v = y/x, we obtain v + x dv/dx = (1+v^2)/v, which leads to v dv = dx/x. Integrating gives (1/2)v^2 = \\ln|x| + C, i.e., (y/x)^2 = 2\\ln|x| + C'. Multiplying by x^2 yields y^2 = 2 x^2 \\ln|x| + C x^2. Options B, C, and D are algebraic manipulations that do not satisfy the integrated relation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-332-13",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Identify homogeneous form",
+      "question": "A first‑order differential equation dy/dx = f(x, y) is called homogeneous if:",
+      "options": {
+        "A": "It can be written as dy/dx = F(y/x) where F is a function of the ratio y/x.",
+        "B": "All terms in the equation have the same total degree in x and y.",
+        "C": "It can be expressed as dy/dx = g(x) + h(y).",
+        "D": "It is linear in y and dy/dx."
+      },
+      "correct_option": "A",
+      "answer": "It can be written as dy/dx = F(y/x) where F is a function of the ratio y/x.",
+      "explanation": "Homogeneity for first‑order equations means the right‑hand side depends only on the ratio y/x (or x/y). Option B describes a different notion (degree of each term) but does not guarantee the RHS is a function of y/x alone. Options C and D describe non‑homogeneous forms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-332-14",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Use suitable substitution",
+      "question": "For the equation dy/dx = (3x + 3y)/(x - y), which substitution will simplify it to a separable form?",
+      "options": {
+        "A": "v = y/x",
+        "B": "v = x/y",
+        "C": "v = y - x",
+        "D": "v = y + x"
+      },
+      "correct_option": "A",
+      "answer": "v = y/x",
+      "explanation": "Both numerator and denominator are first‑degree homogeneous expressions, so the equation is homogeneous. Substituting v = y/x (y = vx) converts the RHS into a function of v alone, making the differential equation separable. The other substitutions do not exploit the homogeneous structure.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-332-15",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Reduce to separable form",
+      "question": "Consider the homogeneous equation dy/dx = (x^2 - y^2)/(2 x y). After the substitution v = y/x, which of the following differential equations in v and x is obtained?",
+      "options": {
+        "A": "x \\frac{dv}{dx} = \\frac{1 - v^2}{2v} - v",
+        "B": "x \\frac{dv}{dx} = \\frac{1 - 3v^2}{2v}",
+        "C": "x \\frac{dv}{dx} = \\frac{v^2 - 1}{2v}",
+        "D": "x \\frac{dv}{dx} = \\frac{1 + v^2}{2v}"
+      },
+      "correct_option": "B",
+      "answer": "x \\frac{dv}{dx} = \\frac{1 - 3v^2}{2v}",
+      "explanation": "With y = vx, dy/dx = v + x dv/dx. Substituting into the given equation gives v + x dv/dx = (1 - v^2)/(2v). Rearranging yields x dv/dx = (1 - v^2)/(2v) - v = (1 - 3v^2)/(2v). Hence option B is correct; the other options miss the subtraction of v.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-332-16",
+      "learning_unit_id": "LU-01425",
+      "learning_point": "Solve the equation",
+      "question": "In a certain population model, the rate of change satisfies dy/dx = (x^2 + y^2)/(x y). What is the general solution describing the relationship between y and x?",
+      "options": {
+        "A": "y^2 = 2 x^2 \\ln|x| + C x^2",
+        "B": "y = x (\\ln|x| + C)",
+        "C": "y^2 = x^2 (\\ln|x| + C)",
+        "D": "y = \\sqrt{2}\\, x \\sqrt{\\ln|x| + C}"
+      },
+      "correct_option": "A",
+      "answer": "y^2 = 2 x^2 \\ln|x| + C x^2",
+      "explanation": "The equation is homogeneous; using v = y/x leads to (1/2)v^2 = \\ln|x| + C, i.e., (y/x)^2 = 2\\ln|x| + C'. Multiplying by x^2 gives y^2 = 2 x^2 \\ln|x| + C x^2, which matches option A. The other forms are not equivalent to the integrated result.",
+      "difficulty": "medium"
+    }
+  ]
+}
