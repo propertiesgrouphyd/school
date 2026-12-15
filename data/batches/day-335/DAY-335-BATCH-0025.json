@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0025",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "System I: x + y ≤ 4, x ≥ 0, y ≥ 0. System II: x + y ≤ 3, x ≥ 0, y ≥ 0. Which statement correctly compares their feasible regions?",
+      "options": {
+        "A": "Both systems have exactly the same feasible region.",
+        "B": "The feasible region of System I is a proper superset of the feasible region of System II.",
+        "C": "The feasible region of System II is a proper superset of the feasible region of System I.",
+        "D": "The feasible regions of the two systems are disjoint."
+      },
+      "correct_option": "B",
+      "answer": "The feasible region of System I is a proper superset of the feasible region of System II.",
+      "explanation": "System I allows all points where x + y ≤ 4, while System II restricts to x + y ≤ 3. Every point satisfying System II also satisfies System I, but System I includes additional points (e.g., (2,2) where x + y = 4). Hence System I's feasible region contains System II's region and is larger, making option B correct. Options A, C and D are false because the regions are not identical, System II is not larger, and they clearly overlap.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A factory produces two types of chairs, A and B. Each A requires 2 hours of cutting and 1 hour of assembly. Each B requires 1 hour of cutting and 2 hours of assembly. The factory has at most 100 cutting‑hour slots and 80 assembly‑hour slots per week. Let x be the number of A chairs and y be the number of B chairs produced. Which set of inequalities correctly represents the constraints?",
+      "options": {
+        "A": "2x + y ≤ 100, x + 2y ≤ 80, x ≥ 0, y ≥ 0",
+        "B": "x + 2y ≤ 100, 2x + y ≤ 80, x ≥ 0, y ≥ 0",
+        "C": "2x + y ≤ 80, x + 2y ≤ 100, x ≥ 0, y ≥ 0",
+        "D": "x + y ≤ 100, 2x + 2y ≤ 80, x ≥ 0, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "2x + y ≤ 100, x + 2y ≤ 80, x ≥ 0, y ≥ 0",
+      "explanation": "Cutting hours: 2 hours per A and 1 hour per B give 2x + y ≤ 100. Assembly hours: 1 hour per A and 2 hours per B give x + 2y ≤ 80. Non‑negativity of production yields x ≥ 0 and y ≥ 0. Option A captures both constraints correctly. Options B and C swap the limits, violating the resource totals, and D incorrectly combines the resources into a single inequality.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "When the inequality 3x + 2y ≤ 12 is plotted on the xy‑plane, which description correctly identifies the feasible region?",
+      "options": {
+        "A": "The region above the line 3x + 2y = 12, including the line.",
+        "B": "The region below the line 3x + 2y = 12, including the line.",
+        "C": "Only the points that lie exactly on the line 3x + 2y = 12.",
+        "D": "The region below the line but not including the line."
+      },
+      "correct_option": "B",
+      "answer": "The region below the line 3x + 2y = 12, including the line.",
+      "explanation": "For an inequality of the form ≤, the feasible region consists of all points that give a value less than or equal to the right‑hand side. Plotting the line 3x + 2y = 12, the side that contains the origin (0,0) satisfies 0 ≤ 12, so the region below (or to the left of) the line, including the line itself, is feasible. Hence option B is correct. Option A describes the opposite side, C restricts to the boundary only, and D excludes the boundary, which contradicts the ≤ sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "In linear programming, a 'feasible inequality' is best defined as:",
+      "options": {
+        "A": "An inequality that is true for every possible value of the variables.",
+        "B": "An inequality that defines the boundary line of the feasible region.",
+        "C": "An inequality that, together with other constraints, determines a set of points satisfying all constraints.",
+        "D": "An inequality that directly maximizes the objective function."
+      },
+      "correct_option": "C",
+      "answer": "An inequality that, together with other constraints, determines a set of points satisfying all constraints.",
+      "explanation": "A feasible inequality is one of the constraints that limits the decision variables. By itself it does not guarantee feasibility; it becomes part of the feasible region only when combined with all other constraints. Option C captures this idea. Option A is too broad, B mentions only the boundary, and D confuses constraints with the objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "In a linear programming model, which statement correctly distinguishes a constraint from an objective function?",
+      "options": {
+        "A": "Constraints are expressed as equations, while the objective function is an inequality.",
+        "B": "Constraints limit the values that decision variables may take; the objective function is the expression to be optimized.",
+        "C": "Constraints must always be linear, whereas objective functions can be non‑linear.",
+        "D": "Constraints are written in terms of profit, while the objective function is written in terms of resources."
+      },
+      "correct_option": "B",
+      "answer": "Constraints limit the values that decision variables may take; the objective function is the expression to be optimized.",
+      "explanation": "In linear programming, constraints are the linear inequalities or equations that restrict the feasible values of the decision variables. The objective function is a separate linear expression that we seek to maximize or minimize. Option B states this distinction accurately. Options A, C, and D contain incorrect statements about the nature of constraints and the objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "The inequality x – 2y ≥ 3 is plotted on the coordinate plane. Which of the following points lies in the feasible region defined by this inequality?",
+      "options": {
+        "A": "(5, 1)",
+        "B": "(2, 0)",
+        "C": "(1, 2)",
+        "D": "(0, 0)"
+      },
+      "correct_option": "A",
+      "answer": "(5, 1)",
+      "explanation": "Substituting each point into x – 2y:\n- (5,1): 5 – 2·1 = 3 ≥ 3 ✔\n- (2,0): 2 – 0 = 2 < 3 ✘\n- (1,2): 1 – 4 = -3 < 3 ✘\n- (0,0): 0 – 0 = 0 < 3 ✘\nOnly (5,1) satisfies the inequality, so option A is correct. The other points violate the ≥ condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "Consider the system of inequalities: x + y ≤ 5, x ≥ 1, y ≥ 2. Which point satisfies all three inequalities?",
+      "options": {
+        "A": "(0, 3)",
+        "B": "(2, 2)",
+        "C": "(3, 3)",
+        "D": "(1, 1)"
+      },
+      "correct_option": "B",
+      "answer": "(2, 2)",
+      "explanation": "Check each point:\n- (0,3): x ≥ 1 fails.\n- (2,2): 2+2=4 ≤5, 2≥1, 2≥2 – all true.\n- (3,3): 3+3=6 >5 fails.\n- (1,1): y ≥ 2 fails.\nThus only (2,2) meets all constraints, making option B correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A farmer has 100 acres to allocate between wheat (w acres) and corn (c acres). Each acre of wheat needs 3 units of water and each acre of corn needs 2 units of water. The farmer has at most 240 units of water available. Which inequality correctly represents the water constraint?",
+      "options": {
+        "A": "3w + 2c ≤ 240",
+        "B": "3w + 2c ≥ 240",
+        "C": "3w – 2c ≤ 240",
+        "D": "w + c ≤ 240"
+      },
+      "correct_option": "A",
+      "answer": "3w + 2c ≤ 240",
+      "explanation": "Water usage is 3 units per wheat acre and 2 units per corn acre. The total water used is 3w + 2c, which must not exceed the available 240 units, giving the inequality 3w + 2c ≤ 240. Option A reflects this. Options B reverses the inequality, C changes the sign of the corn term, and D ignores the differing water requirements.",
+      "difficulty": "medium"
+    }
+  ]
+}

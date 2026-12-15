@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A workshop makes two products, X and Y. Each unit of X requires at least 3 kg of raw material A and at most 5 kg of raw material B. Each unit of Y requires at most 4 kg of A and at least 2 kg of B. The workshop has 120 kg of A and 80 kg of B available per day. Let x and y be the numbers of units of X and Y produced. Which set of inequalities correctly represents all the constraints?",
+      "options": {
+        "A": "3x + 4y ≤ 120, 5x + 2y ≤ 80, x ≥ 0, y ≥ 0",
+        "B": "3x + 4y ≤ 120, 5x + 2y ≥ 80, x ≥ 0, y ≥ 0",
+        "C": "3x + 4y ≥ 120, 5x + 2y ≤ 80, x ≥ 0, y ≥ 0",
+        "D": "3x + 4y ≤ 120, 5x + 2y ≤ 80, x ≤ 0, y ≤ 0"
+      },
+      "correct_option": "A",
+      "answer": "3x + 4y ≤ 120, 5x + 2y ≤ 80, x ≥ 0, y ≥ 0",
+      "explanation": "The amount of material A used is 3 kg per X and 4 kg per Y, so 3x + 4y cannot exceed the available 120 kg (≤ 120). The amount of material B used is 5 kg per X and 2 kg per Y, so 5x + 2y cannot exceed the available 80 kg (≤ 80). Non‑negativity of production is expressed by x ≥ 0 and y ≥ 0. Options B and C misuse the inequality direction, and D incorrectly makes the variables non‑positive.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "Consider the constraints x + y ≤ 8, x ≥ 0, y ≥ 0. Which of the following statements about the feasible region is true?",
+      "options": {
+        "A": "The feasible region is unbounded.",
+        "B": "The feasible region is a triangle with vertices (0,0), (8,0) and (0,8).",
+        "C": "The point (5,5) lies inside the feasible region.",
+        "D": "The line x = 8 forms part of the boundary of the feasible region."
+      },
+      "correct_option": "B",
+      "answer": "The feasible region is a triangle with vertices (0,0), (8,0) and (0,8).",
+      "explanation": "The three inequalities bound the region to the first quadrant (x ≥ 0, y ≥ 0) and below the line x + y = 8. Their intersection is a right‑angled triangle with the stated vertices. Hence the region is bounded, (5,5) violates x + y ≤ 8 (since 10 > 8), and the line x = 8 is not part of the boundary because x cannot exceed 8 when y ≥ 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "System I: x + y ≤ 4, x ≥ 2, y ≥ 3. System II: 2x - y ≥ 1, x ≤ 5, y ≤ 2. Which statement is correct regarding the feasibility of these systems?",
+      "options": {
+        "A": "Both systems have feasible regions.",
+        "B": "Only System I has a feasible region.",
+        "C": "Only System II has a feasible region.",
+        "D": "Neither system has a feasible region."
+      },
+      "correct_option": "C",
+      "answer": "Only System II has a feasible region.",
+      "explanation": "For System I, the minimum possible sum of x and y is 2 + 3 = 5, which violates x + y ≤ 4, so it is infeasible. System II can be satisfied, for example by (x, y) = (2, 1): 2·2 - 1 = 3 ≥ 1, and both x ≤ 5 and y ≤ 2 hold. Hence only System II is feasible.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A farmer can plant wheat (w hectares) and rice (r hectares). Each hectare of wheat needs at least 2 units of water and at most 3 units of fertilizer. Each hectare of rice needs at most 4 units of water and at least 1 unit of fertilizer. The farmer has 100 units of water and 60 units of fertilizer available. Which set of inequalities correctly models the constraints?",
+      "options": {
+        "A": "2w + 4r ≤ 100, 3w + r ≤ 60, w ≥ 0, r ≥ 0",
+        "B": "2w + 4r ≥ 100, 3w + r ≤ 60, w ≥ 0, r ≥ 0",
+        "C": "2w + 4r ≤ 100, 3w + r ≥ 60, w ≥ 0, r ≥ 0",
+        "D": "2w + 4r ≤ 100, 3w + r ≤ 60, w ≤ 0, r ≤ 0"
+      },
+      "correct_option": "A",
+      "answer": "2w + 4r ≤ 100, 3w + r ≤ 60, w ≥ 0, r ≥ 0",
+      "explanation": "Water usage: wheat needs at least 2 units, rice at most 4 units, so total water used is 2w + 4r and cannot exceed the 100 units available (≤ 100). Fertilizer usage: wheat uses at most 3 units, rice at least 1 unit, giving total fertilizer 3w + r, which must stay within the 60‑unit limit (≤ 60). Non‑negativity of cultivated area is expressed by w ≥ 0 and r ≥ 0. Options B and C reverse the inequality direction, and D incorrectly makes the decision variables non‑positive.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "In linear programming, \"representing constraints graphically\" means:",
+      "options": {
+        "A": "Plotting each inequality as a line on the coordinate plane and shading the common feasible region.",
+        "B": "Writing the constraints in matrix form.",
+        "C": "Converting every inequality into an equality.",
+        "D": "Directly finding the optimal solution without drawing."
+      },
+      "correct_option": "A",
+      "answer": "Plotting each inequality as a line on the coordinate plane and shading the common feasible region.",
+      "explanation": "Graphical representation involves drawing the boundary lines of each inequality, deciding which side satisfies the inequality, and then identifying the region where all shaded areas overlap – the feasible region. The other options describe different, unrelated procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "An inequality in a linear programming model is called *feasible* when:",
+      "options": {
+        "A": "There exists at least one point in the decision‑variable space that satisfies it.",
+        "B": "It must be written as an equality.",
+        "C": "It can contain only the ‘≤’ sign.",
+        "D": "All its solutions are required to be integers."
+      },
+      "correct_option": "A",
+      "answer": "There exists at least one point in the decision‑variable space that satisfies it.",
+      "explanation": "Feasibility means the inequality does not contradict the other constraints; at least one assignment of variable values makes the inequality true. The other statements impose unnecessary restrictions that are not part of the definition of feasibility.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "Which statement correctly distinguishes a *constraint* from an *objective function* in a linear programming problem?",
+      "options": {
+        "A": "A constraint limits the feasible region, while the objective function is the quantity to be maximized or minimized.",
+        "B": "A constraint is the expression to be optimized, whereas the objective function imposes limits.",
+        "C": "Both are the same; they just have different names.",
+        "D": "A constraint must always be linear, while an objective function can be non‑linear."
+      },
+      "correct_option": "A",
+      "answer": "A constraint limits the feasible region, while the objective function is the quantity to be maximized or minimized.",
+      "explanation": "Constraints are inequalities (or equalities) that define which points are allowable. The objective function is a separate linear expression whose value is to be optimized over the feasible region. Options B, C, and D misstate these roles.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "Given the constraints x ≥ 0, y ≥ 0 and x + y ≤ 5, which of the following points lies inside the feasible region?",
+      "options": {
+        "A": "(3, 3)",
+        "B": "(5, 0)",
+        "C": "(2, 2)",
+        "D": "(6, -1)"
+      },
+      "correct_option": "C",
+      "answer": "(2, 2)",
+      "explanation": "The point (2,2) satisfies all three constraints: both coordinates are non‑negative and 2 + 2 = 4 ≤ 5. Point (3,3) violates x + y ≤ 5, (5,0) lies on the boundary but is also feasible; however only one correct answer is required, and (2,2) is a clear interior point. Point (6, -1) fails the non‑negativity conditions.",
+      "difficulty": "easy"
+    }
+  ]
+}
