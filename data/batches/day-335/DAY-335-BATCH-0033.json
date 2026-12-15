@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "Consider the original linear programming problem with constraints x ≥ 0, y ≥ 0, and x + y ≤ 8. Which of the following alternative sets of constraints will produce exactly the same feasible region when plotted?",
+      "options": {
+        "A": "x ≥ 0, y ≥ 0, x + y ≤ 8",
+        "B": "x ≥ 0, y ≥ 0, x + y ≤ 10",
+        "C": "x ≥ 0, y ≥ 0, x + y ≥ 8",
+        "D": "x ≥ 0, y ≥ 0, x + y ≤ 8, x ≤ 5"
+      },
+      "correct_option": "A",
+      "answer": "x ≥ 0, y ≥ 0, x + y ≤ 8",
+      "explanation": "Only option A is identical to the original system, so its plotted region coincides exactly with the original feasible region. Options B and C change the boundary, and option D adds an extra restriction, shrinking the region.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "For the system of constraints 2x + y ≤ 10, x ≥ 0, y ≥ 0, which of the following points lies inside the feasible region?",
+      "options": {
+        "A": "(0, 11)",
+        "B": "(3, 4)",
+        "C": "(5, 1)",
+        "D": "(6, 0)"
+      },
+      "correct_option": "B",
+      "answer": "(3, 4)",
+      "explanation": "Plugging (3,4) into 2x + y gives 2·3 + 4 = 10, which satisfies the inequality, and both coordinates are non‑negative. The other points violate either the inequality or the non‑negativity constraints.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "Given the constraints x ≥ 0, y ≥ 0, x + y ≤ 6, and x ≤ 4, which of the following points is a corner (extreme) point of the feasible region?",
+      "options": {
+        "A": "(2, 5)",
+        "B": "(4, 2)",
+        "C": "(3, 3)",
+        "D": "(5, 1)"
+      },
+      "correct_option": "B",
+      "answer": "(4, 2)",
+      "explanation": "The point (4,2) is the intersection of the lines x = 4 and x + y = 6, both of which are active constraints, making it a vertex of the feasible polygon. The other points are either interior or lie outside the region.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Which statement correctly describes a bounded feasible region in a linear programming problem?",
+      "options": {
+        "A": "The feasible region extends infinitely in at least one direction.",
+        "B": "The feasible region is closed and limited in all directions.",
+        "C": "The feasible region contains at least one point where all constraints are equalities.",
+        "D": "The feasible region must include the origin."
+      },
+      "correct_option": "B",
+      "answer": "The feasible region is closed and limited in all directions.",
+      "explanation": "A bounded region is confined within finite limits; it does not stretch to infinity in any direction. Option A describes an unbounded region, C is not sufficient for boundedness, and D is not required.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "In the context of linear programming, 'plotting constraints' refers to:",
+      "options": {
+        "A": "Drawing the objective function line for a given value of the objective.",
+        "B": "Sketching each inequality on the coordinate plane to visualize the region that satisfies it.",
+        "C": "Calculating the slope of each constraint line.",
+        "D": "Determining the optimal solution directly from the constraints."
+      },
+      "correct_option": "B",
+      "answer": "Sketching each inequality on the coordinate plane to visualize the region that satisfies it.",
+      "explanation": "Plotting constraints means drawing the boundary lines of each inequality and shading the side that satisfies the inequality, thereby revealing the feasible region. The other options describe different steps in the LP process.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "A factory can produce two products, A (x units) and B (y units), subject to 3x + 2y ≤ 12, x ≥ 0, y ≥ 0. Which of the following production plans is feasible?",
+      "options": {
+        "A": "(4, 3)",
+        "B": "(2, 5)",
+        "C": "(5, 0)",
+        "D": "(0, 4)"
+      },
+      "correct_option": "D",
+      "answer": "(0, 4)",
+      "explanation": "For (0,4), 3·0 + 2·4 = 8 ≤ 12 and both variables are non‑negative, so the plan satisfies all constraints. The other options violate the inequality 3x + 2y ≤ 12.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "For the constraints x ≥ 0, y ≥ 0, 2x + y ≤ 8, and x + 2y ≤ 8, which point is a corner point of the feasible region?",
+      "options": {
+        "A": "(2, 5)",
+        "B": "(4, 0)",
+        "C": "(3, 3)",
+        "D": "(0, 8)"
+      },
+      "correct_option": "B",
+      "answer": "(4, 0)",
+      "explanation": "(4,0) is the intersection of y = 0 and 2x + y = 8, satisfying all constraints, thus a vertex. (2,5) and (0,8) violate at least one inequality, while (3,3) lies inside the region but is not an intersection of two active constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "A company produces chairs (x) and tables (y) with the constraints x ≥ 0, y ≥ 0, and x - y ≤ 2. Is the feasible region bounded or unbounded?",
+      "options": {
+        "A": "Bounded because both variables have upper limits.",
+        "B": "Unbounded because the constraints do not restrict growth in the positive x‑direction.",
+        "C": "Bounded because the inequality x - y ≤ 2 limits both variables.",
+        "D": "Unbounded because the feasible region includes points with arbitrarily large y."
+      },
+      "correct_option": "D",
+      "answer": "Unbounded because the feasible region includes points with arbitrarily large y.",
+      "explanation": "The constraints allow y to increase without bound while choosing x = y + 2, which always satisfies x - y ≤ 2 and x ≥ 0. Hence the region extends infinitely in the positive y direction, making it unbounded. Option B misidentifies the direction of unboundedness.",
+      "difficulty": "medium"
+    }
+  ]
+}

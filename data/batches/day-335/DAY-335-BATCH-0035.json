@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "Consider the constraints 2x + y \\le 20, x \\ge 0, y \\ge 0. Which of the following points lies outside the feasible region defined by these constraints?",
+      "options": {
+        "A": "(0, 0)",
+        "B": "(5, 10)",
+        "C": "(8, 4)",
+        "D": "(12, 0)"
+      },
+      "correct_option": "D",
+      "answer": "(12, 0)",
+      "explanation": "The point (12,0) gives 2*12 + 0 = 24, which violates the inequality 2x + y \\le 20. All other points satisfy the three constraints, so (12,0) is the only point outside the feasible region.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "For the constraints x + 2y \\le 14, 3x + y \\le 18, x \\ge 0, y \\ge 0, which description correctly identifies the feasible region?",
+      "options": {
+        "A": "An unbounded region extending infinitely to the right.",
+        "B": "A triangle with vertices (0,0), (6,0), (0,7).",
+        "C": "A quadrilateral with vertices (0,0), (6,0), (4.4,4.8), (0,7).",
+        "D": "No feasible region (the constraints are contradictory)."
+      },
+      "correct_option": "C",
+      "answer": "A quadrilateral with vertices (0,0), (6,0), (4.4,4.8), (0,7).",
+      "explanation": "All four constraints are satisfied simultaneously in the region bounded by the axes and the two lines. The intersection of x + 2y = 14 and 3x + y = 18 is (4.4, 4.8). Together with the intercepts (0,0), (6,0) and (0,7) the feasible region is a quadrilateral. Options A and B describe incorrect shapes, and D is false because a region does exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "Given the constraints x \\ge 0, y \\ge 0, x + y \\le 5, and x + 2y \\le 6, which of the following points is NOT a corner (vertex) of the feasible region?",
+      "options": {
+        "A": "(0,5)",
+        "B": "(5,0)",
+        "C": "(4,1)",
+        "D": "(0,3)"
+      },
+      "correct_option": "A",
+      "answer": "(0,5)",
+      "explanation": "The point (0,5) satisfies x + y \\le 5 but violates x + 2y \\le 6 because 0 + 2*5 = 10 > 6, so it is not inside the feasible region and cannot be a corner point. The actual vertices are (0,0), (5,0), (4,1), and (0,3).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "For the system of inequalities x \\ge 0, y \\ge 0, and x - y \\le 2, the feasible region is:",
+      "options": {
+        "A": "Bounded",
+        "B": "Unbounded",
+        "C": "Bounded only in the x‑direction",
+        "D": "Empty (no feasible points)"
+      },
+      "correct_option": "B",
+      "answer": "Unbounded",
+      "explanation": "The constraints allow x and y to increase without bound as long as x - y \\le 2. For example, points (100, 98) satisfy all three inequalities. Hence the region extends infinitely and is unbounded. It is not empty, and it is not bounded in any direction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "Compare the two sets of constraints:\nSet A: x \\ge 0, y \\ge 0, x + y \\le 10\nSet B: x \\ge 0, y \\ge 0, x + y \\le 8\nWhich set yields the larger feasible region?",
+      "options": {
+        "A": "Both sets have the same feasible region.",
+        "B": "Set A has a larger feasible region.",
+        "C": "Set B has a larger feasible region.",
+        "D": "Neither set has a feasible region."
+      },
+      "correct_option": "B",
+      "answer": "Set A has a larger feasible region.",
+      "explanation": "Both sets are bounded by the axes and a line of the form x + y = constant. Since 10 > 8, the line for Set A lies farther from the origin, enclosing a larger triangular region. Therefore Set A's feasible region is larger.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "For the constraints 2x + y \\le 20, x + 3y \\le 30, x \\ge 0, y \\ge 0, which point maximizes the objective function Z = 5x + 4y?",
+      "options": {
+        "A": "(10, 0)",
+        "B": "(0, 10)",
+        "C": "(6, 8)",
+        "D": "(5, 5)"
+      },
+      "correct_option": "C",
+      "answer": "(6, 8)",
+      "explanation": "The feasible region vertices are (0,0), (10,0), (0,10) and the intersection of the two lines: solving 2x + y = 20 and x + 3y = 30 gives (6,8). Evaluating Z: Z(0,0)=0, Z(10,0)=50, Z(0,10)=40, Z(6,8)=5*6+4*8=30+32=62. The maximum value occurs at (6,8).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "For the constraints x \\ge 0, y \\ge 0, and x + y \\le 8, what are the corner points of the feasible region?",
+      "options": {
+        "A": "(0,0), (8,0), (0,8)",
+        "B": "(0,0), (8,0), (0,8), (8,8)",
+        "C": "(0,0), (8,0), (0,8), (4,4)",
+        "D": "(0,0), (8,0), (0,8), (8,8)"
+      },
+      "correct_option": "A",
+      "answer": "(0,0), (8,0), (0,8)",
+      "explanation": "The feasible region is a right‑angled triangle bounded by the axes and the line x + y = 8. Its vertices are where the constraints intersect: (0,0) (intersection of x=0 and y=0), (8,0) (intersection of y=0 and x + y = 8), and (0,8) (intersection of x=0 and x + y = 8). No other points are vertices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Which of the following sets of constraints produces a bounded feasible region?",
+      "options": {
+        "A": "x \\ge 0, y \\ge 0, x - y \\ge 3",
+        "B": "x \\ge 0, y \\ge 0, x + y \\le 5",
+        "C": "x \\ge 0, y \\ge 0, x \\le 4",
+        "D": "x \\ge 0, y \\ge 0, y \\ge 2"
+      },
+      "correct_option": "B",
+      "answer": "x \\ge 0, y \\ge 0, x + y \\le 5",
+      "explanation": "Option B adds the inequality x + y \\le 5, which together with the non‑negative axes confines the region to a triangle, making it bounded. Options A, C, and D each leave the region open in at least one direction, resulting in an unbounded region.",
+      "difficulty": "easy"
+    }
+  ]
+}
