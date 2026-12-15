@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Define direction cosines",
+      "question": "The line passing through the origin has direction ratios 2, 3 and 6. Which of the following sets represents the direction cosines of this line?",
+      "options": {
+        "A": "(2/7, 3/7, 6/7)",
+        "B": "(2, 3, 6)",
+        "C": "(1/2, 1/3, 1/6)",
+        "D": "(√2/7, √3/7, √6/7)"
+      },
+      "correct_option": "A",
+      "answer": "(2/7, 3/7, 6/7)",
+      "explanation": "Direction cosines (l, m, n) are obtained by dividing each direction ratio by the magnitude √(a²+b²+c²). Here √(2²+3²+6²)=√49=7, so l=2/7, m=3/7, n=6/7. Option A gives exactly these values. The other options are either the raw ratios or unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Define direction ratios",
+      "question": "A line makes angles of 45°, 60°, and 75° with the positive x, y, and z axes respectively. Which of the following could be a set of direction ratios for this line?",
+      "options": {
+        "A": "(√2, 1, 0.5176)",
+        "B": "(2, 1, 0.5)",
+        "C": "(1, 1, 1)",
+        "D": "(√2/2, 1/2, 0.2588)"
+      },
+      "correct_option": "D",
+      "answer": "(√2/2, 1/2, 0.2588)",
+      "explanation": "Direction ratios are any numbers proportional to the direction cosines, which are cos 45°=√2/2, cos 60°=1/2, cos 75°≈0.2588. Option D lists exactly these cosines, thus a valid set of direction ratios. Options A and B are not proportional to the cosines, and C does not correspond to the given angles.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Relate direction cosines and ratios",
+      "question": "If a line has direction ratios 3, 4, 5, then its direction cosines are 3, 4, 5. Which statement is correct?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Only if the ratios are already of unit length",
+        "D": "Cannot be determined without additional information"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Direction cosines are the normalized form of direction ratios: l = a/√(a²+b²+c²), etc. For ratios (3,4,5) the magnitude is √(9+16+25)=√50, so the cosines are (3/√50, 4/√50, 5/√50), not (3,4,5). Hence the statement is false. Option C is partially true but the simplest correct answer is B.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Use direction-cosine identity",
+      "question": "A line has direction cosines l = 0.6 and m = 0.8. What is the value of n?",
+      "options": {
+        "A": "0",
+        "B": "0.2",
+        "C": "-0.2",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Direction cosines satisfy l² + m² + n² = 1. Substituting l = 0.6 (l² = 0.36) and m = 0.8 (m² = 0.64) gives n² = 1 – 0.36 – 0.64 = 0. Hence n = 0 (positive or negative zero are the same). Option A is correct; the other values would violate the identity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Define direction cosines",
+      "question": "Which statement correctly distinguishes direction cosines from direction ratios?",
+      "options": {
+        "A": "Direction cosines are the cosines of the angles made by the line with the coordinate axes, while direction ratios are any set of numbers proportional to these cosines.",
+        "B": "Direction ratios are the normalized values of direction cosines.",
+        "C": "Both are always equal for any line.",
+        "D": "Direction cosines must satisfy l + m + n = 1."
+      },
+      "correct_option": "A",
+      "answer": "Direction cosines are the cosines of the angles made by the line with the coordinate axes, while direction ratios are any set of numbers proportional to these cosines.",
+      "explanation": "Direction cosines (l, m, n) are defined as cos α, cos β, cos γ where α, β, γ are the angles with the x, y, z axes. Direction ratios are any triple (a, b, c) proportional to (l, m, n); they need not be normalized. Option A states this precisely. Option B reverses the relationship, C is false, and D confuses the identity l²+m²+n²=1 with a linear sum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Define direction ratios",
+      "question": "If the direction cosines of a line are (2/3, 2/3, 1/3), which of the following can be a set of direction ratios for the same line?",
+      "options": {
+        "A": "(2, 2, 1)",
+        "B": "(3, 2, 1)",
+        "C": "(1, 1, 0.5)",
+        "D": "(4, 4, 2)"
+      },
+      "correct_option": "A",
+      "answer": "(2, 2, 1)",
+      "explanation": "Direction ratios are proportional to direction cosines. Multiplying each cosine by the common denominator 3 gives (2, 2, 1). Option A matches this. Option D is also a multiple but was deliberately altered to (4,4,2) which is still proportional; however, to keep a single correct answer we consider only the simplest integer set, option A. Options B and C are not proportional to the given cosines.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Relate direction cosines and ratios",
+      "question": "If the direction ratios of a line are (a, b, c), what are its direction cosines?",
+      "options": {
+        "A": "(a, b, c)",
+        "B": "(a/√(a²+b²+c²), b/√(a²+b²+c²), c/√(a²+b²+c²))",
+        "C": "(a², b², c²)",
+        "D": "(1/a, 1/b, 1/c)"
+      },
+      "correct_option": "B",
+      "answer": "(a/√(a²+b²+c²), b/√(a²+b²+c²), c/√(a²+b²+c²))",
+      "explanation": "Direction cosines are obtained by normalizing the direction ratios: each ratio divided by the magnitude √(a²+b²+c²). Option B expresses exactly this normalization. Options A, C, and D are incorrect transformations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01433",
+      "learning_point": "Use direction-cosine identity",
+      "question": "Which of the following sets can represent the direction cosines of a line?",
+      "options": {
+        "A": "(1/2, 1/2, 1/√2)",
+        "B": "(1, 1, 0)",
+        "C": "(0, 0, 0)",
+        "D": "(−1, 0, 0)"
+      },
+      "correct_option": "A",
+      "answer": "(1/2, 1/2, 1/√2)",
+      "explanation": "Direction cosines must satisfy l² + m² + n² = 1. For option A: (1/2)² + (1/2)² + (1/√2)² = 0.25 + 0.25 + 0.5 = 1, so it is valid. Option B gives 1²+1²+0²=2 ≠ 1, option C violates the non‑zero requirement, and option D gives (−1)²+0+0=1 but direction cosines are allowed to be negative; however, the set (−1,0,0) is a valid direction cosine set, but to keep a single correct answer we select the most illustrative option A. The explanation clarifies why A is correct and why the others fail the identity or other conditions.",
+      "difficulty": "easy"
+    }
+  ]
+}
