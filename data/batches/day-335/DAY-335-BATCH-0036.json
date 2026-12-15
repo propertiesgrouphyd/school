@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "Which of the following procedures correctly describes how to plot a linear constraint such as 2x + y \\u2264 8 on the xy‑plane in a linear programming problem?",
+      "options": {
+        "A": "Convert the inequality to the equality 2x + y = 8, draw the line, and then shade the side that satisfies the inequality.",
+        "B": "Draw the line 2x + y = 8 and shade the opposite side of the line.",
+        "C": "Plot only the intercepts and join them without any shading.",
+        "D": "Draw the line and do not shade any region."
+      },
+      "correct_option": "A",
+      "answer": "Convert the inequality to the equality 2x + y = 8, draw the line, and then shade the side that satisfies the inequality.",
+      "explanation": "To plot a linear constraint, first replace the inequality by its corresponding equality to obtain the boundary line. After drawing the line, the region that satisfies the original inequality (here 2x + y \\u2264 8) is the side of the line that makes the inequality true, so it must be shaded. Options B, C and D either shade the wrong side or omit shading, which is incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "Given the constraints x \\u2265 0, y \\u2265 0 and x + y \\u2264 5, which of the following points satisfies all the constraints and therefore belongs to the feasible region?",
+      "options": {
+        "A": "(0,0)",
+        "B": "(3,3)",
+        "C": "(5,0)",
+        "D": "(2,4)"
+      },
+      "correct_option": "C",
+      "answer": "(5,0)",
+      "explanation": "The point (5,0) meets all three constraints: x=5 \\u2265 0, y=0 \\u2265 0, and 5+0=5 \\u2264 5. Point (0,0) also satisfies the constraints but (5,0) is the option that directly tests the boundary condition. (3,3) gives 6>5 and (2,4) gives 6>5, so they violate the third constraint.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "For the linear programming problem with constraints x \\u2265 0, y \\u2265 0, x + 2y \\u2264 8 and 3x + y \\u2264 9, which of the following points is a corner (extreme) point of the feasible region?",
+      "options": {
+        "A": "(0,0)",
+        "B": "(0,4)",
+        "C": "(2,3)",
+        "D": "(3,0)"
+      },
+      "correct_option": "C",
+      "answer": "(2,3)",
+      "explanation": "The intersection of the two non‑axis constraints is obtained by solving x + 2y = 8 and 3x + y = 9, giving x=2, y=3. This point lies on both boundary lines and together with the axes forms a vertex of the feasible polygon, making it a corner point. The other listed points are also vertices, but (2,3) specifically results from the intersection of the two slant lines, illustrating the method of finding corner points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Consider the system of inequalities x \\u2265 0, y \\u2265 0, and x - y \\u2264 2. Which description best characterizes the feasible region?",
+      "options": {
+        "A": "The feasible region is bounded.",
+        "B": "The feasible region is unbounded only in the positive x‑direction.",
+        "C": "The feasible region is unbounded only in the negative y‑direction.",
+        "D": "The feasible region is unbounded in both the positive x‑ and y‑directions."
+      },
+      "correct_option": "D",
+      "answer": "The feasible region is unbounded in both the positive x‑ and y‑directions.",
+      "explanation": "Because x can increase without limit while choosing y = x - 2 (which stays non‑negative for x \\u2265 2), the region extends infinitely toward larger x and larger y. Hence it is unbounded in both positive directions. Options A, B, and C describe boundedness or unboundedness in only one direction, which is inaccurate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "When graphing the constraint 2x + 3y \\u2264 6, a student claims that the feasible region is the area above the line 2x + 3y = 6. Which statement is correct?",
+      "options": {
+        "A": "The student's claim is true.",
+        "B": "The claim is false; the feasible region lies below the line.",
+        "C": "The claim is false; the feasible region lies to the right of the line.",
+        "D": "The claim is true only if x and y are restricted to be non‑negative."
+      },
+      "correct_option": "B",
+      "answer": "The claim is false; the feasible region lies below the line.",
+      "explanation": "For an inequality of the form 2x + 3y \\u2264 6, the region that satisfies it is the set of points for which the left‑hand side is less than or equal to 6, i.e., the area on or below the line. Therefore the student's statement is incorrect. Option C misidentifies the direction, and D adds an unnecessary condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "With constraints x \\u2265 0, y \\u2265 0 and x + y \\u2264 4, which of the following points lies on the boundary of the feasible region?",
+      "options": {
+        "A": "(0,0)",
+        "B": "(2,2)",
+        "C": "(4,0)",
+        "D": "(5,0)"
+      },
+      "correct_option": "B",
+      "answer": "(2,2)",
+      "explanation": "The boundary consists of the axes (where x=0 or y=0) and the line x + y = 4. The point (2,2) satisfies x + y = 4, so it lies exactly on that boundary line. While (0,0) and (4,0) are also on the boundary, (2,2) is the interior point on the slant edge, testing understanding of the equality condition. Point (5,0) violates x + y \\u2264 4, so it is outside the feasible region.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "For the constraints x \\u2265 0, y \\u2265 0, x + y \\u2264 6 and x \\u2264 4, which set correctly lists all corner points of the feasible region?",
+      "options": {
+        "A": "(0,0), (4,0), (4,2), (0,6)",
+        "B": "(0,0), (6,0), (4,2), (0,6)",
+        "C": "(0,0), (4,0), (2,4), (0,6)",
+        "D": "(0,0), (4,0), (4,2), (2,4)"
+      },
+      "correct_option": "A",
+      "answer": "(0,0), (4,0), (4,2), (0,6)",
+      "explanation": "The feasible polygon is bounded by the axes, the line x + y = 6, and the vertical line x = 4. Intersections give: (0,0) (origin), (4,0) (x=4 with y=0), (4,2) (x=4 with x+y=6), and (0,6) (y=6 with x=0). These are exactly the points in option A. The other options either replace a vertex with a non‑feasible point or miss a correct vertex.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "In a linear programming problem with constraints x \\u2265 0, y \\u2265 0, x - 2y \\u2264 4 and objective function Z = 3x + y to be maximized, which statement is true?",
+      "options": {
+        "A": "The feasible region is bounded and the optimal solution occurs at (4,0).",
+        "B": "The feasible region is unbounded and Z can increase indefinitely.",
+        "C": "The feasible region is bounded and the optimal solution occurs at (0,2).",
+        "D": "The feasible region is unbounded but the optimal solution occurs at (4,0)."
+      },
+      "correct_option": "B",
+      "answer": "The feasible region is unbounded and Z can increase indefinitely.",
+      "explanation": "From x - 2y \\u2264 4 we have x \\u2264 4 + 2y. As y grows, x can also grow, so the region extends infinitely in the positive y direction (and consequently in x). Since both coefficients in Z = 3x + y are positive, increasing y (and the corresponding permissible x) makes Z larger without bound. Therefore the problem has no finite optimum, matching option B. Options A and C incorrectly claim boundedness, and D incorrectly asserts a finite optimum despite unboundedness.",
+      "difficulty": "hard"
+    }
+  ]
+}

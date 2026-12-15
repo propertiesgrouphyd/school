@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-335-1",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In a linear programming problem, what is the objective function?",
+      "options": {
+        "A": "A linear expression representing the quantity to be maximized or minimized subject to constraints.",
+        "B": "The set of all feasible solutions that satisfy the constraints.",
+        "C": "The graphical representation of the constraints on a coordinate plane.",
+        "D": "The point where two constraint lines intersect."
+      },
+      "correct_option": "A",
+      "answer": "A linear expression representing the quantity to be maximized or minimized subject to constraints.",
+      "explanation": "The objective function is the linear expression (e.g., Z = 3x + 4y) whose value we want to maximize or minimize while respecting the constraints. Options B, C, and D describe other elements of a linear programming problem, not the objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-335-2",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the linear program Maximise Z = 3x + 4y subject to x ≥ 0, y ≥ 0 and x + y ≤ 5, which corner point gives the maximum value of Z?",
+      "options": {
+        "A": "(0, 0)",
+        "B": "(5, 0)",
+        "C": "(0, 5)",
+        "D": "(2.5, 2.5)"
+      },
+      "correct_option": "C",
+      "answer": "(0, 5)",
+      "explanation": "The feasible region is a right‑triangle with corner points (0,0), (5,0) and (0,5). Evaluating Z: at (0,0) Z=0; at (5,0) Z=15; at (0,5) Z=20. The largest value is 20 at (0,5). Option D is not a corner point of the region.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-335-3",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "Which statement correctly distinguishes the optimum value from the optimal point in a linear programming problem?",
+      "options": {
+        "A": "The optimum value is the set of all feasible solutions; the optimal point is the objective function.",
+        "B": "The optimum value is the maximum or minimum numerical value of the objective function; the optimal point is the coordinate(s) where this value occurs.",
+        "C": "The optimum value is the slope of the objective function; the optimal point is the intersection of constraints.",
+        "D": "The optimum value and the optimal point are two names for the same concept."
+      },
+      "correct_option": "B",
+      "answer": "The optimum value is the maximum or minimum numerical value of the objective function; the optimal point is the coordinate(s) where this value occurs.",
+      "explanation": "In linear programming, the optimum (or optimal) value refers to the best achievable value of the objective function (e.g., Z = 10). The optimal point (or points) are the values of the decision variables (e.g., (x, y) = (2,2)) that yield this value. Options A, C, and D are incorrect definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-335-4",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "Apply the corner‑point method to find the maximum value of Z = 2x + 3y subject to x + y ≤ 4, x ≤ 2, y ≤ 3, x ≥ 0, y ≥ 0. What is the optimum value of Z?",
+      "options": {
+        "A": "4",
+        "B": "9",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "C",
+      "answer": "10",
+      "explanation": "The feasible region’s corner points are (0,0), (2,0), (0,3) and (2,2) (from x=2 and x+y=4). Evaluating Z: 0, 4, 9, and 2·2+3·2 = 10 respectively. The largest value is 10 at (2,2). Hence the optimum value is 10.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-335-5",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "A factory makes chairs and tables. Profit per chair is $20 and profit per table is $30. If x denotes the number of chairs and y the number of tables produced, which expression correctly represents the objective function to maximise total profit?",
+      "options": {
+        "A": "P = 20x + 30y",
+        "B": "P = 20x - 30y",
+        "C": "P = 30x + 20y",
+        "D": "P = 20 + 30(x + y)"
+      },
+      "correct_option": "A",
+      "answer": "P = 20x + 30y",
+      "explanation": "Total profit equals profit per unit multiplied by the number of units. Hence profit = 20·(chairs) + 30·(tables) = 20x + 30y. Options B, C, and D either change signs or incorrectly combine constants.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-335-6",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "Consider the LP problem Maximise Z = 5x + 2y with constraints x ≥ 0, y ≥ 0, 2x + y ≤ 8 and x + 3y ≤ 9. What is the value of Z at the corner point (2,4)?",
+      "options": {
+        "A": "14",
+        "B": "16",
+        "C": "18",
+        "D": "20"
+      },
+      "correct_option": "C",
+      "answer": "18",
+      "explanation": "Substituting (x, y) = (2, 4) into Z gives Z = 5·2 + 2·4 = 10 + 8 = 18. The other options are results of incorrect arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-335-7",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "Which of the following statements reflects a common misconception about the location of the optimum in a linear programming problem?",
+      "options": {
+        "A": "If the objective function is parallel to a constraint line, the optimum can occur at any point on that edge.",
+        "B": "The optimum value always occurs at a corner point of the feasible region.",
+        "C": "When two corner points give the same optimum value, both are optimal solutions.",
+        "D": "A bounded feasible region is required for an optimum to exist."
+      },
+      "correct_option": "B",
+      "answer": "The optimum value always occurs at a corner point of the feasible region.",
+      "explanation": "While an optimum is found at a corner point, it is possible for multiple optimal solutions to exist along an entire edge when the objective function is parallel to a constraint. Therefore, stating that the optimum *always* occurs at a single corner point is a misconception. Option A is actually true, C is true, and D is a correct requirement for a finite optimum.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-335-8",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "What is the first step when applying the corner‑point method to solve a linear programming problem?",
+      "options": {
+        "A": "Plot the constraints to obtain the feasible region.",
+        "B": "Identify the corner points of the feasible region.",
+        "C": "Evaluate the objective function at each corner point.",
+        "D": "Write the objective function in standard form."
+      },
+      "correct_option": "A",
+      "answer": "Plot the constraints to obtain the feasible region.",
+      "explanation": "The corner‑point method begins by graphically representing each constraint, which yields the feasible region. Once the region is drawn, the corner points can be identified, then the objective function is evaluated. Options B, C, and D are subsequent steps, not the initial one.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0037",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "When solving a linear programming problem graphically, which of the following is the first step?",
+      "options": {
+        "A": "Plot the objective function",
+        "B": "Plot the constraints",
+        "C": "Identify the corner points",
+        "D": "Calculate the objective function value at each corner point"
+      },
+      "correct_option": "B",
+      "answer": "Plot the constraints",
+      "explanation": "The graphical method starts by drawing all the constraint lines on the xy‑plane. The feasible region is obtained only after the constraints are plotted. The objective function is drawn later to locate the optimum. Hence option B is correct; the other steps come after plotting the constraints.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "For the constraints x ≥ 0, y ≥ 0 and x + y ≤ 3, the feasible region is:",
+      "options": {
+        "A": "An unbounded region extending infinitely to the right",
+        "B": "A bounded triangular region",
+        "C": "An empty set",
+        "D": "A line segment on the line x + y = 3"
+      },
+      "correct_option": "B",
+      "answer": "A bounded triangular region",
+      "explanation": "The three constraints restrict the points to the first quadrant (x ≥ 0, y ≥ 0) and below the line x + y = 3. Their intersection forms a triangle with vertices (0,0), (3,0) and (0,3). Hence the feasible region is a bounded triangle. The other options describe regions that do not satisfy all three constraints.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "In a linear programming problem, a corner point (or extreme point) of the feasible region is:",
+      "options": {
+        "A": "A point where two constraint lines intersect",
+        "B": "A point where the objective function attains its maximum value",
+        "C": "A point that lies only on the coordinate axes",
+        "D": "The midpoint of a line segment joining two feasible points"
+      },
+      "correct_option": "A",
+      "answer": "A point where two constraint lines intersect",
+      "explanation": "Corner points occur at the intersection of two (or more) boundary lines of the constraints. These points are candidates for the optimum. Options B, C and D describe unrelated concepts; the optimum may occur at a corner point but not every corner point gives the maximum, and corner points need not lie on axes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Consider the system of inequalities: x ≥ 0, y ≥ 0, and x - y ≥ 2. Which statement correctly describes the feasible region?",
+      "options": {
+        "A": "The feasible region is bounded",
+        "B": "The feasible region is unbounded",
+        "C": "The feasible region is empty",
+        "D": "The feasible region consists of a single point"
+      },
+      "correct_option": "B",
+      "answer": "The feasible region is unbounded",
+      "explanation": "The constraints allow x and y to increase indefinitely while maintaining x - y ≥ 2 (e.g., (10,5), (100,95) are feasible). Hence the region extends infinitely and is unbounded. It is not empty nor a single point, and boundedness would require an upper limit on both variables.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "One of the constraints of a linear programming problem is 2x + y ≤ 8. Which equation represents the line that forms the boundary of this constraint?",
+      "options": {
+        "A": "y = 8 - 2x",
+        "B": "y = 2x - 8",
+        "C": "y = 8 + 2x",
+        "D": "y = -2x - 8"
+      },
+      "correct_option": "A",
+      "answer": "y = 8 - 2x",
+      "explanation": "To obtain the boundary line, replace the inequality sign with an equality: 2x + y = 8. Solving for y gives y = 8 - 2x, which is option A. The other options correspond to different rearrangements and do not represent the correct boundary.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "A factory makes chairs (x) and tables (y). The constraints are:\n1) 3x + 2y ≤ 60 (labour hours)\n2) x + y ≤ 25 (machine hours)\n3) x ≥ 0, y ≥ 0.\nWhich of the following production plans is feasible?",
+      "options": {
+        "A": "(10, 10)",
+        "B": "(20, 10)",
+        "C": "(15, 15)",
+        "D": "(30, 0)"
+      },
+      "correct_option": "A",
+      "answer": "(10, 10)",
+      "explanation": "Check each option against the constraints:\n- (10,10): 3·10+2·10=50 ≤60 and 10+10=20 ≤25 → feasible.\n- (20,10): 3·20+2·10=80 >60 → violates labour constraint.\n- (15,15): 3·15+2·15=75 >60 → violates labour constraint.\n- (30,0): 3·30=90 >60 → violates labour constraint.\nThus only option A satisfies all constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "Which statement about corner (extreme) points in the feasible region of a linear programming problem is correct?",
+      "options": {
+        "A": "Corner points occur only at the intersection of constraint lines with the coordinate axes.",
+        "B": "Corner points can occur at the intersection of any two constraint lines, even if neither line meets an axis.",
+        "C": "Every point inside the feasible region is a corner point.",
+        "D": "Corner points are the points where the objective function value is zero."
+      },
+      "correct_option": "B",
+      "answer": "Corner points can occur at the intersection of any two constraint lines, even if neither line meets an axis.",
+      "explanation": "A corner point is formed wherever two boundary lines intersect, regardless of whether they touch the axes. Options A, C, and D describe incorrect ideas: corner points are not limited to axes, interior points are not corners, and the objective function value being zero is unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Given the constraints x ≥ 0, y ≥ 0, and x - y ≤ 2, what can be concluded about the feasible region?",
+      "options": {
+        "A": "It is bounded because both variables are restricted to be non‑negative.",
+        "B": "It is unbounded because the inequality x - y ≤ 2 does not limit growth in the positive y‑direction.",
+        "C": "It is empty; no point satisfies all three constraints.",
+        "D": "It consists of a single point where all three constraints intersect."
+      },
+      "correct_option": "B",
+      "answer": "It is unbounded because the inequality x - y ≤ 2 does not limit growth in the positive y‑direction.",
+      "explanation": "The constraints allow y to increase without bound while x can be chosen as y + 2 (or larger) to satisfy x - y ≤ 2 and x ≥ 0. Hence the region extends infinitely upward, making it unbounded. Option A is false because non‑negativity alone does not bound the region; option C is false because many points (e.g., (2,0), (5,3)) satisfy all constraints; option D is false because the intersection of the three lines is not a single point.",
+      "difficulty": "medium"
+    }
+  ]
+}
