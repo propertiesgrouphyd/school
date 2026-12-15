@@ -1,0 +1,78 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements about skew lines in three‑dimensional space is incorrect?",
+      "options": {
+        "A": "Skew lines are non‑parallel and do not intersect.",
+        "B": "The shortest distance between skew lines is measured along a line perpendicular to both.",
+        "C": "Skew lines lie in the same plane.",
+        "D": "Skew lines can be represented by two distinct parametric equations."
+      },
+      "correct_option": "C",
+      "answer": "Skew lines lie in the same plane.",
+      "explanation": "Skew lines are defined as lines that are neither parallel nor intersecting; consequently they cannot lie in a single plane. Options A, B and D correctly describe properties of skew lines, while option C is false because coplanar non‑parallel lines would intersect. Hence C is the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Find the shortest distance between the skew lines\nL₁: (x‑1)/2 = (y+1)/‑1 = (z‑3)/3\nL₂: (x+2)/1 = (y‑2)/2 = (z+1)/‑2.\nChoose the correct value.",
+      "options": {
+        "A": "13 / (3√10)",
+        "B": "√13 / 3",
+        "C": "13 / √90",
+        "D": "√90 / 13"
+      },
+      "correct_option": "A",
+      "answer": "13 / (3√10)",
+      "explanation": "For lines L₁: r = (1,‑1,3) + t(2,‑1,3) and L₂: r = (‑2,2,‑1) + s(1,2,‑2), the direction vectors are b₁ = ⟨2,‑1,3⟩ and b₂ = ⟨1,2,‑2⟩. Their cross product is b₁×b₂ = ⟨‑4,7,5⟩ with magnitude |b₁×b₂| = √90 = 3√10. The vector joining points P₁(1,‑1,3) and P₂(‑2,2,‑1) is a₂‑a₁ = ⟨‑3,3,‑4⟩. The scalar triple product |(a₂‑a₁)·(b₁×b₂)| = |13|. Hence distance = 13 / (3√10). Option A matches this value. The other options are algebraic variations that are not equal to the correct expression.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "For the skew lines\nL₁: r = (1,0,2) + λ(2,1,‑1)\nL₂: r = (3,‑1,0) + μ(‑1,2,3),\nwhich formula correctly gives the distance between them?",
+      "options": {
+        "A": "Distance = |(a₂‑a₁)·(b₁×b₂)| ÷ |b₁×b₂|",
+        "B": "Distance = |(a₂‑a₁)·(b₁+b₂)| ÷ |b₁×b₂|",
+        "C": "Distance = |(a₂‑a₁)·(b₁×b₂)| ÷ |b₁+b₂|",
+        "D": "Distance = |(a₂‑a₁)·(b₁×b₂)| (no denominator)"
+      },
+      "correct_option": "A",
+      "answer": "Distance = |(a₂‑a₁)·(b₁×b₂)| ÷ |b₁×b₂|",
+      "explanation": "The vector method for the shortest distance between two skew lines uses the magnitude of the scalar triple product of the connecting vector (a₂‑a₁) with the cross product of the direction vectors, divided by the magnitude of that cross product. Option A states exactly this formula. Options B and C misuse the denominator or replace the cross product with a sum, and option D omits the necessary division, leading to an incorrect result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Lines\nL₁: (x‑2)/3 = (y+1)/‑2 = z/1\nL₂: (x‑5)/6 = (y+2)/‑4 = z/2\nare:",
+      "options": {
+        "A": "Intersecting, so the shortest distance is zero.",
+        "B": "Parallel and coincident, so the shortest distance is zero.",
+        "C": "Parallel but distinct, so the shortest distance is non‑zero.",
+        "D": "Skew, so the shortest distance is measured along a common perpendicular."
+      },
+      "correct_option": "C",
+      "answer": "Parallel but distinct, so the shortest distance is non‑zero.",
+      "explanation": "The direction ratios of L₁ are (3,‑2,1) and those of L₂ are (6,‑4,2), which are proportional (L₂’s ratios are twice those of L₁). Hence the lines are parallel. Substituting a point from L₁, e.g., (2,‑1,0), into L₂’s parametric form shows it does not satisfy L₂, so the lines are not coincident. Therefore they are distinct parallel lines and the shortest distance between them is a positive value, not zero. Options A and B incorrectly claim intersection or coincidence, while D describes skew lines, which is not the case here.",
+      "difficulty": "hard"
+    }
+  ]
+}

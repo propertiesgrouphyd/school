@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements correctly describes skew lines in three‑dimensional space?",
+      "options": {
+        "A": "Lines that intersect at a point but are not in the same plane.",
+        "B": "Lines that are parallel and lie in the same plane.",
+        "C": "Lines that do not intersect and are not parallel, existing in different planes.",
+        "D": "Lines that intersect and are perpendicular to each other."
+      },
+      "correct_option": "C",
+      "answer": "Lines that do not intersect and are not parallel, existing in different planes.",
+      "explanation": "Skew lines are non‑parallel lines that never meet; they lie in different planes. Option C captures this definition. Option A describes intersecting lines, B describes parallel coplanar lines, and D describes intersecting perpendicular lines, none of which are skew.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Find the shortest distance between the skew lines L1: r = (1,2,3) + λ(2,‑1,1) and L2: r = (4,0,1) + μ(1,2,‑1).",
+      "options": {
+        "A": "19/√35",
+        "B": "√35/19",
+        "C": "5/√35",
+        "D": "19/5"
+      },
+      "correct_option": "A",
+      "answer": "19/√35",
+      "explanation": "For skew lines, distance d = |(P2‑P1)·(d1×d2)| / |d1×d2|. Here P2‑P1 = (3,‑2,‑2), d1 = (2,‑1,1), d2 = (1,2,‑1). d1×d2 = (‑1,3,5) with magnitude √35. Dot product = –19, absolute value 19. Hence d = 19/√35. Option A is correct; the other options are algebraic rearrangements that do not equal the computed distance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which vector expression gives the shortest distance d between two skew lines with points P1, P2 and direction vectors d1, d2?",
+      "options": {
+        "A": "d = |(P2‑P1)·(d1×d2)| / |d1×d2|",
+        "B": "d = |(P2‑P1)·(d1+d2)| / |d1+d2|",
+        "C": "d = |(P2‑P1)×(d1×d2)| / |d1×d2|",
+        "D": "d = |(d1·d2)| / |P2‑P1|"
+      },
+      "correct_option": "A",
+      "answer": "d = |(P2‑P1)·(d1×d2)| / |d1×d2|",
+      "explanation": "The standard formula for the shortest distance between skew lines uses the scalar triple product: the absolute value of (P2‑P1)·(d1×d2) divided by the magnitude of d1×d2. Option A states this formula exactly. Options B, C, and D are incorrect manipulations that do not yield the distance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Lines L1: (x‑1)/2 = (y+3)/‑1 = (z‑4)/1 and L2: (x‑5)/4 = (y+1)/‑2 = (z‑2)/2 are ...",
+      "options": {
+        "A": "Intersecting",
+        "B": "Parallel (distinct)",
+        "C": "Skew",
+        "D": "Coincident"
+      },
+      "correct_option": "B",
+      "answer": "Parallel (distinct)",
+      "explanation": "Both lines have direction vectors (2,‑1,1) and (4,‑2,2) which are scalar multiples, so they are parallel. The vector between points (4,2,‑2) is not a multiple of the direction vector, so the lines do not meet; they are distinct parallel lines. Hence option B is correct. Options A and C would require non‑parallel directions, and D would require the lines to share a point, which they do not.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Consider L1 passing through (0,0,0) with direction (1,2,3) and L2 passing through (1,0,0) with direction (2,‑1,1). Which description is correct?",
+      "options": {
+        "A": "The lines intersect",
+        "B": "The lines are parallel",
+        "C": "The lines are skew",
+        "D": "The lines are coincident"
+      },
+      "correct_option": "C",
+      "answer": "The lines are skew",
+      "explanation": "The direction vectors are not scalar multiples, so the lines are not parallel. Solving λ(1,2,3) = (1,0,0)+μ(2,‑1,1) leads to inconsistent equations, showing no common point. Therefore the lines are non‑parallel and non‑intersecting, i.e., skew. Option C is correct; the other options describe situations that do not occur here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "What is the shortest distance between the skew lines L1: r = (2,‑1,0) + λ(1,2,‑1) and L2: r = (3,1,4) + μ(2,‑1,3)?",
+      "options": {
+        "A": "5/√3",
+        "B": "√3/5",
+        "C": "5√3/3",
+        "D": "3/5√3"
+      },
+      "correct_option": "A",
+      "answer": "5/√3",
+      "explanation": "Direction vectors a=(1,2,‑1), b=(2,‑1,3). a×b = (5,‑5,‑5) with magnitude 5√3. Vector between points P2‑P1 = (1,2,4). Dot product (P2‑P1)·(a×b)=‑25, absolute value 25. Distance = 25/(5√3)=5/√3. Option A matches this value. Options B, C, D are algebraic variations that are not equal to the computed distance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "True or false: The shortest distance between two skew lines equals the magnitude of the cross product of their direction vectors.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined",
+        "D": "Depends on the lines"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "The cross product of the direction vectors gives a vector perpendicular to both lines, but its magnitude alone does not represent the distance. The distance involves the scalar triple product with a vector joining points on the lines, as in |(P2‑P1)·(d1×d2)|/|d1×d2|. Hence the statement is false. Option B is correct; the other choices misinterpret the formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Line L1 passes through (1,0,2) with direction (3,‑2,1) and line L2 passes through (2,1,3) with direction (6,‑4,2). What is the relationship between the two lines?",
+      "options": {
+        "A": "Intersecting",
+        "B": "Parallel (distinct)",
+        "C": "Skew",
+        "D": "Coincident"
+      },
+      "correct_option": "B",
+      "answer": "Parallel (distinct)",
+      "explanation": "Direction vectors are proportional: (6,‑4,2)=2·(3,‑2,1), so the lines are parallel. The vector between the given points is (1,1,1), which is not a multiple of the direction vector, so the lines do not meet; they are distinct parallel lines. Therefore option B is correct. Options A and C would require non‑parallel directions, and D would require the lines to share a point, which they do not.",
+      "difficulty": "medium"
+    }
+  ]
+}

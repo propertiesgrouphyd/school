@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0062",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements correctly describes skew lines in three‑dimensional space?",
+      "options": {
+        "A": "Lines that are not parallel and do not intersect, and are not in the same plane.",
+        "B": "Lines that intersect at a point.",
+        "C": "Lines that are parallel and lie in the same plane.",
+        "D": "Lines that lie in the same plane but do not intersect."
+      },
+      "correct_option": "A",
+      "answer": "Lines that are not parallel and do not intersect, and are not in the same plane.",
+      "explanation": "Skew lines are lines that are neither parallel nor intersecting because they do not lie in a common plane. Option A states exactly this. Options B and C describe intersecting and parallel lines respectively, while D describes coplanar non‑intersecting lines, which are not skew.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Line L1: (x-1)/1 = (y-2)/0 = (z-3)/2 and Line L2: (x-4)/0 = (y-0)/1 = (z-1)/-1 are skew. What is the shortest distance between them?",
+      "options": {
+        "A": "(5√6)/3",
+        "B": "(√6)/2",
+        "C": "10/√6",
+        "D": "√3"
+      },
+      "correct_option": "A",
+      "answer": "(5√6)/3",
+      "explanation": "For skew lines, distance = |(a2‑a1)·(d1×d2)| / |d1×d2|. Here a1=(1,2,3), d1=(1,0,2); a2=(4,0,1), d2=(0,1,-1). d1×d2 = (-2,1,1), |d1×d2|=√6. a2‑a1=(3,-2,-2). Dot product = -10, absolute =10. Distance = 10/√6 = (5√6)/3. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Using vector methods, find the shortest distance between the skew lines L1: r = (2, -1, 0) + λ(3, 2, 1) and L2: r = (1, 1, 1) + μ(1, -1, 2).",
+      "options": {
+        "A": "(4√3)/3",
+        "B": "(2√3)/3",
+        "C": "√3",
+        "D": "6/√3"
+      },
+      "correct_option": "A",
+      "answer": "(4√3)/3",
+      "explanation": "Let a1=(2,-1,0), d1=(3,2,1); a2=(1,1,1), d2=(1,-1,2). d1×d2 = (5,-5,-5), |d1×d2| = 5√3. a2‑a1 = (-1,2,1). |(a2‑a1)·(d1×d2)| = |(-1)·5 + 2·(-5) + 1·(-5)| = 20. Distance = 20/(5√3)=4/√3 = (4√3)/3. Option A matches.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Line p passes through (1,2,3) with direction vector (2,0,1). Line q passes through (4,5,6) with direction vector (4,0,2). Which case best describes the pair of lines?",
+      "options": {
+        "A": "Intersecting",
+        "B": "Parallel",
+        "C": "Skew",
+        "D": "Coincident"
+      },
+      "correct_option": "B",
+      "answer": "Parallel",
+      "explanation": "Direction vectors (2,0,1) and (4,0,2) are scalar multiples, so the lines are parallel. Since the points (1,2,3) and (4,5,6) are not on the same line, they are distinct parallel lines, not coincident. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Statement: \"All non‑parallel lines in space are skew.\" Choose the correct evaluation of this statement.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined",
+        "D": "Both A and B"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Non‑parallel lines can either be skew or intersect. If they intersect, they are not skew. Therefore the statement is false. Option B correctly identifies the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Which vector operation is essential to compute the shortest distance between two skew lines?",
+      "options": {
+        "A": "Dot product of the direction vectors",
+        "B": "Cross product of the direction vectors",
+        "C": "Sum of the direction vectors",
+        "D": "Scalar triple product of (a2−a1), d1 and d2"
+      },
+      "correct_option": "D",
+      "answer": "Scalar triple product of (a2−a1), d1 and d2",
+      "explanation": "The distance formula uses |(a2‑a1)·(d1×d2)| / |d1×d2|, where the numerator is the absolute value of the scalar triple product of (a2‑a1), d1, and d2. Hence option D is essential. Options A and B are parts of the formula but not sufficient alone, and C is irrelevant.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Method 1 computes distance using the scalar triple product formula, while Method 2 finds points on each line so that the joining segment is perpendicular to both lines. Which statement is true?",
+      "options": {
+        "A": "Both methods always give the same distance",
+        "B": "Method 1 works only when the lines are skew",
+        "C": "Method 2 is applicable only for intersecting lines",
+        "D": "Method 1 gives a larger value than Method 2"
+      },
+      "correct_option": "A",
+      "answer": "Both methods always give the same distance",
+      "explanation": "Both approaches are mathematically equivalent; they just use different perspectives. The scalar triple product formula yields the same numeric distance as the perpendicular‑segment construction. Therefore option A is correct. Options B, C, and D are incorrect because the methods are valid for any pair of skew lines and give identical results.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Lines L1: r = (2,1,0) + λ(1,2,3) and L2: r = (5,‑1,2) + μ(2,‑1,1) are skew. What is the shortest distance between them?",
+      "options": {
+        "A": "√3/3",
+        "B": "1/√3",
+        "C": "√3",
+        "D": "2/√3"
+      },
+      "correct_option": "A",
+      "answer": "√3/3",
+      "explanation": "Compute d1×d2: (1,2,3)×(2,‑1,1) = (5,5,‑5), |d1×d2| = 5√3. a2‑a1 = (3,‑2,2). Scalar triple product = |(3,‑2,2)·(5,5,‑5)| = |15‑10‑10| = 5. Distance = 5/(5√3)=1/√3 = √3/3. Option A matches this value.",
+      "difficulty": "hard"
+    }
+  ]
+}

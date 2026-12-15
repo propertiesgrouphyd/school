@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Consider the lines L1: (x, y, z) = (1,2,3) + λ(2, -1, 1) and L2: (x, y, z) = (4,0,5) + μ(1, 2, -1). Which of the following statements is true about these two lines?",
+      "options": {
+        "A": "They intersect at a point.",
+        "B": "They are parallel.",
+        "C": "They are skew lines.",
+        "D": "They are coincident."
+      },
+      "correct_option": "C",
+      "answer": "They are skew lines.",
+      "explanation": "The direction vectors (2,-1,1) and (1,2,-1) are not scalar multiples, so the lines are not parallel. Solving the parametric equations for a common point leads to inconsistent equations, showing they do not intersect. Hence the lines are non‑coplanar and skew.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Find the shortest distance between the skew lines L1: (x, y, z) = (1,2,3) + λ(2, -1, 1) and L2: (x, y, z) = (4,0,5) + μ(1, 2, -1).",
+      "options": {
+        "A": "1/√35",
+        "B": "√35/5",
+        "C": "√35/7",
+        "D": "2/√35"
+      },
+      "correct_option": "A",
+      "answer": "1/√35",
+      "explanation": "The direction vectors are b1=(2,-1,1) and b2=(1,2,-1). Their cross product is (-1,3,5) with magnitude √35. The vector joining points a2-a1 = (3,-2,2). The scalar triple product |(a2-a1)·(b1×b2)| = |1|. Distance = 1/√35.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "A student computes the shortest distance between two skew lines by taking the magnitude of the cross product of their direction vectors and dividing it by the magnitude of the vector joining any point on the first line to any point on the second line. Which statement best identifies the error?",
+      "options": {
+        "A": "The cross product should be in numerator, not denominator.",
+        "B": "The dot product should be taken with the vector joining points, not the cross product.",
+        "C": "The formula requires the absolute value of the scalar triple product in numerator.",
+        "D": "The direction vectors must be added before taking magnitude."
+      },
+      "correct_option": "C",
+      "answer": "The formula requires the absolute value of the scalar triple product in numerator.",
+      "explanation": "The correct formula is distance = |(a2‑a1)·(b1×b2)| / |b1×b2|. The student used |b1×b2| / |a2‑a1|, which is the inverse and omits the dot product (scalar triple product).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Given L1: (x, y, z) = (0,1,2) + λ(1,2,3) and L2: (x, y, z) = (3,4,5) + μ(2,4,6), which case describes the relationship between the two lines?",
+      "options": {
+        "A": "Intersecting",
+        "B": "Parallel and coincident",
+        "C": "Parallel but distinct",
+        "D": "Skew"
+      },
+      "correct_option": "C",
+      "answer": "Parallel but distinct",
+      "explanation": "The direction vectors are proportional (2,4,6)=2(1,2,3), so the lines are parallel. Solving for a common point leads to a contradiction, indicating they do not meet; therefore they are parallel but distinct, not skew.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which statement correctly distinguishes skew lines from intersecting and parallel lines?",
+      "options": {
+        "A": "Skew lines intersect at a point, while parallel lines never meet.",
+        "B": "Skew lines are non‑coplanar and do not intersect, whereas intersecting lines lie in the same plane and meet at a point.",
+        "C": "Parallel lines are always skew.",
+        "D": "Intersecting lines have direction vectors that are scalar multiples."
+      },
+      "correct_option": "B",
+      "answer": "Skew lines are non‑coplanar and do not intersect, whereas intersecting lines lie in the same plane and meet at a point.",
+      "explanation": "Skew lines are non‑coplanar and never meet. Intersecting lines are coplanar and meet at a point. Parallel lines are coplanar (or coincident) and never meet, but they are not skew because they share a plane.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "For the skew lines L1: (x, y, z) = (2, -1, 0) + λ(3, 4, -2) and L2: (x, y, z) = (5, 2, 1) + μ(1, -2, 3), what is the shortest distance between them?",
+      "options": {
+        "A": "19/√285",
+        "B": "√285/19",
+        "C": "19/√145",
+        "D": "√285/5"
+      },
+      "correct_option": "A",
+      "answer": "19/√285",
+      "explanation": "b1×b2 = (8, -11, -10) with magnitude √285. a2‑a1 = (3,3,1). The scalar triple product |(a2‑a1)·(b1×b2)| = |19|. Distance = 19/√285.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which vector expression gives the shortest distance between two skew lines L1 and L2?",
+      "options": {
+        "A": "|(a2 - a1)·(b1 × b2)| / |b1 × b2|",
+        "B": "|(a2 - a1) × (b1 × b2)| / |b1 + b2|",
+        "C": "|(a2 - a1)·(b1 + b2)| / |b1 × b2|",
+        "D": "|(a2 - a1)·(b1 × b2)| / |b1 + b2|"
+      },
+      "correct_option": "A",
+      "answer": "|(a2 - a1)·(b1 × b2)| / |b1 × b2|",
+      "explanation": "The standard formula for the shortest distance between two skew lines uses the absolute value of the scalar triple product of the vector joining any point on one line to a point on the other with the cross product of the direction vectors, divided by the magnitude of that cross product.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Which condition guarantees that two lines in space are parallel (but not necessarily coincident)?",
+      "options": {
+        "A": "The direction vectors are scalar multiples.",
+        "B": "The lines have a common point.",
+        "C": "The vector joining any point on one line to any point on the other is perpendicular to both direction vectors.",
+        "D": "The lines lie in the same plane."
+      },
+      "correct_option": "A",
+      "answer": "The direction vectors are scalar multiples.",
+      "explanation": "If the direction vectors are scalar multiples, the lines have the same orientation, making them parallel. They may be coincident if they also share a point, otherwise they are distinct parallel lines.",
+      "difficulty": "easy"
+    }
+  ]
+}
