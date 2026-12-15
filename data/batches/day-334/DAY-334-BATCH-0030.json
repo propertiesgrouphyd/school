@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Interpret direction ratios",
+      "question": "The line L in space has direction ratios 2, -3, 4. Which of the following statements correctly describes the direction of L?",
+      "options": {
+        "A": "It is parallel to the vector (2, -3, 4).",
+        "B": "It is perpendicular to the vector (2, -3, 4).",
+        "C": "It lies in the plane x + y + z = 0.",
+        "D": "Its direction ratios are proportional to (4, -6, 8)."
+      },
+      "correct_option": "A",
+      "answer": "It is parallel to the vector (2, -3, 4).",
+      "explanation": "Direction ratios of a line are proportional to the components of any direction vector of the line. Hence the line is parallel to the vector (2, -3, 4). Option B is wrong because perpendicularity would require the dot product to be zero, which is not the case. Option C is unrelated to direction ratios. Option D, while mathematically true, does not directly describe the direction; the most precise description is parallelism as given in option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write vector equation of a line",
+      "question": "A particle moves along a line that passes through the point P(1, -2, 3) and has direction ratios 5, -1, 2. Which is the correct vector equation of the line?",
+      "options": {
+        "A": "r = (1, -2, 3) + λ(5, -1, 2)",
+        "B": "r = (1, -2, 3) + λ(2, -5, 1)",
+        "C": "r = (1, -2, 3) + λ(5, 1, -2)",
+        "D": "r = (1, -2, 3) + λ(-5, 1, -2)"
+      },
+      "correct_option": "A",
+      "answer": "r = (1, -2, 3) + λ(5, -1, 2)",
+      "explanation": "The vector equation of a line is r = r₀ + λa, where r₀ is a position vector of a point on the line and a is a direction vector. Using P(1, -2, 3) as r₀ and the direction vector (5, -1, 2) derived from the given direction ratios gives option A. The other options use incorrect direction vectors or sign errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is the correct Cartesian (symmetric) equation of the line passing through (2, 1, -1) with direction ratios 3, -2, 5?",
+      "options": {
+        "A": "(x-2)/3 = (y-1)/-2 = (z+1)/5",
+        "B": "(x-2)/3 = (y-1)/2 = (z+1)/5",
+        "C": "(x-2)/-3 = (y-1)/-2 = (z+1)/5",
+        "D": "(x-2)/3 = (y-1)/-2 = (z+1)/-5"
+      },
+      "correct_option": "A",
+      "answer": "(x-2)/3 = (y-1)/-2 = (z+1)/5",
+      "explanation": "The symmetric (Cartesian) form uses (x - x₁)/a = (y - y₁)/b = (z - z₁)/c where (a,b,c) are the direction ratios. Substituting the point (2,1,-1) and ratios (3,-2,5) yields option A. Option B changes the sign of the second ratio, C flips the sign of the first ratio, and D flips the sign of the third ratio, all of which are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write parametric equation",
+      "question": "Given a line with direction ratios 1, 4, -2 and passing through the point (0, 3, 5), which set of parametric equations correctly represents the line?",
+      "options": {
+        "A": "x = λ,\n    y = 3 + 4λ,\n    z = 5 - 2λ",
+        "B": "x = λ,\n    y = 3 - 4λ,\n    z = 5 + 2λ",
+        "C": "x = 0 + λ,\n    y = 3 + λ,\n    z = 5 - 4λ",
+        "D": "x = 0 + 4λ,\n    y = 3 + λ,\n    z = 5 - 2λ"
+      },
+      "correct_option": "A",
+      "answer": "x = λ,\n    y = 3 + 4λ,\n    z = 5 - 2λ",
+      "explanation": "Parametric equations are obtained by adding λ times each direction ratio to the corresponding coordinate of a known point. Hence x = 0 + 1·λ, y = 3 + 4·λ, z = 5 + (-2)·λ, which is option A. Options B, C, and D misuse signs or assign the ratios to the wrong coordinates.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Find line through two points",
+      "question": "Find the vector equation of the line passing through points A(1, 2, 3) and B(4, -1, 5). Which of the following is the correct vector equation?",
+      "options": {
+        "A": "r = (1, 2, 3) + λ(3, -3, 2)",
+        "B": "r = (1, 2, 3) + λ(3, -3, -2)",
+        "C": "r = (1, 2, 3) + λ(3, 3, 2)",
+        "D": "r = (1, 2, 3) + λ(-3, 3, -2)"
+      },
+      "correct_option": "A",
+      "answer": "r = (1, 2, 3) + λ(3, -3, 2)",
+      "explanation": "The direction vector of the line is obtained by subtracting coordinates of A from B: (4‑1, -1‑2, 5‑3) = (3, -3, 2). Using point A as the position vector gives the vector equation in option A. Options B, C, and D have incorrect signs or components, leading to a different line.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Interpret direction ratios",
+      "question": "In a competitive exam, a line L is given by the symmetric equations (x‑1)/2 = (y+3)/‑4 = (z‑2)/k. If the direction ratios of L are proportional to (2, -4, 6), what is the value of k?",
+      "options": {
+        "A": "6",
+        "B": "-6",
+        "C": "3",
+        "D": "-3"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "The symmetric form shows direction ratios (2, -4, k). For these to be proportional to (2, -4, 6), the ratio of corresponding components must be equal: 2/2 = -4/‑4 = k/6 ⇒ 1 = 1 = k/6, so k = 6. Option A is correct; the other options do not satisfy the proportionality condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write vector equation of a line",
+      "question": "Write the vector equation of the line that passes through the point (2, 0, -1) and has direction ratios 1, 2, 3.",
+      "options": {
+        "A": "r = (2, 0, -1) + λ(1, 2, 3)",
+        "B": "r = (2, 0, -1) + λ(3, 2, 1)",
+        "C": "r = (2, 0, -1) + λ(-1, -2, -3)",
+        "D": "r = (2, 0, -1) + λ(1, -2, 3)"
+      },
+      "correct_option": "A",
+      "answer": "r = (2, 0, -1) + λ(1, 2, 3)",
+      "explanation": "The vector equation uses a point on the line and a direction vector formed from the given direction ratios. Hence r = (2,0,-1) + λ(1,2,3) is correct. Options B, C, and D either reorder or change signs of the direction vector, leading to a different line.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write Cartesian equation",
+      "question": "Select the correct Cartesian (symmetric) form of the line passing through (-1, 4, 2) with direction ratios 2, -5, 3.",
+      "options": {
+        "A": "(x+1)/2 = (y-4)/-5 = (z-2)/3",
+        "B": "(x+1)/-2 = (y-4)/5 = (z-2)/3",
+        "C": "(x+1)/2 = (y-4)/5 = (z-2)/-3",
+        "D": "(x+1)/-2 = (y-4)/-5 = (z-2)/-3"
+      },
+      "correct_option": "A",
+      "answer": "(x+1)/2 = (y-4)/-5 = (z-2)/3",
+      "explanation": "Using the point (-1,4,2) and direction ratios (2,-5,3) in the symmetric form (x‑x₁)/a = (y‑y₁)/b = (z‑z₁)/c gives (x+1)/2 = (y-4)/-5 = (z-2)/3, which is option A. The other options have incorrect signs for one or more ratios, altering the line's direction.",
+      "difficulty": "easy"
+    }
+  ]
+}
