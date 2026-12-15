@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which of the following statements correctly defines the scalar triple product of three vectors a, b, and c?",
+      "options": {
+        "A": "The scalar triple product is a·(b×c) and its absolute value equals the volume of the parallelepiped formed by a, b, and c.",
+        "B": "The scalar triple product is (a×b)·c and its absolute value equals the area of the triangle formed by a and b.",
+        "C": "The scalar triple product is a·b·c (the product of their magnitudes).",
+        "D": "The scalar triple product is (a·b)×c, which is a vector."
+      },
+      "correct_option": "A",
+      "answer": "The scalar triple product is a·(b×c) and its absolute value equals the volume of the parallelepiped formed by a, b, and c.",
+      "explanation": "The scalar triple product of vectors a, b, c is defined as a·(b×c). Its magnitude gives the signed volume of the parallelepiped built on the three vectors. Option B mixes the definition with an area concept, which is incorrect. Option C treats it as a simple product of magnitudes, which is not the definition. Option D is not a valid operation. Hence, option A is the correct definition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "Given vectors a = 2i – j + 3k, b = 0i + 4j – 2k, and c = 5i + j + 0k, find the scalar triple product a·(b×c).",
+      "options": {
+        "A": "-46",
+        "B": "46",
+        "C": "0",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "-46",
+      "explanation": "First compute b×c:\n b×c = | i   j   k |\n          | 0   4  -2 |\n          | 5   1   0 | = (2, -10, -20).\nThen a·(b×c) = (2, -1, 3)·(2, -10, -20) = 2*2 + (-1)*(-10) + 3*(-20) = 4 + 10 - 60 = -46. Therefore the scalar triple product is -46. The other options are results of sign or arithmetic errors.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "What condition must be satisfied by three vectors a, b, c for them to be coplanar?",
+      "options": {
+        "A": "a·(b×c) = 0",
+        "B": "a·b = c·c",
+        "C": "|a| + |b| = |c|",
+        "D": "a×b = 0"
+      },
+      "correct_option": "A",
+      "answer": "a·(b×c) = 0",
+      "explanation": "Three vectors are coplanar exactly when the volume of the parallelepiped they form is zero, i.e., when the scalar triple product a·(b×c) equals zero. Options B and C are unrelated magnitude relations, and D only indicates a and b are parallel, not the general coplanarity condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "Find the volume of the parallelepiped formed by vectors a = 3i, b = 4j, and c = 5k.",
+      "options": {
+        "A": "60",
+        "B": "12",
+        "C": "0",
+        "D": "30"
+      },
+      "correct_option": "A",
+      "answer": "60",
+      "explanation": "The volume is |a·(b×c)|. b×c = (4j)×(5k) = 20i. Then a·(20i) = 3*20 = 60. The absolute value gives 60. Options B, C, D arise from forgetting the cross‑product magnitude or mixing up dimensions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Select the correct definition of the scalar triple product and identify how it differs from the vector triple product.",
+      "options": {
+        "A": "Scalar triple product = a·(b×c); it yields a scalar (volume), whereas the vector triple product (a×b)×c yields a vector.",
+        "B": "Scalar triple product = (a×b)·c; it yields a vector, while the vector triple product = a·(b×c) yields a scalar.",
+        "C": "Scalar triple product = a·b·c; it gives the product of magnitudes, while vector triple product = a×b×c gives a scalar.",
+        "D": "Scalar triple product = (a·b)×c; it gives a vector, while vector triple product = a·(b·c) gives a scalar."
+      },
+      "correct_option": "A",
+      "answer": "Scalar triple product = a·(b×c); it yields a scalar (volume), whereas the vector triple product (a×b)×c yields a vector.",
+      "explanation": "The scalar triple product is defined as a·(b×c) (or any cyclic permutation) and results in a scalar whose magnitude equals the volume of the parallelepiped. The vector triple product, such as (a×b)×c, results in a vector and follows the identity (a×b)×c = b(a·c) – a(b·c). Options B, C, and D misuse the operations and therefore are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "Calculate the scalar triple product of vectors a = i + 2j + 3k, b = 4i – k, and c = 2i + 5j.",
+      "options": {
+        "A": "61",
+        "B": "45",
+        "C": "-61",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "61",
+      "explanation": "First find b×c:\n b×c = | i   j   k |\n          | 4   0  -1 |\n          | 2   5   0 | = (5, -2, 20).\nThen a·(b×c) = (1,2,3)·(5,-2,20) = 1*5 + 2*(-2) + 3*20 = 5 -4 +60 = 61. Hence the scalar triple product is 61. The other options correspond to sign errors or forgetting the cross product.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Vectors a = i + 2j + 3k, b = 2i + 4j + 6k, and c = 3i + 6j + 9k are given. Are these three vectors coplanar?",
+      "options": {
+        "A": "Yes, because their scalar triple product is zero.",
+        "B": "No, because they are linearly independent.",
+        "C": "Yes, because they form a right‑angled triangle.",
+        "D": "No, because their magnitudes are different."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because their scalar triple product is zero.",
+      "explanation": "All three vectors are scalar multiples of each other (b = 2a, c = 3a). Hence they lie on the same line, making the volume of the parallelepiped zero. The scalar triple product a·(b×c) therefore equals 0, confirming coplanarity. Options B, C, and D give unrelated reasons.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "In a physics problem, three mutually perpendicular forces act along the edges of a parallelepiped with vectors a = 2i + 3j + k, b = i + 4k, and c = 5j + 2k. What is the volume of the parallelepiped formed by these vectors?",
+      "options": {
+        "A": "41",
+        "B": "58",
+        "C": "0",
+        "D": "23"
+      },
+      "correct_option": "A",
+      "answer": "41",
+      "explanation": "Compute b×c:\n b×c = | i   j   k |\n          | 1   0   4 |\n          | 0   5   2 | = (-20, -2, 5).\nThen a·(b×c) = (2,3,1)·(-20,-2,5) = -40 -6 +5 = -41. The volume is the absolute value, |‑41| = 41. Hence option A is correct. The other numbers arise from sign or arithmetic mistakes.",
+      "difficulty": "medium"
+    }
+  ]
+}

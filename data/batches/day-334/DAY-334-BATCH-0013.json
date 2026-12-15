@@ -1,0 +1,78 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-334-97",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which of the following statements correctly defines the scalar triple product of three vectors a, b, c?",
+      "options": {
+        "A": "It is the magnitude of the cross product a × b multiplied by the magnitude of c.",
+        "B": "It is the dot product of a with the cross product of b and c, i.e., a·(b×c).",
+        "C": "It is the sum of the three individual dot products a·b, b·c, and c·a.",
+        "D": "It is the determinant of a 2×2 matrix formed by the components of a and b."
+      },
+      "correct_option": "B",
+      "answer": "It is the dot product of a with the cross product of b and c, i.e., a·(b×c).",
+      "explanation": "The scalar triple product of vectors a, b, c is defined as a·(b×c), which equals the determinant of a 3×3 matrix whose rows (or columns) are the components of a, b, and c. It gives the signed volume of the parallelepiped formed by the three vectors. Option A confuses magnitude with the scalar product, Option C is unrelated, and Option D uses the wrong matrix size.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-334-98",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "Given vectors a = 2i + j – k, b = i – 2j + 3k, and c = 3i + 4k, what is the value of the scalar triple product a·(b×c)?",
+      "options": {
+        "A": "-17",
+        "B": "17",
+        "C": "0",
+        "D": "-34"
+      },
+      "correct_option": "A",
+      "answer": "-17",
+      "explanation": "First compute b×c: b = (1, -2, 3), c = (3, 0, 4). b×c = (-8, 5, 6). Then a·(b×c) = (2, 1, -1)·(-8, 5, 6) = 2*(-8) + 1*5 + (-1)*6 = -16 + 5 - 6 = -17. Hence the scalar triple product is -17. Option B is the magnitude, C would mean the vectors are coplanar, and D is twice the correct value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-334-99",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Which of the following sets of three vectors are coplanar (i.e., lie in the same plane)?",
+      "options": {
+        "A": "a = (1,2,3), b = (4,5,6), c = (7,8,9)",
+        "B": "a = (1,0,0), b = (0,1,0), c = (0,0,1)",
+        "C": "a = (1,2,0), b = (0,1,2), c = (2,0,1)",
+        "D": "a = (2,3,4), b = (5,6,7), c = (1,2,3)"
+      },
+      "correct_option": "A",
+      "answer": "a = (1,2,3), b = (4,5,6), c = (7,8,9)",
+      "explanation": "Three vectors are coplanar if their scalar triple product is zero. For set A, the determinant |1 2 3; 4 5 6; 7 8 9| = 0, so the vectors are coplanar. Sets B, C, and D give non‑zero determinants (9, 9, and 9 respectively), indicating they are not coplanar. Hence only option A satisfies the coplanarity condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-334-100",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "In a competitive exam, you are asked to find the volume of the parallelepiped formed by the vectors a = 2i + j – k, b = i – 2j + 3k, and c = 3i + 4k. What is the volume?",
+      "options": {
+        "A": "17 cubic units",
+        "B": "34 cubic units",
+        "C": "0 cubic units",
+        "D": "√17 cubic units"
+      },
+      "correct_option": "A",
+      "answer": "17 cubic units",
+      "explanation": "The volume of a parallelepiped is the absolute value of the scalar triple product |a·(b×c)|. From the previous calculation, a·(b×c) = -17, so the volume = |-17| = 17 cubic units. Option B is double the correct volume, C would correspond to coplanar vectors, and D is unrelated.",
+      "difficulty": "hard"
+    }
+  ]
+}
