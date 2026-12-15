@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Interpret direction ratios",
+      "question": "The line passing through the point (1, 2, 3) has direction ratios 2, -1, 4. Which statement correctly interprets these direction ratios?",
+      "options": {
+        "A": "The line is parallel to the vector 2 i − j + 4 k.",
+        "B": "The line makes equal angles with the three coordinate axes.",
+        "C": "The line is perpendicular to the vector 2 i − j + 4 k.",
+        "D": "The line passes through the origin."
+      },
+      "correct_option": "A",
+      "answer": "The line is parallel to the vector 2 i − j + 4 k.",
+      "explanation": "Direction ratios of a line are proportional to the components of a direction vector. Hence the line is parallel to the vector 2i − j + 4k. Option B is false because equal angles would require equal direction ratios. Option C confuses parallelism with perpendicularity. Option D is unrelated; a line with those direction ratios need not pass through the origin.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write vector equation of a line",
+      "question": "A line passes through the point A(1, −2, 0) and is parallel to the vector 3 i + 4 j − k. What is the vector equation of the line?",
+      "options": {
+        "A": "r = (1 i − 2 j + 0 k) + λ(3 i + 4 j − k)",
+        "B": "r = (1 i − 2 j + 0 k) + λ(3 i − 4 j + k)",
+        "C": "r = (1 i − 2 j + 0 k) + λ(−3 i − 4 j + k)",
+        "D": "r = (1 i − 2 j + 0 k) + λ(4 i + 3 j − k)"
+      },
+      "correct_option": "A",
+      "answer": "r = (1 i − 2 j + 0 k) + λ(3 i + 4 j − k)",
+      "explanation": "The vector equation of a line is r = r₀ + λ a, where r₀ is the position vector of a point on the line and a is a direction vector parallel to the line. Here r₀ = i − 2j and a = 3i + 4j − k, giving option A. The other options alter the direction vector incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is the correct Cartesian equation of the line that passes through (2, 1, 3) and has direction ratios 1, 2, −1?",
+      "options": {
+        "A": "(x − 2)/1 = (y − 1)/2 = (z − 3)/(−1)",
+        "B": "(x − 2)/1 = (y − 1)/(−2) = (z − 3)/1",
+        "C": "(x − 2)/2 = (y − 1)/1 = (z − 3)/(−1)",
+        "D": "(x − 2)/(−1) = (y − 1)/2 = (z − 3)/1"
+      },
+      "correct_option": "A",
+      "answer": "(x − 2)/1 = (y − 1)/2 = (z − 3)/(−1)",
+      "explanation": "The Cartesian (symmetric) form of a line is (x − x₁)/a = (y − y₁)/b = (z − z₁)/c, where (a, b, c) are the direction ratios. Substituting (x₁, y₁, z₁) = (2, 1, 3) and (a, b, c) = (1, 2, −1) yields option A. Options B, C, and D use incorrect signs or swapped ratios.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write parametric equation",
+      "question": "A line has direction ratios 2, −3, 5 and passes through the point (4, 0, 1). Which set of parametric equations correctly represents the line?",
+      "options": {
+        "A": "x = 4 + 2t,\n y = 0 − 3t,\n z = 1 + 5t",
+        "B": "x = 4 + 2t,\n y = 0 + 3t,\n z = 1 − 5t",
+        "C": "x = 4 − 2t,\n y = 0 + 3t,\n z = 1 + 5t",
+        "D": "x = 4 + 5t,\n y = 0 − 2t,\n z = 1 − 3t"
+      },
+      "correct_option": "A",
+      "answer": "x = 4 + 2t,\n y = 0 − 3t,\n z = 1 + 5t",
+      "explanation": "Parametric equations are obtained by adding the direction ratios multiplied by a parameter t to the coordinates of a known point: x = x₁ + at, y = y₁ + bt, z = z₁ + ct. Here (x₁, y₁, z₁) = (4, 0, 1) and (a, b, c) = (2, −3, 5), giving option A. The other options change signs or swap the ratios, leading to different lines.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Find line through two points",
+      "question": "Points P(1, 2, 3) and Q(4, 0, −2) determine a unique line. Which of the following gives both the correct vector and Cartesian equations of that line?",
+      "options": {
+        "A": "Vector: r = (1, 2, 3) + λ(3, −2, −5)\nCartesian: (x − 1)/3 = (y − 2)/(−2) = (z − 3)/(−5)",
+        "B": "Vector: r = (1, 2, 3) + λ(3, 2, 5)\nCartesian: (x − 1)/3 = (y − 2)/2 = (z − 3)/5",
+        "C": "Vector: r = (1, 2, 3) + λ(−3, 2, 5)\nCartesian: (x − 1)/(−3) = (y − 2)/2 = (z − 3)/5",
+        "D": "Vector: r = (1, 2, 3) + λ(3, −2, 5)\nCartesian: (x − 1)/3 = (y − 2)/(−2) = (z − 3)/5"
+      },
+      "correct_option": "A",
+      "answer": "Vector: r = (1, 2, 3) + λ(3, −2, −5)\nCartesian: (x − 1)/3 = (y − 2)/(−2) = (z − 3)/(−5)",
+      "explanation": "The direction vector is obtained by subtracting coordinates of P from Q: (4‑1, 0‑2, −2‑3) = (3, −2, −5). Hence the vector equation is r = (1, 2, 3) + λ(3, −2, −5). The symmetric (Cartesian) form uses these direction ratios, giving option A. Options B, C, and D use incorrect direction vectors, leading to wrong equations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Interpret direction ratios",
+      "question": "A line has direction ratios 1, √3, 2. What is the cosine of the angle that the line makes with the positive x‑axis?",
+      "options": {
+        "A": "√2 / 4",
+        "B": "1 / 2",
+        "C": "√3 / 4",
+        "D": "1 / (2√2)"
+      },
+      "correct_option": "D",
+      "answer": "1 / (2√2)",
+      "explanation": "If (a, b, c) are direction ratios, the cosine of the angle α with the x‑axis is cos α = a / √(a² + b² + c²). Here a = 1, b = √3, c = 2. Denominator = √(1 + 3 + 4) = √8 = 2√2. Thus cos α = 1 / (2√2), which matches option D. Options A and C are numerically different, and option B corresponds to a different ratio.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write vector equation of a line",
+      "question": "Write the vector equation of the line that passes through the point (2, −1, 5) and has direction ratios 1, 0, −2.",
+      "options": {
+        "A": "r = (2i − j + 5k) + λ(2i − 2k)",
+        "B": "r = (2i − j + 5k) + λ(i − 2k)",
+        "C": "r = (2i − j + 5k) + λ(j − 2k)",
+        "D": "r = (2i − j + 5k) + λ(i + 2k)"
+      },
+      "correct_option": "B",
+      "answer": "r = (2i − j + 5k) + λ(i − 2k)",
+      "explanation": "Direction ratios (1, 0, −2) correspond to the direction vector i − 2k. Adding this to the position vector of the given point (2i − j + 5k) yields the vector equation r = (2i − j + 5k) + λ(i − 2k), which is option B. Option A uses a wrong direction vector (2i − 2k). Option C replaces the i component with j, and option D changes the sign of the k component.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01434",
+      "learning_point": "Write Cartesian equation",
+      "question": "A line passes through (1, 0, 2) and has direction ratios 2, 3, 4. Which of the following is its correct Cartesian (symmetric) equation?",
+      "options": {
+        "A": "(x − 1)/2 = (y − 0)/3 = (z − 2)/4",
+        "B": "(x − 1)/3 = (y − 0)/2 = (z − 2)/4",
+        "C": "(x − 1)/2 = (y − 0)/4 = (z − 2)/3",
+        "D": "(x − 1)/4 = (y − 0)/3 = (z − 2)/2"
+      },
+      "correct_option": "A",
+      "answer": "(x − 1)/2 = (y − 0)/3 = (z − 2)/4",
+      "explanation": "The symmetric form uses the point (x₁, y₁, z₁) and direction ratios (a, b, c): (x − x₁)/a = (y − y₁)/b = (z − z₁)/c. Substituting (1, 0, 2) and (2, 3, 4) gives option A. The other options interchange the ratios, producing different lines.",
+      "difficulty": "easy"
+    }
+  ]
+}
