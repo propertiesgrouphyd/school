@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0058",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "What is the first step when formulating a linear programming model for a production problem?",
+      "options": {
+        "A": "Identify the decision variables representing the quantities of each product to be produced",
+        "B": "Write the objective function before any constraints are considered",
+        "C": "Assume that all coefficients in the model are positive",
+        "D": "Solve the model directly using the graphical method"
+      },
+      "correct_option": "A",
+      "answer": "Identify the decision variables representing the quantities of each product to be produced",
+      "explanation": "The initial step in any LP formulation is to define decision variables that quantify what is to be decided—in a production problem these are the numbers of each product to produce. Writing the objective or assuming coefficient signs comes later, and solving the model cannot be done before the model is built.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "In a typical linear programming diet problem, the decision variables represent:",
+      "options": {
+        "A": "The number of servings of each food item to include in the diet",
+        "B": "The minimum total cost of the diet",
+        "C": "The number of meals consumed per day",
+        "D": "The amount of calories burned through exercise"
+      },
+      "correct_option": "A",
+      "answer": "The number of servings of each food item to include in the diet",
+      "explanation": "Diet problems use variables to denote how much of each food is chosen; the objective (usually cost) and nutritional constraints are expressed in terms of these variables. The other choices describe outcomes, not decision variables.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which statement correctly distinguishes a resource‑allocation linear programming model from a production linear programming model?",
+      "options": {
+        "A": "Resource‑allocation LP focuses on distributing limited resources among activities, whereas production LP focuses on determining output levels of products",
+        "B": "Resource‑allocation LP never includes constraints, while production LP always does",
+        "C": "Production LP never involves profit maximisation, unlike resource‑allocation LP",
+        "D": "Both types of LP are mathematically identical and have no conceptual difference"
+      },
+      "correct_option": "A",
+      "answer": "Resource‑allocation LP focuses on distributing limited resources among activities, whereas production LP focuses on determining output levels of products",
+      "explanation": "The key difference lies in the modelling goal: allocation models decide how to split scarce resources, while production models decide how much of each product to make. Both use constraints and can have objective functions such as maximising profit or efficiency. Options B, C and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An LP solution for a factory gives x = 40 units of product X, y = 30 units of product Y and a maximum profit of $5,000. Which interpretation is correct?",
+      "options": {
+        "A": "Produce 40 units of X and 30 units of Y to achieve the maximum profit of $5,000",
+        "B": "The profit will be $5,000 regardless of how many units are produced",
+        "C": "The solution is infeasible because the numbers exceed the available resources",
+        "D": "The values 40 and 30 represent the minimum required production levels"
+      },
+      "correct_option": "A",
+      "answer": "Produce 40 units of X and 30 units of Y to achieve the maximum profit of $5,000",
+      "explanation": "An optimal solution tells the exact production quantities that yield the stated maximum profit. It does not guarantee the same profit for other production levels, nor does it indicate infeasibility or minimum requirements. Hence option A correctly interprets the result.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "A workshop makes chairs (x) and tables (y). Each chair needs 2 hrs labour and 3 units wood; each table needs 3 hrs labour and 4 units wood. Labour available = 120 hrs, wood available = 200 units. Which pair of inequalities correctly represents the resource constraints?",
+      "options": {
+        "A": "2x + 3y ≤ 120 and 3x + 4y ≤ 200",
+        "B": "2x + 3y ≥ 120 and 3x + 4y ≥ 200",
+        "C": "x + y ≤ 120 and x + y ≤ 200",
+        "D": "2x + 3y ≤ 200 and 3x + 4y ≤ 120"
+      },
+      "correct_option": "A",
+      "answer": "2x + 3y ≤ 120 and 3x + 4y ≤ 200",
+      "explanation": "The labour constraint is 2 hours per chair plus 3 hours per table must not exceed 120 hours, giving 2x+3y ≤120. The wood constraint is 3 units per chair plus 4 units per table must not exceed 200 units, giving 3x+4y ≤200. Options B reverses the inequality direction, C ignores coefficients, and D swaps the limits.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet must provide at least 60 mg vitamin C and 30 mg iron. Food A supplies 10 mg C and 5 mg Fe per serving and costs $2. Food B supplies 20 mg C and 10 mg Fe per serving and costs $3. Which objective function correctly models the goal of minimizing the daily cost?",
+      "options": {
+        "A": "Minimise Z = 2x + 3y",
+        "B": "Maximise Z = 2x + 3y",
+        "C": "Minimise Z = x + y",
+        "D": "Maximise Z = 10x + 20y"
+      },
+      "correct_option": "A",
+      "answer": "Minimise Z = 2x + 3y",
+      "explanation": "The cost of the diet is $2 per serving of A (x) plus $3 per serving of B (y); therefore the objective to minimise total cost is Z = 2x + 3y. Options B and D incorrectly use maximisation, and C ignores the actual costs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which of the following statements reflects a common misconception when formulating a resource‑allocation linear programming model?",
+      "options": {
+        "A": "Assuming the decision variables must be integers even when fractional allocation is permissible",
+        "B": "Including a separate constraint for each limited resource",
+        "C": "Defining an objective function that maximises total profit or efficiency",
+        "D": "Representing the amount of each resource used with appropriate coefficients"
+      },
+      "correct_option": "A",
+      "answer": "Assuming the decision variables must be integers even when fractional allocation is permissible",
+      "explanation": "Linear programming allows decision variables to take fractional values unless the problem specifically requires integer solutions. The other options describe correct modelling steps: resource constraints, objective definition, and coefficient usage.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "In the optimal solution of a production LP, the variable for product A is zero. What does this indicate about product A?",
+      "options": {
+        "A": "Under the given constraints, producing product A does not improve the objective function, so it is not produced",
+        "B": "The LP model was solved incorrectly and must be re‑checked",
+        "C": "Legal regulations forbid the production of product A",
+        "D": "All constraints involving product A are redundant"
+      },
+      "correct_option": "A",
+      "answer": "Under the given constraints, producing product A does not improve the objective function, so it is not produced",
+      "explanation": "A zero value for a decision variable in the optimal solution means that, given the resource limits and the objective, producing that item would not increase (or would decrease) the objective value, so the optimal plan excludes it. The other options are not implied by the solution.",
+      "difficulty": "medium"
+    }
+  ]
+}

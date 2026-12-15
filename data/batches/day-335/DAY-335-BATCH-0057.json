@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which of the following statements correctly defines a production problem in linear programming and distinguishes it from other types of LP problems?",
+      "options": {
+        "A": "It seeks to maximise profit by deciding the number of units of each product to produce, subject to resource constraints, unlike diet problems which aim to minimise the cost of meeting nutritional requirements.",
+        "B": "It aims to minimise the cost of raw materials while meeting a predetermined output level, which is the same objective as in diet problems.",
+        "C": "It focuses only on allocating limited resources among activities without involving any actual production of goods.",
+        "D": "It involves choosing a combination of foods to satisfy nutritional needs at the lowest possible cost."
+      },
+      "correct_option": "A",
+      "answer": "It seeks to maximise profit by deciding the number of units of each product to produce, subject to resource constraints, unlike diet problems which aim to minimise the cost of meeting nutritional requirements.",
+      "explanation": "Option A correctly captures a production problem: the decision variables are quantities of products, the objective is usually profit maximisation, and the constraints represent limited resources. Options B, C and D describe other LP contexts (cost‑minimisation, pure allocation, and diet problems) and therefore are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A dietitian wants to meet a daily requirement of at least 60 g of protein and 50 g of carbohydrates. Food X provides 10 g protein and 5 g carbs per unit and costs $2. Food Y provides 6 g protein and 8 g carbs per unit and costs $3. Which of the following is the correct objective function for the diet problem?",
+      "options": {
+        "A": "Minimise Cost = 2X + 3Y",
+        "B": "Maximise Protein = 10X + 6Y",
+        "C": "Minimise Carbohydrates = 5X + 8Y",
+        "D": "Maximise Cost = 2X + 3Y"
+      },
+      "correct_option": "A",
+      "answer": "Minimise Cost = 2X + 3Y",
+      "explanation": "The goal of a diet problem is to satisfy nutritional constraints at minimum cost, so the objective function is the total cost of the chosen quantities: 2 dollars per unit of X plus 3 dollars per unit of Y. Options B and C optimise nutrients, not cost, and D incorrectly states maximisation of cost.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A factory has 100 hours of machine time and 80 hours of labour available. Project A requires 4 machine‑hours and 3 labour‑hours per unit and yields a profit of $5 per unit. Project B requires 2 machine‑hours and 5 labour‑hours per unit and yields a profit of $4 per unit. Which set of constraints correctly represents the resource‑allocation problem?",
+      "options": {
+        "A": "4x + 2y ≤ 100 ; 3x + 5y ≤ 80 ; x, y ≥ 0",
+        "B": "4x + 2y ≥ 100 ; 3x + 5y ≥ 80 ; x, y ≥ 0",
+        "C": "4x + 2y ≤ 80 ; 3x + 5y ≤ 100 ; x, y ≥ 0",
+        "D": "x + y ≤ 100 ; x + y ≤ 80 ; x, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "4x + 2y ≤ 100 ; 3x + 5y ≤ 80 ; x, y ≥ 0",
+      "explanation": "The constraints must ensure that total machine‑hours (4 per unit of A and 2 per unit of B) do not exceed 100, and total labour‑hours (3 per unit of A and 5 per unit of B) do not exceed 80. Option A expresses these limits correctly. Options B reverses the inequality, C swaps the resource limits, and D does not reflect the actual resource consumption per unit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An LP model for a workshop yields the optimal solution x = 40 units of product P and y = 30 units of product Q with a maximum profit of $560. Which interpretation is correct?",
+      "options": {
+        "A": "The workshop should produce 40 units of P and 30 units of Q to achieve the highest possible profit of $560.",
+        "B": "Producing any more than 40 units of P will increase profit beyond $560.",
+        "C": "The profit will remain $560 even if the production levels of P and Q are changed arbitrarily.",
+        "D": "The solution indicates that only product P should be produced because it gives higher profit per unit."
+      },
+      "correct_option": "A",
+      "answer": "The workshop should produce 40 units of P and 30 units of Q to achieve the highest possible profit of $560.",
+      "explanation": "In an LP, the optimal solution specifies the exact quantities that maximise (or minimise) the objective while satisfying all constraints. Hence option A correctly interprets the result. Option B is false because exceeding the optimal values would violate constraints. Option C ignores the dependence on the decision variables, and option D misinterprets the profit contribution per unit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which of the following statements is a common misconception when formulating a production problem in linear programming?",
+      "options": {
+        "A": "The decision variables represent the number of units of each product to be manufactured.",
+        "B": "All constraints must be expressed as ‘≤’ inequalities regardless of the real‑world situation.",
+        "C": "The objective function usually represents profit or cost that needs to be optimised.",
+        "D": "Non‑negativity constraints (x ≥ 0, y ≥ 0) are required because negative production is not feasible."
+      },
+      "correct_option": "B",
+      "answer": "All constraints must be expressed as ‘≤’ inequalities regardless of the real‑world situation.",
+      "explanation": "While many resource constraints are ‘≤’, some may be ‘=’ (exact requirement) or ‘≥’ (minimum production). Insisting that every constraint be ‘≤’ is a misconception. Options A, C and D are correct statements about production problem formulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "When setting up a diet problem, which reasoning step is essential before writing the objective function?",
+      "options": {
+        "A": "Identify the cost per unit of each food item and the required minimum amounts of each nutrient.",
+        "B": "Determine the maximum possible profit from selling the diet plan.",
+        "C": "Convert all nutrient quantities into calories only.",
+        "D": "Assume that all foods have the same cost to simplify calculations."
+      },
+      "correct_option": "A",
+      "answer": "Identify the cost per unit of each food item and the required minimum amounts of each nutrient.",
+      "explanation": "Formulating a diet problem first requires listing the decision variables (quantities of foods), their costs, and the nutritional requirements that become constraints. Only after these are known can the objective (minimise total cost) be written. Options B, C, and D are irrelevant or incorrect for a diet formulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which statement correctly contrasts the formulation of a resource‑allocation problem with that of a production problem?",
+      "options": {
+        "A": "Resource‑allocation problems typically have a profit‑maximisation objective, whereas production problems always have a cost‑minimisation objective.",
+        "B": "In a resource‑allocation problem the decision variables denote how much of each limited resource to assign, while in a production problem they denote quantities of products to produce.",
+        "C": "Both types of problems use the same set of constraints, so there is no real difference in their mathematical formulation.",
+        "D": "Resource‑allocation problems never require non‑negativity constraints, unlike production problems."
+      },
+      "correct_option": "B",
+      "answer": "In a resource‑allocation problem the decision variables denote how much of each limited resource to assign, while in a production problem they denote quantities of products to produce.",
+      "explanation": "The key distinction lies in what the variables represent: allocation problems allocate resources (e.g., hours, money) among activities, whereas production problems decide output levels of products. Option A reverses typical objectives, C ignores structural differences, and D is false because non‑negativity is required in both contexts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "In a JEE‑style linear programming question, the feasible region is bounded by the lines 2x + y ≤ 100, x + 3y ≤ 120, x ≥ 0, y ≥ 0. The objective function Z = 5x + 4y is to be maximised. The optimal solution occurs at the intersection of which two constraints, and what does the optimal solution represent?",
+      "options": {
+        "A": "Intersection of 2x + y = 100 and x + 3y = 120; it gives the quantities of x and y that yield the maximum profit Z.",
+        "B": "Intersection of x = 0 and y = 0; it indicates that producing nothing gives the highest profit.",
+        "C": "Intersection of 2x + y = 100 and x = 0; it shows the maximum profit is achieved by producing only y.",
+        "D": "Intersection of x + 3y = 120 and y = 0; it shows the maximum profit is achieved by producing only x."
+      },
+      "correct_option": "A",
+      "answer": "Intersection of 2x + y = 100 and x + 3y = 120; it gives the quantities of x and y that yield the maximum profit Z.",
+      "explanation": "The optimal vertex for a maximisation problem lies at a corner of the feasible region where two binding constraints intersect. Solving 2x + y = 100 and x + 3y = 120 gives x = 30, y = 40, which maximises Z = 5(30)+4(40)=310. Options B, C, and D correspond to non‑optimal corners or infeasible interpretations.",
+      "difficulty": "hard"
+    }
+  ]
+}

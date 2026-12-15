@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which of the following statements is a common misconception when formulating a linear programming production problem?",
+      "options": {
+        "A": "The objective function should represent total profit to be maximized.",
+        "B": "Resource availability constraints should be written as ≥ inequalities.",
+        "C": "Decision variables must be non‑negative.",
+        "D": "All constraints must be linear expressions."
+      },
+      "correct_option": "B",
+      "answer": "Resource availability constraints should be written as ≥ inequalities.",
+      "explanation": "In a production LP, resource limits are expressed as \"less than or equal to\" (≤) because the available amount cannot be exceeded. Writing them as ≥ would allow usage beyond the available resources, which is incorrect. Options A, C and D are correct statements, so B is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet must provide at least 60 units of protein and at most 150 units of calories. Food X supplies 10 units of protein and 30 calories per serving; Food Y supplies 20 units of protein and 20 calories per serving. Let x and y be the number of servings of X and Y respectively. Which set of inequalities correctly models the diet constraints?",
+      "options": {
+        "A": "10x + 20y ≥ 60 ; 30x + 20y ≤ 150",
+        "B": "10x + 20y ≤ 60 ; 30x + 20y ≥ 150",
+        "C": "10x + 20y ≥ 60 ; 30x + 20y ≥ 150",
+        "D": "10x + 20y ≤ 60 ; 30x + 20y ≤ 150"
+      },
+      "correct_option": "A",
+      "answer": "10x + 20y ≥ 60 ; 30x + 20y ≤ 150",
+      "explanation": "The protein requirement is a minimum, so the inequality is ≥. The calorie limit is a maximum, so the inequality is ≤. Option A captures both correctly; the other options reverse the sense of one or both constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which of the following best distinguishes a resource‑allocation linear programming model from a production linear programming model?",
+      "options": {
+        "A": "In resource‑allocation, decision variables represent quantities of finished goods, whereas in production they represent amounts of resources used.",
+        "B": "Resource‑allocation models aim to minimize cost of using limited resources, while production models aim to maximize profit from producing goods.",
+        "C": "Both models use only equality constraints, but resource‑allocation includes integer constraints.",
+        "D": "Production models consider market demand constraints, whereas resource‑allocation models do not involve any demand considerations."
+      },
+      "correct_option": "B",
+      "answer": "Resource‑allocation models aim to minimize cost of using limited resources, while production models aim to maximize profit from producing goods.",
+      "explanation": "Resource‑allocation problems typically focus on distributing scarce resources at minimum cost, whereas production problems focus on using resources to produce goods for maximum profit. Options A, C and D misstate the roles of variables or constraints.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A linear programming model maximises Z = 3x + 4y subject to x + y ≤ 8, 2x + y ≤ 13, x ≥ 0, y ≥ 0. The optimal solution is x = 5, y = 3 with Z = 27. Which statement correctly interprets this optimal solution?",
+      "options": {
+        "A": "Produce 5 units of product A and 3 units of product B to achieve the maximum profit of $27.",
+        "B": "The solution is infeasible because it violates the resource constraints.",
+        "C": "The profit can be increased further by producing more of product A.",
+        "D": "The values of x and y are arbitrary and do not affect profit."
+      },
+      "correct_option": "A",
+      "answer": "Produce 5 units of product A and 3 units of product B to achieve the maximum profit of $27.",
+      "explanation": "Substituting x = 5 and y = 3 satisfies both constraints (5+3=8, 2*5+3=13) and yields the highest possible Z = 27, so the interpretation is that producing those quantities gives the maximum profit. Options B, C, and D are false because the solution is feasible, optimal, and the variables directly determine profit.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "In a linear programming model for a production problem, what does the objective function typically represent?",
+      "options": {
+        "A": "The total amount of raw material used.",
+        "B": "The total profit to be maximised or cost to be minimised.",
+        "C": "The number of constraints in the model.",
+        "D": "The feasible region of the decision variables."
+      },
+      "correct_option": "B",
+      "answer": "The total profit to be maximised or cost to be minimised.",
+      "explanation": "The objective function in a production LP expresses the goal of the problem—usually maximising profit or minimising cost. Options A, C and D describe other aspects of the model, not the objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "Which of the following is an essential component when formulating a diet problem in linear programming?",
+      "options": {
+        "A": "A requirement that the total cost be maximised.",
+        "B": "Nutrient requirement constraints that must be satisfied.",
+        "C": "An assumption that all foods have the same price.",
+        "D": "A constraint that the number of food items must be exactly three."
+      },
+      "correct_option": "B",
+      "answer": "Nutrient requirement constraints that must be satisfied.",
+      "explanation": "Diet problems aim to meet minimum (or maximum) nutrient requirements at minimum cost; therefore, nutrient constraints are essential. Maximising cost, equal prices, or fixing the number of items are not required and may be unrealistic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "How is a resource‑allocation problem defined in linear programming, and how does it differ from a production problem?",
+      "options": {
+        "A": "It allocates limited resources among competing activities to minimise total cost, whereas a production problem allocates resources to maximise profit from producing goods.",
+        "B": "It focuses on scheduling tasks over time, while a production problem deals only with inventory levels.",
+        "C": "Both problems are identical; there is no distinction.",
+        "D": "Resource‑allocation problems use nonlinear constraints, unlike production problems which use linear constraints."
+      },
+      "correct_option": "A",
+      "answer": "It allocates limited resources among competing activities to minimise total cost, whereas a production problem allocates resources to maximise profit from producing goods.",
+      "explanation": "Resource‑allocation LPs aim to distribute scarce resources at minimum cost, while production LPs aim to use resources to generate maximum profit. Options B, C, and D mischaracterise the nature of the problems or the linearity of constraints.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "After solving a linear programming model for a manufacturing unit, the optimal solution indicates that 0 units of product P should be produced. What is the appropriate action?",
+      "options": {
+        "A": "Increase the production of product P to meet market demand.",
+        "B": "Exclude product P from the production schedule as it does not contribute to optimal profit.",
+        "C": "Reduce the available resources to force production of product P.",
+        "D": "Change the objective function to minimise cost instead of maximising profit."
+      },
+      "correct_option": "B",
+      "answer": "Exclude product P from the production schedule as it does not contribute to optimal profit.",
+      "explanation": "An optimal solution of zero for a product means that producing it would reduce overall profit or increase cost; therefore, it should be omitted from the schedule. Options A and C contradict the optimal result, and D changes the problem definition unnecessarily.",
+      "difficulty": "easy"
+    }
+  ]
+}

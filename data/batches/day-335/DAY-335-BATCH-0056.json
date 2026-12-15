@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0056",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-025",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "A factory produces two products, A and B. Each unit of A requires 2 hours of machining and 1 hour of assembly. Each unit of B requires 1 hour of machining and 3 hours of assembly. The factory has at most 100 machining hours and 120 assembly hours per week. Which of the following sets of linear inequalities correctly represents the constraints for this production problem?",
+      "options": {
+        "A": "2x + y ≤ 100,\n x + 3y ≤ 120,\n x ≥ 0,\n y ≥ 0",
+        "B": "2x + y ≥ 100,\n x + 3y ≤ 120,\n x ≥ 0,\n y ≥ 0",
+        "C": "2x + y ≤ 100,\n x + 3y ≥ 120,\n x ≥ 0,\n y ≥ 0",
+        "D": "2x + y ≥ 100,\n x + 3y ≥ 120,\n x ≥ 0,\n y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "2x + y ≤ 100,\n x + 3y ≤ 120,\n x ≥ 0,\n y ≥ 0",
+      "explanation": "The machining constraint is 2x (hours for A) + 1y (hours for B) ≤ 100. The assembly constraint is 1x + 3y ≤ 120. Both variables must be non‑negative. Options B, C and D either reverse an inequality sign or make a constraint opposite to the resource limit, so they are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-026",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A dietitian wants to design a daily diet using two foods, X and Y. Food X provides 3 units of protein and 2 units of vitamin C per serving and costs $2. Food Y provides 4 units of protein and 1 unit of vitamin C per serving and costs $3. The daily requirement is at least 24 units of protein and at least 10 units of vitamin C. Which objective function correctly represents the goal of minimizing the total cost?",
+      "options": {
+        "A": "Minimize 2x + 3y",
+        "B": "Minimize 3x + 2y",
+        "C": "Minimize 2x + 2y",
+        "D": "Minimize 3x + 3y"
+      },
+      "correct_option": "A",
+      "answer": "Minimize 2x + 3y",
+      "explanation": "The cost of one serving of X is $2 and of Y is $3. If x and y denote the number of servings, total cost = 2x + 3y. Hence the objective to be minimized is 2x + 3y. The other options use incorrect coefficients.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-027",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "In a resource‑allocation linear programming model, the constraint x + y ≤ 50 means that at most 50 units of each resource can be used together. Which statement is correct?",
+      "options": {
+        "A": "The statement is true.",
+        "B": "The statement is false.",
+        "C": "The statement is partially true; it limits the total but not each individually.",
+        "D": "The statement cannot be determined without more information."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false.",
+      "explanation": "The inequality x + y ≤ 50 limits the *combined* usage of the two resources to 50 units; it does not restrict each resource individually to 50. Therefore the given interpretation is a common misconception and is false. Option C is close but the wording of the original statement is entirely incorrect, so B is the best answer.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-028",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "For a linear programming model, the optimal solution is x = 30, y = 20 and the objective function value is Z = 40x + 30y. What does the value of Z at this optimal solution represent?",
+      "options": {
+        "A": "The total number of units produced.",
+        "B": "The minimum cost incurred.",
+        "C": "The maximum profit achievable.",
+        "D": "The amount of unused resources."
+      },
+      "correct_option": "C",
+      "answer": "The maximum profit achievable.",
+      "explanation": "The objective function Z = 40x + 30y represents profit (since coefficients are profit per unit). At the optimal point (x = 30, y = 20), Z gives the maximum profit attainable under the constraints. Options A and D describe quantities, not profit, and B refers to cost, which is the opposite of profit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-029",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Two formulations are proposed for the same production problem described in Job 25. Which statement is correct?\n\nFormulation I:\n2x + y ≤ 100,\n x + 3y ≤ 120,\n x ≥ 0,\n y ≥ 0\n\nFormulation II:\n2x + y ≥ 100,\n x + 3y ≤ 120,\n x ≥ 0,\n y ≥ 0",
+      "options": {
+        "A": "Only Formulation I is correct.",
+        "B": "Only Formulation II is correct.",
+        "C": "Both Formulation I and Formulation II are correct.",
+        "D": "Neither Formulation I nor Formulation II is correct."
+      },
+      "correct_option": "A",
+      "answer": "Only Formulation I is correct.",
+      "explanation": "The resource limits are ‘at most’ 100 machining hours and ‘at most’ 120 assembly hours, which translate to ≤ inequalities. Formulation I uses ≤ for both constraints, matching the problem statement. Formulation II incorrectly uses ≥ for the machining constraint, implying a minimum of 100 hours, which is not intended. Hence only Formulation I is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-030",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet problem uses two foods. Food P costs $4 per serving, provides 6 units of protein and 1 unit of vitamin C. Food Q costs $3 per serving, provides 3 units of protein and 4 units of vitamin C. The daily nutritional requirements are at least 24 units of protein and at least 16 units of vitamin C. Which combination of servings meets the requirements at the minimum total cost?",
+      "options": {
+        "A": "3 servings of P and 2 servings of Q",
+        "B": "2 servings of P and 3 servings of Q",
+        "C": "4 servings of P and 1 serving of Q",
+        "D": "2 servings of P and 4 servings of Q"
+      },
+      "correct_option": "D",
+      "answer": "2 servings of P and 4 servings of Q",
+      "explanation": "Calculate nutrients and cost for each option:\n- A: Protein = 3·6 + 2·3 = 24 (meets), Vitamin C = 3·1 + 2·4 = 11 (<16) – fails.\n- B: Protein = 2·6 + 3·3 = 21 (<24) – fails.\n- C: Protein = 4·6 + 1·3 = 27 (meets), Vitamin C = 4·1 + 1·4 = 8 (<16) – fails.\n- D: Protein = 2·6 + 4·3 = 12 + 12 = 24 (meets), Vitamin C = 2·1 + 4·4 = 2 + 16 = 18 (meets). Cost = 2·4 + 4·3 = 8 + 12 = $20. No other option satisfies both nutrients, so D is the feasible and thus optimal (minimum‑cost) solution.\nThe exam expects identification of the feasible, cost‑effective combination.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-031",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "In linear programming, a resource‑allocation problem is best described as:",
+      "options": {
+        "A": "Maximizing profit when resources are unlimited.",
+        "B": "Allocating limited resources among several activities to achieve the best possible outcome.",
+        "C": "Finding the shortest path in a network.",
+        "D": "Solving a system of linear equations without any constraints."
+      },
+      "correct_option": "B",
+      "answer": "Allocating limited resources among several activities to achieve the best possible outcome.",
+      "explanation": "Resource‑allocation LP models involve a finite amount of resources (e.g., labor, material, time) that must be distributed among competing activities. The goal is to maximize (or minimize) an objective such as profit or cost while respecting the resource limits. Option A ignores scarcity, C describes a different optimization problem, and D lacks the optimization aspect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-032",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "In the context of a linear programming solution, a \"binding constraint\" is:",
+      "options": {
+        "A": "A constraint that is not satisfied at the optimal solution.",
+        "B": "A constraint that holds as an equality at the optimal solution.",
+        "C": "A constraint that can be removed without affecting the optimal solution.",
+        "D": "A constraint whose coefficients are all zero."
+      },
+      "correct_option": "B",
+      "answer": "A constraint that holds as an equality at the optimal solution.",
+      "explanation": "A binding (or active) constraint is one that is exactly met (i.e., the left‑hand side equals the right‑hand side) at the optimal point, meaning the solution lies on that constraint line. Non‑binding constraints are satisfied with strict inequality. Options A, C, and D describe unrelated situations.",
+      "difficulty": "easy"
+    }
+  ]
+}

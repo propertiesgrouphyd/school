@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "A workshop produces tables (T) and chairs (C). Profit per table = $30 and per chair = $20. Each table requires 2 hours of carpentry and 1 hour of finishing; each chair requires 1 hour of carpentry and 1 hour of finishing. The workshop has at most 100 carpentry hours and 80 finishing hours available. Which of the following linear programming models correctly formulates the production problem to maximize profit?",
+      "options": {
+        "A": "Max Z = 30T + 20C; 2T + C ≤ 100; T + C ≤ 80; T, C ≥ 0",
+        "B": "Max Z = 30T + 20C; 2T + C ≤ 80; T + C ≤ 100; T, C ≥ 0",
+        "C": "Max Z = 30T + 20C; 2T + C ≤ 100; T + C ≤ 100; T, C ≥ 0",
+        "D": "Max Z = 30T + 20C; 2T + C ≤ 80; T + C ≤ 80; T, C ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "Max Z = 30T + 20C; 2T + C ≤ 100; T + C ≤ 80; T, C ≥ 0",
+      "explanation": "Option A correctly uses the profit coefficients (30 for tables, 20 for chairs) and the resource limits: 2T + C ≤ 100 represents the 100 carpentry hours, and T + C ≤ 80 represents the 80 finishing hours. Options B, C and D either swap the resource limits or use incorrect bounds, so they do not model the given situation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet must contain at least 60 units of protein and 50 units of vitamin C, and may not exceed 200 calories. Food X provides 10 protein, 5 vitamin C, 40 calories and costs $2 per unit. Food Y provides 6 protein, 8 vitamin C, 30 calories and costs $1.5 per unit. Which set of constraints correctly represents the nutritional requirements of this diet problem?",
+      "options": {
+        "A": "10x + 6y ≥ 60; 5x + 8y ≥ 50; 40x + 30y ≤ 200; x, y ≥ 0",
+        "B": "10x + 6y ≤ 60; 5x + 8y ≤ 50; 40x + 30y ≥ 200; x, y ≥ 0",
+        "C": "10x + 6y ≥ 60; 5x + 8y ≤ 50; 40x + 30y ≤ 200; x, y ≥ 0",
+        "D": "10x + 6y ≤ 60; 5x + 8y ≥ 50; 40x + 30y ≤ 200; x, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "10x + 6y ≥ 60; 5x + 8y ≥ 50; 40x + 30y ≤ 200; x, y ≥ 0",
+      "explanation": "Option A captures the ‘at least’ requirements for protein (10x+6y ≥ 60) and vitamin C (5x+8y ≥ 50) and the ‘at most’ calorie limit (40x+30y ≤ 200). The other options reverse the inequality signs, violating the problem statement.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which of the following statements correctly describes a resource‑allocation linear programming problem?",
+      "options": {
+        "A": "It seeks to minimize the total cost while allocating limited resources among competing activities, subject to resource constraints.",
+        "B": "It seeks to maximize the number of products produced without considering resource limits.",
+        "C": "It only involves a single decision variable.",
+        "D": "It does not require any constraints on resources."
+      },
+      "correct_option": "A",
+      "answer": "It seeks to minimize the total cost while allocating limited resources among competing activities, subject to resource constraints.",
+      "explanation": "Resource‑allocation LPs aim to distribute scarce resources efficiently, typically minimizing cost or maximizing profit while respecting constraints on resource availability. Options B, C, and D misstate the nature of the problem.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An optimal solution of a linear programming model gives x = 4 and y = 6 with a maximum profit of $500. What does this solution indicate?",
+      "options": {
+        "A": "Produce 4 units of product X and 6 units of product Y to achieve the maximum profit of $500.",
+        "B": "Produce 6 units of product X and 4 units of product Y to achieve the maximum profit of $500.",
+        "C": "The solution is infeasible and cannot be implemented.",
+        "D": "The profit at this solution is zero."
+      },
+      "correct_option": "A",
+      "answer": "Produce 4 units of product X and 6 units of product Y to achieve the maximum profit of $500.",
+      "explanation": "The optimal values of the decision variables tell exactly how many units of each product should be produced. Here x=4 and y=6 mean 4 units of X and 6 units of Y, yielding the stated maximum profit. The other options misinterpret the values or feasibility.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which statement correctly distinguishes a production problem from a diet problem in linear programming?",
+      "options": {
+        "A": "A production problem maximizes profit with constraints on resources, whereas a diet problem minimizes cost with constraints on nutritional requirements.",
+        "B": "Both problems aim to maximize profit.",
+        "C": "A diet problem has no constraints.",
+        "D": "A production problem minimizes cost."
+      },
+      "correct_option": "A",
+      "answer": "A production problem maximizes profit with constraints on resources, whereas a diet problem minimizes cost with constraints on nutritional requirements.",
+      "explanation": "Production problems focus on profit maximization under resource limits; diet problems focus on cost minimization while meeting nutritional minima. Options B, C, and D are inaccurate descriptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "Food A provides 3 units of protein and 2 units of vitamin C at a cost of $1 per unit. Food B provides 4 units of protein and 1 unit of vitamin C at a cost of $1.5 per unit. The diet must contain at least 12 units of protein and 5 units of vitamin C. Which objective function correctly represents the goal of minimizing the total cost?",
+      "options": {
+        "A": "Min Z = 1x + 1.5y",
+        "B": "Min Z = 3x + 4y",
+        "C": "Max Z = 1x + 1.5y",
+        "D": "Max Z = 3x + 4y"
+      },
+      "correct_option": "A",
+      "answer": "Min Z = 1x + 1.5y",
+      "explanation": "The objective of a diet problem is to minimize total expenditure. The cost coefficients are $1 for each unit of Food A (x) and $1.5 for each unit of Food B (y), giving Min Z = 1x + 1.5y. Options B and D use nutritional coefficients, and C incorrectly maximizes cost.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A hospital has 4 surgeons and 6 physicians available. Each surgeon can treat 5 patients per day and each physician can treat 3 patients per day. The hospital wants to allocate its doctors to treat the maximum number of patients in a day. Which linear programming model correctly represents this resource‑allocation problem?",
+      "options": {
+        "A": "Max Z = 5S + 3P; S ≤ 4; P ≤ 6; S, P ≥ 0",
+        "B": "Max Z = 5S + 3P; 5S + 3P ≤ 4; 5S + 3P ≤ 6; S, P ≥ 0",
+        "C": "Max Z = S + P; S ≤ 4; P ≤ 6; S, P ≥ 0",
+        "D": "Min Z = 5S + 3P; S ≤ 4; P ≤ 6; S, P ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "Max Z = 5S + 3P; S ≤ 4; P ≤ 6; S, P ≥ 0",
+      "explanation": "The objective is to maximize total patients treated: 5 per surgeon (S) and 3 per physician (P). The constraints S ≤ 4 and P ≤ 6 enforce the available numbers of each type of doctor. Option B incorrectly treats the total patients as a resource limit, C ignores treatment capacity, and D minimizes instead of maximizes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An LP model for a bakery yields the optimal solution: produce 20 loaves of bread and 15 cakes, giving a maximum profit of $500. Which interpretation of this result is correct?",
+      "options": {
+        "A": "The bakery should bake 20 loaves and 15 cakes to achieve the highest profit of $500, and no other feasible combination yields a higher profit.",
+        "B": "The bakery should produce only cakes because they give higher profit per unit.",
+        "C": "The solution indicates that profit cannot be increased beyond $500, but the bakery may produce fewer items and still earn $500.",
+        "D": "The solution is not feasible because the total resources used exceed the available limits."
+      },
+      "correct_option": "A",
+      "answer": "The bakery should bake 20 loaves and 15 cakes to achieve the highest profit of $500, and no other feasible combination yields a higher profit.",
+      "explanation": "An optimal solution specifies the exact quantities that achieve the maximum objective value while satisfying all constraints. Hence the bakery must produce 20 loaves and 15 cakes to obtain the $500 profit, and any other feasible mix would give a lower profit. Options B, C, and D misinterpret optimality or feasibility.",
+      "difficulty": "medium"
+    }
+  ]
+}
