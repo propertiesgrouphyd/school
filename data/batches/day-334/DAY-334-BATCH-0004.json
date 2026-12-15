@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which of the following expressions correctly defines the scalar triple product of three vectors a, b, and c?",
+      "options": {
+        "A": "a·(b×c)",
+        "B": "(a×b)·c",
+        "C": "a·b·c",
+        "D": "(a·b)×c"
+      },
+      "correct_option": "A",
+      "answer": "a·(b×c)",
+      "explanation": "The scalar triple product is defined as the dot product of one vector with the cross product of the other two: a·(b×c). This yields a scalar equal to the signed volume of the parallelepiped formed by a, b, c. Option B is algebraically equal to A but the standard definition uses a·(b×c). Options C and D are not valid definitions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "Given vectors a = 2i + j – k, b = –i + 3j + 2k, and c = 4i – j + k, what is the value of the scalar triple product a·(b×c)?",
+      "options": {
+        "A": "30",
+        "B": "-30",
+        "C": "0",
+        "D": "15"
+      },
+      "correct_option": "A",
+      "answer": "30",
+      "explanation": "First compute b×c = (5, 9, -11). Then a·(b×c) = (2,1,-1)·(5,9,-11) = 2·5 + 1·9 + (-1)·(-11) = 10 + 9 + 11 = 30. Hence option A is correct. The other options correspond to sign errors or forgetting the absolute value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Three vectors a, b, c are coplanar if and only if which of the following conditions holds?",
+      "options": {
+        "A": "a·(b×c) = 0",
+        "B": "a·(b×c) = 1",
+        "C": "a×(b×c) = 0",
+        "D": "a·b·c = 0"
+      },
+      "correct_option": "A",
+      "answer": "a·(b×c) = 0",
+      "explanation": "The scalar triple product a·(b×c) gives the signed volume of the parallelepiped formed by the three vectors. If the volume is zero, the vectors lie in the same plane, i.e., they are coplanar. Therefore condition A is necessary and sufficient. Options B, C, and D are unrelated to coplanarity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "Find the volume of the parallelepiped formed by vectors p = i + 2j + 3k, q = 4i – j + k, and r = –2i + 5j – k.",
+      "options": {
+        "A": "54",
+        "B": "27",
+        "C": "108",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "54",
+      "explanation": "Compute q×r = (-4, 2, 18). Then p·(q×r) = (1,2,3)·(-4,2,18) = -4 + 4 + 54 = 54. The volume is the absolute value of the scalar triple product, so 54 cubic units. Options B and C are half or double the correct value, and D would correspond to coplanar vectors, which is not the case here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which statement correctly compares the scalar triple product and the vector triple product of vectors a, b, c?",
+      "options": {
+        "A": "The scalar triple product a·(b×c) is a scalar equal to the volume of the parallelepiped, whereas the vector triple product a×(b×c) is a vector given by b(a·c) – c(a·b).",
+        "B": "Both scalar and vector triple products produce scalars.",
+        "C": "The scalar triple product results in a vector, while the vector triple product results in a scalar.",
+        "D": "The scalar triple product is always zero for any three vectors, while the vector triple product is non‑zero."
+      },
+      "correct_option": "A",
+      "answer": "The scalar triple product a·(b×c) is a scalar equal to the volume of the parallelepiped, whereas the vector triple product a×(b×c) is a vector given by b(a·c) – c(a·b).",
+      "explanation": "Option A accurately describes both products: the scalar triple product yields a scalar (signed volume) and the vector triple product yields a vector lying in the plane of b and c, expressed by the identity a×(b×c) = b(a·c) – c(a·b). Options B, C, and D contain incorrect statements about the nature of these products.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "For vectors u = (1, –2, 3), v = (4, 0, –1), and w = (2, 5, 6), compute the scalar triple product u·(v×w).",
+      "options": {
+        "A": "117",
+        "B": "-117",
+        "C": "0",
+        "D": "45"
+      },
+      "correct_option": "A",
+      "answer": "117",
+      "explanation": "Form the determinant:\n| 1  -2  3 |\n| 4   0 -1 |\n| 2   5  6 |\nEvaluating gives 1·(0·6‑(-1)·5) – (‑2)·(4·6‑(-1)·2) + 3·(4·5‑0·2) = 5 + 52 + 60 = 117. Hence option A is correct. Option B is the negative, C would mean coplanarity, and D is unrelated.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Vectors a, b, c are coplanar if the scalar triple product a·(b×c) equals ____.",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "-1",
+        "D": "any non‑zero value"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "A zero scalar triple product indicates zero volume, meaning the three vectors lie in the same plane. Therefore the correct fill‑in is 0. Any non‑zero value would imply a non‑coplanar set.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "If m = 2i + j, n = i – 2j + k, and p = 3i + 4k, what is the volume of the parallelepiped formed by these three vectors?",
+      "options": {
+        "A": "17",
+        "B": "34",
+        "C": "0",
+        "D": "1"
+      },
+      "correct_option": "A",
+      "answer": "17",
+      "explanation": "First compute n×p = (-8, -1, 6). Then m·(n×p) = (2,1,0)·(-8,-1,6) = -16 -1 + 0 = -17. The volume is the absolute value, |‑17| = 17. Option A is correct; B would be double, C would mean coplanarity, and D is unrelated.",
+      "difficulty": "easy"
+    }
+  ]
+}
