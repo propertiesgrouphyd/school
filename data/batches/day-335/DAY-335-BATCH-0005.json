@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01437-MCQ-33",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Which of the following correctly describes the method to find the equation of a plane passing through three non‑collinear points A(1,0,0), B(0,2,0) and C(0,0,3)?",
+      "options": {
+        "A": "Form two direction vectors AB and AC, take their cross product to obtain a normal vector, and then use the point‑normal form with any of the three points.",
+        "B": "Add the coordinates of the three points and divide by three to get the plane’s constant term.",
+        "C": "Write a determinant with the coordinates of the points and set it equal to zero.",
+        "D": "Use only two of the points, because a plane is determined by any two points."
+      },
+      "correct_option": "A",
+      "answer": "Form two direction vectors AB and AC, take their cross product to obtain a normal vector, and then use the point‑normal form with any of the three points.",
+      "explanation": "A plane is uniquely determined by three non‑collinear points. The standard procedure is to form two vectors lying on the plane (AB and AC), compute their cross product to get a normal vector \\(\\vec n\\), and then write the plane as \\(\\vec n \\cdot (\\vec r - \\vec r_0)=0\\) where \\(\\vec r_0\\) is any of the given points. Options B, C and D describe incorrect or insufficient methods.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "LU-01437-MCQ-34",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "What is the normal vector of the plane given by the Cartesian equation 2x − y + 3z = 7?",
+      "options": {
+        "A": "(2, −1, 3)",
+        "B": "(-2, 1, -3)",
+        "C": "(2, 1, 3)",
+        "D": "(−2, −1, 3)"
+      },
+      "correct_option": "A",
+      "answer": "(2, −1, 3)",
+      "explanation": "In the Cartesian form ax + by + cz = d, the coefficients (a, b, c) constitute a normal vector to the plane. Hence the normal vector is (2, −1, 3). The other options either change signs incorrectly or alter the magnitude.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "LU-01437-MCQ-35",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the perpendicular distance from the point P(1, 2, 3) to the plane x + 2y + 2z = 7.",
+      "options": {
+        "A": "4/3 units",
+        "B": "5/3 units",
+        "C": "7/3 units",
+        "D": "2 units"
+      },
+      "correct_option": "A",
+      "answer": "4/3 units",
+      "explanation": "Distance formula: \\(d = \\frac{|ax_0+by_0+cz_0-d|}{\\sqrt{a^2+b^2+c^2}}\\). Substituting a=1, b=2, c=2, d=7 and (x₀,y₀,z₀)=(1,2,3) gives \\(|1+4+6-7| / \\sqrt{1+4+4}\\) = \\(4/3\\). The other options arise from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01437-MCQ-36",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "A plane passes through the point (1, −2, 3) and is perpendicular to the vector \\(\\mathbf{n}= (4, 5, −1)\\). Which of the following is the correct vector equation of the plane?",
+      "options": {
+        "A": "\\(\\mathbf{r}= (1, −2, 3) + \\lambda (4, 5, −1)\\)",
+        "B": "\\(\\mathbf{r}= (1, −2, 3) + \\lambda (−4, −5, 1)\\)",
+        "C": "\\(\\mathbf{r}= (1, −2, 3) + \\lambda (5, 4, −1)\\)",
+        "D": "\\(\\mathbf{r}= (1, −2, 3) + \\lambda (4, −5, 1)\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\mathbf{r}= (1, −2, 3) + \\lambda (4, 5, −1)\\)",
+      "explanation": "The vector equation of a plane with normal \\(\\mathbf{n}\\) and a point \\(\\mathbf{r}_0\\) is \\(\\mathbf{r}=\\mathbf{r}_0+\\lambda\\mathbf{n}\\). Option A uses the given normal vector directly. Option B uses the opposite direction (still valid but changes sign of \\(\\lambda\\); however the standard form keeps the given normal). Options C and D use incorrect components, so they do not represent the required plane.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01437-MCQ-37",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is NOT a correct Cartesian equation of a plane in three‑dimensional space?",
+      "options": {
+        "A": "3x − 2y + z = 5",
+        "B": "x + y + z = 0",
+        "C": "x² + y² + z² = 1",
+        "D": "2x + 4y − 6 = 0"
+      },
+      "correct_option": "C",
+      "answer": "x² + y² + z² = 1",
+      "explanation": "A Cartesian equation of a plane is linear in x, y, and z. Options A, B, and D are linear equations (D represents a plane parallel to the z‑axis). Option C is quadratic and represents a sphere, not a plane. Hence C is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01437-MCQ-38",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Points P(1,2,3), Q(2,0,1) and R(0,1,4) lie on a plane. Which of the following equations represents that plane?",
+      "options": {
+        "A": "4x − y + 3z = 11",
+        "B": "4x + y − 3z = 11",
+        "C": "4x − y − 3z = 11",
+        "D": "−4x − y + 3z = 11"
+      },
+      "correct_option": "A",
+      "answer": "4x − y + 3z = 11",
+      "explanation": "Vectors PQ = (1, −2, −2) and PR = (−1, −1, 1). Their cross product gives the normal (−4, 1, −3), which can be multiplied by –1 to obtain (4, −1, 3). Using point P gives 4(x−1) − 1(y−2) + 3(z−3)=0 → 4x − y + 3z = 11. Options B, C, D have incorrect signs, so they do not satisfy all three points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "LU-01437-MCQ-39",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "Plane P₁: 2x − y + 2z = 5 and plane P₂: 4x − 2y + 4z = −3 have normal vectors \\(\\mathbf{n}_1\\) and \\(\\mathbf{n}_2\\) respectively. Which statement is true?",
+      "options": {
+        "A": "The normals are parallel but not equal in magnitude.",
+        "B": "The normals are identical in both direction and magnitude.",
+        "C": "The normals are perpendicular to each other.",
+        "D": "The normals are unrelated."
+      },
+      "correct_option": "A",
+      "answer": "The normals are parallel but not equal in magnitude.",
+      "explanation": "For P₁, \\(\\mathbf{n}_1 = (2, −1, 2)\\). For P₂, \\(\\mathbf{n}_2 = (4, −2, 4) = 2\\times(2, −1, 2)\\). Hence the two normals are scalar multiples of each other: they are parallel (same direction) but have different lengths. They are not identical (B), not perpendicular (C), and certainly related (D).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01437-MCQ-40",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "What is the perpendicular distance from the point (2, −1, 3) to the plane 3x − 4y + 12z = 5?",
+      "options": {
+        "A": "41/13 units",
+        "B": "5/13 units",
+        "C": "13/41 units",
+        "D": "7/13 units"
+      },
+      "correct_option": "A",
+      "answer": "41/13 units",
+      "explanation": "Using the distance formula: \\(d = \\frac{|3(2) - 4(-1) + 12(3) - 5|}{\\sqrt{3^2 + (-4)^2 + 12^2}} = \\frac{|6 + 4 + 36 - 5|}{\\sqrt{9 + 16 + 144}} = \\frac{41}{\\sqrt{169}} = \\frac{41}{13}\\). Options B, C, and D result from incorrect numerator or denominator calculations.",
+      "difficulty": "hard"
+    }
+  ]
+}
