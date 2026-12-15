@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements correctly defines skew lines in three‑dimensional space?",
+      "options": {
+        "A": "Two lines that are non‑coplanar, do not intersect, and are not parallel.",
+        "B": "Two lines that lie in the same plane but never meet.",
+        "C": "Two lines that intersect at a right angle.",
+        "D": "Two lines that are parallel and lie in different planes."
+      },
+      "correct_option": "A",
+      "answer": "Two lines that are non‑coplanar, do not intersect, and are not parallel.",
+      "explanation": "Skew lines are defined as lines that are not in the same plane (non‑coplanar) and therefore cannot intersect or be parallel. Option A captures this definition. Option B describes parallel lines in a plane, Option C describes perpendicular intersecting lines, and Option D is contradictory because parallel lines are always coplanar.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Line L₁: r = (1, 2, 3) + λ(1, 0, 1) and line L₂: r = (2, 0, 1) + μ(0, 1, 1) are skew. What is the shortest distance between them?",
+      "options": {
+        "A": "1/√3 units",
+        "B": "√3 units",
+        "C": "2/√3 units",
+        "D": "1 unit"
+      },
+      "correct_option": "A",
+      "answer": "1/√3 units",
+      "explanation": "For skew lines L₁ and L₂, distance = |(P₂‑P₁)·(d₁×d₂)| / |d₁×d₂|. Here P₁=(1,2,3), P₂=(2,0,1), d₁=(1,0,1), d₂=(0,1,1). d₁×d₂ = (‑1,‑1,1) with magnitude √3. P₂‑P₁ = (1,‑2,‑2). Dot product = (1)(‑1)+(-2)(‑1)+(-2)(1)=‑1+2‑2=‑1, absolute value 1. Hence distance = 1/√3. Option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which expression correctly gives the shortest distance between the skew lines L₁: r = a₁ + λb₁ and L₂: r = a₂ + μb₂?",
+      "options": {
+        "A": "|(a₂ ‑ a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+        "B": "|(a₂ ‑ a₁)·(b₁ + b₂)| / |b₁ + b₂|",
+        "C": "√{ |a₂ ‑ a₁|² ‑ [(a₂ ‑ a₁)·b₁]² }",
+        "D": "|(a₂ ‑ a₁)·(b₁ − b₂)| / |b₁ − b₂|"
+      },
+      "correct_option": "A",
+      "answer": "|(a₂ ‑ a₁)·(b₁ × b₂)| / |b₁ × b₂|",
+      "explanation": "The standard vector formula for the distance between two skew lines uses the magnitude of the component of the joining vector (a₂‑a₁) along the common perpendicular, which is obtained by the cross product of the direction vectors. Hence option A is the correct formula. The other options misuse dot products or add/subtract direction vectors, leading to incorrect results.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Given the lines\nL₁: (x‑1)/2 = (y+3)/‑1 = z/4\nL₂: (x‑3)/4 = (y+1)/‑2 = z/8,\nwhich of the following best describes their relative position?",
+      "options": {
+        "A": "The lines intersect at a point.",
+        "B": "The lines are parallel but distinct.",
+        "C": "The lines are skew.",
+        "D": "The lines are coincident."
+      },
+      "correct_option": "B",
+      "answer": "The lines are parallel but distinct.",
+      "explanation": "Direction ratios of L₁ are (2,‑1,4) and of L₂ are (4,‑2,8), which are proportional (L₂’s ratios are twice those of L₁). Hence the lines are parallel. Since the points (1,‑3,0) on L₁ and (3,‑1,0) on L₂ are different, the lines are distinct, not coincident. Therefore option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which statement about skew lines is **incorrect**?",
+      "options": {
+        "A": "Skew lines are non‑coplanar and do not intersect.",
+        "B": "The shortest distance between skew lines is measured along a line perpendicular to both.",
+        "C": "Skew lines are always perpendicular to each other.",
+        "D": "Two skew lines can be represented by vector equations."
+      },
+      "correct_option": "C",
+      "answer": "Skew lines are always perpendicular to each other.",
+      "explanation": "Skew lines are merely non‑coplanar; they need not be perpendicular. Options A, B, and D correctly describe properties of skew lines. Option C is a common misconception and is therefore the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "When finding the shortest distance between two skew lines, which of the following steps is essential?",
+      "options": {
+        "A": "Compute the dot product of the two direction vectors.",
+        "B": "Find a vector perpendicular to both direction vectors using their cross product.",
+        "C": "Determine whether the lines are parallel.",
+        "D": "Locate the point of intersection of the two lines."
+      },
+      "correct_option": "B",
+      "answer": "Find a vector perpendicular to both direction vectors using their cross product.",
+      "explanation": "The cross product of the direction vectors gives a vector perpendicular to both lines, which defines the common perpendicular direction. The distance is obtained by projecting the joining vector onto this perpendicular. Options A, C, and D are not sufficient for the distance calculation between skew lines.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which statement correctly compares the vector cross‑product method and the projection method for finding the shortest distance between two skew lines?",
+      "options": {
+        "A": "Both methods give the same numerical value for the distance, because they are algebraically equivalent.",
+        "B": "The cross‑product method works only when the direction vectors are orthogonal, whereas the projection method works for any skew lines.",
+        "C": "The projection method yields the square of the distance, while the cross‑product method yields the distance itself.",
+        "D": "The cross‑product method gives the distance only if the lines intersect, while the projection method works for skew lines."
+      },
+      "correct_option": "A",
+      "answer": "Both methods give the same numerical value for the distance, because they are algebraically equivalent.",
+      "explanation": "Both the cross‑product formula \\(|(a₂‑a₁)·(b₁×b₂)|/|b₁×b₂|\\) and the projection‑based formula \\(|(a₂‑a₁)·\\hat{n}|\\) (where \\(\\hat{n}\\) is the unit vector along \\(b₁×b₂\\)) compute the same perpendicular component, hence they produce identical distances. Options B, C, and D contain incorrect assertions about applicability and results.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "In a JEE‑Advanced style problem, three lines are given:\nL₁ and L₂ are skew, L₂ and L₃ intersect, and L₁ and L₃ are parallel. Which pair of lines has the shortest distance equal to zero?",
+      "options": {
+        "A": "L₁ and L₂",
+        "B": "L₂ and L₃",
+        "C": "L₁ and L₃",
+        "D": "All three pairs have non‑zero shortest distances."
+      },
+      "correct_option": "B",
+      "answer": "L₂ and L₃",
+      "explanation": "If two lines intersect, the shortest distance between them is zero because they share a common point. Hence the pair L₂ and L₃ has distance zero. L₁ and L₂ are skew (non‑zero distance) and L₁ and L₃ are parallel but distinct (non‑zero distance). Option B is therefore correct.",
+      "difficulty": "hard"
+    }
+  ]
+}

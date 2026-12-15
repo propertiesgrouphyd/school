@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements about two lines in three‑dimensional space is FALSE?",
+      "options": {
+        "A": "Skew lines are non‑parallel and do not intersect.",
+        "B": "Skew lines lie in the same plane.",
+        "C": "The shortest distance between skew lines is measured along a line perpendicular to both.",
+        "D": "Skew lines can be represented by parametric equations."
+      },
+      "correct_option": "B",
+      "answer": "Skew lines lie in the same plane.",
+      "explanation": "Skew lines, by definition, are lines that are not parallel and do not intersect, and they do NOT lie in a common plane. Therefore statement B is false. Statements A, C and D are true: skew lines are non‑parallel, the common perpendicular gives the shortest distance, and any line in space can be expressed parametrically.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Line L₁: r = (1, 2, 3) + λ(1, 0, 2) and line L₂: r = (4, 0, 1) + μ(0, 1, 1) are skew. What is the shortest distance between them?",
+      "options": {
+        "A": "√6",
+        "B": "2",
+        "C": "√3",
+        "D": "3"
+      },
+      "correct_option": "A",
+      "answer": "√6",
+      "explanation": "For skew lines, distance d = |(P₂‑P₁)·(d₁×d₂)| / |d₁×d₂|. Here P₁=(1,2,3), P₂=(4,0,1), d₁=(1,0,2), d₂=(0,1,1). d₁×d₂ = (‑2,‑1,1) with magnitude √6. P₂‑P₁ = (3,‑2,‑2). Their dot product with the cross product is –6, absolute value 6. Hence d = 6/√6 = √6. Option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "For two skew lines L₁ and L₂, let a and b be their direction vectors and let P and Q be any points on L₁ and L₂ respectively. Which expression correctly gives the shortest distance between the lines?",
+      "options": {
+        "A": "|(PQ·(a×b))| ÷ |a×b|",
+        "B": "|(a·(PQ×b))| ÷ |a×b|",
+        "C": "|(a×b)·(PQ)| ÷ |a+b|",
+        "D": "|(PQ·(a+b))| ÷ |a×b|"
+      },
+      "correct_option": "A",
+      "answer": "|(PQ·(a×b))| ÷ |a×b|",
+      "explanation": "The vector formula for the shortest distance between two skew lines is d = |(PQ·(a×b))| / |a×b|, where PQ is the vector joining any point on L₁ to any point on L₂. Option A matches this formula. Options B, C, and D are algebraically incorrect for this purpose.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Given the lines\nL₁: (x‑1)/2 = (y+3)/‑1 = z/4\nL₂: (x‑5)/4 = (y+1)/‑2 = (z‑2)/8\nwhich of the following best describes their relative position?",
+      "options": {
+        "A": "Intersecting",
+        "B": "Parallel",
+        "C": "Skew",
+        "D": "Coincident"
+      },
+      "correct_option": "B",
+      "answer": "Parallel",
+      "explanation": "The direction ratios of L₁ are (2,‑1,4) and of L₂ are (4,‑2,8), which are proportional (L₂’s ratios are twice those of L₁). Hence the lines are parallel. Substituting a point from L₁ into L₂’s symmetric equations shows they do not share a common point, so they are distinct parallel lines, not coincident. Therefore option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements correctly defines skew lines in three‑dimensional space?",
+      "options": {
+        "A": "Lines that intersect at a single point.",
+        "B": "Lines that are parallel to each other.",
+        "C": "Non‑parallel lines that do not intersect and are not in the same plane.",
+        "D": "Lines that lie in the same plane but do not intersect."
+      },
+      "correct_option": "C",
+      "answer": "Non‑parallel lines that do not intersect and are not in the same plane.",
+      "explanation": "Skew lines are characterized by three properties: they are not parallel, they never meet, and they do not lie in a common plane. Option C captures all three conditions. Options A, B, and D describe intersecting, parallel, or coplanar non‑intersecting lines, which are not skew.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "The shortest distance d between two skew lines with direction vectors a and b and points P on the first line and Q on the second line is given by:",
+      "options": {
+        "A": "d = |(a·b)·(PQ)| ÷ |a×b|",
+        "B": "d = |(PQ·(a×b))| ÷ |a×b|",
+        "C": "d = |(a×b)·(a+b)| ÷ |PQ|",
+        "D": "d = |(PQ·(a+b))| ÷ |a×b|"
+      },
+      "correct_option": "B",
+      "answer": "d = |(PQ·(a×b))| ÷ |a×b|",
+      "explanation": "The vector formula for the shortest distance between skew lines uses the magnitude of the scalar triple product of the connecting vector PQ with the cross product of the direction vectors a and b, divided by the magnitude of a×b. This is exactly option B. The other options misuse dot and cross products and do not represent the correct distance formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which description best captures the vector method for finding the shortest distance between two skew lines?",
+      "options": {
+        "A": "Compute the distance between any two arbitrary points on the lines.",
+        "B": "Take the cross product of the direction vectors, dot it with a vector joining the lines, and divide by the magnitude of the cross product.",
+        "C": "Solve the simultaneous equations of the two lines to find a common point.",
+        "D": "Project one line onto the other and measure the projection length."
+      },
+      "correct_option": "B",
+      "answer": "Take the cross product of the direction vectors, dot it with a vector joining the lines, and divide by the magnitude of the cross product.",
+      "explanation": "The vector method uses the formula d = |(PQ·(a×b))| / |a×b|, which involves the cross product of the direction vectors a and b, a connecting vector PQ, and a dot product. Option B describes this process precisely. Options A, C, and D describe incorrect or unrelated procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Line L₁: r = (2, 1, 0) + λ(1, 2, 3) and line L₂: r = (5, 5, 5) + μ(2, 4, 6) are given. Which statement correctly describes their relationship?",
+      "options": {
+        "A": "The lines intersect at a point.",
+        "B": "The lines are parallel but distinct.",
+        "C": "The lines are skew.",
+        "D": "The lines are coincident."
+      },
+      "correct_option": "B",
+      "answer": "The lines are parallel but distinct.",
+      "explanation": "Direction vectors are (1,2,3) for L₁ and (2,4,6) for L₂, which are proportional, so the lines are parallel. Solving (2+λ, 1+2λ, 3λ) = (5+2μ, 5+4μ, 5+6μ) leads to a contradiction, showing they never meet; thus they are distinct parallel lines, not intersecting, skew, or coincident. Hence option B is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}
