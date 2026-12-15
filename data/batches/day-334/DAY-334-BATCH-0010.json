@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which of the following statements correctly defines the scalar triple product of three vectors \\(\\mathbf{a},\\mathbf{b},\\mathbf{c}\\)?",
+      "options": {
+        "A": "\\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\), which equals the signed volume of the parallelepiped formed by the three vectors",
+        "B": "\\((\\mathbf{a}\\times\\mathbf{b})\\cdot\\mathbf{c}\\), which is always a positive number",
+        "C": "The magnitude of \\(\\mathbf{a}+\\mathbf{b}+\\mathbf{c}\\)",
+        "D": "The dot product \\(\\mathbf{a}\\cdot\\mathbf{b}\\) plus the dot product \\(\\mathbf{b}\\cdot\\mathbf{c}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\), which equals the signed volume of the parallelepiped formed by the three vectors",
+      "explanation": "The scalar triple product is defined as \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\). It gives the signed volume of the parallelepiped built on \\(\\mathbf{a},\\mathbf{b},\\mathbf{c}\\). Option B is the same expression but the product can be negative, so it is not always positive. Options C and D describe unrelated operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "For the vectors \\(\\mathbf{a}=\\langle2,1,0\\rangle\\), \\(\\mathbf{b}=\\langle1,3,2\\rangle\\) and \\(\\mathbf{c}=\\langle0,4,5\\rangle\\), what is the value of the scalar triple product \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\)?",
+      "options": {
+        "A": "9",
+        "B": "-9",
+        "C": "0",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "9",
+      "explanation": "First compute \\(\\mathbf{b}\\times\\mathbf{c}=\\langle7,-5,4\\rangle\\). Then \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})=\\langle2,1,0\\rangle\\cdot\\langle7,-5,4\\rangle=2\\times7+1\\times(-5)+0\\times4=14-5=9. Hence the scalar triple product equals 9. The other options are incorrect results of sign or arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Given \\(\\mathbf{a}=\\langle1,2,3\\rangle\\), \\(\\mathbf{b}=\\langle2,4,6\\rangle\\) and \\(\\mathbf{c}=\\langle3,5,7\\rangle\\), are the three vectors coplanar?",
+      "options": {
+        "A": "Yes, because the scalar triple product is zero",
+        "B": "No, because the scalar triple product is non‑zero",
+        "C": "Yes, because any three vectors are always coplanar",
+        "D": "No, because \\(\\mathbf{a}\\) and \\(\\mathbf{b}\\) are parallel"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the scalar triple product is zero",
+      "explanation": "Compute \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\). The cross product \\(\\mathbf{b}\\times\\mathbf{c}=\\langle-2,4,-2\\rangle\\). Dotting with \\(\\mathbf{a}\\) gives \\(1(-2)+2(4)+3(-2)=0\\). A zero scalar triple product means the vectors lie in the same plane, i.e., they are coplanar. Option B is opposite, C is false (three arbitrary vectors need not be coplanar), and D is irrelevant to coplanarity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "Edges OA, OB and OC of a parallelepiped are given by \\(\\overrightarrow{OA}=3\\mathbf{i}\\), \\(\\overrightarrow{OB}=4\\mathbf{j}\\) and \\(\\overrightarrow{OC}=5\\mathbf{k}\\). What is the volume of the parallelepiped?",
+      "options": {
+        "A": "60",
+        "B": "12",
+        "C": "30",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "60",
+      "explanation": "The volume is the absolute value of the scalar triple product: \\(|\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})|\\). Here \\(\\mathbf{a}=3\\mathbf{i}\\), \\(\\mathbf{b}=4\\mathbf{j}\\), \\(\\mathbf{c}=5\\mathbf{k}\\). \\(\\mathbf{b}\\times\\mathbf{c}=20\\mathbf{i}\\). Dot with \\(\\mathbf{a}\\) gives \\(3\\times20=60\\). Hence the volume is 60 cubic units. Other options arise from forgetting the absolute value or mis‑multiplying.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Define scalar triple product",
+      "question": "Which of the following statements about the scalar triple product \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\) is correct?",
+      "options": {
+        "A": "It equals \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\) and represents the signed volume of the parallelepiped; its sign may be positive or negative",
+        "B": "It is always a positive number because volume cannot be negative",
+        "C": "Both A and B are correct",
+        "D": "Neither A nor B is correct"
+      },
+      "correct_option": "A",
+      "answer": "It equals \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\) and represents the signed volume of the parallelepiped; its sign may be positive or negative",
+      "explanation": "The definition in option A is accurate. The scalar triple product can be negative depending on the orientation of the three vectors, so option B is false. Consequently, option C is false and D is also false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate scalar triple product",
+      "question": "Given \\(\\mathbf{a}=\\langle1,0,1\\rangle\\), \\(\\mathbf{b}=\\langle0,2,0\\rangle\\) and \\(\\mathbf{c}=\\langle3,0,4\\rangle\\), what is the value of \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})\\)?",
+      "options": {
+        "A": "2",
+        "B": "-2",
+        "C": "0",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "First compute \\(\\mathbf{b}\\times\\mathbf{c}=\\langle8,0,-6\\rangle\\). Then \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})=1\\times8+0\\times0+1\\times(-6)=2\\). Hence the scalar triple product equals 2. Options B, C, and D result from sign error or mis‑calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Determine coplanarity",
+      "question": "Consider two sets of three vectors each:\nSet A: \\(\\mathbf{a}_1=\\langle1,2,3\\rangle,\\ \\mathbf{b}_1=\\langle4,5,6\\rangle,\\ \\mathbf{c}_1=\\langle7,8,9\\rangle\\)\nSet B: \\(\\mathbf{a}_2=\\langle1,0,0\\rangle,\\ \\mathbf{b}_2=\\langle0,1,0\\rangle,\\ \\mathbf{c}_2=\\langle1,1,1\\rangle\\)\nWhich set(s) consist of coplanar vectors?\n",
+      "options": {
+        "A": "Only Set A",
+        "B": "Only Set B",
+        "C": "Both Set A and Set B",
+        "D": "Neither Set A nor Set B"
+      },
+      "correct_option": "A",
+      "answer": "Only Set A",
+      "explanation": "For Set A, the determinant of the matrix formed by the three vectors is zero (rows are linearly dependent), so the scalar triple product is zero and the vectors are coplanar. For Set B, the determinant is \\(1\\neq0\\), so the vectors are not coplanar. Therefore only Set A is coplanar. Options B, C, and D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01432",
+      "learning_point": "Calculate volume",
+      "question": "If \\(\\mathbf{a}=\\langle2,1,3\\rangle\\), \\(\\mathbf{b}=\\langle1,0,2\\rangle\\) and \\(\\mathbf{c}=\\langle4,5,6\\rangle\\), what is the volume of the parallelepiped formed by these three vectors?",
+      "options": {
+        "A": "3",
+        "B": "6",
+        "C": "9",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "3",
+      "explanation": "Compute \\(\\mathbf{b}\\times\\mathbf{c}=\\langle-10,2,5\\rangle\\). Then \\(\\mathbf{a}\\cdot(\\mathbf{b}\\times\\mathbf{c})=2(-10)+1(2)+3(5)=-20+2+15=-3\\). The volume is the absolute value, \\(|-3|=3\\). Hence option A is correct. The other options correspond to forgetting the absolute value or arithmetic mistakes.",
+      "difficulty": "hard"
+    }
+  ]
+}
