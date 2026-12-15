@@ -1,0 +1,150 @@
+{
+  "day": 334,
+  "batch_id": "DAY-334-BATCH-0053",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-334-001",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Which of the following statements correctly defines skew lines in three‑dimensional space?",
+      "options": {
+        "A": "Lines that intersect at a single point",
+        "B": "Lines that are parallel to each other",
+        "C": "Lines that do not intersect and are not parallel",
+        "D": "Lines that lie in the same plane"
+      },
+      "correct_option": "C",
+      "answer": "Lines that do not intersect and are not parallel",
+      "explanation": "Skew lines are non‑coplanar lines that neither intersect nor are parallel. Option C captures this definition. Option A describes intersecting lines, B describes parallel lines, and D describes coplanar lines which may intersect or be parallel but are not skew.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-334-002",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "The shortest distance between two skew lines is measured along which line?",
+      "options": {
+        "A": "Any line joining a point on one line to a point on the other",
+        "B": "The line that is parallel to both given lines",
+        "C": "The common perpendicular to both lines",
+        "D": "The line of intersection of the planes containing each line"
+      },
+      "correct_option": "C",
+      "answer": "The common perpendicular to both lines",
+      "explanation": "For skew lines the unique line that is perpendicular to both of them is called the common perpendicular; the segment of this line between the two lines gives the shortest distance. Options A and B are incorrect because they do not guarantee perpendicularity, and D is irrelevant because skew lines do not lie in a common plane.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-334-003",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "For two skew lines with direction vectors **b₁** and **b₂** and points **a₁**, **a₂**, which vector expression gives their shortest distance?",
+      "options": {
+        "A": "|(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|",
+        "B": "|(a₂−a₁)·(b₁+b₂)| / |b₁+b₂|",
+        "C": "|(a₂−a₁)·(b₁−b₂)| / |b₁−b₂|",
+        "D": "|(a₂−a₁)·(b₁×b₂)| / |b₁+b₂|"
+      },
+      "correct_option": "A",
+      "answer": "|(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|",
+      "explanation": "The formula for the distance between two skew lines uses the magnitude of the scalar triple product of the vector joining any point on the first line to any point on the second line with the cross‑product of the direction vectors. Option A is exactly this formula. Options B, C, and D misuse addition/subtraction instead of the cross product in the denominator or numerator.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-334-004",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Given the lines L₁: (x−1)/2 = (y+3)/−1 = (z−4)/3 and L₂: (x−5)/4 = (y+1)/−2 = (z−2)/6, which case best describes their relative position?",
+      "options": {
+        "A": "Intersecting lines",
+        "B": "Parallel (but not coincident) lines",
+        "C": "Skew lines",
+        "D": "Coincident lines"
+      },
+      "correct_option": "B",
+      "answer": "Parallel (but not coincident) lines",
+      "explanation": "The direction ratios of L₁ are (2, −1, 3) and those of L₂ are (4, −2, 6), which are proportional (L₂’s ratios are twice L₁’s). Hence the lines are parallel. Since a point on L₁ does not satisfy L₂’s equations, they are distinct, not coincident. Therefore option B is correct; the other options describe different relationships.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-334-005",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Understand skew lines",
+      "question": "Consider the lines L₁: r = (1,2,3) + λ(1,0,2) and L₂: r = (4,0,1) + μ(0,1,1). Which statement about their relationship is true?",
+      "options": {
+        "A": "The lines intersect at a point",
+        "B": "The lines are parallel",
+        "C": "The lines are skew",
+        "D": "The lines lie in the same plane and intersect"
+      },
+      "correct_option": "C",
+      "answer": "The lines are skew",
+      "explanation": "Direction vectors are (1,0,2) for L₁ and (0,1,1) for L₂; they are not proportional, so the lines are not parallel. Solving the parametric equations shows no common point, so they do not intersect. Since they are non‑parallel and non‑intersecting, they are skew lines, making option C correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-334-006",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Calculate shortest distance",
+      "question": "Find the shortest distance between the lines L₁: r = (0,0,0) + λ(1,2,3) and L₂: r = (1,0,0) + μ(4,5,6).",
+      "options": {
+        "A": "√6 / 6",
+        "B": "1/2",
+        "C": "√14 / 7",
+        "D": "√3 / 3"
+      },
+      "correct_option": "A",
+      "answer": "√6 / 6",
+      "explanation": "Using the formula d = |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|, we have a₁=(0,0,0), a₂=(1,0,0), b₁=(1,2,3), b₂=(4,5,6). The cross product b₁×b₂ = (−3, 6, −3) with magnitude 3√6. The dot product (a₂−a₁)·(b₁×b₂) = −3, whose absolute value is 3. Hence distance = 3/(3√6) = 1/√6 = √6/6. Option A matches this value; the other options are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-334-007",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Use vector methods",
+      "question": "Which of the following statements about using vector methods to find the shortest distance between two skew lines is incorrect?",
+      "options": {
+        "A": "The distance is given by |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|",
+        "B": "The cross product of the direction vectors must be non‑zero for skew lines",
+        "C": "The numerator uses the dot product of (a₂−a₁) with the sum (b₁ + b₂)",
+        "D": "The denominator is the magnitude of the cross product of the direction vectors"
+      },
+      "correct_option": "C",
+      "answer": "The numerator uses the dot product of (a₂−a₁) with the sum (b₁ + b₂)",
+      "explanation": "The correct formula involves the dot product of (a₂−a₁) with the cross product b₁×b₂, not with the sum b₁+b₂. Therefore statement C is false. Statements A, B, and D correctly describe the vector method.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-334-008",
+      "learning_unit_id": "LU-01436",
+      "learning_point": "Identify intersecting and parallel cases",
+      "question": "Lines L₁: (x−2)/3 = (y+1)/−2 = z/5 and L₂: (x+1)/6 = (y−2)/−4 = (z+3)/10 are given. Which description correctly identifies their relative position?",
+      "options": {
+        "A": "Intersecting lines",
+        "B": "Parallel distinct lines",
+        "C": "Skew lines",
+        "D": "Coincident lines"
+      },
+      "correct_option": "B",
+      "answer": "Parallel distinct lines",
+      "explanation": "Direction ratios of L₁ are (3, −2, 5) and of L₂ are (6, −4, 10), which are exactly twice those of L₁, so the lines are parallel. Testing a point from L₁, say (2, −1, 0), in L₂’s equations does not satisfy them, showing the lines are not the same line. Hence they are parallel but distinct, making option B correct. The other options describe different relationships.",
+      "difficulty": "medium"
+    }
+  ]
+}
