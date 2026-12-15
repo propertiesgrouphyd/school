@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In linear programming, what is meant by the term \"objective function\"?",
+      "options": {
+        "A": "A linear expression that represents the quantity to be maximized or minimized.",
+        "B": "A set of constraints that define the feasible region.",
+        "C": "The graphical representation of the feasible solutions.",
+        "D": "A method for solving linear equations."
+      },
+      "correct_option": "A",
+      "answer": "A linear expression that represents the quantity to be maximized or minimized.",
+      "explanation": "The objective function is the linear expression whose value we want to either maximize or minimize subject to the constraints. It is not a constraint itself (option B), nor a graph (option C), nor a solution method (option D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the objective function Z = 3x + 4y, what is the value of Z at the corner point (2, 1) of the feasible region?",
+      "options": {
+        "A": "14",
+        "B": "10",
+        "C": "7",
+        "D": "12"
+      },
+      "correct_option": "B",
+      "answer": "10",
+      "explanation": "Substituting x = 2 and y = 1 into Z gives Z = 3(2) + 4(1) = 6 + 4 = 10. The other options result from incorrect arithmetic or swapping coefficients.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "Which of the following best describes the \"optimum value\" in a linear programming problem?",
+      "options": {
+        "A": "Any value of the objective function that satisfies at least one constraint.",
+        "B": "The average of the objective function values at all corner points.",
+        "C": "The maximum or minimum value of the objective function among all feasible points.",
+        "D": "The value of the objective function at the origin."
+      },
+      "correct_option": "C",
+      "answer": "The maximum or minimum value of the objective function among all feasible points.",
+      "explanation": "The optimum value is the extreme (largest for maximization, smallest for minimization) value that the objective function can attain while satisfying all constraints. It is not merely any feasible value (A), nor an average (B), nor specifically the origin's value (D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "For the linear programming problem: maximize Z = 5x + 2y subject to x ≥ 0, y ≥ 0, x + 2y ≤ 8, and 3x + y ≤ 12, which corner point gives the maximum value of Z?",
+      "options": {
+        "A": "(0,0)",
+        "B": "(0,4)",
+        "C": "(2,3)",
+        "D": "(4,0)"
+      },
+      "correct_option": "D",
+      "answer": "(4,0)",
+      "explanation": "The feasible region vertices are (0,0), (4,0), (0,4), and (2,3). Evaluating Z: (0,0)=0, (4,0)=20, (0,4)=8, (2,3)=16. The largest value is 20 at (4,0). Hence (4,0) is optimal. The other points give lower Z values.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In a diet problem, the cost of food item A is $2 per unit and food item B is $3 per unit. Which expression correctly represents the objective function to minimize total cost?",
+      "options": {
+        "A": "Minimize C = 2A + 3B",
+        "B": "Maximize C = 2A + 3B",
+        "C": "Minimize C = 2A – 3B",
+        "D": "Minimize C = A/2 + B/3"
+      },
+      "correct_option": "A",
+      "answer": "Minimize C = 2A + 3B",
+      "explanation": "The objective is to minimize total cost, which is the sum of each item's cost multiplied by its quantity: 2·A + 3·B. Option B seeks maximization, C uses subtraction, and D uses incorrect coefficients.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "Given the feasible corner points (1,2), (3,0) and (0,4) for a linear program with objective function Z = 2x + y, what is the value of Z at the corner point (3,0)?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "B",
+      "answer": "6",
+      "explanation": "Substituting x = 3, y = 0 into Z gives Z = 2(3) + 0 = 6. The other options arise from miscalculations (e.g., adding 2 instead of multiplying).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "True or false: In linear programming, the optimum value always occurs at a point where the objective function line is parallel to one of the constraint lines.",
+      "options": {
+        "A": "True, because parallelism indicates optimality.",
+        "B": "True, but only for maximization problems.",
+        "C": "True, only when the feasible region is unbounded.",
+        "D": "False, the optimum occurs at a corner (vertex) of the feasible region, not necessarily where lines are parallel."
+      },
+      "correct_option": "D",
+      "answer": "False, the optimum occurs at a corner (vertex) of the feasible region, not necessarily where lines are parallel.",
+      "explanation": "The corner‑point theorem states that for a bounded feasible region, the optimum of a linear objective function is attained at a vertex (corner point). Parallelism of the objective line to a constraint may indicate multiple optimal solutions, but it is not a requirement for optimality. Hence the statement is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "Why does the corner‑point method guarantee finding the optimum in a linear programming problem with a bounded feasible region?",
+      "options": {
+        "A": "Because a linear function is nonlinear and attains extreme values only at interior points.",
+        "B": "Because every point inside the feasible region gives the same objective value.",
+        "C": "Because a linear function attains its maximum or minimum over a convex polygon at one of its vertices.",
+        "D": "Because constraints force the solution to be at the origin."
+      },
+      "correct_option": "C",
+      "answer": "Because a linear function attains its maximum or minimum over a convex polygon at one of its vertices.",
+      "explanation": "A linear objective function is linear, and over a convex polygon (the feasible region) its extreme values occur at the vertices. Hence evaluating the objective at each corner point (corner‑point method) will locate the optimum. Options A and B are incorrect descriptions of linear functions, and D is unrelated.",
+      "difficulty": "medium"
+    }
+  ]
+}

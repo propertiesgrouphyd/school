@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In a linear programming problem, the expression Z = 3x + 4y is used. Which of the following best defines the objective function?",
+      "options": {
+        "A": "The set of constraints that limit the variables",
+        "B": "The function that is to be maximized or minimized",
+        "C": "The feasible region formed by the constraints",
+        "D": "A specific corner point of the feasible region"
+      },
+      "correct_option": "B",
+      "answer": "The function that is to be maximized or minimized",
+      "explanation": "The objective function is the linear expression (here Z = 3x + 4y) whose value we want to maximise or minimise subject to the constraints. Options A, C and D describe other parts of a linear programming model, not the objective function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the linear programming problem with constraints x + y \\u2264 10, x \\u2265 0, y \\u2265 0 and objective function Z = 2x + 3y, what is the value of Z at the corner point (10, 0)?",
+      "options": {
+        "A": "20",
+        "B": "30",
+        "C": "40",
+        "D": "50"
+      },
+      "correct_option": "A",
+      "answer": "20",
+      "explanation": "Substituting x = 10 and y = 0 into Z = 2x + 3y gives Z = 2(10) + 3(0) = 20. The other options correspond to different (incorrect) substitutions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "A student claims that the maximum value of the objective function in a linear programming problem can occur at a point inside the feasible region, not necessarily at a corner point. Which statement correctly identifies the flaw in this claim?",
+      "options": {
+        "A": "In linear programming, the optimum always occurs at a corner point of the feasible region.",
+        "B": "The interior point can be optimum if the objective function is non‑linear.",
+        "C": "The feasible region may be unbounded, so an interior optimum is possible.",
+        "D": "The optimum may not exist, making the claim irrelevant."
+      },
+      "correct_option": "A",
+      "answer": "In linear programming, the optimum always occurs at a corner point of the feasible region.",
+      "explanation": "For a linear objective function over a convex feasible region, the maximum or minimum is attained at one of the extreme (corner) points. Options B, C, and D discuss situations that do not apply to the linear case described.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "Consider the LP: maximize Z = 5x + 4y subject to x + 2y \\u2264 14, 3x + y \\u2264 18, x \\u2265 0, y \\u2265 0. Which corner point gives the maximum value of Z?",
+      "options": {
+        "A": "(0, 7)",
+        "B": "(6, 0)",
+        "C": "(4.4, 4.8)",
+        "D": "(0, 0)"
+      },
+      "correct_option": "C",
+      "answer": "(4.4, 4.8)",
+      "explanation": "Evaluating Z at the feasible corners: (0,0) → 0, (0,7) → 28, (6,0) → 30, (4.4,4.8) → 5(4.4)+4(4.8)=22+19.2=41.2, which is the largest. Hence the optimal corner is (4.4, 4.8).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "Which statement correctly distinguishes an objective function from a constraint function in a linear programming model?",
+      "options": {
+        "A": "The objective function is the expression to be optimized, while constraint functions define the feasible region.",
+        "B": "The objective function defines the feasible region, and constraint functions are optimized.",
+        "C": "Both the objective and constraint functions are optimized simultaneously.",
+        "D": "Neither the objective nor the constraint functions need to be linear."
+      },
+      "correct_option": "A",
+      "answer": "The objective function is the expression to be optimized, while constraint functions define the feasible region.",
+      "explanation": "In LP, the objective function (e.g., Z = c₁x₁ + …) is what we maximize or minimize. Constraints (e.g., a₁x₁ + … \\u2264 b) restrict the values of variables, forming the feasible region. Options B, C, and D misrepresent these roles.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the LP with constraints x + y \\u2264 8, 2x + y \\u2264 10, x \\u2265 0, y \\u2265 0 and objective Z = 3x + 5y, what is the maximum possible value of Z?",
+      "options": {
+        "A": "40",
+        "B": "36",
+        "C": "30",
+        "D": "45"
+      },
+      "correct_option": "A",
+      "answer": "40",
+      "explanation": "Feasible corner points are (0,0), (0,8), (2,6), (5,0). Z values: 0, 40, 36, 15 respectively. The largest is 40 at (0,8). Hence the maximum Z is 40. The other options correspond to non‑optimal corners.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "In linear programming, the optimum value of the objective function refers to:",
+      "options": {
+        "A": "The highest or lowest possible value of the objective function within the feasible region",
+        "B": "The average of all corner‑point values of the objective function",
+        "C": "The value of the objective function at the origin (0,0)",
+        "D": "The sum of the coefficients of the constraints"
+      },
+      "correct_option": "A",
+      "answer": "The highest or lowest possible value of the objective function within the feasible region",
+      "explanation": "The optimum (maximum or minimum) is the extreme value that the objective function can attain while satisfying all constraints. Options B, C, and D describe unrelated quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "Which is the first step in applying the corner‑point method to solve a linear programming problem?",
+      "options": {
+        "A": "Plot the feasible region and locate its corner points",
+        "B": "Compute the objective function at each corner point",
+        "C": "Select the maximum or minimum value obtained",
+        "D": "Write all constraints in standard form"
+      },
+      "correct_option": "A",
+      "answer": "Plot the feasible region and locate its corner points",
+      "explanation": "The corner‑point method begins by drawing the constraints, finding the feasible polygon, and identifying its vertices (corner points). Only after this can we evaluate the objective function (step B) and choose the optimum (step C). Writing constraints in standard form (step D) is preparatory but not the first graphical step.",
+      "difficulty": "easy"
+    }
+  ]
+}
