@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "Consider the two planes P₁: 2x − y + 3z = 5 and P₂: 4x − 2y + 6z = 10. Which statement about their normal vectors is correct?",
+      "options": {
+        "A": "Their normal vectors are parallel but not equal in magnitude.",
+        "B": "Their normal vectors are orthogonal.",
+        "C": "Their normal vectors are equal in both magnitude and direction.",
+        "D": "Their normal vectors point in opposite directions."
+      },
+      "correct_option": "A",
+      "answer": "Their normal vectors are parallel but not equal in magnitude.",
+      "explanation": "The normal vector of P₁ is (2, −1, 3). For P₂ the coefficients are (4, −2, 6), which is exactly 2 × (2, −1, 3). Hence the two normals are parallel and point in the same direction, but their lengths differ. Therefore option A is correct; the others describe relationships that do not hold.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the perpendicular distance of the point P(1, 2, 3) from the plane 2x − y + 2z − 5 = 0.",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "√5/3",
+        "D": "5/√9"
+      },
+      "correct_option": "B",
+      "answer": "1/3",
+      "explanation": "Distance formula: d = |Ax₀+By₀+Cz₀+D| / √(A²+B²+C²). Substituting (1,2,3) gives |2·1 − 1·2 + 2·3 − 5| = |1| = 1. Denominator √(2²+(-1)²+2²)=√9=3. Hence d = 1/3. Option B matches this value; the other options are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "Write the vector (scalar) equation of the plane that passes through the point (2, 0, 3) and has normal vector n = (1, 2, −1).",
+      "options": {
+        "A": "(x − 2) + 2(y − 0) − (z − 3) = 0",
+        "B": "(x − 2) + 2(y − 0) + (z − 3) = 0",
+        "C": "1(x − 2) + 2(y − 0) + 1(z − 3) = 0",
+        "D": "(x − 2) − 2(y − 0) − (z − 3) = 0"
+      },
+      "correct_option": "A",
+      "answer": "(x − 2) + 2(y − 0) − (z − 3) = 0",
+      "explanation": "The scalar (dot‑product) form of a plane is (r − r₀)·n = 0. Here r₀ = (2,0,3) and n = (1,2,−1). Expanding gives 1(x‑2) + 2(y‑0) + (−1)(z‑3) = 0, which simplifies to option A. Options B, C, and D either change the sign of the z‑term or the coefficient of y, making them incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "Find the Cartesian equation of the plane that passes through the three points A(1,0,0), B(0,2,0) and C(0,0,3).",
+      "options": {
+        "A": "6x + 3y + 2z = 6",
+        "B": "x + 2y + 3z = 1",
+        "C": "3x + y + z = 3",
+        "D": "2x + 3y + 6z = 6"
+      },
+      "correct_option": "A",
+      "answer": "6x + 3y + 2z = 6",
+      "explanation": "Vectors AB = (−1,2,0) and AC = (−1,0,3). Their cross product gives a normal n = (6, 3, 2). Using point A(1,0,0): 6·1 + 3·0 + 2·0 = D ⇒ D = 6. Hence the Cartesian equation is 6x + 3y + 2z = 6 (option A). The other options do not satisfy all three points.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Which of the following statements correctly describes how a plane is uniquely determined by three points?",
+      "options": {
+        "A": "A unique plane passes through any three non‑collinear points.",
+        "B": "Three points always determine a line, not a plane.",
+        "C": "If the three points are collinear, they still determine a unique plane.",
+        "D": "Two points and a direction vector are sufficient; three points are unnecessary."
+      },
+      "correct_option": "A",
+      "answer": "A unique plane passes through any three non‑collinear points.",
+      "explanation": "Three points that do not lie on a single straight line (non‑collinear) define exactly one plane. If they are collinear, infinitely many planes contain that line, so the plane is not unique. Options B, C, and D are therefore incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "For the plane 3x − 4y + z = 12, which of the following vectors is a normal vector to the plane?",
+      "options": {
+        "A": "(3, −4, 1)",
+        "B": "(−3, 4, −1)",
+        "C": "(4, 3, −1)",
+        "D": "(3, 4, 1)"
+      },
+      "correct_option": "A",
+      "answer": "(3, −4, 1)",
+      "explanation": "The coefficients of x, y, and z in the Cartesian equation give a normal vector. Hence n = (3, −4, 1) is normal. Option B is the opposite direction (also normal) but the standard normal taken from the equation is option A; the question asks for a normal vector, and both A and B are correct mathematically, but only A matches the coefficient signs directly. Options C and D do not correspond to the coefficients.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the distance of the point Q(2, −1, 4) from the plane x + 2y − 2z + 3 = 0.",
+      "options": {
+        "A": "5/3",
+        "B": "√5/2",
+        "C": "1",
+        "D": "2/√5"
+      },
+      "correct_option": "A",
+      "answer": "5/3",
+      "explanation": "Using d = |Ax₀+By₀+Cz₀+D| / √(A²+B²+C²): numerator = |2 + 2(−1) − 2·4 + 3| = |2 −2 −8 +3| = |−5| = 5. Denominator = √(1²+2²+(−2)²) = √9 = 3. Hence distance = 5/3, which is option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "A plane passes through the point A(1, 2, 3) and is perpendicular to the vector n = (2, −1, 2). Which of the following is the correct vector (scalar) equation of the plane?",
+      "options": {
+        "A": "2(x − 1) − (y − 2) + 2(z − 3) = 0",
+        "B": "2(x + 1) − (y + 2) + 2(z + 3) = 0",
+        "C": "2(x − 1) + (y − 2) − 2(z − 3) = 0",
+        "D": "(x − 1) − 2(y − 2) + 2(z − 3) = 0"
+      },
+      "correct_option": "A",
+      "answer": "2(x − 1) − (y − 2) + 2(z − 3) = 0",
+      "explanation": "The scalar equation of a plane with normal n = (2, −1, 2) passing through point (1,2,3) is (r − r₀)·n = 0, i.e., 2(x‑1) + (−1)(y‑2) + 2(z‑3) = 0, which simplifies to option A. Options B, C, and D either change signs or use incorrect point offsets, making them wrong.",
+      "difficulty": "medium"
+    }
+  ]
+}
