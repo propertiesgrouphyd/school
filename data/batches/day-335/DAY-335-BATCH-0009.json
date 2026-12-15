@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "The plane 2x - y + 2z - 3 = 0 and the point P(1, 2, 3) are given. What is the perpendicular distance from P to the plane?",
+      "options": {
+        "A": "1",
+        "B": "√2",
+        "C": "3/2",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "Distance = |2·1 - 1·2 + 2·3 - 3| / √(2²+(-1)²+2²) = |3| / √9 = 3/3 = 1. Hence option A is correct; the other values do not satisfy the distance formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "Which of the following represents the vector equation of the plane that passes through the point (1, 0, 2) and has normal vector (3, -2, 1)?",
+      "options": {
+        "A": "(r - (1,0,2))·(3,-2,1) = 0",
+        "B": "r·(3,-2,1) = 0",
+        "C": "(r - (1,0,2))·(2,1,3) = 0",
+        "D": "(r - (0,1,2))·(3,-2,1) = 0"
+      },
+      "correct_option": "A",
+      "answer": "(r - (1,0,2))·(3,-2,1) = 0",
+      "explanation": "The vector (r - a)·n = 0 gives the plane through point a with normal n. Here a = (1,0,2) and n = (3,-2,1). Option A matches this form; the others either use the wrong point or wrong normal.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "The plane has normal vector (1, 2, -2) and passes through the point (2, -1, 3). Which of the following is its correct Cartesian equation?",
+      "options": {
+        "A": "x + 2y - 2z + 6 = 0",
+        "B": "x + 2y - 2z - 6 = 0",
+        "C": "x - 2y + 2z + 6 = 0",
+        "D": "2x + 4y - 4z + 6 = 0"
+      },
+      "correct_option": "A",
+      "answer": "x + 2y - 2z + 6 = 0",
+      "explanation": "Using (x-2)+2(y+1)-2(z-3)=0 → x-2+2y+2-2z+6=0 → x+2y-2z+6=0. Option A follows this derivation; the others have sign or coefficient errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Find the Cartesian equation of the plane passing through the three points P(1,2,3), Q(2,0,1) and R(0,1,4).",
+      "options": {
+        "A": "4x - y + 3z - 11 = 0",
+        "B": "-4x + y - 3z - 11 = 0",
+        "C": "4x + y + 3z - 11 = 0",
+        "D": "4x - y - 3z + 11 = 0"
+      },
+      "correct_option": "A",
+      "answer": "4x - y + 3z - 11 = 0",
+      "explanation": "Vectors PQ = (1,-2,-2) and PR = (-1,-1,1). Their cross product gives normal n = (-4,1,-3). Using point P: -4(x-1)+1(y-2)-3(z-3)=0 → 4x - y + 3z - 11 = 0. Only option A matches this result.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "Plane Π₁: 2x - y + 2z = 5 and Plane Π₂: 4x - 2y + 4z = 10 have normal vectors n₁ and n₂ respectively. Which statement is true?",
+      "options": {
+        "A": "n₁ and n₂ are equal and the two planes coincide",
+        "B": "n₁ and n₂ are parallel but the planes are distinct",
+        "C": "n₁ and n₂ are perpendicular",
+        "D": "n₁ and n₂ have no particular relationship"
+      },
+      "correct_option": "A",
+      "answer": "n₁ and n₂ are equal and the two planes coincide",
+      "explanation": "n₁ = (2,-1,2); n₂ = (4,-2,4) = 2·n₁, so the normals are parallel and point in the same direction. Since the second equation is exactly twice the first, the planes represent the same set of points; they coincide. Hence option A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "For the plane 3x + 4y - 12z + 5 = 0, find the distance of the point P(2, -1, 3) from the plane.",
+      "options": {
+        "A": "29/13",
+        "B": "5/13",
+        "C": "7/13",
+        "D": "13/29"
+      },
+      "correct_option": "A",
+      "answer": "29/13",
+      "explanation": "Distance = |3·2 + 4·(-1) -12·3 + 5| / √(3²+4²+(-12)²) = |6 -4 -36 +5| / √(9+16+144) = | -29| / √169 = 29/13. Option A matches the computed value; the others are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "Select the correct vector equation of the plane that passes through (0, 3, 1) and has normal vector (1, -1, 2).",
+      "options": {
+        "A": "(r - (0,3,1))·(1,-1,2) = 0",
+        "B": "(r - (0,3,1))·(2,1,-1) = 0",
+        "C": "r·(1,-1,2) = 0",
+        "D": "(r - (1,0,0))·(1,-1,2) = 0"
+      },
+      "correct_option": "A",
+      "answer": "(r - (0,3,1))·(1,-1,2) = 0",
+      "explanation": "The vector equation of a plane is (r - a)·n = 0, where a is a point on the plane and n is the normal. Here a = (0,3,1) and n = (1,-1,2), giving option A. The other options either use a wrong normal or a wrong point.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "A plane has normal vector (2, 3, -1) and passes through the point (1, -2, 0). Which is its Cartesian equation?",
+      "options": {
+        "A": "2x + 3y - z + 4 = 0",
+        "B": "2x + 3y - z - 4 = 0",
+        "C": "-2x - 3y + z + 4 = 0",
+        "D": "2x - 3y + z + 4 = 0"
+      },
+      "correct_option": "A",
+      "answer": "2x + 3y - z + 4 = 0",
+      "explanation": "Using (x-1, y+2, z-0)·(2,3,-1)=0 → 2(x-1)+3(y+2)-1·z=0 → 2x-2+3y+6 - z =0 → 2x+3y - z +4 =0. Option A matches; the others have sign or constant errors.",
+      "difficulty": "easy"
+    }
+  ]
+}

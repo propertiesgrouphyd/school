@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is the correct Cartesian equation of the plane that passes through the point (1, 2, 3) and has normal vector (2, ‑1, 4)?",
+      "options": {
+        "A": "2x ‑ y + 4z = 12",
+        "B": "2x + y + 4z = 12",
+        "C": "-2x ‑ y + 4z = 12",
+        "D": "2x ‑ y ‑ 4z = 12"
+      },
+      "correct_option": "A",
+      "answer": "2x ‑ y + 4z = 12",
+      "explanation": "Using the point‑normal form, (x‑1, y‑2, z‑3)·(2,‑1,4)=0 gives 2(x‑1)‑1(y‑2)+4(z‑3)=0 → 2x‑y+4z‑12=0 → 2x‑y+4z=12. Options B, C and D have sign errors in the coefficients, a common misconception when copying the normal vector.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Find the Cartesian equation of the plane that passes through the three points A(1, 0, 2), B(3, 1, 0) and C(2, ‑1, 4).",
+      "options": {
+        "A": "2y + z = 2",
+        "B": "2y ‑ z = 2",
+        "C": "y + 2z = 2",
+        "D": "2x + y + z = 5"
+      },
+      "correct_option": "A",
+      "answer": "2y + z = 2",
+      "explanation": "Vectors AB = (2,1,‑2) and AC = (1,‑1,2). Their cross product gives a normal (0,2,1). Using point‑normal form with point A: 0(x‑1)+2(y‑0)+1(z‑2)=0 → 2y+z‑2=0 → 2y+z=2. The other options arise from incorrect computation of the normal or using the wrong point.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "For the planes P₁: x + 2y ‑ 3z = 5 and P₂: 2x + 4y ‑ 6z = 10, which statement about their normal vectors is correct?",
+      "options": {
+        "A": "The normals are parallel but not collinear.",
+        "B": "The normals are perpendicular.",
+        "C": "The normals are scalar multiples, so the two planes are coincident.",
+        "D": "The normals are unrelated."
+      },
+      "correct_option": "C",
+      "answer": "The normals are scalar multiples, so the two planes are coincident.",
+      "explanation": "Normal of P₁ is n₁ = (1, 2, ‑3). Normal of P₂ is n₂ = (2, 4, ‑6) = 2·n₁. Because the normals are parallel and proportional, the planes have the same orientation. Substituting any point of P₁ into P₂ shows the equations are equivalent, so the planes coincide. Options A and B describe incorrect relationships, and D is false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "What is the perpendicular distance from the point P(1, ‑2, 0) to the plane 3x ‑ 4y + 12z = 5?",
+      "options": {
+        "A": "6⁄13",
+        "B": "5⁄13",
+        "C": "7⁄13",
+        "D": "6⁄5"
+      },
+      "correct_option": "A",
+      "answer": "6⁄13",
+      "explanation": "Distance formula: |Ax₀+By₀+Cz₀‑D| / √(A²+B²+C²). Here |3·1 ‑ 4(‑2) + 12·0 ‑ 5| = |3 + 8 ‑ 5| = 6. Denominator √(3²+ (‑4)²+12²)=√(9+16+144)=√169=13. Hence distance = 6/13. The other options arise from arithmetic slips.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "Which of the following is a correct vector (parametric) equation of the plane whose normal vector is (1, ‑2, 3) and which passes through the point (2, 1, 0)?",
+      "options": {
+        "A": "r = (2, 1, 0) + λ(2, 1, 0) + μ(‑3, 0, 1)",
+        "B": "r = (2, 1, 0) + λ(1, 2, 3) + μ(0, 0, 1)",
+        "C": "r = (2, 1, 0) + λ(1, 0, 0) + μ(0, 1, 0)",
+        "D": "r = (2, 1, 0) + λ(1, ‑2, 3) + μ(0, 0, 0)"
+      },
+      "correct_option": "A",
+      "answer": "r = (2, 1, 0) + λ(2, 1, 0) + μ(‑3, 0, 1)",
+      "explanation": "Two direction vectors lying in the plane must be orthogonal to the normal (1,‑2,3). Vectors a = (2,1,0) and b = (‑3,0,1) satisfy a·n = 2‑2·1+0 =0 and b·n = (‑3)‑2·0+3·1 =0, so they lie in the plane. Adding them to the position vector of the given point yields a valid parametric form. Options B, C, and D either use vectors not orthogonal to the normal or degenerate choices.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is the Cartesian equation of the plane that is perpendicular to the vector (4, ‑3, 0) and passes through the point (1, 2, 3)?",
+      "options": {
+        "A": "4x ‑ 3y = ‑2",
+        "B": "4x + 3y = ‑2",
+        "C": "4x ‑ 3y = 2",
+        "D": "4x ‑ 3y + 2z = 0"
+      },
+      "correct_option": "A",
+      "answer": "4x ‑ 3y = ‑2",
+      "explanation": "Using point‑normal form: 4(x‑1) ‑ 3(y‑2) + 0(z‑3)=0 → 4x‑4 ‑ 3y + 6 =0 → 4x ‑ 3y + 2 =0 → 4x ‑ 3y = ‑2. Option C has the wrong sign on the constant term, B flips the sign of the y‑coefficient, and D incorrectly includes a z‑term.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "To determine the equation of a plane passing through three non‑collinear points, which statement is correct?",
+      "options": {
+        "A": "Find two direction vectors from the points, take their cross product to obtain a normal vector, then use the point‑normal form.",
+        "B": "Find the midpoint of the three points and use it as the normal vector.",
+        "C": "Choose any one of the points and assign an arbitrary normal vector.",
+        "D": "Average the coordinates of the three points to obtain the coefficients of the plane directly."
+      },
+      "correct_option": "A",
+      "answer": "Find two direction vectors from the points, take their cross product to obtain a normal vector, then use the point‑normal form.",
+      "explanation": "The standard method: from three points P₁, P₂, P₃, vectors P₁P₂ and P₁P₃ lie in the plane. Their cross product gives a vector perpendicular to the plane (the normal). Using this normal and any of the three points in the point‑normal equation yields the plane. Options B, C, and D describe procedures that do not guarantee a correct plane.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "If a plane has normal vector (0, 0, 5), which of the following statements is true?",
+      "options": {
+        "A": "The plane is parallel to the xy‑plane.",
+        "B": "The plane is perpendicular to the xy‑plane.",
+        "C": "The plane is parallel to the xz‑plane.",
+        "D": "The plane is perpendicular to the yz‑plane."
+      },
+      "correct_option": "A",
+      "answer": "The plane is parallel to the xy‑plane.",
+      "explanation": "A normal vector (0,0,5) points along the z‑axis. A plane whose normal is along z is orthogonal to the z‑direction, meaning the plane itself lies in the xy‑direction; hence it is parallel to the xy‑plane. Options B, C, and D misinterpret the relationship between normal direction and plane orientation.",
+      "difficulty": "easy"
+    }
+  ]
+}

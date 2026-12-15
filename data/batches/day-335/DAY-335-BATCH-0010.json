@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-335-73",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Which of the following statements correctly describes how to determine the equation of a plane passing through three given non‑collinear points P₁, P₂ and P₃?",
+      "options": {
+        "A": "Find two direction vectors from the points, take their cross‑product to obtain a normal vector, and then use the point‑normal form with any of the three points.",
+        "B": "Add the coordinates of the three points, divide by three, and set this average point as the constant term of the plane equation.",
+        "C": "Take the dot product of the position vectors of the three points and equate it to zero.",
+        "D": "Find the midpoint of the segment joining any two points and use that midpoint as the normal vector of the plane."
+      },
+      "correct_option": "A",
+      "answer": "Find two direction vectors from the points, take their cross‑product to obtain a normal vector, and then use the point‑normal form with any of the three points.",
+      "explanation": "To obtain the plane through three non‑collinear points, we first form two vectors lying on the plane, e.g., \\(\\overrightarrow{P_1P_2}\\) and \\(\\overrightarrow{P_1P_3}\\). Their cross‑product gives a vector perpendicular to the plane – the normal vector \\(\\mathbf{n}\\). Using the point‑normal form \\((\\mathbf{r}-\\mathbf{r_0})\\cdot\\mathbf{n}=0\\) with any of the three points as \\(\\mathbf{r_0}\\) yields the required equation. The other options describe incorrect procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-335-74",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "The plane 2x − 3y + 4z = 5 is given. Which of the following vectors is a normal vector to this plane?",
+      "options": {
+        "A": "(2, −3, 4)",
+        "B": "(5, 0, 0)",
+        "C": "(1, 1, 1)",
+        "D": "(0, 2, −3)"
+      },
+      "correct_option": "A",
+      "answer": "(2, −3, 4)",
+      "explanation": "For a plane written as Ax + By + Cz + D = 0, the coefficients (A, B, C) form a normal vector. Here A = 2, B = −3, C = 4, so (2, −3, 4) is normal. The other vectors do not satisfy this property.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-335-75",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the perpendicular distance from the point P(2, −1, 4) to the plane x + 2y − 2z = 3.",
+      "options": {
+        "A": "11⁄3",
+        "B": "5⁄3",
+        "C": "7⁄3",
+        "D": "13⁄3"
+      },
+      "correct_option": "A",
+      "answer": "11⁄3",
+      "explanation": "Rewrite the plane as x + 2y − 2z − 3 = 0. Distance = |A·x₀ + B·y₀ + C·z₀ + D| / √(A² + B² + C²) = |2 + 2(−1) − 2·4 − 3| / √(1 + 4 + 4) = |−11| / 3 = 11⁄3. The other options are results of common arithmetic slips.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-335-76",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "A plane passes through the point A(1, 2, 3) and has normal vector \\(\\mathbf{n}= (2, −1, 1)\\). Which of the following is the correct vector (scalar) equation of the plane?",
+      "options": {
+        "A": "(\\mathbf{r} − (\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}))·(2\\mathbf{i} − \\mathbf{j}+\\mathbf{k}) = 0",
+        "B": "(\\mathbf{r} + (\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}))·(2\\mathbf{i} − \\mathbf{j}+\\mathbf{k}) = 0",
+        "C": "(\\mathbf{r} − (\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}))·(2\\mathbf{i}+\\mathbf{j} − \\mathbf{k}) = 0",
+        "D": "(\\mathbf{r} − (\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}))·(\\mathbf{i} − 2\\mathbf{j}+\\mathbf{k}) = 0"
+      },
+      "correct_option": "A",
+      "answer": "(\\mathbf{r} − (\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}))·(2\\mathbf{i} − \\mathbf{j}+\\mathbf{k}) = 0",
+      "explanation": "The vector equation of a plane with normal \\(\\mathbf{n}\\) and a point \\(\\mathbf{r_0}\\) is \\((\\mathbf{r}‑\\mathbf{r_0})·\\mathbf{n}=0\\). Here \\(\\mathbf{r_0}=\\mathbf{i}+2\\mathbf{j}+3\\mathbf{k}\\) and \\(\\mathbf{n}=2\\mathbf{i}‑\\mathbf{j}+\\mathbf{k}\\). Option A matches this form; the others either change the sign of \\(\\mathbf{r_0}\\) or use an incorrect normal vector.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-335-77",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "Which of the following is the correct Cartesian equation of the plane that passes through the points A(1, 0, 0), B(0, 2, 0) and C(0, 0, 3)?",
+      "options": {
+        "A": "6x + 3y + 2z = 6",
+        "B": "x + 2y + 3z = 6",
+        "C": "2x + 3y + 6z = 6",
+        "D": "x + y + z = 1"
+      },
+      "correct_option": "A",
+      "answer": "6x + 3y + 2z = 6",
+      "explanation": "Vectors AB = (‑1, 2, 0) and AC = (‑1, 0, 3). Their cross‑product gives the normal (6, 3, 2). Using point A(1,0,0) gives 6·1 + 3·0 + 2·0 = D ⇒ D = 6, so the equation is 6x + 3y + 2z = 6. Option D is a common mistake where students think the coefficients are the coordinates of a point; it is incorrect for this set of points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-335-78",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Points P(1, 2, 3), Q(4, 5, 6) and R(7, 8, 9) are given. Which statement about the plane determined by these points is true?",
+      "options": {
+        "A": "A unique plane exists and its equation is x + y + z = 6.",
+        "B": "No unique plane exists because the three points are collinear.",
+        "C": "Infinitely many planes pass through the three points.",
+        "D": "The plane is parallel to the xy‑plane."
+      },
+      "correct_option": "B",
+      "answer": "No unique plane exists because the three points are collinear.",
+      "explanation": "Vectors PQ = (3, 3, 3) and PR = (6, 6, 6) are scalar multiples, indicating the points lie on the same line. Hence they do not determine a unique plane; infinitely many planes can contain that line, but a single plane cannot be defined. Option B correctly states this, while the other options assume a unique plane exists.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-335-79",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "Plane Π₁: x − 2y + 2z = 3 and plane Π₂: 2x + y − 2z = −1. Which of the following correctly describes the relationship between the two planes?",
+      "options": {
+        "A": "The cosine of the angle between the planes is 4⁄9.",
+        "B": "The cosine of the angle between the planes is −4⁄9.",
+        "C": "The planes are perpendicular.",
+        "D": "The planes are parallel."
+      },
+      "correct_option": "B",
+      "answer": "The cosine of the angle between the planes is −4⁄9.",
+      "explanation": "Normal to Π₁ is n₁ = (1, −2, 2); normal to Π₂ is n₂ = (2, 1, −2). Cos θ = (n₁·n₂)/(|n₁||n₂|) = (1·2 + (‑2)·1 + 2·(‑2)) / (3·3) = (2 − 2 − 4)/9 = −4⁄9. Hence option B is correct. Options A, C, D are incorrect because they misinterpret the sign or assume orthogonality/parallelism.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-335-80",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "In a competitive exam, you are asked: Find the distance of the point P(2, −1, 0) from the plane 3x − 4y + 12z + 5 = 0.",
+      "options": {
+        "A": "15⁄13",
+        "B": "5⁄13",
+        "C": "7⁄13",
+        "D": "9⁄13"
+      },
+      "correct_option": "A",
+      "answer": "15⁄13",
+      "explanation": "Using the formula d = |Ax₀ + By₀ + Cz₀ + D| / √(A² + B² + C²): Numerator = |3·2 − 4·(‑1) + 12·0 + 5| = |6 + 4 + 5| = 15. Denominator = √(9 + 16 + 144) = √169 = 13. Hence distance = 15⁄13. The other options arise from omitting terms or mis‑calculating the denominator.",
+      "difficulty": "hard"
+    }
+  ]
+}

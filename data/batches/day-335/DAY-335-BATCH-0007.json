@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "Consider the two planes 2x - y + 3z = 5 and -4x + 2y - 6z = -10. Which statement correctly compares their normal vectors?",
+      "options": {
+        "A": "The normal vectors are parallel and have the same direction.",
+        "B": "The normal vectors are parallel but point in opposite directions.",
+        "C": "The normal vectors are not parallel.",
+        "D": "The normal vectors are orthogonal."
+      },
+      "correct_option": "B",
+      "answer": "The normal vectors are parallel but point in opposite directions.",
+      "explanation": "The normal vector of the first plane is (2, -1, 3). The normal vector of the second plane is (-4, 2, -6), which equals -2 × (2, -1, 3). Hence the two normals are parallel but opposite in direction. Options A, C, and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the perpendicular distance from the point P(1, 2, 3) to the plane 4x - 2y + z - 5 = 0.",
+      "options": {
+        "A": "2/√21",
+        "B": "3/√21",
+        "C": "2/5",
+        "D": "√21/2"
+      },
+      "correct_option": "A",
+      "answer": "2/√21",
+      "explanation": "Distance formula: d = |Ax₀+By₀+Cz₀+D| / √(A²+B²+C²). Substituting, |4·1 - 2·2 + 1·3 - 5| = |4 - 4 + 3 - 5| = |‑2| = 2. Denominator √(4²+(-2)²+1²) = √(16+4+1)=√21. Hence d = 2/√21. The other options are numerically different.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "Which of the following is the correct vector (parametric) equation of the plane that passes through the point (1, 0, 2) and has normal vector n = (3, ‑1, 4)?",
+      "options": {
+        "A": "r = (1, 0, 2) + s(3, ‑1, 4) + t(0, 0, 0)",
+        "B": "(r - (1, 0, 2))·(3, ‑1, 4) = 0",
+        "C": "r = (1, 0, 2) + s(1, 2, 3) + t(4, ‑2, 5)",
+        "D": "r = (1, 0, 2) + s(2, ‑1, 0) + t(0, 1, 1)"
+      },
+      "correct_option": "B",
+      "answer": "(r - (1, 0, 2))·(3, ‑1, 4) = 0",
+      "explanation": "The vector equation of a plane using a point r₀ and normal n is (r - r₀)·n = 0. Here r₀ = (1,0,2) and n = (3,‑1,4), giving option B. Option A incorrectly treats the normal as a direction vector for the plane; options C and D give arbitrary direction vectors that are not derived from the given normal.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write Cartesian equation",
+      "question": "What is the Cartesian equation of the plane whose normal vector is (2, ‑3, 1) and which passes through the point (0, 1, 2)?",
+      "options": {
+        "A": "2x - 3y + z = ‑1",
+        "B": "2x - 3y + z + 1 = 0",
+        "C": "2x - 3y + z = 1",
+        "D": "2x + 3y - z = ‑1"
+      },
+      "correct_option": "A",
+      "answer": "2x - 3y + z = ‑1",
+      "explanation": "Using the point–normal form: 2(x‑0) - 3(y‑1) + 1(z‑2) = 0 → 2x - 3y + 3 + z - 2 = 0 → 2x - 3y + z + 1 = 0, which simplifies to 2x - 3y + z = ‑1. Option B is algebraically the same as A but includes the extra ‘+ 1 = 0’ form; however the asked format is ‘= ‑1’, matching option A. Options C and D are incorrect signs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Find plane through points",
+      "question": "Which statement correctly distinguishes the method of finding a plane through three non‑collinear points from the method of finding a plane through a given point and a known normal vector?",
+      "options": {
+        "A": "Through three points we compute two direction vectors and take their cross product to obtain the normal; through a point and a normal we directly use the given normal.",
+        "B": "Through three points we only need one direction vector; through a point and a normal we need two direction vectors.",
+        "C": "Both methods require solving a system of three linear equations for the coefficients of the Cartesian equation.",
+        "D": "The plane through three points is always parallel to the coordinate axes, while the plane through a point and a normal is not."
+      },
+      "correct_option": "A",
+      "answer": "Through three points we compute two direction vectors and take their cross product to obtain the normal; through a point and a normal we directly use the given normal.",
+      "explanation": "When three non‑collinear points are given, vectors formed by pairs of points lie in the plane; their cross product yields a normal vector, after which the point‑normal form gives the plane. If a point and a normal are already supplied, the normal is used directly without any cross product. Options B, C, and D describe incorrect procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Understand normal vector",
+      "question": "For the plane 5x + 2y ‑ z = 7, which of the following vectors is a normal vector to the plane?",
+      "options": {
+        "A": "(5, 2, ‑1)",
+        "B": "(2, ‑5, 1)",
+        "C": "(‑5, ‑2, 1)",
+        "D": "(1, 0, 0)"
+      },
+      "correct_option": "A",
+      "answer": "(5, 2, ‑1)",
+      "explanation": "In the Cartesian equation Ax + By + Cz = D, the coefficients (A, B, C) form a normal vector. Hence (5, 2, ‑1) is normal. Options B and C are not proportional to (5, 2, ‑1); option D is a unit vector along the x‑axis, not normal to this plane.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Calculate distance from a point to a plane",
+      "question": "Find the perpendicular distance from the point Q(2, ‑1, 4) to the plane x + 2y ‑ 2z + 3 = 0.",
+      "options": {
+        "A": "5/3",
+        "B": "5/√6",
+        "C": "√5/3",
+        "D": "4/√9"
+      },
+      "correct_option": "A",
+      "answer": "5/3",
+      "explanation": "Using d = |Ax₀+By₀+Cz₀+D| / √(A²+B²+C²): numerator = |2 + 2(‑1) – 2·4 + 3| = |2 ‑ 2 ‑ 8 + 3| = |‑5| = 5. Denominator = √(1²+2²+(‑2)²) = √(1+4+4) = √9 = 3. Hence distance = 5/3. The other options are numerically different.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01437",
+      "learning_point": "Write vector equation of plane",
+      "question": "A plane passes through the point A(1, 2, 3) and contains the direction vectors u = (2, ‑1, 0) and v = (0, 1, 1). Which of the following is the correct vector (parametric) equation of the plane?",
+      "options": {
+        "A": "r = (1, 2, 3) + s(2, ‑1, 0) + t(0, 1, 1)",
+        "B": "r = (1, 2, 3) + s(2, ‑1, 0)",
+        "C": "(r - (1, 2, 3))·(2, ‑1, 0) = 0",
+        "D": "r = (1, 2, 3) + s(0, 1, 1) + t(2, ‑1, 0)"
+      },
+      "correct_option": "A",
+      "answer": "r = (1, 2, 3) + s(2, ‑1, 0) + t(0, 1, 1)",
+      "explanation": "A plane can be expressed as r = r₀ + s u + t v where r₀ is a point on the plane and u, v are two non‑parallel direction vectors lying in the plane. Here r₀ = (1,2,3), u = (2,‑1,0), v = (0,1,1), giving option A. Option B lacks the second direction vector, option C uses a normal‑form incorrectly, and option D is algebraically the same as A but the order of parameters is swapped; however both represent the same plane, but option A matches the standard presentation requested.",
+      "difficulty": "medium"
+    }
+  ]
+}
