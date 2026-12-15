@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0054",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-335-009",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "A factory produces two products, P and Q. Each unit of P requires 2 hours of machining and 1 hour of finishing. Each unit of Q requires 1 hour of machining and 3 hours of finishing. The factory has at most 100 machining hours and 120 finishing hours available per week. Profit per unit is $40 for P and $30 for Q. Which of the following linear programming formulations correctly represents this production problem?",
+      "options": {
+        "A": "Max Z = 40P + 30Q; 2P + Q ≤ 100; P + 3Q ≤ 120; P, Q ≥ 0",
+        "B": "Max Z = 30P + 40Q; 2P + Q ≤ 100; P + 3Q ≤ 120; P, Q ≥ 0",
+        "C": "Max Z = 40P + 30Q; 2P + 3Q ≤ 100; P + Q ≤ 120; P, Q ≥ 0",
+        "D": "Max Z = 40P + 30Q; 2P + Q ≤ 120; P + 3Q ≤ 100; P, Q ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "Max Z = 40P + 30Q; 2P + Q ≤ 100; P + 3Q ≤ 120; P, Q ≥ 0",
+      "explanation": "Option A correctly captures the profit coefficients (40 for P, 30 for Q) and the two resource constraints: machining (2P + Q ≤ 100) and finishing (P + 3Q ≤ 120). The other options either swap profit coefficients, mis‑place the coefficients in constraints, or reverse the resource limits, making them incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-335-010",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet must contain at least 60 units of protein and at least 50 units of vitamin C. Food A provides 10 protein and 5 vitamin C per serving and costs $2. Food B provides 6 protein and 8 vitamin C per serving and costs $3. Food C provides 4 protein and 4 vitamin C per serving and costs $1. Which set of constraints correctly models the nutrient requirements?",
+      "options": {
+        "A": "10x + 6y + 4z ≥ 60; 5x + 8y + 4z ≥ 50; x, y, z ≥ 0",
+        "B": "10x + 6y + 4z ≤ 60; 5x + 8y + 4z ≤ 50; x, y, z ≥ 0",
+        "C": "10x + 6y + 4z ≥ 60; 5x + 8y + 4z ≤ 50; x, y, z ≥ 0",
+        "D": "10x + 6y + 4z ≤ 60; 5x + 8y + 4z ≥ 50; x, y, z ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "10x + 6y + 4z ≥ 60; 5x + 8y + 4z ≥ 50; x, y, z ≥ 0",
+      "explanation": "The diet must meet or exceed the required amounts, so the constraints are ‘≥’. Option A correctly uses ‘≥’ for both protein and vitamin C and includes non‑negativity. Options B, C, and D misuse ‘≤’ for at least‑type requirements, making them invalid.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-335-011",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "In formulating a resource‑allocation linear programming problem, which of the following steps is essential?",
+      "options": {
+        "A": "Identify the decision variables that represent quantities to be allocated",
+        "B": "Write the dual problem before the primal formulation",
+        "C": "Assume that all decision variables must take integer values",
+        "D": "Ignore the resource‑availability constraints to simplify the model"
+      },
+      "correct_option": "A",
+      "answer": "Identify the decision variables that represent quantities to be allocated",
+      "explanation": "The first and indispensable step in any LP model is to define decision variables that quantify what is being allocated. Writing the dual first (B) is optional, integer assumptions (C) are not required for a standard LP, and ignoring constraints (D) would make the model meaningless.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-335-012",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "If the optimal solution of a linear programming model for a manufacturing firm is x = 40, y = 0, what does the value y = 0 indicate?",
+      "options": {
+        "A": "The second product is not produced in the optimal plan",
+        "B": "The second product yields negative profit, so it is avoided",
+        "C": "The resource required for the second product is unavailable",
+        "D": "The model is infeasible because a variable is zero"
+      },
+      "correct_option": "A",
+      "answer": "The second product is not produced in the optimal plan",
+      "explanation": "A zero value for a decision variable in an optimal solution simply means that producing that item does not contribute to maximizing (or minimizing) the objective under the given constraints. It does not imply infeasibility (D) or unavailable resources (C); profit could be non‑negative but not worthwhile (B).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-335-013",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which statement correctly distinguishes a production problem from a diet problem in linear programming?",
+      "options": {
+        "A": "Production problems aim to maximize profit while diet problems aim to minimize cost",
+        "B": "Production problems always require integer decision variables, whereas diet problems do not",
+        "C": "Diet problems never involve resource constraints, unlike production problems",
+        "D": "Both types use the same objective function but differ in the number of constraints"
+      },
+      "correct_option": "A",
+      "answer": "Production problems aim to maximize profit while diet problems aim to minimize cost",
+      "explanation": "The hallmark difference is the objective: production models typically maximize revenue or profit, while diet models minimize the total cost of meeting nutritional requirements. The other statements are false: integer requirements are not mandatory (B), diet problems do have constraints (C), and objectives differ (D).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-335-014",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A nutritionist wants to meet at least 70 mg of calcium and 30 mg of iron daily. Food X provides 20 mg calcium and 5 mg iron per serving and costs $1. Food Y provides 15 mg calcium and 10 mg iron per serving and costs $2. Which of the following objective functions correctly represents the goal of minimizing daily cost?",
+      "options": {
+        "A": "Min C = 1·x + 2·y",
+        "B": "Max C = 1·x + 2·y",
+        "C": "Min C = 2·x + 1·y",
+        "D": "Max C = 2·x + 1·y"
+      },
+      "correct_option": "A",
+      "answer": "Min C = 1·x + 2·y",
+      "explanation": "The cost per serving of X is $1 and of Y is $2, so the total cost to be minimized is 1·x + 2·y. Options B and D incorrectly use maximization, and option C swaps the cost coefficients.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-335-015",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A workshop has two machines. Task A needs 3 h on machine 1 and 1 h on machine 2. Task B needs 2 h on machine 1 and 4 h on machine 2. Machine 1 is available 12 h and machine 2 is available 10 h per week. Profit per unit is $5 for A and $4 for B. Which LP formulation correctly represents this resource‑allocation problem?",
+      "options": {
+        "A": "Max Z = 5A + 4B; 3A + 2B ≤ 12; 1A + 4B ≤ 10; A, B ≥ 0",
+        "B": "Max Z = 5A + 4B; 3A + 1B ≤ 12; 1A + 4B ≤ 10; A, B ≥ 0",
+        "C": "Max Z = 5A + 4B; 3A + 2B ≤ 10; 1A + 4B ≤ 12; A, B ≥ 0",
+        "D": "Max Z = 5A + 4B; 3A + 2B ≤ 12; 1A + 4B ≤ 10; A, B integer"
+      },
+      "correct_option": "A",
+      "answer": "Max Z = 5A + 4B; 3A + 2B ≤ 12; 1A + 4B ≤ 10; A, B ≥ 0",
+      "explanation": "Option A correctly uses the given machine‑hour requirements: 3A + 2B ≤ 12 for machine 1 and 1A + 4B ≤ 10 for machine 2, with a profit‑maximizing objective. Option B mis‑states the first constraint, C swaps the machine capacities, and D unnecessarily forces integrality, which is not required for a standard LP formulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-335-016",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An LP model for a transport company yields the optimal solution: x₁ = 0, x₂ = 50, with maximum profit $2000. Which interpretation is correct?",
+      "options": {
+        "A": "Route 1 is not used in the optimal plan",
+        "B": "Route 2 is unprofitable and therefore should be avoided",
+        "C": "Both routes contribute equally to the profit",
+        "D": "The solution violates at least one of the problem constraints"
+      },
+      "correct_option": "A",
+      "answer": "Route 1 is not used in the optimal plan",
+      "explanation": "A zero value for x₁ indicates that the optimal strategy does not allocate any trips to Route 1, while x₂ = 50 shows full utilization of Route 2. This does not imply unprofitability of Route 2 (B) nor equal contribution (C), and the solution is feasible because it satisfies all constraints, so D is false.",
+      "difficulty": "medium"
+    }
+  ]
+}

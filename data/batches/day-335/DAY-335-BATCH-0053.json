@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0053",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01441-001",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "When formulating a linear‑programming production problem, which of the following is the first step?",
+      "options": {
+        "A": "Identify the decision variables",
+        "B": "Write the objective function",
+        "C": "List the resource constraints",
+        "D": "Apply the simplex method to solve the model"
+      },
+      "correct_option": "A",
+      "answer": "Identify the decision variables",
+      "explanation": "The modelling process begins by defining what the decision variables represent (e.g., number of units of each product). Only after the variables are set can the objective function and constraints be written. Options B, C and D come later in the formulation or solution stages.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01441-002",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "In a typical linear‑programming diet problem, the objective function is chosen to:",
+      "options": {
+        "A": "Maximize the total cost of the diet",
+        "B": "Minimize the total cost of the diet",
+        "C": "Maximize the total calories consumed",
+        "D": "Minimize the total calories consumed"
+      },
+      "correct_option": "B",
+      "answer": "Minimize the total cost of the diet",
+      "explanation": "Diet problems aim to meet nutritional requirements at the lowest possible expense, so the objective is cost minimisation. Maximising cost or calories would contradict the purpose, and minimising calories alone may violate nutritional needs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01441-003",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which statement best distinguishes a resource‑allocation linear programme from a standard production linear programme?",
+      "options": {
+        "A": "The decision variables represent quantities of resources to be allocated rather than quantities of products to be produced",
+        "B": "The objective function is always to maximise profit",
+        "C": "All constraints are expressed as equalities",
+        "D": "No objective function is required"
+      },
+      "correct_option": "A",
+      "answer": "The decision variables represent quantities of resources to be allocated rather than quantities of products to be produced",
+      "explanation": "In a resource‑allocation problem the variables denote how much of each limited resource is assigned to various activities. Production problems use variables for product quantities. The other options are false: the objective can be maximise profit or minimise cost, constraints may be ≤ or ≥, and an objective function is essential.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01441-004",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An optimal solution of a linear programme gives x = 40 and y = 0. What does the value y = 0 indicate about the activity represented by y?",
+      "options": {
+        "A": "The resource used by y is fully utilised",
+        "B": "The activity y is not undertaken at all",
+        "C": "The activity y is at its maximum feasible level",
+        "D": "The activity y has a negative contribution to the objective"
+      },
+      "correct_option": "B",
+      "answer": "The activity y is not undertaken at all",
+      "explanation": "A variable value of zero means that, in the optimal plan, the corresponding activity is not performed. It does not imply full utilisation of a resource (that would be indicated by a binding constraint) nor a maximum level. The sign of the contribution is determined by the objective coefficient, not by the variable value itself.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01441-005",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "A workshop manufactures two items, A and B. Each unit of A requires 2 hours of machining and 1 hour of finishing; each unit of B requires 1 hour of machining and 2 hours of finishing. The workshop has at most 100 machining hours and 80 finishing hours per week. Profit is Rs 30 per unit of A and Rs 20 per unit of B. Which of the following linear programmes correctly models the problem of maximising weekly profit?",
+      "options": {
+        "A": "Maximise Z = 30x + 20y subject to 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0",
+        "B": "Maximise Z = 30x + 20y subject to 2x + y ≥ 100, x + 2y ≥ 80, x, y ≥ 0",
+        "C": "Minimise Z = 30x + 20y subject to 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0",
+        "D": "Maximise Z = 30x + 20y subject to 2x + y ≤ 80, x + 2y ≤ 100, x, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "Maximise Z = 30x + 20y subject to 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0",
+      "explanation": "Option A correctly captures: decision variables x and y for items A and B, profit coefficients 30 and 20, machining constraint 2x + y ≤ 100, finishing constraint x + 2y ≤ 80, and non‑negativity. Option B reverses the inequality direction, C changes the objective to minimisation, and D swaps the resource limits.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01441-006",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A dietitian must choose amounts of Food P and Food Q (in servings) to satisfy daily nutritional needs: at least 50 g of protein and at least 30 mg of vitamin C. Food P provides 10 g protein and 5 mg vitamin C per serving and costs Rs 4. Food Q provides 5 g protein and 10 mg vitamin C per serving and costs Rs 3. Which set of constraints correctly represents the nutritional requirements?",
+      "options": {
+        "A": "10x + 5y ≥ 50, 5x + 10y ≥ 30, x, y ≥ 0",
+        "B": "10x + 5y ≤ 50, 5x + 10y ≤ 30, x, y ≥ 0",
+        "C": "10x + 5y ≥ 30, 5x + 10y ≥ 50, x, y ≥ 0",
+        "D": "10x + 5y ≤ 30, 5x + 10y ≤ 50, x, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "10x + 5y ≥ 50, 5x + 10y ≥ 30, x, y ≥ 0",
+      "explanation": "The protein constraint is 10 g per serving of P and 5 g per serving of Q, needing at least 50 g: 10x + 5y ≥ 50. The vitamin C constraint is 5 mg from P and 10 mg from Q, needing at least 30 mg: 5x + 10y ≥ 30. Both must be ≥, and variables cannot be negative. All other options have wrong coefficients, wrong inequality direction, or swapped nutrients.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01441-007",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which of the following statements about linear‑programming resource‑allocation models is FALSE?",
+      "options": {
+        "A": "The objective can be either maximisation or minimisation depending on the situation",
+        "B": "All decision variables must take integer values",
+        "C": "Constraints may be expressed as ≤, ≥ or = inequalities",
+        "D": "Multiple resources can be represented by different constraints"
+      },
+      "correct_option": "B",
+      "answer": "All decision variables must take integer values",
+      "explanation": "In standard linear programming, variables are allowed to be fractional; integrality is required only in integer programming, which is a special case. Statements A, C, and D are true for LP resource‑allocation models.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01441-008",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "In the optimal solution of a linear programme, the slack variable for Resource 1 is zero while the slack for Resource 2 is positive. What can be concluded?",
+      "options": {
+        "A": "Resource 1 is a binding (fully utilised) constraint",
+        "B": "Resource 2 is a binding (fully utilised) constraint",
+        "C": "Both resources are non‑binding",
+        "D": "Neither resource is used in the optimal solution"
+      },
+      "correct_option": "A",
+      "answer": "Resource 1 is a binding (fully utilised) constraint",
+      "explanation": "A zero slack means the corresponding resource constraint is exactly met, i.e., the resource is fully utilised and therefore binding. A positive slack indicates the resource is not fully used, so Resource 2 is non‑binding. Options C and D are incorrect interpretations.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In a linear programming problem, the objective function is:",
+      "options": {
+        "A": "A linear equation that represents the constraint to be satisfied.",
+        "B": "A linear equation that is to be maximized or minimized over the feasible region.",
+        "C": "A non‑linear equation that defines the feasible region.",
+        "D": "A set of inequalities that restrict the decision variables."
+      },
+      "correct_option": "B",
+      "answer": "A linear equation that is to be maximized or minimized over the feasible region.",
+      "explanation": "The objective function in linear programming is a linear expression involving the decision variables that we seek to either maximize or minimize while staying within the feasible region defined by the constraints. Option B states this correctly. Option A confuses the objective with a constraint, Option C incorrectly calls it non‑linear, and Option D describes constraints, not the objective function.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the linear programming problem Maximize Z = 3x + 4y subject to x + y \\u2264 5, x \\u2265 0, y \\u2265 0, what is the value of Z at the corner point (5,0)?",
+      "options": {
+        "A": "15",
+        "B": "20",
+        "C": "12",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "15",
+      "explanation": "Substituting the corner point (5,0) into Z = 3x + 4y gives Z = 3(5) + 4(0) = 15. Hence option A is correct. The other options result from incorrect substitution or arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "Consider the minimization problem Minimize Z = 2x + 3y with feasible corner points (2,1) and (0,4). Which corner point yields the optimum (minimum) value of Z?",
+      "options": {
+        "A": "(2,1)",
+        "B": "(0,4)",
+        "C": "Both points give the same value",
+        "D": "Neither point is feasible"
+      },
+      "correct_option": "A",
+      "answer": "(2,1)",
+      "explanation": "Evaluating Z at (2,1) gives Z = 2(2) + 3(1) = 7. At (0,4) it gives Z = 2(0) + 3(4) = 12. Since 7 < 12, the minimum (optimum) value occurs at (2,1). Therefore option A is correct. Options B, C, and D are incorrect because they either give a larger value, claim equality, or incorrectly state feasibility.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "For the linear programming problem Maximize Z = 5x + 2y subject to x + y \\u2264 6, 2x + y \\u2264 8, x \\u2265 0, y \\u2265 0, what is the maximum possible value of Z using the corner‑point method?",
+      "options": {
+        "A": "12",
+        "B": "18",
+        "C": "20",
+        "D": "22"
+      },
+      "correct_option": "C",
+      "answer": "20",
+      "explanation": "First find the feasible corner points: (0,0), (0,6) from x=0, (4,0) from y=0 and 2x+y=8, and the intersection of x+y=6 and 2x+y=8 which gives (2,4). Evaluating Z: (0,0) → 0, (0,6) → 12, (4,0) → 20, (2,4) → 18. The largest value is 20 at (4,0). Hence option C is correct. The other options correspond to lower Z values at other corner points.",
+      "difficulty": "hard"
+    }
+  ]
+}

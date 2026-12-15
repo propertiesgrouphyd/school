@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0055",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-335-17",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "When formulating a linear programming model for a production problem, which of the following statements reflects a common misconception?",
+      "options": {
+        "A": "All constraints must be expressed as inequalities.",
+        "B": "Decision variables must be non‑negative.",
+        "C": "All constraints must be expressed as equalities.",
+        "D": "The objective function can be either maximized or minimized."
+      },
+      "correct_option": "C",
+      "answer": "All constraints must be expressed as equalities.",
+      "explanation": "A frequent mistake is to think that every constraint in a production LP must be an equality. In reality, most resource limits are represented by inequality constraints (≤ or ≥). Only when a resource is used completely and exactly may an equality appear. Options A, B and D are correct statements, while C is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-335-18",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet problem requires at least 8 units of protein and 12 units of vitamin. Food A provides 3 units of protein and 2 units of vitamin per kg, while Food B provides 2 units of protein and 4 units of vitamin per kg. Which set of linear inequalities correctly represents the nutrient constraints?",
+      "options": {
+        "A": "3x + 2y ≥ 8, 2x + 4y ≥ 12, x, y ≥ 0",
+        "B": "3x + 2y ≤ 8, 2x + 4y ≤ 12, x, y ≥ 0",
+        "C": "3x + 2y = 8, 2x + 4y = 12, x, y ≥ 0",
+        "D": "3x + 2y ≥ 8, 2x + 4y ≤ 12, x, y ≥ 0"
+      },
+      "correct_option": "A",
+      "answer": "3x + 2y ≥ 8, 2x + 4y ≥ 12, x, y ≥ 0",
+      "explanation": "The diet must meet or exceed the minimum nutrient requirements, so the constraints are ‘greater than or equal to’ (≥). Option A captures both protein and vitamin requirements correctly, together with non‑negativity of the decision variables x (kg of Food A) and y (kg of Food B). The other options either reverse the inequality direction, force exact equality, or mix the directions incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-335-19",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Which statement correctly distinguishes a resource‑allocation linear programming problem from a production linear programming problem?",
+      "options": {
+        "A": "In a resource‑allocation problem the objective is always to minimize cost, whereas a production problem always maximizes profit.",
+        "B": "Resource‑allocation models contain only equality constraints, while production models contain only inequality constraints.",
+        "C": "In a resource‑allocation problem the decision variables represent quantities of resources to be distributed, whereas in a production problem they represent quantities of products to be manufactured.",
+        "D": "Resource‑allocation problems never require non‑negativity constraints on the variables."
+      },
+      "correct_option": "C",
+      "answer": "In a resource‑allocation problem the decision variables represent quantities of resources to be distributed, whereas in a production problem they represent quantities of products to be manufactured.",
+      "explanation": "The key difference lies in what the decision variables stand for. Resource‑allocation LPs allocate limited resources (e.g., labor hours, budget) among activities, while production LPs decide how much of each product to produce. Options A and B are false because objectives and constraint types can be either maximization or minimization and both models use inequalities. Option D is false because non‑negativity is required in both contexts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-335-20",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A factory’s linear programming model for two products X and Y is: Maximize Z = 5X + 4Y subject to X + Y ≤ 6, 2X + Y ≤ 8, X, Y ≥ 0. The optimal solution is X = 2, Y = 4 with maximum profit $26. Which statement correctly interprets this optimal solution?",
+      "options": {
+        "A": "The factory should produce 2 units of product X and 4 units of product Y to achieve the maximum profit of $26.",
+        "B": "The factory should produce only product Y because it yields a higher profit per unit.",
+        "C": "Both constraints are non‑binding at the optimal solution.",
+        "D": "The profit can be increased by producing more of product X."
+      },
+      "correct_option": "A",
+      "answer": "The factory should produce 2 units of product X and 4 units of product Y to achieve the maximum profit of $26.",
+      "explanation": "The optimal point (2, 4) satisfies both constraints exactly (they are binding) and yields the highest possible profit of $26. Hence the factory must produce 2 units of X and 4 units of Y. Option B ignores the contribution of X, option C is wrong because both constraints are active, and option D contradicts optimality.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-335-21",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "In a linear programming production problem, each unit of product P yields a profit of $3 and each unit of product Q yields a profit of $5. Which expression correctly represents the objective function to be maximized?",
+      "options": {
+        "A": "Z = 3P + 5Q",
+        "B": "Z = 3P - 5Q",
+        "C": "Z = 5P + 3Q",
+        "D": "Z = 3P + 5Q ≤ 0"
+      },
+      "correct_option": "A",
+      "answer": "Z = 3P + 5Q",
+      "explanation": "The objective function sums the profit contributions of each product. Since profit per unit of P is $3 and for Q is $5, the total profit Z is 3P + 5Q, which must be maximized. Options B and C have incorrect signs or coefficients, and D incorrectly adds an inequality sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-335-22",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "Which of the following best describes the purpose of a diet problem in linear programming?",
+      "options": {
+        "A": "To maximize the cost of food while meeting nutritional requirements.",
+        "B": "To minimize the total cost of selected foods while satisfying minimum nutrient requirements.",
+        "C": "To determine the exact amount of each nutrient required for a balanced diet.",
+        "D": "To allocate limited resources among competing projects."
+      },
+      "correct_option": "B",
+      "answer": "To minimize the total cost of selected foods while satisfying minimum nutrient requirements.",
+      "explanation": "A diet problem seeks the cheapest combination of foods that meets prescribed minimum levels of nutrients. Option A reverses the goal, C describes a nutrition calculation rather than optimization, and D refers to a different class of LP problems.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-335-23",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "What is the definition of a resource‑allocation problem in linear programming, and how does it differ from a production problem?",
+      "options": {
+        "A": "A resource‑allocation problem seeks to allocate limited resources among activities to maximize total profit, where decision variables represent amounts of resources assigned; unlike a production problem where variables represent quantities of products manufactured.",
+        "B": "A resource‑allocation problem minimizes the number of resources used, while a production problem maximizes the number of products produced, both using the same decision variables.",
+        "C": "In a resource‑allocation problem the constraints are always equalities, whereas in a production problem they are always inequalities.",
+        "D": "Resource‑allocation problems never involve an objective function, whereas production problems always do."
+      },
+      "correct_option": "A",
+      "answer": "A resource‑allocation problem seeks to allocate limited resources among activities to maximize total profit, where decision variables represent amounts of resources assigned; unlike a production problem where variables represent quantities of products manufactured.",
+      "explanation": "Option A correctly defines a resource‑allocation LP and highlights the key distinction: the variables denote how much of each limited resource is assigned to different activities, while production LPs focus on how many units of each product to make. Options B, C, and D contain inaccurate statements about objectives, constraint types, or the presence of an objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-335-24",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A farmer has 100 acres of land to grow wheat and corn. Profit per acre: wheat $200, corn $150. Labor requirement: wheat 2 labor units per acre, corn 1 labor unit per acre, with a total of 140 labor units available. Which allocation represents the optimal solution?",
+      "options": {
+        "A": "Plant 40 acres of wheat and 60 acres of corn, yielding a profit of $17,000.",
+        "B": "Plant 50 acres of wheat and 50 acres of corn, yielding a profit of $17,500.",
+        "C": "Plant 60 acres of wheat and 40 acres of corn, yielding a profit of $18,000.",
+        "D": "Plant 30 acres of wheat and 70 acres of corn, yielding a profit of $16,500."
+      },
+      "correct_option": "A",
+      "answer": "Plant 40 acres of wheat and 60 acres of corn, yielding a profit of $17,000.",
+      "explanation": "The LP model is: Maximize Z = 200w + 150c subject to w + c ≤ 100 (land) and 2w + c ≤ 140 (labor). The intersection of the two constraints gives w = 40, c = 60, which satisfies both constraints and yields Z = 200·40 + 150·60 = $17,000. Options B and C violate the labor constraint, and D, while feasible, gives a lower profit than the optimal solution.",
+      "difficulty": "easy"
+    }
+  ]
+}
