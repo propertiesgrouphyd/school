@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-335-17",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "When sketching the constraint 2x + 3y ≤ 12 on the xy‑plane, which of the following statements is correct?",
+      "options": {
+        "A": "Plot the line 2x + 3y = 12 and shade the region above the line.",
+        "B": "Plot the line 2x + 3y = 12 and shade the region below the line, including the line.",
+        "C": "Plot the line 2x + 3y = 12 and shade the region below the line, but do NOT include the line.",
+        "D": "Plot the line 2x + 3y = 12 and shade the region above the line, including the line."
+      },
+      "correct_option": "B",
+      "answer": "Plot the line 2x + 3y = 12 and shade the region below the line, including the line.",
+      "explanation": "The inequality ≤ means that every point on the line 2x + 3y = 12 as well as every point that makes 2x + 3y smaller than 12 (the region below the line) satisfies the constraint. Therefore the line must be drawn and the region below it, including the line, must be shaded. Options A and D shade the wrong side, and option C omits the boundary line, which is required for a ‘≤’ inequality.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-335-18",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "Given the constraints x ≥ 0, y ≥ 0 and x + y ≤ 5, which description correctly identifies the feasible region?",
+      "options": {
+        "A": "All points satisfying x ≥ 0 and y ≥ 0 only.",
+        "B": "All points satisfying x + y ≤ 5 only.",
+        "C": "The intersection of the three half‑planes, i.e., the triangular region bounded by the axes and the line x + y = 5.",
+        "D": "The region outside the triangle formed by the axes and the line x + y = 5."
+      },
+      "correct_option": "C",
+      "answer": "The intersection of the three half‑planes, i.e., the triangular region bounded by the axes and the line x + y = 5.",
+      "explanation": "A feasible region consists of points that satisfy *all* constraints simultaneously. The three constraints together give the triangular region in the first quadrant that is limited by the x‑axis, y‑axis, and the line x + y = 5. Options A and B ignore one or more constraints, while D describes the opposite region.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-335-19",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "For the constraints x ≥ 0, y ≥ 0 and x + 2y ≤ 6, which of the following statements is true about the points (2, 1) and (3, 3)?",
+      "options": {
+        "A": "(2, 1) is a corner point, while (3, 3) is not.",
+        "B": "(3, 3) is a corner point, while (2, 1) is not.",
+        "C": "Both (2, 1) and (3, 3) are corner points.",
+        "D": "Neither (2, 1) nor (3, 3) is a corner point."
+      },
+      "correct_option": "D",
+      "answer": "Neither (2, 1) nor (3, 3) is a corner point.",
+      "explanation": "Corner (or extreme) points occur at the intersection of two or more constraint boundaries. The feasible region here is bounded by the lines x = 0, y = 0 and x + 2y = 6, giving corner points (0,0), (0,3) and (6,0). The point (2,1) lies inside the region and does not lie on any intersection of boundaries; (3,3) violates x + 2y ≤ 6 (since 3 + 2·3 = 9 > 6) and is not feasible at all. Hence neither point is a corner point.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-335-20",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Consider the system of inequalities: x ≥ 0, y ≥ 0, x – y ≤ 2, and –x + 2y ≤ 4. Which statement correctly describes the feasible region?",
+      "options": {
+        "A": "The feasible region is bounded.",
+        "B": "The feasible region is unbounded.",
+        "C": "The feasible region is bounded only in the x‑direction.",
+        "D": "The feasible region is bounded only in the y‑direction."
+      },
+      "correct_option": "A",
+      "answer": "The feasible region is bounded.",
+      "explanation": "From x ≥ 0 and y ≥ 0 we are in the first quadrant. The inequality x – y ≤ 2 gives y ≥ x – 2, and –x + 2y ≤ 4 gives y ≤ 2 + x/2. Combining these, y is trapped between two lines whose slopes differ. Solving x – 2 = 2 + x/2 yields x = 8; for x > 8 the lower bound exceeds the upper bound, making the system infeasible. Hence x is limited to 0 ≤ x ≤ 8 and y is likewise limited, so the feasible region is a closed polygon – a bounded region. Options B, C, and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-335-21",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "What does the term “plot constraints” refer to in the graphical method of linear programming?",
+      "options": {
+        "A": "Drawing only the objective‑function line on the graph.",
+        "B": "Sketching each inequality as a straight line and shading the side that satisfies the inequality.",
+        "C": "Finding the numerical values of the decision variables directly.",
+        "D": "Determining the optimal solution without drawing any lines."
+      },
+      "correct_option": "B",
+      "answer": "Sketching each inequality as a straight line and shading the side that satisfies the inequality.",
+      "explanation": "Plotting constraints means converting every linear inequality into its corresponding boundary line and then shading the half‑plane that satisfies the inequality. This step creates the feasible region. Options A, C, and D describe other parts of the linear‑programming process, not the act of plotting constraints.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-335-22",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "In a linear‑programming problem, the feasible region is best described as:",
+      "options": {
+        "A": "The set of points that satisfy at least one of the constraints.",
+        "B": "The set of points that satisfy all the constraints simultaneously.",
+        "C": "The set of points that give the maximum value of the objective function.",
+        "D": "The set of points lying only on the boundary lines of the constraints."
+      },
+      "correct_option": "B",
+      "answer": "The set of points that satisfy all the constraints simultaneously.",
+      "explanation": "A feasible region consists of every point in the coordinate plane that meets *every* constraint of the problem at the same time. Option A is too permissive, option C confuses feasibility with optimality, and option D restricts the region to its edges, ignoring interior points that are also feasible.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-335-23",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "Which statement correctly distinguishes a corner (extreme) point from an interior point of the feasible region?",
+      "options": {
+        "A": "A corner point lies on exactly one constraint line, while an interior point lies on none.",
+        "B": "A corner point is obtained by the intersection of two (or more) constraint lines, whereas an interior point satisfies all constraints but does not lie on any intersecting boundary.",
+        "C": "A corner point always gives the optimal value, whereas an interior point never does.",
+        "D": "A corner point is always outside the feasible region, while an interior point is inside."
+      },
+      "correct_option": "B",
+      "answer": "A corner point is obtained by the intersection of two (or more) constraint lines, whereas an interior point satisfies all constraints but does not lie on any intersecting boundary.",
+      "explanation": "Corner (or extreme) points occur where two or more constraint boundaries meet; they are potential candidates for optimal solutions. Interior points satisfy all constraints but lie strictly inside the region, not on any intersecting boundary. Options A, C, and D contain incorrect characterisations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-335-24",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "Which of the following statements is true about a bounded feasible region?",
+      "options": {
+        "A": "It extends infinitely in at least one direction.",
+        "B": "It contains a finite number of corner points.",
+        "C": "It cannot contain any interior points.",
+        "D": "The objective function will have no maximum value."
+      },
+      "correct_option": "B",
+      "answer": "It contains a finite number of corner points.",
+      "explanation": "A bounded feasible region is enclosed within a finite area, so the number of intersection points of the constraint lines (corner points) is finite. Option A describes an unbounded region, option C is false because bounded regions can have interior points, and option D is incorrect because a bounded region guarantees both maximum and minimum values for a linear objective function.",
+      "difficulty": "easy"
+    }
+  ]
+}

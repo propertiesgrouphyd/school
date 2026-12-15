@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01439-335-1",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "When plotting constraints for a linear programming problem, which of the following steps is essential?",
+      "options": {
+        "A": "Draw each inequality as a line and shade the region that satisfies the inequality.",
+        "B": "Only draw the lines without shading any region.",
+        "C": "Shade the region that does NOT satisfy the inequality.",
+        "D": "Plot the constraints on a three‑dimensional graph."
+      },
+      "correct_option": "A",
+      "answer": "Draw each inequality as a line and shade the region that satisfies the inequality.",
+      "explanation": "For each linear inequality we first draw its boundary line (as an equality) and then shade the half‑plane that makes the inequality true. This creates the feasible region when all constraints are combined. Options B, C and D describe incorrect or irrelevant procedures.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01439-335-2",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "The feasible region in a linear programming problem is:",
+      "options": {
+        "A": "The union of all half‑planes defined by the constraints.",
+        "B": "The intersection of all half‑planes defined by the constraints.",
+        "C": "The complement of the region defined by the constraints.",
+        "D": "Only the interior points of the first constraint."
+      },
+      "correct_option": "B",
+      "answer": "The intersection of all half‑planes defined by the constraints.",
+      "explanation": "A feasible region consists of all points that satisfy every constraint simultaneously; therefore it is the common overlap (intersection) of the individual half‑planes. The union would include points that violate at least one constraint, which is not allowed.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01439-335-3",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "In the graphical method of linear programming, corner points are also known as:",
+      "options": {
+        "A": "Extreme points",
+        "B": "Midpoints",
+        "C": "Interior points",
+        "D": "Boundary points that are not vertices"
+      },
+      "correct_option": "A",
+      "answer": "Extreme points",
+      "explanation": "Corner points (or vertices) of the feasible region are called extreme points because they cannot be expressed as a convex combination of other feasible points. Midpoints and interior points are not vertices, and option D contradicts the definition of a corner point.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01439-335-4",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "If the feasible region of a linear programming problem is unbounded, which of the following statements is true about the optimal solution?",
+      "options": {
+        "A": "An optimal solution always exists.",
+        "B": "An optimal solution may not exist.",
+        "C": "The optimal solution must occur at a corner point.",
+        "D": "Unboundedness guarantees an infinite optimal value."
+      },
+      "correct_option": "B",
+      "answer": "An optimal solution may not exist.",
+      "explanation": "When the feasible region is unbounded, the objective function might increase (or decrease) without bound, leading to no finite optimal solution. It is not guaranteed that an optimal solution exists (A), nor that it must be at a corner point (C). Option D is incorrect because unboundedness does not always imply the objective function is unbounded; it depends on the direction of optimization.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01439-335-5",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Plot constraints",
+      "question": "For the constraint 2x + y ≤ 8, which line is drawn on the graph before shading?",
+      "options": {
+        "A": "2x + y = 8",
+        "B": "2x + y = 0",
+        "C": "x + 2y = 8",
+        "D": "2x – y = 8"
+      },
+      "correct_option": "A",
+      "answer": "2x + y = 8",
+      "explanation": "To plot the inequality, we first draw its boundary as an equality: 2x + y = 8. After the line is plotted, we shade the side that satisfies the ≤ condition. The other equations represent different constraints.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01439-335-6",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Identify feasible region",
+      "question": "A factory produces chairs (x) and tables (y) with the constraints 2x + y ≤ 10, x + 3y ≤ 12, x ≥ 0, y ≥ 0. Is the point (3, 2) feasible?",
+      "options": {
+        "A": "Yes, it satisfies all constraints.",
+        "B": "No, it violates the first constraint.",
+        "C": "No, it violates the second constraint.",
+        "D": "No, it violates the non‑negativity constraints."
+      },
+      "correct_option": "A",
+      "answer": "Yes, it satisfies all constraints.",
+      "explanation": "Checking (3,2): 2·3 + 2 = 8 ≤ 10 (first constraint satisfied); 3 + 3·2 = 9 ≤ 12 (second constraint satisfied); both x and y are non‑negative. Hence the point lies inside the feasible region. Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01439-335-7",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Determine corner points",
+      "question": "Which statement about corner points in linear programming is FALSE?",
+      "options": {
+        "A": "Every intersection of two constraint lines is a corner point.",
+        "B": "Corner points occur at intersections that satisfy all constraints.",
+        "C": "Corner points are candidates for the optimal solution.",
+        "D": "Vertices of the feasible region are corner points."
+      },
+      "correct_option": "A",
+      "answer": "Every intersection of two constraint lines is a corner point.",
+      "explanation": "An intersection of two constraint lines is a corner point only if the intersection also satisfies all other constraints. Intersections lying outside the feasible region are not corner points, making statement A false. Statements B, C, and D correctly describe corner points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01439-335-8",
+      "learning_unit_id": "LU-01439",
+      "learning_point": "Handle bounded and unbounded regions",
+      "question": "If the feasible region of a linear programming problem is bounded, which of the following is guaranteed?",
+      "options": {
+        "A": "At least one optimal solution exists.",
+        "B": "No optimal solution exists.",
+        "C": "The optimal value is infinite.",
+        "D": "Boundedness does not affect the existence of an optimal solution."
+      },
+      "correct_option": "A",
+      "answer": "At least one optimal solution exists.",
+      "explanation": "A bounded feasible region is a closed and limited set. For a linear objective function, the maximum or minimum will occur at some vertex (corner point) of this region, guaranteeing at least one optimal solution. Options B and C are opposite to this fact, and D ignores the implication of boundedness.",
+      "difficulty": "medium"
+    }
+  ]
+}
