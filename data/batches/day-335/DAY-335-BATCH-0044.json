@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "In a linear programming problem, which statement correctly defines the objective function?",
+      "options": {
+        "A": "A linear expression in the decision variables that is to be maximised or minimised.",
+        "B": "A set of inequalities that restrict the values of the decision variables.",
+        "C": "The graphical region that satisfies all the constraints.",
+        "D": "A point where the feasible region changes direction."
+      },
+      "correct_option": "A",
+      "answer": "A linear expression in the decision variables that is to be maximised or minimised.",
+      "explanation": "The objective function is the linear expression whose value we want to optimise (either maximise or minimise). Options B, C and D describe constraints, feasible region, and corner points respectively, not the objective function.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For the objective function Z = 3x + 4y, what is the value of Z at the corner point (2, 1)?",
+      "options": {
+        "A": "10",
+        "B": "14",
+        "C": "11",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "10",
+      "explanation": "Substituting x = 2 and y = 1 into Z gives Z = 3(2) + 4(1) = 6 + 4 = 10. The other options result from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "Maximise Z = 5x + 2y subject to x + y ≤ 6, x ≤ 4, y ≤ 5, and x, y ≥ 0. What is the optimum value of Z?",
+      "options": {
+        "A": "20",
+        "B": "24",
+        "C": "26",
+        "D": "22"
+      },
+      "correct_option": "B",
+      "answer": "24",
+      "explanation": "The corner points of the feasible region are (0,0), (4,0), (0,5), and (4,2). Evaluating Z: 0, 20, 10, and 5·4+2·2 = 24 respectively. The maximum is 24 at (4,2). The other values correspond to non‑optimal points.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "A factory makes chairs (x) and tables (y). Profit per chair = $30, per table = $50. Constraints: 2x + y ≤ 100 (labour hours) and x + 3y ≤ 120 (material units). Using the corner‑point method, what is the maximum possible profit?",
+      "options": {
+        "A": "$2000",
+        "B": "$1500",
+        "C": "$2480",
+        "D": "$3000"
+      },
+      "correct_option": "C",
+      "answer": "$2480",
+      "explanation": "Feasible corner points are (0,40), (50,0), and the intersection of the two constraints: solving 2x + y = 100 and x + 3y = 120 gives (x, y) = (36, 28). Profit Z = 30x + 50y gives: (0,40) → $2000, (50,0) → $1500, (36,28) → $1080 + $1400 = $2480. Hence the maximum profit is $2480 at (36,28).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Define objective function",
+      "question": "Which statement about the objective function in a linear programming problem is correct?",
+      "options": {
+        "A": "It must be a linear expression in the decision variables.",
+        "B": "It can be any nonlinear expression.",
+        "C": "It is identical to one of the constraints.",
+        "D": "It does not influence the optimal solution."
+      },
+      "correct_option": "A",
+      "answer": "It must be a linear expression in the decision variables.",
+      "explanation": "By definition, the objective function in linear programming is linear. Options B, C, and D are misconceptions: the objective cannot be nonlinear, it is separate from constraints, and its form determines which feasible point is optimal.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Evaluate objective function at corner points",
+      "question": "For Z = 2x + 3y, the feasible region has corner points (0,0), (4,0), (0,5), and (4,2). Which corner point yields the maximum value of Z?",
+      "options": {
+        "A": "(0,0)",
+        "B": "(4,0)",
+        "C": "(0,5)",
+        "D": "(4,2)"
+      },
+      "correct_option": "C",
+      "answer": "(0,5)",
+      "explanation": "Evaluating Z: at (0,0) → 0, (4,0) → 8, (0,5) → 15, (4,2) → 14. The largest value is 15 at (0,5). Hence (0,5) gives the maximum. The other points give smaller values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Identify optimum value",
+      "question": "The feasible region is defined by x ≥ 0, y ≥ 0, and x + y ≤ 8. For the objective function Z = 3x + 4y, which pair of corner points gives the maximum value for a maximisation problem and the minimum value for a minimisation problem respectively?",
+      "options": {
+        "A": "(0,0) and (0,0)",
+        "B": "(8,0) and (0,0)",
+        "C": "(0,8) and (0,0)",
+        "D": "(0,8) and (8,0)"
+      },
+      "correct_option": "C",
+      "answer": "(0,8) and (0,0)",
+      "explanation": "Evaluating Z at the three vertices: (0,0) → 0, (8,0) → 24, (0,8) → 32. The maximum (for maximisation) is at (0,8); the minimum (for minimisation) is at (0,0). Option C correctly lists these points. The other options mismatch the extrema.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01440",
+      "learning_point": "Apply corner-point method",
+      "question": "In a linear programming problem, maximise Z = 4x + 3y subject to x + y ≤ 10, 2x + y ≤ 14, x ≥ 0, y ≥ 0. What is the maximum value of Z?",
+      "options": {
+        "A": "30",
+        "B": "34",
+        "C": "36",
+        "D": "40"
+      },
+      "correct_option": "B",
+      "answer": "34",
+      "explanation": "The feasible corner points are obtained from the constraints: (0,0), (0,10) from x + y =10, (7,0) from 2x + y =14, and the intersection of the two lines: solving x + y =10 and 2x + y =14 gives x =4, y =6. Evaluating Z: (0,0) → 0, (0,10) → 30, (7,0) → 28, (4,6) → 4·4 + 3·6 = 16 + 18 = 34. The greatest value is 34 at (4,6). Hence the correct answer is 34.",
+      "difficulty": "hard"
+    }
+  ]
+}
