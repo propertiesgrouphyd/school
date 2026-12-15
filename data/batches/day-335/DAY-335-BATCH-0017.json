@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "Consider the linear programming constraints 2x + y \\u2264 8, x \\u2265 0, y \\u2265 0. Which of the following points does NOT satisfy these constraints?",
+      "options": {
+        "A": "(0, 8)",
+        "B": "(4, 0)",
+        "C": "(2, 4)",
+        "D": "(5, 2)"
+      },
+      "correct_option": "D",
+      "answer": "(5, 2)",
+      "explanation": "Substituting (5,2) into 2x + y gives 2*5 + 2 = 12, which is greater than 8, violating the inequality. All other points satisfy 2x + y \\u2264 8 and the non‑negativity conditions, so D is the only infeasible point.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "A factory has 60 hours of machine time each day. Each unit of product A needs 3 hours and each unit of product B needs 2 hours. Which inequality correctly represents the feasible condition for the total machine time used?",
+      "options": {
+        "A": "3x + 2y \\u2264 60",
+        "B": "3x + 2y \\u2265 60",
+        "C": "3x + 2y \\u2264 10",
+        "D": "x + y \\u2264 60"
+      },
+      "correct_option": "A",
+      "answer": "3x + 2y \\u2264 60",
+      "explanation": "The total hours consumed are 3x for product A plus 2y for product B. This total must not exceed the available 60 hours, giving the inequality 3x + 2y \\u2264 60. Options B and C reverse the sense of the inequality, and D does not reflect the different time requirements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A farmer has 100 acres to plant wheat (x acres) and corn (y acres). The condition \"At most 80 acres can be used for wheat\" is to be translated. Which of the following is an incorrect translation of this condition?",
+      "options": {
+        "A": "x \\u2264 80",
+        "B": "x + y \\u2264 100",
+        "C": "80 - x \\u2265 0",
+        "D": "x \\u2265 80"
+      },
+      "correct_option": "D",
+      "answer": "x \\u2265 80",
+      "explanation": "The phrase \"at most 80 acres\" means the wheat area cannot exceed 80, i.e., x \\u2264 80. Option D states the opposite (x must be at least 80), which is incorrect. Options A, B, and C correctly express the limitation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "Given the constraints x + y \\u2264 6, x \\u2265 2, x \\u2265 0, y \\u2265 0, which statement about the feasible region is true?",
+      "options": {
+        "A": "The region is unbounded",
+        "B": "The region is a triangle with vertices (2,0), (2,4) and (6,0)",
+        "C": "The region includes the point (3,4)",
+        "D": "The region lies entirely in the first quadrant"
+      },
+      "correct_option": "B",
+      "answer": "The region is a triangle with vertices (2,0), (2,4) and (6,0)",
+      "explanation": "With non‑negativity, the lines x = 2, y = 0, and x + y = 6 intersect at (2,0), (2,4) and (6,0), forming a bounded triangular feasible region. Hence B is correct. A is false because the region is bounded. C is false because (3,4) gives 3+4=7 >6, violating the first inequality. D is true but less specific than B; the question asks for the true statement that best describes the region, which is B.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "Set I: x \\u2265 0, y \\u2265 0, x + y \\u2264 5. Set II: x \\u2265 0, y \\u2265 0, x + y \\u2264 7. Which set defines a larger feasible region?",
+      "options": {
+        "A": "Set I",
+        "B": "Set II",
+        "C": "Both sets have the same feasible region",
+        "D": "Neither set has a feasible region"
+      },
+      "correct_option": "B",
+      "answer": "Set II",
+      "explanation": "Both sets share the same non‑negativity constraints, but Set II allows x + y up to 7, whereas Set I limits it to 5. Therefore, every point feasible for Set I is also feasible for Set II, and Set II contains additional points, making its feasible region larger.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Translate word problems into constraints",
+      "question": "A company produces two models, P (x units) and Q (y units). Each unit of P needs 2 kg of raw material and 3 hours of labor; each unit of Q needs 1 kg of raw material and 4 hours of labor. Daily availability: 100 kg of raw material and 180 labor hours. At least 20 units of Q must be produced. Which system of inequalities correctly represents all constraints?",
+      "options": {
+        "A": "{2x + y \\u2264 100, 3x + 4y \\u2264 180, y \\u2265 20}",
+        "B": "{2x + y \\u2264 100, 3x + 4y \\u2264 180, y \\u2264 20}",
+        "C": "{2x + y \\u2265 100, 3x + 4y \\u2264 180, y \\u2265 20}",
+        "D": "{2x + y \\u2264 100, 3x + 4y \\u2265 180, y \\u2265 20}"
+      },
+      "correct_option": "A",
+      "answer": "{2x + y \\u2264 100, 3x + 4y \\u2264 180, y \\u2265 20}",
+      "explanation": "Raw material constraint: 2x + y \\u2264 100. Labor constraint: 3x + 4y \\u2264 180. Minimum production of Q: y \\u2265 20. Option A includes all three correctly. Options B and C misstate the Q‑minimum condition, and D misstates the labor constraint direction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Represent constraints graphically",
+      "question": "In linear programming, what does it mean to represent constraints graphically?",
+      "options": {
+        "A": "Plotting each inequality on a coordinate plane to find the common feasible region",
+        "B": "Solving each inequality algebraically",
+        "C": "Converting inequalities to equations",
+        "D": "Ignoring non‑negative restrictions"
+      },
+      "correct_option": "A",
+      "answer": "Plotting each inequality on a coordinate plane to find the common feasible region",
+      "explanation": "Graphical representation involves drawing the boundary lines of each inequality and shading the region that satisfies all of them simultaneously. This visual feasible region is then used to locate optimal solutions. The other options describe different procedures that are not the graphical method.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01438",
+      "learning_point": "Understand feasible inequalities",
+      "question": "Which statement correctly describes a feasible inequality in a linear programming problem?",
+      "options": {
+        "A": "An inequality that is satisfied by at least one point in the decision‑variable space",
+        "B": "An inequality that must be equal to zero",
+        "C": "An inequality that is never satisfied",
+        "D": "An inequality that only involves negative variables"
+      },
+      "correct_option": "A",
+      "answer": "An inequality that is satisfied by at least one point in the decision‑variable space",
+      "explanation": "A feasible inequality is one that does not render the problem impossible; there exists at least one assignment of variable values that makes the inequality true. Options B, C, and D mischaracterize feasibility.",
+      "difficulty": "easy"
+    }
+  ]
+}
