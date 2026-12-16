@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following correctly defines the conditional probability of event A given that event B has occurred?",
+      "options": {
+        "A": "P(A|B)=P(A\\cap B)/P(B)",
+        "B": "P(A|B)=P(A)+P(B)",
+        "C": "P(A|B)=P(A)-P(B)",
+        "D": "P(A|B)=P(B)/P(A)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)=P(A\\cap B)/P(B)",
+      "explanation": "The definition of conditional probability is P(A|B)=P(A∩B)/P(B), provided P(B)>0. Options B, C and D are not valid formulas for conditional probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "Two cards are drawn successively without replacement from a standard deck of 52 cards. What is the probability that the second card is a king given that the first card drawn was a king?",
+      "options": {
+        "A": "1/17",
+        "B": "1/13",
+        "C": "4/52",
+        "D": "3/52"
+      },
+      "correct_option": "A",
+      "answer": "1/17",
+      "explanation": "After a king is removed, 51 cards remain of which 3 are kings. Hence P(second king | first king)=3/51=1/17. The other options ignore the reduced sample space or count incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A bag contains 3 red and 2 blue balls. Two balls are drawn successively without replacement. What is the probability that both balls are red?",
+      "options": {
+        "A": "3/10",
+        "B": "2/5",
+        "C": "1/2",
+        "D": "3/5"
+      },
+      "correct_option": "A",
+      "answer": "3/10",
+      "explanation": "P(first red)=3/5. After removing a red ball, 2 red remain out of 4 balls, so P(second red|first red)=2/4=1/2. Multiplying gives (3/5)*(1/2)=3/10. The other fractions result from incorrect multiplication or ignoring dependence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a class, 60% of students passed Mathematics, 40% passed Physics, and 30% passed both subjects. What is the probability that a student passed Physics given that the student passed Mathematics?",
+      "options": {
+        "A": "0.5",
+        "B": "0.75",
+        "C": "0.4",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "0.5",
+      "explanation": "P(Physics|Mathematics)=P(both)/P(Mathematics)=0.30/0.60=0.5. Option B mistakenly uses complement, C is the marginal probability of Physics, and D equals the marginal of Mathematics.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements about conditional probability is FALSE?",
+      "options": {
+        "A": "If P(A|B)=0.5 then P(B|A)=0.5",
+        "B": "P(A|B)=P(A\\cap B)/P(B) when P(B)>0",
+        "C": "P(A\\cap B)=P(A|B)\\,P(B)",
+        "D": "P(A|A)=1 provided P(A)>0"
+      },
+      "correct_option": "A",
+      "answer": "If P(A|B)=0.5 then P(B|A)=0.5",
+      "explanation": "Conditional probabilities are not symmetric; P(A|B) generally differs from P(B|A). Options B, C and D are true statements of conditional probability theory.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A card is drawn at random from a standard deck. What is the probability that the card is a heart given that it is known to be red?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "3/4",
+        "D": "13/52"
+      },
+      "correct_option": "A",
+      "answer": "1/2",
+      "explanation": "There are 26 red cards, half of which (13) are hearts. Hence P(Heart|Red)=13/26=1/2. Option B is the unconditional probability of a heart, C is too large, D simplifies to 1/4.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Compare the probability of drawing two aces from a standard deck (i) without replacement and (ii) with replacement. Which statement is correct?",
+      "options": {
+        "A": "The probability without replacement is greater than with replacement.",
+        "B": "The probability with replacement is greater than without replacement.",
+        "C": "Both probabilities are equal.",
+        "D": "The comparison cannot be determined without additional information."
+      },
+      "correct_option": "B",
+      "answer": "The probability with replacement is greater than without replacement.",
+      "explanation": "Without replacement: (4/52)*(3/51)=1/221≈0.0045. With replacement: (4/52)^2=1/169≈0.0059. The replacement case yields a larger probability because the first draw does not reduce the number of aces for the second draw. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "A diagnostic test for a disease has sensitivity 95% and specificity 90%. The disease prevalence in the population is 2%. If a person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.162",
+        "B": "0.95",
+        "C": "0.02",
+        "D": "0.10"
+      },
+      "correct_option": "A",
+      "answer": "0.162",
+      "explanation": "Using Bayes' theorem: P(D|+) = (0.95*0.02) / [(0.95*0.02)+(0.10*0.98)] = 0.019 / 0.117 ≈ 0.162. Option B is the sensitivity, C is the prevalence, and D is the false‑positive rate; only option A gives the positive predictive value.",
+      "difficulty": "hard"
+    }
+  ]
+}

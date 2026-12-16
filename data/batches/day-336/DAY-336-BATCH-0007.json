@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-49",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly defines conditional probability?",
+      "options": {
+        "A": "P(A|B) = P(A ∩ B) / P(B), provided P(B) > 0",
+        "B": "P(A|B) = P(A) × P(B)",
+        "C": "P(A|B) = P(A ∩ B)",
+        "D": "P(A|B) = P(A) / P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = P(A ∩ B) / P(B), provided P(B) > 0",
+      "explanation": "Conditional probability of A given B is defined as the probability that both A and B occur divided by the probability of B, assuming B can occur (P(B) > 0). Options B, C, and D are not the correct definition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-50",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 3 red, 2 blue and 5 green balls. Two balls are drawn successively without replacement. What is the probability that the second ball is green given that the first ball drawn was red?",
+      "options": {
+        "A": "5/9",
+        "B": "5/10",
+        "C": "5/8",
+        "D": "1/2"
+      },
+      "correct_option": "A",
+      "answer": "5/9",
+      "explanation": "After a red ball is removed, the bag has 2 red, 2 blue and 5 green = 9 balls. The probability that the second ball is green is 5/9. The other options ignore the reduced total or the condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-51",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "If events A and B are dependent, which of the following statements is true?",
+      "options": {
+        "A": "P(A ∩ B) = P(A) × P(B)",
+        "B": "P(A|B) = P(A)",
+        "C": "The occurrence of B changes the probability of A",
+        "D": "A and B are mutually exclusive"
+      },
+      "correct_option": "C",
+      "answer": "The occurrence of B changes the probability of A",
+      "explanation": "Dependent events affect each other's probabilities, so knowing B occurs alters the likelihood of A. Option A holds only for independent events, B is false for dependence, and D describes mutually exclusive events, not dependence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-52",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a class, 60% of students passed Mathematics, 40% passed Physics, and 30% passed both subjects. What is the probability that a randomly selected student passed Physics given that the student passed Mathematics?",
+      "options": {
+        "A": "0.30",
+        "B": "0.50",
+        "C": "0.60",
+        "D": "0.75"
+      },
+      "correct_option": "B",
+      "answer": "0.50",
+      "explanation": "P(Physics|Mathematics) = P(both)/P(Mathematics) = 0.30 / 0.60 = 0.5. The other options either use incorrect numerators or ignore the conditional nature.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-53",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which option correctly distinguishes conditional probability from ordinary (unconditional) probability?",
+      "options": {
+        "A": "Conditional probability is defined only when events are independent.",
+        "B": "Conditional probability of A given B is P(A ∩ B) / P(B), while ordinary probability of A is simply P(A).",
+        "C": "Conditional probability equals P(A) + P(B).",
+        "D": "Ordinary probability is always larger than conditional probability."
+      },
+      "correct_option": "B",
+      "answer": "Conditional probability of A given B is P(A ∩ B) / P(B), while ordinary probability of A is simply P(A).",
+      "explanation": "The definition in option B is the standard distinction. Options A, C, and D are misconceptions about conditional probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-54",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A fair die is rolled twice. What is the probability that the second roll shows a 4 given that the first roll was an even number?",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/2",
+        "D": "1/12"
+      },
+      "correct_option": "A",
+      "answer": "1/6",
+      "explanation": "First roll even (2,4,6) gives 3 possible first outcomes. For each, the second roll being 4 has probability 1/6. Hence conditional probability = (3 × 1/6) / 3 = 1/6. The other fractions result from incorrect counting.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-55",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A box contains 4 white and 6 black balls. Two balls are drawn successively without replacement. What is the probability that both balls drawn are black?",
+      "options": {
+        "A": "1/3",
+        "B": "2/5",
+        "C": "1/2",
+        "D": "3/10"
+      },
+      "correct_option": "A",
+      "answer": "1/3",
+      "explanation": "First black: 6/10 = 3/5. After removing one black, 5 black remain out of 9 balls, so second black: 5/9. Multiply: (3/5)*(5/9)=15/45=1/3. Other options arise from ignoring the change in composition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-56",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a factory, 70% of machines are functional. A diagnostic test shows a positive result with probability 0.9 for a functional machine and 0.2 for a non‑functional machine. If a randomly selected machine tests positive, what is the probability that it is functional?",
+      "options": {
+        "A": "21/23",
+        "B": "7/10",
+        "C": "3/5",
+        "D": "9/13"
+      },
+      "correct_option": "A",
+      "answer": "21/23",
+      "explanation": "Using Bayes' theorem: P(F|Pos) = [0.7×0.9] / [0.7×0.9 + 0.3×0.2] = 0.63 / 0.69 = 63/69 = 21/23. The other fractions do not reflect the correct posterior calculation.",
+      "difficulty": "medium"
+    }
+  ]
+}

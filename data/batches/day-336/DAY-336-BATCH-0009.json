@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Consider the experiment of drawing one card from a standard deck of 52 cards. Let A be the event \"the card is an ace\" and B be the event \"the card is a spade\". Which of the following statements correctly defines the conditional probability of A given B?",
+      "options": {
+        "A": "P(A|B) = P(A ∩ B) / P(B)",
+        "B": "P(A|B) = P(A) / P(B)",
+        "C": "P(A|B) = P(B) / P(A ∩ B)",
+        "D": "P(A|B) = P(A) × P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = P(A ∩ B) / P(B)",
+      "explanation": "Conditional probability of A given B is defined as the probability that both A and B occur divided by the probability that B occurs, i.e., P(A|B) = P(A ∩ B)/P(B). Option A states this definition correctly. Options B, C, and D are incorrect formulations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 3 red and 2 blue balls. One ball is drawn without replacement, and then a second ball is drawn. What is the probability that the second ball is blue given that the first ball drawn was red?",
+      "options": {
+        "A": "1/2",
+        "B": "2/5",
+        "C": "3/5",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/2",
+      "explanation": "After a red ball is removed, the bag has 2 red and 2 blue balls left, a total of 4. The conditional probability P(Second is blue | First is red) = 2/4 = 1/2. Hence option A is correct; the other fractions do not follow from the correct calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A fair die is rolled twice. Let A be the event that the sum of the two rolls is 7, and let B be the event that the first roll is 4. What is P(A|B)?",
+      "options": {
+        "A": "1/6",
+        "B": "1/12",
+        "C": "1/3",
+        "D": "1/2"
+      },
+      "correct_option": "A",
+      "answer": "1/6",
+      "explanation": "Given B (first roll = 4), the second roll must be 3 for the sum to be 7. The probability of rolling a 3 on a fair die is 1/6. Therefore P(A|B)=1/6, option A. Options B, C, and D arise from treating the events as independent, which they are not.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a class, 60% of students passed mathematics. Among those who passed mathematics, 70% also passed physics. What does the conditional probability P(Pass Physics | Pass Mathematics) represent?",
+      "options": {
+        "A": "The probability that a randomly selected student passed physics given that the student passed mathematics.",
+        "B": "The probability that a randomly selected student passed mathematics given that the student passed physics.",
+        "C": "The overall probability of passing physics in the whole class.",
+        "D": "The probability that a student fails both subjects."
+      },
+      "correct_option": "A",
+      "answer": "The probability that a randomly selected student passed physics given that the student passed mathematics.",
+      "explanation": "P(Pass Physics | Pass Mathematics) quantifies the likelihood of passing physics under the condition that the student has already passed mathematics, which is exactly what option A states. The other options describe different probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly compares the conditional probability P(A|B) with the joint probability P(A ∩ B)?",
+      "options": {
+        "A": "P(A|B) = P(A ∩ B) / P(B), so P(A|B) is generally larger than P(A ∩ B) unless P(B)=1.",
+        "B": "P(A|B) is always equal to P(A ∩ B).",
+        "C": "P(A ∩ B) = P(A|B) × P(A).",
+        "D": "P(A|B) is always smaller than P(A ∩ B)."
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = P(A ∩ B) / P(B), so P(A|B) is generally larger than P(A ∩ B) unless P(B)=1.",
+      "explanation": "By definition, P(A|B) = P(A ∩ B)/P(B). Since P(B) ≤ 1, dividing by P(B) makes P(A|B) ≥ P(A ∩ B), with equality only when P(B)=1. Options B, C, and D misuse the relationship.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "In a factory, 40% of items are produced by machine X and 60% by machine Y. Machine X produces defective items with probability 0.02, while machine Y produces defective items with probability 0.05. An item is found to be defective. What is the probability that it was produced by machine X?",
+      "options": {
+        "A": "0.21 (approximately)",
+        "B": "0.38",
+        "C": "0.50",
+        "D": "0.79"
+      },
+      "correct_option": "A",
+      "answer": "0.21 (approximately)",
+      "explanation": "Using Bayes' theorem: P(X|D) = P(D|X)P(X) / [P(D|X)P(X) + P(D|Y)P(Y)] = (0.02×0.4) / (0.02×0.4 + 0.05×0.6) = 0.008 / 0.038 ≈ 0.2105, i.e., about 0.21. Option A matches this value; the other options are far from the correct calculation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Two cards are drawn without replacement from a standard deck. What is the probability that the second card is a king given that the first card drawn was a king?",
+      "options": {
+        "A": "1/17",
+        "B": "1/13",
+        "C": "1/4",
+        "D": "1/52"
+      },
+      "correct_option": "A",
+      "answer": "1/17",
+      "explanation": "After removing one king, 3 kings remain out of 51 cards. Hence P(Second is king | First is king) = 3/51 = 1/17. Option A is correct; the other fractions do not reflect the correct conditional count.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "If P(A|B) = 0.8, which of the following statements best describes this value?",
+      "options": {
+        "A": "Given that event B occurs, event A occurs 80% of the time.",
+        "B": "Event A occurs 80% of the time in the entire sample space.",
+        "C": "Event B occurs 80% of the time given that A occurs.",
+        "D": "Events A and B are independent."
+      },
+      "correct_option": "A",
+      "answer": "Given that event B occurs, event A occurs 80% of the time.",
+      "explanation": "P(A|B) = 0.8 means that when B is known to have happened, the chance of A happening is 0.8 (or 80%). This is precisely what option A states. Options B and C reverse the conditioning, and D incorrectly claims independence.",
+      "difficulty": "easy"
+    }
+  ]
+}
