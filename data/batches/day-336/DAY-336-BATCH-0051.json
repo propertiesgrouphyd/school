@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0051",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Consider two mutually exclusive and exhaustive events A1 and A2. Which of the following expressions correctly gives P(B) using the law of total probability?",
+      "options": {
+        "A": "P(B) = P(B|A1) + P(B|A2)",
+        "B": "P(B) = P(A1)·P(B|A1) + P(A2)·P(B|A2)",
+        "C": "P(B) = P(A1|B)·P(B) + P(A2|B)·P(B)",
+        "D": "P(B) = P(A1) + P(A2)·P(B|A2)"
+      },
+      "correct_option": "B",
+      "answer": "P(B) = P(A1)·P(B|A1) + P(A2)·P(B|A2)",
+      "explanation": "The law of total probability states that if {A1,A2} form a partition of the sample space, then P(B)=P(A1)P(B|A1)+P(A2)P(B|A2). Option B follows this formula. Option A omits the prior probabilities, C mixes posterior terms incorrectly, and D adds unrelated terms.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A factory produces widgets using two machines. Machine A produces 70% of the output and its defect rate is 1%; Machine B produces 30% of the output and its defect rate is 2%. If a randomly selected widget is found to be defective, what is the probability that it was produced by Machine A?",
+      "options": {
+        "A": "0.38",
+        "B": "0.54",
+        "C": "0.62",
+        "D": "0.71"
+      },
+      "correct_option": "B",
+      "answer": "0.54",
+      "explanation": "Let D be the event \"defective\". P(A)=0.7, P(B)=0.3, P(D|A)=0.01, P(D|B)=0.02. Total probability P(D)=0.7·0.01+0.3·0.02=0.013. Bayes gives P(A|D)=0.7·0.01/0.013≈0.5385≈0.54. Options A, C, D are results of incorrect arithmetic or omission of the denominator.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes theorem for events A and B with P(B) > 0?",
+      "options": {
+        "A": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+        "B": "P(A|B) = [P(A)·P(B)] / P(B|A)",
+        "C": "P(A|B) = P(A) + P(B) – P(A∩B)",
+        "D": "P(A|B) = P(A∩B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+      "explanation": "Bayes theorem relates the conditional probability P(A|B) to the likelihood P(B|A) and the prior P(A) via P(A|B)=P(B|A)P(A)/P(B). Option A matches this. Option B inverts the denominator, C is the inclusion‑exclusion formula, and D omits the division by P(B).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In Bayes theorem, the term 'prior probability' refers to:",
+      "options": {
+        "A": "The probability of the hypothesis before any evidence is taken into account",
+        "B": "The probability of the evidence after the hypothesis is known",
+        "C": "The updated probability of the hypothesis after observing the evidence",
+        "D": "The complement of the posterior probability"
+      },
+      "correct_option": "A",
+      "answer": "The probability of the hypothesis before any evidence is taken into account",
+      "explanation": "The prior probability is the initial belief about a hypothesis before new data (evidence) is considered. Option B describes a likelihood, C describes the posterior, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly distinguishes posterior probability from prior probability?",
+      "options": {
+        "A": "Posterior probability is the probability of a hypothesis after considering the evidence, whereas prior probability is the probability before considering the evidence.",
+        "B": "Posterior probability is the probability of the evidence before the hypothesis, whereas prior probability is after the hypothesis.",
+        "C": "Both posterior and prior probabilities are the same and do not change with evidence.",
+        "D": "Posterior probability is always larger than the prior probability."
+      },
+      "correct_option": "A",
+      "answer": "Posterior probability is the probability of a hypothesis after considering the evidence, whereas prior probability is the probability before considering the evidence.",
+      "explanation": "Bayes theorem updates the prior (initial) probability to the posterior (updated) probability after evidence is observed. Options B, C, and D misstate the definitions or impose incorrect relationships.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A certain disease can be caused by virus V1 (accounting for 30% of cases) or virus V2 (accounting for 70% of cases). The probability of showing symptom S given V1 is 0.8 and given V2 is 0.5. Which expression correctly gives the total probability of symptom S?",
+      "options": {
+        "A": "P(S) = 0.3·0.8 + 0.7·0.5",
+        "B": "P(S) = 0.8·0.5",
+        "C": "P(S) = 0.3 + 0.7·0.5",
+        "D": "P(S) = (0.3 + 0.7)·(0.8 + 0.5)"
+      },
+      "correct_option": "A",
+      "answer": "P(S) = 0.3·0.8 + 0.7·0.5",
+      "explanation": "Using the law of total probability: P(S)=P(V1)P(S|V1)+P(V2)P(S|V2)=0.3·0.8+0.7·0.5. Options B ignores the prior probabilities, C adds incorrectly, D multiplies unrelated sums.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A diagnostic test for a disease is 99% accurate: it correctly identifies a diseased person (true positive) with probability 0.99 and incorrectly identifies a healthy person as diseased (false positive) with probability 0.02. The disease prevalence in the population is 1%. If a person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.33",
+        "B": "0.50",
+        "C": "0.66",
+        "D": "0.99"
+      },
+      "correct_option": "A",
+      "answer": "0.33",
+      "explanation": "Let D be disease, T+ test positive. P(D)=0.01, P(T+|D)=0.99, P(T+|¬D)=0.02. P(T+)=0.01·0.99+0.99·0.02=0.0099+0.0198=0.0297. Posterior P(D|T+)=0.0099/0.0297≈0.333≈0.33. Options B‑D result from ignoring false positives or assuming perfect specificity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In a bag, the prior probability of drawing a red ball (event R) is 0.4. The probability of observing a large size given a red ball is P(L|R)=0.7, and given a non‑red ball is P(L|R^c)=0.2. Which of the following expressions correctly gives the posterior probability P(R|L) according to Bayes theorem?",
+      "options": {
+        "A": "P(R|L) = [P(L|R)·P(R)] / [P(L|R)·P(R) + P(L|R^c)·P(R^c)]",
+        "B": "P(R|L) = P(R)·P(L|R) / P(L|R^c)",
+        "C": "P(R|L) = P(L|R) / [P(L|R) + P(L|R^c)]",
+        "D": "P(R|L) = P(R^c)·P(L|R^c) / P(L|R)"
+      },
+      "correct_option": "A",
+      "answer": "P(R|L) = [P(L|R)·P(R)] / [P(L|R)·P(R) + P(L|R^c)·P(R^c)]",
+      "explanation": "Bayes theorem: P(R|L)=P(L|R)P(R)/[P(L|R)P(R)+P(L|R^c)P(R^c)]. Option A matches this formula. Options B, C, D misuse the denominator or invert terms, leading to incorrect posterior values.",
+      "difficulty": "medium"
+    }
+  ]
+}

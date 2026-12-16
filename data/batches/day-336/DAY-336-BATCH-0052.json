@@ -1,0 +1,78 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "A certain disease affects 1% of the population. If a person is selected at random, what is the prior probability that the person has the disease before any test is performed?",
+      "options": {
+        "A": "0.01",
+        "B": "0.99",
+        "C": "0.5",
+        "D": "0.10"
+      },
+      "correct_option": "A",
+      "answer": "0.01",
+      "explanation": "The prior probability is the probability of the event before any new evidence is considered. Here, the disease prevalence is given as 1%, which is 0.01 in decimal form. Option A correctly reflects this. Options B, C, and D are common misconceptions: B confuses the complement, C assumes a 50‑50 chance, and D overestimates the prevalence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "A diagnostic test for a disease has a sensitivity of 95% and a false‑positive rate of 10%. The disease prevalence in the population is 1%. If a randomly selected person tests positive, what is the posterior probability that the person actually has the disease?",
+      "options": {
+        "A": "0.088",
+        "B": "0.95",
+        "C": "0.10",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "0.088",
+      "explanation": "Using Bayes' theorem: \nP(D|+) = [P(+|D)·P(D)] / [P(+|D)·P(D) + P(+|¬D)·P(¬D)]\n= (0.95·0.01) / (0.95·0.01 + 0.10·0.99) = 0.0095 / 0.1085 ≈ 0.0876 ≈ 0.088. Hence option A is correct. Options B and C are the sensitivity and false‑positive rate, not the posterior. Option D is the prior probability.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Let A and A' be two mutually exclusive and exhaustive events. Which of the following correctly expresses the total probability of an event B?",
+      "options": {
+        "A": "P(B) = P(B|A)·P(A) + P(B|A')·P(A')",
+        "B": "P(B) = P(A|B)·P(B) + P(A'|B)·P(B)",
+        "C": "P(B) = P(A)·P(A|B) + P(A')·P(A'|B)",
+        "D": "P(B) = P(A)·P(B|A') + P(A')·P(B|A)"
+      },
+      "correct_option": "A",
+      "answer": "P(B) = P(B|A)·P(A) + P(B|A')·P(A')",
+      "explanation": "The law of total probability states that if {A, A'} partition the sample space, then P(B) = Σ P(B|Ai)·P(Ai). Option A follows this formula exactly. Option B incorrectly mixes conditional probabilities; it simplifies to P(B) = P(B)[P(A|B)+P(A'|B)] which is not useful. Option C swaps the conditioning incorrectly. Option D pairs each prior with the wrong conditional probability, violating the theorem.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A factory uses three machines M1, M2 and M3 to produce items. Their production shares are 50%, 30% and 20% respectively. The defect rates of the machines are 1% for M1, 3% for M2 and 2% for M3. An item selected at random is found to be defective. What is the probability that it was produced by machine M2?",
+      "options": {
+        "A": "0.5",
+        "B": "0.3",
+        "C": "0.2",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "0.5",
+      "explanation": "Apply Bayes' theorem.\nPrior probabilities: P(M1)=0.5, P(M2)=0.3, P(M3)=0.2.\nLikelihoods of defect: P(D|M1)=0.01, P(D|M2)=0.03, P(D|M3)=0.02.\nTotal defect probability: P(D)=0.5·0.01 + 0.3·0.03 + 0.2·0.02 = 0.005 + 0.009 + 0.004 = 0.018.\nPosterior for M2: P(M2|D)= (0.3·0.03)/0.018 = 0.009/0.018 = 0.5.\nThus the correct answer is 0.5 (option A). The other options correspond to the raw production shares or unrelated calculations.",
+      "difficulty": "hard"
+    }
+  ]
+}
