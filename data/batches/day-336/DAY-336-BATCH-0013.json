@@ -1,0 +1,78 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly defines the conditional probability of event A given event B?",
+      "options": {
+        "A": "P(A|B)=P(A\\cap B)/P(B)",
+        "B": "P(A|B)=P(A)/P(B)",
+        "C": "P(A|B)=P(B|A)",
+        "D": "P(A|B)=P(A\\cap B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)=P(A\\cap B)/P(B)",
+      "explanation": "The definition of conditional probability is P(A|B)=P(A∩B)/P(B), provided P(B)>0. Option B omits the intersection, option C confuses the two conditional probabilities, and option D ignores the division by P(B).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A card is drawn at random from a standard 52‑card deck. Given that the drawn card is a face card (Jack, Queen or King), what is the probability that it is a King?",
+      "options": {
+        "A": "1/3",
+        "B": "1/4",
+        "C": "1/12",
+        "D": "1/13"
+      },
+      "correct_option": "A",
+      "answer": "1/3",
+      "explanation": "There are 12 face cards in a deck (3 per suit) and 4 of them are Kings. Using P(King|Face)=P(King∩Face)/P(Face)=4/12=1/3. The other options either ignore the conditional set or use incorrect counts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "An urn contains 5 red balls and 2 blue balls. Two balls are drawn successively without replacement. Which statement is true?",
+      "options": {
+        "A": "The probability that both balls are red is greater than the probability that the first is red and the second is blue.",
+        "B": "The probability that the first is red and the second is blue is greater than the probability that both balls are red.",
+        "C": "Both probabilities are equal.",
+        "D": "The probabilities cannot be compared without additional information."
+      },
+      "correct_option": "A",
+      "answer": "The probability that both balls are red is greater than the probability that the first is red and the second is blue.",
+      "explanation": "P(both red)=5/7·4/6=20/42=10/21≈0.476. P(first red, second blue)=5/7·2/6=10/42=5/21≈0.238. Since the events are dependent (no replacement), the first probability is larger. Options B, C, D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a medical test, the disease prevalence is 1%. The test has a sensitivity of 95% and a specificity of 90%. If a person tests positive, what is the probability that they actually have the disease?",
+      "options": {
+        "A": "Approximately 0.088",
+        "B": "0.5",
+        "C": "0.95",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 0.088",
+      "explanation": "Using Bayes' theorem: P(Disease|Positive)= (0.01·0.95) / [(0.01·0.95)+(0.99·0.10)] = 0.0095 / 0.1085 ≈ 0.0876, i.e., about 0.088. The other options ignore the effect of false positives or use the raw prevalence or test characteristics directly.",
+      "difficulty": "hard"
+    }
+  ]
+}

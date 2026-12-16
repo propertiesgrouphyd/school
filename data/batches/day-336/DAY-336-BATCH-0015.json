@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-9",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following statements correctly expresses the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A ∩ B) = P(A) + P(B)",
+        "B": "P(A ∩ B) = P(A) × P(B|A)",
+        "C": "P(A ∩ B) = P(B) × P(A|B)",
+        "D": "Both statements B and C are correct"
+      },
+      "correct_option": "D",
+      "answer": "Both statements B and C are correct",
+      "explanation": "The multiplication theorem states that for any two events A and B, the joint probability can be written as P(A ∩ B) = P(A)·P(B|A) = P(B)·P(A|B). Option B and C are each valid forms, so option D, which acknowledges both, is the correct choice. Options A and the isolated forms are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-10",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A bag contains 3 red, 2 blue and 5 green balls. Two balls are drawn successively without replacement. What is the probability that both drawn balls are red?",
+      "options": {
+        "A": "1/15",
+        "B": "2/15",
+        "C": "1/10",
+        "D": "3/20"
+      },
+      "correct_option": "A",
+      "answer": "1/15",
+      "explanation": "First draw: P(Red) = 3/10. After a red is removed, 2 red remain out of 9 balls, so P(Red on second | first red) = 2/9. Joint probability = (3/10) × (2/9) = 6/90 = 1/15. Hence option A is correct; the other fractions arise from incorrect arithmetic or ignoring the change in composition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-11",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "For two dependent events A and B, the joint probability P(A ∩ B) is given by:",
+      "options": {
+        "A": "P(A) × P(B)",
+        "B": "P(A) + P(B)",
+        "C": "P(A) × P(B|A)",
+        "D": "P(A|B) × P(B)"
+      },
+      "correct_option": "C",
+      "answer": "P(A) × P(B|A)",
+      "explanation": "When events are dependent, we must condition on one event. The multiplication theorem gives P(A ∩ B) = P(A)·P(B|A). Option D is also mathematically correct (P(B)·P(A|B)), but the question asks for the expression in terms of A first, making option C the appropriate answer. Options A and B ignore dependence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-12",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "If two events A and B are independent, which of the following relationships holds?",
+      "options": {
+        "A": "P(A ∩ B) = P(A) × P(B)",
+        "B": "P(A ∩ B) = P(A) + P(B)",
+        "C": "P(A|B) = P(A)",
+        "D": "Both A and C"
+      },
+      "correct_option": "D",
+      "answer": "Both A and C",
+      "explanation": "Independence means the occurrence of B does not affect A, so P(A|B) = P(A) (option C). It also implies the joint probability factorises: P(A ∩ B) = P(A)·P(B) (option A). Therefore both statements are true, making option D correct. Options B contradicts probability rules.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-13",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "The multiplication theorem differs from the addition theorem because it deals with:",
+      "options": {
+        "A": "The union of two events",
+        "B": "The intersection of two events",
+        "C": "The complement of an event",
+        "D": "Mutually exclusive events only"
+      },
+      "correct_option": "B",
+      "answer": "The intersection of two events",
+      "explanation": "The multiplication theorem provides the probability of the simultaneous occurrence (intersection) of events, i.e., P(A ∩ B). The addition theorem concerns the probability of the union (A ∪ B). Hence option B correctly captures the distinction. The other options describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-14",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A fair die is rolled twice. What is the probability of obtaining a 4 on the first roll and an even number on the second roll?",
+      "options": {
+        "A": "1/12",
+        "B": "1/6",
+        "C": "1/8",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/12",
+      "explanation": "The two rolls are independent. P(First roll = 4) = 1/6. P(Second roll is even) = 3/6 = 1/2. Joint probability = (1/6) × (1/2) = 1/12. Option A matches this result; the other options arise from mis‑multiplication or ignoring independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-15",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "A box contains 2 white and 3 black balls. Two balls are drawn successively without replacement. What is the probability that both balls drawn are black?",
+      "options": {
+        "A": "3/10",
+        "B": "2/5",
+        "C": "1/5",
+        "D": "3/8"
+      },
+      "correct_option": "A",
+      "answer": "3/10",
+      "explanation": "First draw: P(Black) = 3/5. After removing a black ball, 2 black remain out of 4 balls, so P(Black on second | first black) = 2/4 = 1/2. Joint probability = (3/5) × (1/2) = 3/10. Option A is correct; the other fractions result from incorrect conditioning or treating the draws as independent.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-16",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "In a survey, the probability that a randomly selected person likes tea is 0.6 and the probability that the same person likes coffee is 0.4. Assuming the two preferences are independent, what is the probability that the person likes both tea and coffee?",
+      "options": {
+        "A": "0.24",
+        "B": "0.50",
+        "C": "0.20",
+        "D": "0.36"
+      },
+      "correct_option": "A",
+      "answer": "0.24",
+      "explanation": "Independence allows multiplication: P(Tea ∩ Coffee) = P(Tea) × P(Coffee) = 0.6 × 0.4 = 0.24. Option A reflects this calculation. Options B, C, and D arise from adding probabilities or using incorrect multipliers.",
+      "difficulty": "medium"
+    }
+  ]
+}

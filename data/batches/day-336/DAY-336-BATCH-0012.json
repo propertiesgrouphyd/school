@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly defines the conditional probability of event A given event B?",
+      "options": {
+        "A": "P(A|B) = P(A ∩ B) / P(B), provided P(B) > 0.",
+        "B": "P(A|B) = P(A) / P(B ∩ A), provided P(A) > 0.",
+        "C": "P(A|B) = P(A) × P(B), for any events A and B.",
+        "D": "P(A|B) = P(B|A) / P(A), provided P(A) > 0."
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = P(A ∩ B) / P(B), provided P(B) > 0.",
+      "explanation": "Conditional probability of A given B is defined as the ratio of the joint probability of A and B to the probability of B, provided B can occur (P(B) > 0). Option A states this definition correctly. Options B, C, and D either misuse the formula or give unrelated expressions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 3 red, 2 blue, and 5 green balls. Two balls are drawn successively without replacement. What is the probability that the second ball drawn is green given that the first ball drawn was red?",
+      "options": {
+        "A": "5/9",
+        "B": "5/10",
+        "C": "3/9",
+        "D": "2/9"
+      },
+      "correct_option": "A",
+      "answer": "5/9",
+      "explanation": "After a red ball is removed, 9 balls remain: 2 red, 2 blue, 5 green. The conditional probability that the second ball is green is 5/9. The other options ignore the reduced total or the composition after the first draw.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Two cards are drawn successively without replacement from a standard deck of 52 cards. What is the probability that the second card is a king given that the first card drawn was a king?",
+      "options": {
+        "A": "1/13",
+        "B": "1/17",
+        "C": "2/51",
+        "D": "4/52"
+      },
+      "correct_option": "B",
+      "answer": "1/17",
+      "explanation": "If the first card is a king, 3 kings remain out of 51 cards. Hence P(second king | first king) = 3/51 = 1/17. Option A would be the unconditional probability of a king, while C and D are incorrect calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "If P(A|B) = 0.6, which of the following statements is true?",
+      "options": {
+        "A": "Event A occurs with probability 0.6 regardless of B.",
+        "B": "Given that B has occurred, the probability that A occurs is 0.6.",
+        "C": "The joint probability P(A ∩ B) equals 0.6.",
+        "D": "P(B|A) must also be 0.6."
+      },
+      "correct_option": "B",
+      "answer": "Given that B has occurred, the probability that A occurs is 0.6.",
+      "explanation": "P(A|B) denotes the probability of A under the condition that B has happened, which is exactly what option B states. Options A and C ignore the conditioning, and D confuses the reverse conditional probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which statement correctly distinguishes conditional probability from joint probability?",
+      "options": {
+        "A": "Conditional probability P(A|B) is the probability of A and B occurring together.",
+        "B": "Joint probability P(A ∩ B) equals P(A|B) × P(B).",
+        "C": "Conditional probability P(A|B) equals P(A) × P(B).",
+        "D": "Joint probability P(A ∩ B) is always larger than conditional probability P(A|B)."
+      },
+      "correct_option": "B",
+      "answer": "Joint probability P(A ∩ B) equals P(A|B) × P(B).",
+      "explanation": "The relationship between joint and conditional probabilities is P(A ∩ B) = P(A|B)·P(B). Option B states this correctly. Option A confuses conditional with joint, C gives the formula for independent events, and D is not generally true.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "In a class, 30% of the students are girls. 20% of all students are both girls and pass the exam. What is the probability that a student passes the exam given that the student is a girl?",
+      "options": {
+        "A": "2/3",
+        "B": "3/5",
+        "C": "1/2",
+        "D": "4/5"
+      },
+      "correct_option": "A",
+      "answer": "2/3",
+      "explanation": "P(Pass|Girl) = P(Girl ∩ Pass) / P(Girl) = 0.20 / 0.30 = 2/3. The other fractions result from incorrect numerators or denominators.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A box contains 4 red and 6 blue balls. Two balls are drawn successively without replacement. What is the probability that both balls drawn are red?",
+      "options": {
+        "A": "2/15",
+        "B": "1/5",
+        "C": "3/20",
+        "D": "4/25"
+      },
+      "correct_option": "A",
+      "answer": "2/15",
+      "explanation": "First draw red: 4/10. After removing one red, 3 red remain out of 9 balls, so second draw red: 3/9. Multiply: (4/10)*(3/9)=12/90=2/15. Other options arise from miscalculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a factory, 40% of the machines are old. Among old machines, 30% fail in a month. Among new machines, 5% fail in a month. If a randomly selected machine fails in a month, what is the probability that it is an old machine?",
+      "options": {
+        "A": "0.8",
+        "B": "0.6",
+        "C": "0.5",
+        "D": "0.3"
+      },
+      "correct_option": "A",
+      "answer": "0.8",
+      "explanation": "P(old)=0.4, P(fail|old)=0.3, P(new)=0.6, P(fail|new)=0.05. Total failure probability: 0.4*0.3 + 0.6*0.05 = 0.12 + 0.03 = 0.15. Using Bayes, P(old|fail)=0.12/0.15 = 0.8. The other options correspond to incorrect numerator or denominator usage.",
+      "difficulty": "medium"
+    }
+  ]
+}

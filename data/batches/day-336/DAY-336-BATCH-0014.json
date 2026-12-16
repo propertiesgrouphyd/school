@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-01",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following expresses the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A∩B) = P(A) + P(B|A)",
+        "B": "P(A∩B) = P(A)·P(B|A)",
+        "C": "P(A∩B) = P(A)·P(B)",
+        "D": "P(A∩B) = P(B) – P(A|B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B) = P(A)·P(B|A)",
+      "explanation": "The multiplication theorem states that the probability of both A and B occurring is the probability of A multiplied by the conditional probability of B given A, i.e., P(A∩B)=P(A)·P(B|A). Option C is a special case that holds only when A and B are independent. The other options are incorrect formulations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-02",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "If P(A)=0.4 and P(B|A)=0.5, what is the joint probability P(A∩B)?",
+      "options": {
+        "A": "0.20",
+        "B": "0.90",
+        "C": "0.50",
+        "D": "0.40"
+      },
+      "correct_option": "A",
+      "answer": "0.20",
+      "explanation": "Using the multiplication theorem, P(A∩B)=P(A)·P(B|A)=0.4×0.5=0.20. The other numbers arise from incorrect operations such as addition or ignoring the conditional probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-03",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which statement correctly describes the use of the multiplication theorem for dependent events?",
+      "options": {
+        "A": "For dependent events, P(A∩B)=P(A)·P(B) because they do not affect each other.",
+        "B": "For dependent events, P(A∩B)=P(A)·P(B|A), where P(B|A) ≠ P(B).",
+        "C": "For dependent events, P(A∩B)=P(B)·P(A|B), and P(A|B)=P(A).",
+        "D": "For dependent events, the multiplication theorem cannot be applied."
+      },
+      "correct_option": "B",
+      "answer": "For dependent events, P(A∩B)=P(A)·P(B|A), where P(B|A) ≠ P(B).",
+      "explanation": "When events are dependent, the occurrence of A changes the probability of B, so we must use the conditional probability P(B|A). Option A describes independent events, C incorrectly assumes the conditional equals the unconditional, and D is false because the theorem still applies using conditional probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-04",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A fair coin is tossed and a fair six‑sided die is rolled. What is the probability of obtaining a head on the coin and a 4 on the die?",
+      "options": {
+        "A": "1/12",
+        "B": "1/6",
+        "C": "1/8",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/12",
+      "explanation": "The two experiments are independent. P(head)=1/2 and P(4)=1/6. By the multiplication theorem for independent events, P = (1/2)·(1/6)=1/12. The other fractions result from incorrect multiplication or addition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-05",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "When a card is drawn from a standard deck and not replaced, the probability of first drawing an ace (A) and then a king (K) is found using which theorem?",
+      "options": {
+        "A": "Addition theorem",
+        "B": "Multiplication theorem",
+        "C": "Complement theorem",
+        "D": "Bayes' theorem"
+      },
+      "correct_option": "B",
+      "answer": "Multiplication theorem",
+      "explanation": "The situation requires the probability of two successive events without replacement, which is handled by the multiplication theorem: P(A∩K)=P(A)·P(K|A). The addition theorem deals with unions, the complement theorem with 'not' events, and Bayes' theorem relates conditional probabilities in the opposite direction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-06",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A bag contains 3 red and 2 blue balls. Two balls are drawn successively without replacement. What is the joint probability that both drawn balls are red?",
+      "options": {
+        "A": "3/10",
+        "B": "1/5",
+        "C": "2/5",
+        "D": "3/5"
+      },
+      "correct_option": "A",
+      "answer": "3/10",
+      "explanation": "First draw: P(red)=3/5. After removing a red ball, remaining reds=2, total balls=4, so P(red on second|first red)=2/4=1/2. Joint probability = (3/5)·(1/2)=3/10. The other options arise from miscalculations such as ignoring the conditional step.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-336-07",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which of the following statements reflects a common misconception about applying the multiplication theorem to dependent events?",
+      "options": {
+        "A": "For dependent events, P(A∩B)=P(A)·P(B).",
+        "B": "For dependent events, we must use P(A∩B)=P(A)·P(B|A) because the occurrence of A changes the probability of B.",
+        "C": "The multiplication theorem can still be used for dependent events if we replace P(B) with the appropriate conditional probability.",
+        "D": "Both B and C correctly describe the proper use of the theorem for dependent events."
+      },
+      "correct_option": "A",
+      "answer": "For dependent events, P(A∩B)=P(A)·P(B).",
+      "explanation": "The mistaken belief is that we can multiply the unconditional probabilities even when events influence each other. In reality, for dependent events the correct formula is P(A∩B)=P(A)·P(B|A) (options B, C, D are correct statements). Hence option A is the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-336-08",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Two events X and Y are independent. Which reasoning correctly justifies that P(X∩Y)=P(X)·P(Y)?",
+      "options": {
+        "A": "Independence means P(Y|X)=P(Y); substituting into the multiplication theorem gives P(X∩Y)=P(X)·P(Y).",
+        "B": "Independence means P(X|Y)=0, so the product must be zero.",
+        "C": "Independence implies the events cannot occur together, therefore the joint probability is zero.",
+        "D": "Independence allows us to add the probabilities, so P(X∩Y)=P(X)+P(Y)."
+      },
+      "correct_option": "A",
+      "answer": "Independence means P(Y|X)=P(Y); substituting into the multiplication theorem gives P(X∩Y)=P(X)·P(Y).",
+      "explanation": "When X and Y are independent, the occurrence of X does not affect the probability of Y, i.e., P(Y|X)=P(Y). Plugging this into the general multiplication theorem P(X∩Y)=P(X)·P(Y|X) yields P(X)·P(Y). Options B, C, and D misinterpret independence.",
+      "difficulty": "medium"
+    }
+  ]
+}
