@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "For a binomial experiment with n = 10 trials and success probability p = 0.3, which of the following statements about the probabilities is correct?",
+      "options": {
+        "A": "P(X=2) > P(X=3)",
+        "B": "P(X=3) > P(X=2)",
+        "C": "P(X=2) = P(X=3)",
+        "D": "The relationship cannot be determined without a calculator"
+      },
+      "correct_option": "B",
+      "answer": "P(X=3) > P(X=2)",
+      "explanation": "Using the binomial formula, P(X=2)=C(10,2)(0.3)^2(0.7)^8≈0.2337 and P(X=3)=C(10,3)(0.3)^3(0.7)^7≈0.2670, so the probability of exactly three successes is greater than that of exactly two successes. Options A and C are therefore false, and D is unnecessary because the calculation is straightforward.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A student guesses randomly on a 20‑question multiple‑choice test where each question has four options. What is the expected number of correct answers?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_option": "B",
+      "answer": "5",
+      "explanation": "For a binomial variable, the mean is μ = n p. Here n = 20 and p = 1/4 = 0.25, so μ = 20 × 0.25 = 5. Hence the expected number of correct answers is 5. The other options correspond to incorrect multiplications of n and p.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "If X ~ Binomial(n = 12, p = 0.4), what is the variance of X?",
+      "options": {
+        "A": "2.4",
+        "B": "2.88",
+        "C": "3.2",
+        "D": "4.8"
+      },
+      "correct_option": "B",
+      "answer": "2.88",
+      "explanation": "Variance of a binomial variable is σ² = n p (1‑p). Substituting n = 12 and p = 0.4 gives σ² = 12 × 0.4 × 0.6 = 2.88. Options A, C, and D result from incorrect arithmetic.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A factory produces light bulbs, each defective with probability 0.02. In a batch of 50 bulbs, what is the probability that at most one bulb is defective? (Express your answer using binomial terms.)",
+      "options": {
+        "A": "(0.98)^50 + 50·0.02·(0.98)^49",
+        "B": "(0.98)^50",
+        "C": "1 – (0.98)^50",
+        "D": "(0.98)^49"
+      },
+      "correct_option": "A",
+      "answer": "(0.98)^50 + 50·0.02·(0.98)^49",
+      "explanation": "‘At most one defective’ means X = 0 or X = 1. P(X=0) = (0.98)^50. P(X=1) = C(50,1)(0.02)(0.98)^49 = 50·0.02·(0.98)^49. Adding gives option A. Options B, C, and D represent only part of the required probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following scenarios is NOT a binomial experiment?",
+      "options": {
+        "A": "Tossing a fair coin 5 times and counting the number of heads",
+        "B": "Drawing a card from a standard deck with replacement 8 times and counting the number of hearts",
+        "C": "Measuring the time until a radioactive particle decays",
+        "D": "Shooting a basketball 10 times and counting the number of successful shots"
+      },
+      "correct_option": "C",
+      "answer": "Measuring the time until a radioactive particle decays",
+      "explanation": "A binomial experiment requires a fixed number of independent trials, each resulting in success or failure. Options A, B, and D satisfy these conditions. Option C involves a continuous waiting time, not a fixed number of trials, so it is not binomial.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial setting, what do the parameters n and p represent?",
+      "options": {
+        "A": "n = number of successes, p = probability of failure",
+        "B": "n = number of trials, p = probability of success in each trial",
+        "C": "n = number of trials, p = number of successes",
+        "D": "n = probability of success, p = number of trials"
+      },
+      "correct_option": "B",
+      "answer": "n = number of trials, p = probability of success in each trial",
+      "explanation": "The standard notation for a binomial distribution is Binomial(n, p) where n is the total number of independent trials and p is the probability that any single trial results in a success. All other options mix up the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A fair die is rolled 4 times. What is the probability of obtaining exactly two sixes?",
+      "options": {
+        "A": "25/216",
+        "B": "5/36",
+        "C": "1/6",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "25/216",
+      "explanation": "Here n = 4, p = 1/6. Using the binomial formula: P = C(4,2)(1/6)^2(5/6)^2 = 6·(1/36)·(25/36) = 150/1296 = 25/216. Options B, C, and D are results of incorrect simplifications.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A basketball player makes each free throw with probability 0.8. If she attempts 15 free throws in practice, what is the expected number of successful throws?",
+      "options": {
+        "A": "10",
+        "B": "12",
+        "C": "13",
+        "D": "14"
+      },
+      "correct_option": "B",
+      "answer": "12",
+      "explanation": "The expected value (mean) of a binomial variable is μ = n p. With n = 15 and p = 0.8, μ = 15 × 0.8 = 12. Hence the expected number of successes is 12. The other options arise from using wrong values for n or p.",
+      "difficulty": "medium"
+    }
+  ]
+}

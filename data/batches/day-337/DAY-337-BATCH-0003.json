@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0003",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-337-17",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "A binomial experiment has n = 10 trials and probability of success p = 0.3. What is the variance of the number of successes?",
+      "options": {
+        "A": "2.1",
+        "B": "3",
+        "C": "7",
+        "D": "10"
+      },
+      "correct_option": "A",
+      "answer": "2.1",
+      "explanation": "For a binomial distribution the variance is given by np(1-p). Here n=10 and p=0.3, so variance = 10×0.3×0.7 = 2.1. Option B (np) is a common mistake, while C and D are unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-337-18",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A student answers a multiple‑choice question correctly with probability 0.6. If the student attempts 5 independent questions, what is the probability that she gets exactly 3 correct answers?",
+      "options": {
+        "A": "0.3456",
+        "B": "0.2592",
+        "C": "0.3840",
+        "D": "0.4320"
+      },
+      "correct_option": "A",
+      "answer": "0.3456",
+      "explanation": "The scenario follows a binomial model with n=5, p=0.6. Probability of exactly 3 successes: C(5,3)(0.6)^3(0.4)^2 = 10×0.216×0.16 = 0.3456. The other options arise from using wrong powers or forgetting the combination factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-337-19",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is a binomial experiment?",
+      "options": {
+        "A": "Rolling a die three times and counting the number of times a 6 appears.",
+        "B": "Selecting a student from a class, noting whether they are left‑handed, and then not replacing them, repeating until all students are examined.",
+        "C": "Measuring the weight of four apples.",
+        "D": "Recording the time until a light bulb burns out."
+      },
+      "correct_option": "A",
+      "answer": "Rolling a die three times and counting the number of times a 6 appears.",
+      "explanation": "A binomial experiment requires a fixed number of independent, identical trials with two outcomes (success/failure). Rolling a die three times meets these criteria (success = getting a 6). Option B lacks identical trials because the composition changes without replacement. Options C and D are not success/failure counts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-337-20",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial distribution X ~ B(n, p), which of the following statements is always true?",
+      "options": {
+        "A": "n represents the number of successes and p the probability of failure.",
+        "B": "0 \\u2264 p \\u2264 1 and n is a positive integer.",
+        "C": "The mean of X is np(1-p).",
+        "D": "The variance of X is equal to the mean squared."
+      },
+      "correct_option": "B",
+      "answer": "0 \\u2264 p \\u2264 1 and n is a positive integer.",
+      "explanation": "For a binomial distribution, n must be a non‑negative integer indicating the number of trials, and p must lie between 0 and 1 inclusive. Option A reverses the meanings, C gives the variance formula instead of the mean, and D confuses variance with the square of the mean.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-337-21",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A fair coin is tossed 4 times. What is the probability of obtaining exactly 2 heads?",
+      "options": {
+        "A": "0.375",
+        "B": "0.250",
+        "C": "0.500",
+        "D": "0.625"
+      },
+      "correct_option": "A",
+      "answer": "0.375",
+      "explanation": "With n=4, p=0.5, the probability of exactly k=2 heads is C(4,2)(0.5)^2(0.5)^2 = 6×0.0625 = 0.375. The other options correspond to different k values or incorrect calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-337-22",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "For a binomial random variable with parameters n = 8 and p = 0.25, what is the expected number of successes (mean)?",
+      "options": {
+        "A": "2",
+        "B": "1",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "The mean (expected value) of a binomial variable is np. Here np = 8×0.25 = 2. Options B, C, D are results of using wrong values for n or p.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-337-23",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "Which expression correctly gives the variance of a binomial random variable?",
+      "options": {
+        "A": "np(1-p)",
+        "B": "np",
+        "C": "\\u221a[np(1-p)]",
+        "D": "n + p"
+      },
+      "correct_option": "A",
+      "answer": "np(1-p)",
+      "explanation": "Variance of a binomial distribution is np(1-p). Option B is the mean, C is the standard deviation, and D has no relevance. Recognizing the distinction prevents common errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-337-24",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A factory produces items with a 10% chance of being defective. If 5 items are selected at random with replacement, what is the probability that at most one item is defective?",
+      "options": {
+        "A": "0.9185",
+        "B": "0.5905",
+        "C": "0.3280",
+        "D": "0.7361"
+      },
+      "correct_option": "A",
+      "answer": "0.9185",
+      "explanation": "Let X~B(5,0.1). P(X≤1)=P(0)+P(1)=0.9^5 + 5·0.1·0.9^4 = 0.59049 + 0.32805 = 0.91854 ≈ 0.9185. Options B and C give the individual probabilities for 0 and 1 defect respectively, while D is unrelated.",
+      "difficulty": "easy"
+    }
+  ]
+}
