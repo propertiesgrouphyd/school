@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly defines conditional probability?",
+      "options": {
+        "A": "The probability of event A occurring when event B has already occurred, denoted P(A|B), is given by P(A∩B) divided by P(B).",
+        "B": "The probability of both events A and B occurring simultaneously, denoted P(A∩B), is the product of their individual probabilities.",
+        "C": "The probability of event A occurring irrespective of any other event, denoted P(A), is always equal to P(A|B).",
+        "D": "The probability of event B occurring given that A has occurred, denoted P(B|A), is equal to P(A) divided by P(B)."
+      },
+      "correct_option": "A",
+      "answer": "The probability of event A occurring when event B has already occurred, denoted P(A|B), is given by P(A∩B) divided by P(B).",
+      "explanation": "Conditional probability is defined as P(A|B) = P(A∩B)/P(B) provided P(B) > 0. Option A states exactly this definition. The other options describe unrelated or incorrect relationships.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 5 red and 7 blue balls. Two balls are drawn successively without replacement. What is the probability that the second ball drawn is blue given that the first ball drawn was red?",
+      "options": {
+        "A": "7/12",
+        "B": "7/11",
+        "C": "5/12",
+        "D": "5/11"
+      },
+      "correct_option": "B",
+      "answer": "7/11",
+      "explanation": "After a red ball is removed, 4 red and 7 blue remain, total 11 balls. The conditional probability P(Blue₂|Red₁) = 7/11. Option B matches this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Which of the following statements about dependent events is true?",
+      "options": {
+        "A": "For dependent events, P(A∩B) = P(A)·P(B).",
+        "B": "For dependent events, P(A∩B) = P(A)·P(B|A).",
+        "C": "For dependent events, P(A|B) = P(A).",
+        "D": "For dependent events, P(A∩B) = P(B|A)."
+      },
+      "correct_option": "B",
+      "answer": "For dependent events, P(A∩B) = P(A)·P(B|A).",
+      "explanation": "When events are dependent, the joint probability is the probability of the first event multiplied by the conditional probability of the second given the first, i.e., P(A∩B)=P(A)·P(B|A). Option B states this correctly; the other options are misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a survey, 60% of students like mathematics. Among those who like mathematics, 70% also like physics. What is the probability that a randomly selected student likes physics given that the student likes mathematics?",
+      "options": {
+        "A": "0.42",
+        "B": "0.60",
+        "C": "0.70",
+        "D": "0.28"
+      },
+      "correct_option": "C",
+      "answer": "0.70",
+      "explanation": "The conditional probability P(Physics|Mathematics) is directly given as 70%, i.e., 0.70. Option C reflects this value. Option A multiplies the two percentages, which would give the joint probability, not the conditional one.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Consider the following statements: (1) Conditional probability of A given B is defined as P(A|B)=P(A∩B)/P(B). (2) For independent events A and B, P(A∩B)=P(A)·P(B). Which option correctly describes the relationship between these two concepts?",
+      "options": {
+        "A": "Statement (1) applies only when A and B are independent, while statement (2) applies to any events.",
+        "B": "Statement (1) is the general definition of conditional probability; statement (2) is a special case that holds when A and B are independent.",
+        "C": "Statement (2) is derived from statement (1) by assuming P(B)=1.",
+        "D": "Both statements are identical and can be used interchangeably for any events."
+      },
+      "correct_option": "B",
+      "answer": "Statement (1) is the general definition of conditional probability; statement (2) is a special case that holds when A and B are independent.",
+      "explanation": "The definition P(A|B)=P(A∩B)/P(B) holds for any two events with P(B)>0. When A and B are independent, P(A∩B)=P(A)·P(B), which is a specific situation where the conditional probability reduces to P(A|B)=P(A). Hence option B correctly relates the two statements.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A fair die is rolled twice. Given that the sum of the two outcomes is 9, what is the probability that the second roll is a 5?",
+      "options": {
+        "A": "1/6",
+        "B": "1/4",
+        "C": "1/3",
+        "D": "1/2"
+      },
+      "correct_option": "B",
+      "answer": "1/4",
+      "explanation": "The ordered pairs (first, second) that sum to 9 are (3,6), (4,5), (5,4), (6,3) – four equally likely possibilities. Only one of them has the second roll equal to 5, namely (4,5). Therefore, P(second=5 | sum=9) = 1/4. Option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A bag contains 2 white and 3 black balls. One ball is drawn and not replaced. What is the probability that the second ball drawn is black given that the first ball drawn was white?",
+      "options": {
+        "A": "1/2",
+        "B": "2/3",
+        "C": "3/4",
+        "D": "4/5"
+      },
+      "correct_option": "C",
+      "answer": "3/4",
+      "explanation": "After a white ball is removed, the bag has 1 white and 3 black balls left, total 4 balls. The conditional probability of drawing a black ball next is 3/4. Option C matches this value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "The statement \"P(Ground is wet | It rained) = 0.9\" means:",
+      "options": {
+        "A": "If it rained, the ground will definitely be wet.",
+        "B": "There is a 90% chance that it rained given that the ground is wet.",
+        "C": "Given that it rained, there is a 90% probability that the ground is wet.",
+        "D": "The probability that it rains is 0.9."
+      },
+      "correct_option": "C",
+      "answer": "Given that it rained, there is a 90% probability that the ground is wet.",
+      "explanation": "Conditional probability P(Ground is wet | It rained) expresses the likelihood of the ground being wet *after* we know that rain occurred. Hence option C correctly interprets the statement. The other options reverse the condition or misstate certainty.",
+      "difficulty": "easy"
+    }
+  ]
+}

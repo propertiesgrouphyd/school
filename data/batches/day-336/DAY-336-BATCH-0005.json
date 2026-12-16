@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following best defines the conditional probability of event A given that event B has occurred?",
+      "options": {
+        "A": "P(A and B) / P(B)",
+        "B": "P(A) * P(B)",
+        "C": "P(A) / P(B)",
+        "D": "P(B) / P(A)"
+      },
+      "correct_option": "A",
+      "answer": "P(A and B) / P(B)",
+      "explanation": "Conditional probability P(A|B) is the probability that A occurs when B is known to have occurred. By definition, P(A|B)=P(A∩B)/P(B). Option A states this formula, while the other options represent unrelated expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 3 red and 2 blue balls. One ball is drawn and not replaced. What is the probability that the second ball drawn is blue given that the first ball drawn was red?",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "2/5",
+        "D": "3/5"
+      },
+      "correct_option": "A",
+      "answer": "1/2",
+      "explanation": "After a red ball is removed, the bag has 2 red and 2 blue balls left, total 4. The conditional probability of drawing a blue ball is 2/4 = 1/2. This follows P(Blue|Red)=P(Red∩Blue)/P(Red).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Two cards are drawn successively without replacement from a standard 52‑card deck. What is the probability that both cards are kings?",
+      "options": {
+        "A": "1/221",
+        "B": "1/169",
+        "C": "1/52",
+        "D": "3/102"
+      },
+      "correct_option": "A",
+      "answer": "1/221",
+      "explanation": "The events are dependent. First king: 4/52 = 1/13. Given a king was drawn, remaining kings = 3, remaining cards = 51, so second king probability = 3/51 = 1/17. Multiply: (1/13)*(1/17)=1/221. The other options are incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a class, 60% of students passed Mathematics, 40% passed Physics, and 30% passed both subjects. If a student is known to have passed Mathematics, what is the probability that the same student also passed Physics?",
+      "options": {
+        "A": "0.5",
+        "B": "0.75",
+        "C": "0.4",
+        "D": "0.3"
+      },
+      "correct_option": "A",
+      "answer": "0.5",
+      "explanation": "We need P(Physics|Mathematics)=P(both)/P(Mathematics)=0.30/0.60=0.5. This shows how conditional information changes the likelihood compared with the unconditional 0.4 probability of passing Physics.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "A common misconception is that P(A|B) always equals P(A). Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "If A and B are independent, then P(A|B)=P(A).",
+        "B": "Independence means P(A|B)=0.",
+        "C": "Independence means P(A|B)=P(B).",
+        "D": "Independence has no effect on conditional probability."
+      },
+      "correct_option": "A",
+      "answer": "If A and B are independent, then P(A|B)=P(A).",
+      "explanation": "The equality P(A|B)=P(A) holds only when A and B are independent. Otherwise, the occurrence of B can change the probability of A. Options B, C, and D misstate the definition of independence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "Given P(A)=0.4, P(B)=0.5 and P(A∩B)=0.2, what is P(A|B)?",
+      "options": {
+        "A": "0.4",
+        "B": "0.5",
+        "C": "0.2",
+        "D": "0.8"
+      },
+      "correct_option": "A",
+      "answer": "0.4",
+      "explanation": "Using the formula P(A|B)=P(A∩B)/P(B)=0.2/0.5=0.4. The other options either ignore the division by P(B) or represent unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "An urn contains 3 white and 2 black balls. Two balls are drawn without replacement. Which of the following statements correctly compares the conditional‑probability method and the combination method for finding the probability that both drawn balls are white?",
+      "options": {
+        "A": "Both methods give 3/10.",
+        "B": "Conditional method gives 3/10, combination method gives 2/5.",
+        "C": "Conditional method gives 2/5, combination method gives 3/10.",
+        "D": "Both methods give 2/5."
+      },
+      "correct_option": "A",
+      "answer": "Both methods give 3/10.",
+      "explanation": "Conditional method: first white 3/5, second white 2/4 = 1/2, product = 3/10. Combination method: total ways C(5,2)=10, favorable white‑white ways C(3,2)=3, probability = 3/10. Hence both yield the same result, 3/10. The other options misstate one or both calculations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "A survey shows that 30% of people like tea, 20% like coffee, and 10% like both tea and coffee. If a person is known to like tea, what is the probability that the same person also likes coffee?",
+      "options": {
+        "A": "1/3",
+        "B": "1/2",
+        "C": "1/5",
+        "D": "2/3"
+      },
+      "correct_option": "A",
+      "answer": "1/3",
+      "explanation": "We need P(Coffee|Tea)=P(both)/P(Tea)=0.10/0.30=1/3. This conditional probability is lower than the unconditional 0.20 because we restrict the sample space to tea‑likers. The other options do not follow from the given data.",
+      "difficulty": "hard"
+    }
+  ]
+}

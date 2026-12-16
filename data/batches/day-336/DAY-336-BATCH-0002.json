@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-9",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Which of the following statements correctly defines conditional probability?",
+      "options": {
+        "A": "P(A|B)=P(A\\u2229B)/P(B), provided P(B)>0.",
+        "B": "P(A|B)=P(A)+P(B).",
+        "C": "P(A|B)=P(A)\\u00b7P(B).",
+        "D": "P(A|B)=P(A\\u2229B)."
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)=P(A\\u2229B)/P(B), provided P(B)>0.",
+      "explanation": "Conditional probability of A given B is defined as the ratio of the probability of both A and B occurring to the probability of B, i.e., P(A|B)=P(A\\u2229B)/P(B) with P(B)>0. Option B adds probabilities, which is incorrect. Option C multiplies independent probabilities, not the conditional case. Option D omits the division by P(B).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-10",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A bag contains 3 red, 2 blue, and 2 green balls. Two balls are drawn successively without replacement. What is the probability that the second ball drawn is red, given that the first ball drawn was blue?",
+      "options": {
+        "A": "1/2",
+        "B": "1/3",
+        "C": "2/5",
+        "D": "3/7"
+      },
+      "correct_option": "A",
+      "answer": "1/2",
+      "explanation": "Given the first ball is blue, the remaining balls are 3 red, 1 blue, 2 green = 6 balls. The probability that the second ball is red is 3/6 = 1/2. The other options arise from incorrect counting or forgetting the removal of the first ball.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-11",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "A fair die is rolled twice. Given that the first roll shows a 2, what is the probability that the sum of the two rolls equals 5?",
+      "options": {
+        "A": "1/6",
+        "B": "1/12",
+        "C": "1/3",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/6",
+      "explanation": "If the first roll is 2, the second roll must be 3 for the sum to be 5. The probability of rolling a 3 on a fair die is 1/6. The other options miscalculate the required outcome or treat the rolls as independent without the given condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-12",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "If the probability of rain on a day is 0.4, and the probability of rain given that the sky is cloudy is 0.6, what does the conditional probability 0.6 represent?",
+      "options": {
+        "A": "Rain is more likely when the sky is cloudy.",
+        "B": "Rain will definitely occur when the sky is cloudy.",
+        "C": "Cloudy days always have rain.",
+        "D": "Probability of cloudiness given rain is 0.6."
+      },
+      "correct_option": "A",
+      "answer": "Rain is more likely when the sky is cloudy.",
+      "explanation": "P(rain|cloudy)=0.6 means that on days when the sky is cloudy, the chance of rain is 60%, which is higher than the overall 40% chance. It does not guarantee rain (B), nor does it imply every cloudy day has rain (C). Option D reverses the condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-13",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Define conditional probability",
+      "question": "Select the option that correctly defines conditional probability and distinguishes it from ordinary (unconditional) probability.",
+      "options": {
+        "A": "Conditional probability of A given B is P(A|B)=P(A\\u2229B)/P(B) (P(B)>0), whereas ordinary probability of A is simply P(A).",
+        "B": "Conditional probability is always larger than ordinary probability.",
+        "C": "Conditional probability does not depend on B.",
+        "D": "Conditional probability equals P(A)+P(B)."
+      },
+      "correct_option": "A",
+      "answer": "Conditional probability of A given B is P(A|B)=P(A\\u2229B)/P(B) (P(B)>0), whereas ordinary probability of A is simply P(A).",
+      "explanation": "Option A gives the precise definition and correctly contrasts it with the unconditional probability P(A). Options B, C, and D are misconceptions: conditional probability can be smaller, larger, or equal to P(A) depending on the events, it certainly depends on B, and it is not obtained by addition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-14",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Use conditional-probability formula",
+      "question": "A standard deck of 52 cards is used. One card is drawn and not replaced. What is the probability that the second card drawn is an ace, given that the first card drawn was a king?",
+      "options": {
+        "A": "4/51",
+        "B": "4/52",
+        "C": "3/51",
+        "D": "1/13"
+      },
+      "correct_option": "A",
+      "answer": "4/51",
+      "explanation": "After removing a king, 51 cards remain, of which 4 are aces. Hence P(ace on second | king on first)=4/51. Option B ignores the removal, C uses wrong count of aces, D is the unconditional probability of drawing an ace from a full deck.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-15",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Solve dependent-event problems",
+      "question": "Box X contains 2 red and 3 blue balls. Box Y contains 4 red and 1 blue ball. A ball is drawn from Box X and placed into Box Y, then a ball is drawn from Box Y. What is the probability that the ball drawn from Box Y is red?",
+      "options": {
+        "A": "11/15",
+        "B": "7/15",
+        "C": "2/5",
+        "D": "3/10"
+      },
+      "correct_option": "A",
+      "answer": "11/15",
+      "explanation": "Two cases: Transfer red (prob 2/5) → Y has 5R,1B, P(red)=5/6. Transfer blue (prob 3/5) → Y has 4R,2B, P(red)=4/6=2/3. Overall P = (2/5)*(5/6)+(3/5)*(2/3)=1/3+2/5=11/15. Options B‑D are common mis‑calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-16",
+      "learning_unit_id": "LU-01442",
+      "learning_point": "Interpret conditional information",
+      "question": "In a factory, the probability that a product is defective is 0.05. It is known that the probability a product is defective given it was produced on the night shift is 0.08. What does this conditional probability indicate?",
+      "options": {
+        "A": "Defects are more likely on the night shift than overall.",
+        "B": "All night shift products are defective.",
+        "C": "The night shift has no effect on defect rate.",
+        "D": "Probability of night shift given defect is 0.08."
+      },
+      "correct_option": "A",
+      "answer": "Defects are more likely on the night shift than overall.",
+      "explanation": "P(defect|night)=0.08 > overall defect rate 0.05, showing a higher likelihood of defects during the night shift. Option B overstates the result, C contradicts the data, and D reverses the conditional relationship.",
+      "difficulty": "medium"
+    }
+  ]
+}
