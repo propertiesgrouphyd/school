@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following statements correctly expresses the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A\\cap B)=P(A)+P(B|A)",
+        "B": "P(A\\cap B)=P(A)\\cdot P(B|A)",
+        "C": "P(A\\cap B)=P(A)\\cdot P(B)",
+        "D": "P(A\\cap B)=P(B)-P(A|B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A\\cap B)=P(A)\\cdot P(B|A)",
+      "explanation": "The multiplication theorem states that the joint probability of A and B equals the probability of A multiplied by the conditional probability of B given A, i.e., P(A∩B)=P(A)·P(B|A). It can also be written as P(A∩B)=P(B)·P(A|B). Option B is the correct formulation; the other options misuse addition or incorrect operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A box contains 3 red and 2 blue balls. One ball is drawn without replacement, then a second ball is drawn. What is the probability that the first ball is red and the second ball is blue?",
+      "options": {
+        "A": "3/10",
+        "B": "1/5",
+        "C": "2/5",
+        "D": "3/8"
+      },
+      "correct_option": "A",
+      "answer": "3/10",
+      "explanation": "P(first red)=3/5. After removing a red ball, 2 red and 2 blue remain, so P(second blue|first red)=2/4=1/2. Joint probability = (3/5)*(1/2)=3/10. Hence option A is correct; the other fractions result from incorrect counting or ignoring the conditional step.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which of the following statements about dependent events is true?",
+      "options": {
+        "A": "For dependent events, P(A\\cap B)=P(A)\\cdot P(B).",
+        "B": "For dependent events, P(A\\cap B)=P(A)\\cdot P(B|A).",
+        "C": "For dependent events, P(A\\cap B)=P(A)+P(B).",
+        "D": "For dependent events, P(A\\cap B)=P(A|B)."
+      },
+      "correct_option": "B",
+      "answer": "For dependent events, P(A\\cap B)=P(A)\\cdot P(B|A).",
+      "explanation": "When events are dependent, the joint probability must incorporate the conditional probability: P(A∩B)=P(A)·P(B|A). Option A assumes independence, C confuses addition, and D omits the probability of A itself. Therefore B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "If P(A)=0.3 and P(B)=0.6 and the events A and B are independent, what is P(A\\cap B)?",
+      "options": {
+        "A": "0.18",
+        "B": "0.9",
+        "C": "0.3",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "0.18",
+      "explanation": "Independence implies P(A∩B)=P(A)·P(B)=0.3×0.6=0.18. Option A matches this calculation; the other options either add probabilities or ignore the multiplication rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Consider the two statements: (i) P(A\\cap B)=P(A)\\cdot P(B|A). (ii) P(A\\cap B)=P(A)+P(B). Which statement(s) are correct?",
+      "options": {
+        "A": "Both (i) and (ii) are correct.",
+        "B": "Only statement (i) is correct.",
+        "C": "Only statement (ii) is correct.",
+        "D": "Neither statement is correct."
+      },
+      "correct_option": "B",
+      "answer": "Only statement (i) is correct.",
+      "explanation": "The multiplication theorem is given by statement (i). Statement (ii) incorrectly uses addition, which applies to the probability of the union (with correction for overlap), not the intersection. Hence only (i) is correct, making option B the right choice.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Two fair dice are rolled. What is the probability that the first die shows a 4 and the sum of the two dice is even?",
+      "options": {
+        "A": "1/12",
+        "B": "1/6",
+        "C": "1/8",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/12",
+      "explanation": "P(first die =4)=1/6. Given a 4 (even), the sum is even when the second die is also even (2,4,6), probability 3/6=1/2. Joint probability = (1/6)*(1/2)=1/12. Option A reflects this; the other options arise from neglecting the conditional step or miscalculating the even outcomes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "When events A and B are dependent, which expression correctly gives their joint probability?",
+      "options": {
+        "A": "P(A\\cap B)=P(A)\\cdot P(B|A)",
+        "B": "P(A\\cap B)=P(A)\\cdot P(B)",
+        "C": "P(A\\cap B)=P(A)+P(B)",
+        "D": "P(A\\cap B)=P(A|B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A\\cap B)=P(A)\\cdot P(B|A)",
+      "explanation": "For dependent events the multiplication theorem uses the conditional probability of one event given the other: P(A∩B)=P(A)·P(B|A). Option B assumes independence, C is for union, and D omits P(A). Hence A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "If two events are independent, how does the multiplication theorem simplify?",
+      "options": {
+        "A": "P(A\\cap B)=P(A)\\cdot P(B)",
+        "B": "P(A\\cap B)=P(A)+P(B)",
+        "C": "P(A\\cap B)=P(A)\\cdot P(B|A)",
+        "D": "P(A\\cap B)=P(B)\\cdot P(A|B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A\\cap B)=P(A)\\cdot P(B)",
+      "explanation": "Independence means P(B|A)=P(B) and P(A|B)=P(A). Substituting into the multiplication theorem yields P(A∩B)=P(A)·P(B). Option A captures this simplification; the other options either retain conditional terms or use addition, which is incorrect for joint probability.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following expresses the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A\\cap B) = P(A) \\times P(B|A)",
+        "B": "P(A\\cap B) = P(A) + P(B|A)",
+        "C": "P(A\\cap B) = P(A) \\times P(B)",
+        "D": "P(A\\cap B) = P(A|B) + P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A\\cap B) = P(A) \\times P(B|A)",
+      "explanation": "The multiplication theorem states that the probability of both A and B occurring is the probability of A multiplied by the conditional probability of B given A, i.e., P(A∩B)=P(A)·P(B|A). The other options either add probabilities or use incorrect operations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "If P(A)=0.6 and P(B|A)=0.5, what is the joint probability P(A\\cap B)?",
+      "options": {
+        "A": "0.30",
+        "B": "0.11",
+        "C": "0.50",
+        "D": "0.60"
+      },
+      "correct_option": "A",
+      "answer": "0.30",
+      "explanation": "Using the multiplication theorem, P(A∩B)=P(A)·P(B|A)=0.6×0.5=0.30. The other numbers do not follow from the given data.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which statement correctly applies the multiplication theorem to two dependent events A and B?",
+      "options": {
+        "A": "P(A\\cap B)=P(A)\\times P(B|A)",
+        "B": "P(A\\cap B)=P(A)\\times P(B)",
+        "C": "P(A\\cap B)=P(A)+P(B|A)",
+        "D": "P(A\\cap B)=P(B)\\times P(A)"
+      },
+      "correct_option": "A",
+      "answer": "P(A\\cap B)=P(A)\\times P(B|A)",
+      "explanation": "For dependent events, the joint probability must use the conditional probability of one event given the other, i.e., P(A∩B)=P(A)·P(B|A). Option B assumes independence, which is not valid for dependent events. Options C and D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A fair die is rolled twice. Let A be the event that a 4 appears on the first roll and B be the event that a 4 appears on the second roll. What is P(A\\cap B)?",
+      "options": {
+        "A": "1/36",
+        "B": "1/12",
+        "C": "1/6",
+        "D": "1/18"
+      },
+      "correct_option": "A",
+      "answer": "1/36",
+      "explanation": "Since the two rolls are independent, P(A)=1/6 and P(B)=1/6. By the multiplication theorem for independent events, P(A∩B)=P(A)·P(B)=1/6×1/6=1/36. The other fractions correspond to incorrect calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "In a textbook example, the multiplication theorem for events A and B is written as:",
+      "options": {
+        "A": "P(A\\cap B)=P(A)\\times P(B|A)",
+        "B": "P(A\\cup B)=P(A)+P(B)-P(A\\cap B)",
+        "C": "P(A\\cap B)=P(A)+P(B)",
+        "D": "P(A\\cap B)=P(A)\\times P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A\\cap B)=P(A)\\times P(B|A)",
+      "explanation": "The multiplication theorem expresses the joint probability as the product of the probability of one event and the conditional probability of the other given the first. Option D would be true only if A and B are independent, which the theorem does not assume. Options B and C describe unrelated formulas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Two cards are drawn successively without replacement from a standard 52‑card deck. Find the probability that the first card is an ace and the second card is a king.",
+      "options": {
+        "A": "4/663",
+        "B": "1/169",
+        "C": "1/52",
+        "D": "4/2652"
+      },
+      "correct_option": "A",
+      "answer": "4/663",
+      "explanation": "P(first ace)=4/52=1/13. Given an ace is removed, 51 cards remain with 4 kings, so P(second king|first ace)=4/51. Joint probability = (1/13)×(4/51)=4/663. The other options arise from incorrect counting or forgetting the conditional step.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "A student says: \"For dependent events A and B, the multiplication theorem simplifies to P(A\\cap B)=P(A)\\times P(B).\" This statement is:",
+      "options": {
+        "A": "Correct",
+        "B": "Incorrect",
+        "C": "Sometimes correct, depending on the events",
+        "D": "Correct only when P(A)=P(B)"
+      },
+      "correct_option": "B",
+      "answer": "Incorrect",
+      "explanation": "The product P(A)·P(B) is valid only when A and B are independent. For dependent events, the correct formula is P(A∩B)=P(A)·P(B|A). Hence the student's claim is incorrect. Options A, C, and D are misleading.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Events C and D are independent and P(C)=0.3. Which of the following must be true?",
+      "options": {
+        "A": "P(C\\cap D)=P(C)\\times P(D)",
+        "B": "P(C\\cap D)=P(C)+P(D)",
+        "C": "P(C|D)=P(D)",
+        "D": "P(C\\cup D)=P(C)\\times P(D)"
+      },
+      "correct_option": "A",
+      "answer": "P(C\\cap D)=P(C)\\times P(D)",
+      "explanation": "Independence implies P(C∩D)=P(C)·P(D) and also P(C|D)=P(C). Option A directly states the multiplication rule for independent events, so it must be true. Option B adds probabilities, which is incorrect. Option C incorrectly equates the conditional probability with P(D). Option D gives a wrong formula for the union.",
+      "difficulty": "medium"
+    }
+  ]
+}

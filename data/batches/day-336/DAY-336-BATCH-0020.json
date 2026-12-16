@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0020",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following statements correctly states the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A \\cap B) = P(A) + P(B|A)",
+        "B": "P(A \\cap B) = P(A) \\cdot P(B|A)",
+        "C": "P(A \\cap B) = P(A) \\cdot P(B) - P(A \\cap B)",
+        "D": "P(A \\cap B) = P(A|B) \\cdot P(B|A)"
+      },
+      "correct_option": "B",
+      "answer": "P(A \\cap B) = P(A) \\cdot P(B|A)",
+      "explanation": "The multiplication theorem states that the probability of the simultaneous occurrence of A and B equals the probability of A occurring multiplied by the conditional probability of B given that A has occurred, i.e., P(A∩B)=P(A)·P(B|A). Option B expresses this correctly; the other options either use addition or incorrect combinations of conditional probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Two fair dice are rolled. Let A be the event that the first die shows a 4, and let B be the event that the sum of the two dice is 7. What is P(A \\cap B)?",
+      "options": {
+        "A": "\\frac{1}{12}",
+        "B": "\\frac{1}{18}",
+        "C": "\\frac{1}{36}",
+        "D": "\\frac{1}{6}"
+      },
+      "correct_option": "C",
+      "answer": "\\frac{1}{36}",
+      "explanation": "P(A)=1/6 because the first die can be any of six faces. Given A (first die is 4), the second die must be 3 for the sum to be 7, so P(B|A)=1/6. By the multiplication theorem, P(A∩B)=P(A)·P(B|A)=1/6·1/6=1/36. Hence option C is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which expression correctly gives the joint probability of two dependent events A and B?",
+      "options": {
+        "A": "P(A \\cap B) = P(A) \\cdot P(B)",
+        "B": "P(A \\cap B) = P(A) + P(B|A)",
+        "C": "P(A \\cap B) = P(A) \\cdot P(B|A)",
+        "D": "P(A \\cap B) = P(A|B) \\cdot P(B)"
+      },
+      "correct_option": "C",
+      "answer": "P(A \\cap B) = P(A) \\cdot P(B|A)",
+      "explanation": "When events are dependent, the probability of both occurring is the probability of the first event multiplied by the conditional probability of the second event given the first, i.e., P(A∩B)=P(A)·P(B|A). Option C states this exactly; the other options either ignore dependence or misuse conditional probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "If events A and B are independent, which of the following equals P(A \\cap B)?",
+      "options": {
+        "A": "P(A) \\cdot P(B|A)",
+        "B": "P(A) + P(B)",
+        "C": "P(A) \\cdot P(B)",
+        "D": "P(A|B)"
+      },
+      "correct_option": "C",
+      "answer": "P(A) \\cdot P(B)",
+      "explanation": "Independence means that the occurrence of A does not affect the probability of B, so P(B|A)=P(B). Therefore, P(A∩B)=P(A)·P(B). Option C reflects this; option A still contains a conditional term, and options B and D are unrelated to the joint probability for independent events.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Select the statement that correctly defines the multiplication theorem and distinguishes it from the addition theorem for probabilities.",
+      "options": {
+        "A": "Multiplication theorem: P(A \\cap B)=P(A)+P(B|A); it differs from addition theorem which uses product.",
+        "B": "Multiplication theorem: P(A \\cap B)=P(A)\\cdot P(B|A); unlike the addition theorem which gives P(A \\cup B)=P(A)+P(B)-P(A \\cap B).",
+        "C": "Multiplication theorem: P(A \\cup B)=P(A)\\cdot P(B|A); addition theorem: P(A \\cap B)=P(A)+P(B)-P(A \\cup B).",
+        "D": "Multiplication theorem: P(A \\cap B)=P(A)\\cdot P(B); addition theorem: P(A \\cap B)=P(A)+P(B)."
+      },
+      "correct_option": "B",
+      "answer": "Multiplication theorem: P(A \\cap B)=P(A)\\cdot P(B|A); unlike the addition theorem which gives P(A \\cup B)=P(A)+P(B)-P(A \\cap B).",
+      "explanation": "The multiplication theorem states P(A∩B)=P(A)·P(B|A). The addition theorem (also called the addition rule) deals with the probability of the union: P(A∪B)=P(A)+P(B)-P(A∩B). Option B captures both the correct definition and the correct distinction; the other options contain incorrect formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Two cards are drawn successively without replacement from a standard 52‑card deck. What is the probability that both cards are aces?",
+      "options": {
+        "A": "\\frac{1}{221}",
+        "B": "\\frac{1}{169}",
+        "C": "\\frac{1}{52}",
+        "D": "\\frac{1}{13}"
+      },
+      "correct_option": "A",
+      "answer": "\\frac{1}{221}",
+      "explanation": "First draw: P(first ace)=4/52=1/13. After removing one ace, 3 aces remain among 51 cards, so P(second ace|first ace)=3/51=1/17. Joint probability = (1/13)*(1/17)=1/221. Option A is correct; the other fractions result from incorrect multiplication or omission of the conditional step.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "An urn contains 3 red and 2 blue balls. Two balls are drawn successively without replacement. What is the probability that the first ball is red and the second ball is blue?",
+      "options": {
+        "A": "\\frac{3}{20}",
+        "B": "\\frac{3}{10}",
+        "C": "\\frac{1}{5}",
+        "D": "\\frac{2}{5}"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{3}{10}",
+      "explanation": "P(first red)=3/5. Given a red was removed, remaining balls: 2 red and 2 blue (total 4). Hence P(second blue|first red)=2/4=1/2. Joint probability = (3/5)*(1/2)=3/10. Option B matches this calculation; the other options arise from miscalculating either the conditional probability or ignoring dependence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A fair coin is tossed twice. What is the probability of obtaining a head on the first toss and a tail on the second toss?",
+      "options": {
+        "A": "\\frac{1}{2}",
+        "B": "\\frac{1}{4}",
+        "C": "\\frac{1}{8}",
+        "D": "\\frac{3}{4}"
+      },
+      "correct_option": "B",
+      "answer": "\\frac{1}{4}",
+      "explanation": "Each toss is independent with P(H)=P(T)=1/2. Using the multiplication theorem for independent events, P(H on first and T on second)= (1/2)*(1/2)=1/4. Option B is correct; the other options either overestimate or underestimate the product of the independent probabilities.",
+      "difficulty": "medium"
+    }
+  ]
+}

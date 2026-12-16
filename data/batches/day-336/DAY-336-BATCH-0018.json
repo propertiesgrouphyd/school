@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following correctly states the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A ∩ B) = P(A) + P(B|A)",
+        "B": "P(A ∩ B) = P(A) × P(B|A)",
+        "C": "P(A ∩ B) = P(A) × P(B) (only when A and B are independent)",
+        "D": "P(A ∩ B) = P(A) × P(B) + P(A|B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A ∩ B) = P(A) × P(B|A)",
+      "explanation": "The multiplication theorem states that for any two events A and B, the probability that both occur is P(A ∩ B) = P(A)·P(B|A). Option B expresses this exactly. Option A adds probabilities, which is incorrect. Option C is a special case for independent events, not the general theorem. Option D mixes operations and is not a valid formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "If P(A) = 0.3 and the conditional probability P(B|A) = 0.5, what is the joint probability P(A ∩ B)?",
+      "options": {
+        "A": "0.15",
+        "B": "0.80",
+        "C": "0.50",
+        "D": "0.30"
+      },
+      "correct_option": "A",
+      "answer": "0.15",
+      "explanation": "Using the multiplication theorem, P(A ∩ B) = P(A)·P(B|A) = 0.3 × 0.5 = 0.15. The other options do not follow from the given data.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "A bag contains 3 red and 2 blue balls. Two balls are drawn successively without replacement. What is the probability that both drawn balls are red?",
+      "options": {
+        "A": "0.30",
+        "B": "0.12",
+        "C": "0.60",
+        "D": "0.25"
+      },
+      "correct_option": "A",
+      "answer": "0.30",
+      "explanation": "First draw red: P(R₁) = 3/5 = 0.6. After a red is removed, remaining reds = 2, total balls = 4, so P(R₂|R₁) = 2/4 = 0.5. Joint probability = 0.6 × 0.5 = 0.30. The other options are incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A fair coin is tossed and a fair die is rolled. What is the probability of obtaining a head on the coin and a 4 on the die?",
+      "options": {
+        "A": "1/12",
+        "B": "1/8",
+        "C": "1/6",
+        "D": "1/4"
+      },
+      "correct_option": "A",
+      "answer": "1/12",
+      "explanation": "The two experiments are independent. P(head) = 1/2, P(4) = 1/6. Joint probability = (1/2) × (1/6) = 1/12. Options B, C, D are results of incorrect multiplication.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which statement below reflects a common misconception about the multiplication theorem?",
+      "options": {
+        "A": "The theorem can be applied only when the two events are independent.",
+        "B": "The theorem is valid for any two events, independent or dependent.",
+        "C": "The theorem relates joint probability to a conditional probability.",
+        "D": "The theorem reduces to P(A ∩ B) = P(A)·P(B|A)."
+      },
+      "correct_option": "A",
+      "answer": "The theorem can be applied only when the two events are independent.",
+      "explanation": "The multiplication theorem P(A ∩ B) = P(A)·P(B|A) holds for any events, regardless of independence. Option A incorrectly restricts its use to independent events, which is the misconception. Options B, C, and D correctly describe the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Given P(A) = 0.4, P(B) = 0.5 and P(A|B) = 0.6, what is P(A ∩ B)?",
+      "options": {
+        "A": "0.20",
+        "B": "0.24",
+        "C": "0.30",
+        "D": "0.40"
+      },
+      "correct_option": "C",
+      "answer": "0.30",
+      "explanation": "Using the theorem, P(A ∩ B) = P(B)·P(A|B) = 0.5 × 0.6 = 0.30. Option C is correct. Options A, B, and D arise from incorrect multiplication or omission of the conditional probability.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which statement correctly compares the joint probability of two dependent events with that of two independent events having the same individual probabilities?",
+      "options": {
+        "A": "For dependent events, the joint probability is always larger than the product of the individual probabilities.",
+        "B": "For dependent events, the joint probability can be larger or smaller than the product of the individual probabilities, depending on the conditional probability.",
+        "C": "For dependent events, the joint probability is always equal to the product of the individual probabilities.",
+        "D": "For dependent events, the joint probability is always zero."
+      },
+      "correct_option": "B",
+      "answer": "For dependent events, the joint probability can be larger or smaller than the product of the individual probabilities, depending on the conditional probability.",
+      "explanation": "When events are dependent, P(A ∩ B) = P(A)·P(B|A). If P(B|A) > P(B), the joint probability exceeds P(A)·P(B); if P(B|A) < P(B), it is smaller. Hence the joint probability may be larger or smaller, not fixed as in options A, C, or D.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "In a test, a student attempts two multiple‑choice questions. The probability of answering the first question correctly is 0.7 and the probability of answering the second correctly is 0.8. Assuming the attempts are independent, what is the probability that the student answers both questions correctly?",
+      "options": {
+        "A": "0.56",
+        "B": "0.75",
+        "C": "0.65",
+        "D": "0.84"
+      },
+      "correct_option": "A",
+      "answer": "0.56",
+      "explanation": "For independent events, P(both correct) = P(first correct) × P(second correct) = 0.7 × 0.8 = 0.56. Option A is correct. Options B, C, and D result from adding probabilities or using incorrect multiplication.",
+      "difficulty": "hard"
+    }
+  ]
+}
