@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "A random variable X denotes the number of heads obtained when a fair coin is tossed twice. What is the variance of X?",
+      "options": {
+        "A": "0.5",
+        "B": "0.75",
+        "C": "1",
+        "D": "1.25"
+      },
+      "correct_option": "A",
+      "answer": "0.5",
+      "explanation": "The possible values of X are 0, 1, 2 with probabilities 1/4, 1/2, 1/4 respectively. Mean μ = 0·0.25 + 1·0.5 + 2·0.25 = 1. E[X²] = 0²·0.25 + 1²·0.5 + 2²·0.25 = 1.5. Variance = E[X²] – μ² = 1.5 – 1² = 0.5. Hence option A is correct; the other numbers do not follow the variance formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "In the same experiment where X is the number of heads in two tosses of a fair coin, what is the standard deviation of X?",
+      "options": {
+        "A": "√0.5",
+        "B": "0.5",
+        "C": "1",
+        "D": "√2"
+      },
+      "correct_option": "A",
+      "answer": "√0.5",
+      "explanation": "From the previous calculation, variance of X is 0.5. Standard deviation is the square root of variance, √0.5 ≈ 0.707. Option A gives the exact value; the other options are either too small or too large.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following statements correctly defines a random variable?",
+      "options": {
+        "A": "A random variable is a function that assigns a real number to each outcome of a random experiment.",
+        "B": "A random variable is the probability of an event.",
+        "C": "A random variable is the set of all possible outcomes of an experiment.",
+        "D": "A random variable is the same as a random experiment."
+      },
+      "correct_option": "A",
+      "answer": "A random variable is a function that assigns a real number to each outcome of a random experiment.",
+      "explanation": "A random variable maps every elementary outcome to a numerical value; it is not itself a probability, a set of outcomes, or the experiment. Hence option A is the precise definition, while B, C, and D describe different concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A discrete random variable Y can take values 0, 1, 2, 3 with probabilities 0.1, ?, 0.3, 0.2 respectively. What probability should replace the question mark to make a valid probability distribution?",
+      "options": {
+        "A": "0.2",
+        "B": "0.3",
+        "C": "0.4",
+        "D": "0.5"
+      },
+      "correct_option": "C",
+      "answer": "0.4",
+      "explanation": "The sum of all probabilities must be 1. Adding the known probabilities: 0.1 + 0.3 + 0.2 = 0.6. Therefore the missing probability = 1 – 0.6 = 0.4, which corresponds to option C. The other options would make the total exceed 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Two tables present candidate probability distributions for a discrete random variable Z.\n\nTable A: values 0, 1, 2 with probabilities 0.2, 0.5, 0.4.\nTable B: values 0, 1, 2 with probabilities 0.3, 0.4, 0.3.\n\nWhich table satisfies the conditions of a probability distribution?",
+      "options": {
+        "A": "Table A only",
+        "B": "Table B only",
+        "C": "Both tables",
+        "D": "Neither table"
+      },
+      "correct_option": "B",
+      "answer": "Table B only",
+      "explanation": "A valid probability distribution requires all probabilities to be non‑negative and to sum to 1. Table A sums to 0.2 + 0.5 + 0.4 = 1.1 (>1), so it is invalid. Table B sums to 0.3 + 0.4 + 0.3 = 1 and all entries are non‑negative, thus it is valid. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "The discrete random variable X takes values 0, 1, 2, 3 with probabilities 0.1, 0.2, 0.4, 0.3 respectively. What is the mean (expected value) of X?",
+      "options": {
+        "A": "1.5",
+        "B": "1.7",
+        "C": "1.9",
+        "D": "2.1"
+      },
+      "correct_option": "C",
+      "answer": "1.9",
+      "explanation": "Mean μ = Σ x·P(x) = 0·0.1 + 1·0.2 + 2·0.4 + 3·0.3 = 0 + 0.2 + 0.8 + 0.9 = 1.9. Option C matches this calculation; the other numbers arise from incorrect weighting or omission of terms.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Using the same distribution as in the previous question, what is the variance of X?",
+      "options": {
+        "A": "0.79",
+        "B": "0.89",
+        "C": "0.99",
+        "D": "1.09"
+      },
+      "correct_option": "B",
+      "answer": "0.89",
+      "explanation": "First compute E[X] = 1.9 (from job 70). Next compute E[X²] = 0²·0.1 + 1²·0.2 + 2²·0.4 + 3²·0.3 = 0 + 0.2 + 1.6 + 2.7 = 4.5. Variance = E[X²] – (E[X])² = 4.5 – (1.9)² = 4.5 – 3.61 = 0.89. Option B is correct; the other options are off by 0.1 increments.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "Based on the distribution in the previous questions, what is the standard deviation of X (rounded to two decimal places)?",
+      "options": {
+        "A": "0.85",
+        "B": "0.94",
+        "C": "1.05",
+        "D": "1.15"
+      },
+      "correct_option": "B",
+      "answer": "0.94",
+      "explanation": "Standard deviation is the square root of variance. From job 71, variance = 0.89. √0.89 ≈ 0.9439, which rounds to 0.94. Option B reflects this value; the other options are either too low or too high.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following statements is NOT a correct definition of a random variable in the context of probability?",
+      "options": {
+        "A": "A random variable is a function that assigns a real number to each outcome of a random experiment.",
+        "B": "A random variable can take on any value, including non‑numeric, depending on the experiment.",
+        "C": "For a discrete random variable, the set of possible values is countable.",
+        "D": "The probability distribution of a random variable describes the probabilities of its possible values."
+      },
+      "correct_option": "B",
+      "answer": "A random variable can take on any value, including non‑numeric, depending on the experiment.",
+      "explanation": "Option B is incorrect because a random variable must assign a numeric (real) value to each outcome; it cannot assign non‑numeric values. Options A, C, and D correctly describe properties of random variables: A defines it as a numeric‑valued function, C notes countability for discrete cases, and D states the role of a probability distribution. Hence B is the misconception the question targets.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair six‑sided die is rolled once. Let X denote the number shown on the top face. Which of the following tables correctly gives the probability distribution of X?",
+      "options": {
+        "A": "X: 1 2 3 4 5 6 P: 1/6 1/6 1/6 1/6 1/6 1/6",
+        "B": "X: 1 2 3 4 5 6 P: 0 1/5 1/5 1/5 1/5 1/5",
+        "C": "X: 1 2 3 4 5 6 P: 1/7 1/7 1/7 1/7 1/7 1/7",
+        "D": "X: 1 2 3 4 5 6 P: 1/6 1/6 1/6 1/6 1/6 0"
+      },
+      "correct_option": "A",
+      "answer": "X: 1 2 3 4 5 6 P: 1/6 1/6 1/6 1/6 1/6 1/6",
+      "explanation": "For a fair die each face is equally likely, so each outcome has probability 1/6 and the probabilities sum to 1. Option A satisfies both conditions. Option B assigns zero probability to 1 and leaves total probability 4/5, violating the sum‑to‑1 rule. Option C gives each outcome probability 1/7, summing to 6/7 < 1. Option D gives zero probability to 6, making the total 5/6. Therefore A is the correct probability distribution.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "For a discrete random variable X, two candidate sets of values and associated probabilities are given below.\n\nSet A: X = 0, 1, 2 P(0)=0.2, P(1)=0.5, P(2)=0.3\nSet B: X = 0, 1, 2 P(0)=0.4, P(1)=0.4, P(2)=0.3\n\nWhich set satisfies all the conditions required for a probability distribution of X?",
+      "options": {
+        "A": "Only Set A satisfies the conditions.",
+        "B": "Only Set B satisfies the conditions.",
+        "C": "Both Set A and Set B satisfy the conditions.",
+        "D": "Neither Set A nor Set B satisfies the conditions."
+      },
+      "correct_option": "A",
+      "answer": "Only Set A satisfies the conditions.",
+      "explanation": "A valid probability distribution must have non‑negative probabilities that sum to 1. Set A: 0.2+0.5+0.3 = 1.0 and all probabilities are ≥0, so it is valid. Set B: 0.4+0.4+0.3 = 1.1, which exceeds 1, violating the normalization condition. Hence only Set A meets the criteria, making option A correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "The discrete random variable Y has the following probability distribution:\n\nY : 0 1 2 3\nP(Y): 0.1 0.3 0.4 0.2\n\nWhat is the mean (expected value) E(Y) of Y?",
+      "options": {
+        "A": "1.5",
+        "B": "1.7",
+        "C": "2.0",
+        "D": "2.2"
+      },
+      "correct_option": "B",
+      "answer": "1.7",
+      "explanation": "The mean (expected value) is calculated as Σ y·P(Y=y).\nE(Y)=0·0.1 + 1·0.3 + 2·0.4 + 3·0.2 = 0 + 0.3 + 0.8 + 0.6 = 1.7.\nOption B matches this value. Options A, C, and D are results of common arithmetic mistakes such as omitting a term or mis‑adding the products.",
+      "difficulty": "hard"
+    }
+  ]
+}

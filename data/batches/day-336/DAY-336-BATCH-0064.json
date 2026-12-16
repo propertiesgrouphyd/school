@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0064",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Consider two discrete random variables X and Y defined as follows: X takes values 0 and 1 each with probability 0.5; Y takes values 0 and 2 each with probability 0.5. Which statement about their variances is correct?",
+      "options": {
+        "A": "Var(X) = Var(Y)",
+        "B": "Var(X) > Var(Y)",
+        "C": "Var(Y) > Var(X)",
+        "D": "The variances cannot be compared with the given information"
+      },
+      "correct_option": "C",
+      "answer": "Var(Y) > Var(X)",
+      "explanation": "For X: mean μ_X = (0+1)/2 = 0.5, E[X^2] = (0^2+1^2)/2 = 0.5, so Var(X)=E[X^2]-μ_X^2 = 0.5-0.25 = 0.25. For Y: mean μ_Y = (0+2)/2 = 1, E[Y^2] = (0^2+2^2)/2 = 2, so Var(Y)=2-1^2 = 1. Hence Var(Y) (1) is greater than Var(X) (0.25). Options A, B and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "A discrete random variable Z takes values 1, 2, and 3 with probabilities 0.2, 0.5, and 0.3 respectively. What is the standard deviation of Z?",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "1.0",
+        "D": "1.4"
+      },
+      "correct_option": "B",
+      "answer": "0.7",
+      "explanation": "First compute the mean: μ = 1·0.2 + 2·0.5 + 3·0.3 = 2.1. Next compute E[Z^2]: 1^2·0.2 + 2^2·0.5 + 3^2·0.3 = 0.2 + 2 + 2.7 = 4.9. Variance = E[Z^2] – μ^2 = 4.9 – (2.1)^2 = 4.9 – 4.41 = 0.49. Standard deviation = √0.49 = 0.7. Hence option B is correct; the other numbers do not match the calculated value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "In the context of probability, what is the definition of a random variable?",
+      "options": {
+        "A": "A variable that can take any real value",
+        "B": "A function that assigns a numerical value to each outcome of a random experiment",
+        "C": "The average of outcomes of an experiment",
+        "D": "The probability of an event occurring"
+      },
+      "correct_option": "B",
+      "answer": "A function that assigns a numerical value to each outcome of a random experiment",
+      "explanation": "A random variable is not merely any variable; it is a mapping from the sample space of a random experiment to real numbers, allowing numerical analysis of outcomes. Options A, C, and D describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair six‑sided die is rolled once. Let X denote the number shown on the die. Which of the following tables correctly represents the probability distribution of X?",
+      "options": {
+        "A": "X: 1 2 3 4 5 6 ; P(X): 1/6 1/6 1/6 1/6 1/6 1/6",
+        "B": "X: 1 2 3 4 5 6 ; P(X): 1/5 1/5 1/5 1/5 1/5 0",
+        "C": "X: 1 2 3 4 5 6 ; P(X): 0.2 0.2 0.2 0.2 0.2 0.2",
+        "D": "X: 1 2 3 4 5 6 ; P(X): 0 0 0 0 0 0"
+      },
+      "correct_option": "A",
+      "answer": "X: 1 2 3 4 5 6 ; P(X): 1/6 1/6 1/6 1/6 1/6 1/6",
+      "explanation": "For a fair die each face is equally likely, so each outcome has probability 1/6 and the probabilities sum to 1. Option B violates the total‑probability rule, option C sums to 1.2 (>1), and option D gives zero probability to all outcomes, which is impossible.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following is NOT a necessary condition for a set of numbers {p_i} to be a probability distribution of a discrete random variable?",
+      "options": {
+        "A": "Each p_i is non‑negative",
+        "B": "The sum of all p_i equals 1",
+        "C": "Each p_i is less than or equal to 1",
+        "D": "The random variable must be continuous"
+      },
+      "correct_option": "D",
+      "answer": "The random variable must be continuous",
+      "explanation": "For a discrete random variable, the probabilities must be non‑negative (A), each at most 1 (C), and they must sum to 1 (B). Continuity of the random variable is irrelevant; discrete variables are, by definition, not continuous. Hence D is not required.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable W takes values 0, 1, 2 with probabilities 0.3, 0.4, 0.3 respectively. What is the mean (expected value) of W?",
+      "options": {
+        "A": "0.8",
+        "B": "1.0",
+        "C": "1.2",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "1.0",
+      "explanation": "Mean μ = Σ x·P(x) = 0·0.3 + 1·0.4 + 2·0.3 = 0 + 0.4 + 0.6 = 1.0. The other options result from incorrect weighting or arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "A discrete random variable V takes values -1, 0, 2 with probabilities 0.2, 0.5, 0.3 respectively. What is the variance of V?",
+      "options": {
+        "A": "0.96",
+        "B": "1.24",
+        "C": "1.44",
+        "D": "1.60"
+      },
+      "correct_option": "B",
+      "answer": "1.24",
+      "explanation": "First find the mean: μ = (-1)·0.2 + 0·0.5 + 2·0.3 = -0.2 + 0 + 0.6 = 0.4. Next compute E[V^2] = (-1)^2·0.2 + 0^2·0.5 + 2^2·0.3 = 0.2 + 0 + 1.2 = 1.4. Variance = E[V^2] – μ^2 = 1.4 – (0.4)^2 = 1.4 – 0.16 = 1.24. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "A factory produces light bulbs. The number of defective bulbs found in a random sample of 5 bulbs is a discrete random variable D with the following probability distribution: D = 0 (0.10), D = 1 (0.30), D = 2 (0.40), D = 3 (0.15), D = 4 (0.05). What is the standard deviation of D?",
+      "options": {
+        "A": "0.75",
+        "B": "0.99",
+        "C": "1.25",
+        "D": "1.50"
+      },
+      "correct_option": "B",
+      "answer": "0.99",
+      "explanation": "Mean μ = Σ d·P(d) = 0·0.10 + 1·0.30 + 2·0.40 + 3·0.15 + 4·0.05 = 1.75. Compute E[D^2] = 0^2·0.10 + 1^2·0.30 + 2^2·0.40 + 3^2·0.15 + 4^2·0.05 = 0 + 0.30 + 1.60 + 1.35 + 0.80 = 4.05. Variance = 4.05 – (1.75)^2 = 4.05 – 3.0625 = 0.9875. Standard deviation = √0.9875 ≈ 0.994 ≈ 0.99. Option B matches this value; the others are off.",
+      "difficulty": "medium"
+    }
+  ]
+}

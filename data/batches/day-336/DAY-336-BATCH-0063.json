@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following statements is NOT a required condition for a set of numbers to be a valid probability distribution of a discrete random variable?",
+      "options": {
+        "A": "Each probability p(x) is non‑negative.",
+        "B": "The sum of all probabilities p(x) equals 1.",
+        "C": "Each probability p(x) is less than or equal to 0.5.",
+        "D": "Probabilities are assigned to every possible outcome of the variable."
+      },
+      "correct_option": "C",
+      "answer": "Each probability p(x) is less than or equal to 0.5.",
+      "explanation": "For a discrete probability distribution the required conditions are: (i) p(x) ≥ 0 for every outcome, (ii) Σ p(x) = 1, and (iii) a probability is defined for each possible outcome. There is no upper bound of 0.5 on individual probabilities; they can be any value up to 1 as long as the total sum is 1. Hence option C is not a required condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable X takes values 0, 1 and 2 with probabilities 0.3, 0.4 and 0.3 respectively. What is the mean (expected value) of X?",
+      "options": {
+        "A": "0.8",
+        "B": "1.0",
+        "C": "1.2",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "1.0",
+      "explanation": "The mean μ = Σ x·p(x) = 0·0.3 + 1·0.4 + 2·0.3 = 0 + 0.4 + 0.6 = 1.0. Option B gives the correct expected value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Which of the following formulas correctly gives the variance of a discrete random variable X?",
+      "options": {
+        "A": "E[X]^2",
+        "B": "Σ (x - μ)^2",
+        "C": "Σ (x - μ)^2·p(x)",
+        "D": "Σ x·p(x)"
+      },
+      "correct_option": "C",
+      "answer": "Σ (x - μ)^2·p(x)",
+      "explanation": "Variance is defined as Var(X) = Σ (x - μ)^2·p(x), where μ = E[X] is the mean. Option C matches this definition. Option A is the square of the mean, B lacks the probability weights, and D is the expression for the mean itself.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "For a discrete random variable X with values 1, 2, 3 and probabilities 0.2, 0.5, 0.3 respectively, what is the standard deviation of X?",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "1.0",
+        "D": "1.4"
+      },
+      "correct_option": "B",
+      "answer": "0.7",
+      "explanation": "First compute the mean μ = 1·0.2 + 2·0.5 + 3·0.3 = 2.1. Then variance = Σ (x-μ)^2·p(x) = (1-2.1)^2·0.2 + (2-2.1)^2·0.5 + (3-2.1)^2·0.3 = 0.242 + 0.005 + 0.243 = 0.49. The standard deviation is √0.49 = 0.7. Hence option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "In an experiment a fair die is rolled and the number shown is recorded. Which statement correctly defines the random variable associated with this experiment?",
+      "options": {
+        "A": "It is the set of all possible outcomes of the die roll.",
+        "B": "It is a function that assigns a real number to each outcome of the die roll.",
+        "C": "It is the probability of each face appearing.",
+        "D": "It is the physical die itself."
+      },
+      "correct_option": "B",
+      "answer": "It is a function that assigns a real number to each outcome of the die roll.",
+      "explanation": "A random variable is a rule (function) that maps every elementary outcome of a random experiment to a numerical value. Here, each face (outcome) is assigned its face value, which matches option B. Options A, C, and D describe the sample space, probabilities, and the physical object, not the random variable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A bag contains 2 red, 3 blue and 5 green balls. One ball is drawn at random. Let X be the number of green balls drawn (so X = 1 if a green ball is drawn, otherwise X = 0). Which of the following is the correct probability distribution of X?",
+      "options": {
+        "A": "P(X=0)=0.5, P(X=1)=0.5",
+        "B": "P(X=0)=0.2, P(X=1)=0.8",
+        "C": "P(X=0)=0.8, P(X=1)=0.2",
+        "D": "P(X=0)=0.3, P(X=1)=0.7"
+      },
+      "correct_option": "A",
+      "answer": "P(X=0)=0.5, P(X=1)=0.5",
+      "explanation": "Total balls = 10. Green balls = 5, non‑green balls = 5. Hence P(X=1) = 5/10 = 0.5 and P(X=0) = 5/10 = 0.5. Option A correctly reflects these probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Statement: \"If the sum of the probabilities of a discrete random variable is 0.9, the set can still be a valid probability distribution because probabilities are allowed to be less than 1.\" Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined from the information given",
+        "D": "Both true and false depending on the context"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "One of the essential conditions for a probability distribution is that the total sum of all probabilities must equal exactly 1. A sum of 0.9 violates this condition, so the set is not a valid probability distribution. Therefore the statement is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable X takes values -1, 0 and 1 with probabilities 0.25, 0.5 and 0.25 respectively. Which reasoning correctly explains why the mean of X is 0?",
+      "options": {
+        "A": "Because the distribution is symmetric about 0, the positive and negative contributions cancel out.",
+        "B": "Because the probabilities add up to 1, the mean must be 0.",
+        "C": "Because the most likely value is 0, the mean is 0.",
+        "D": "Because the variance is minimized at 0."
+      },
+      "correct_option": "A",
+      "answer": "Because the distribution is symmetric about 0, the positive and negative contributions cancel out.",
+      "explanation": "The mean μ = Σ x·p(x) = (-1)·0.25 + 0·0.5 + 1·0.25 = -0.25 + 0 + 0.25 = 0. The symmetry of the distribution (equal probabilities for -1 and 1) causes the negative and positive terms to cancel, giving a mean of 0. Options B, C, and D give unrelated reasons.",
+      "difficulty": "medium"
+    }
+  ]
+}
