@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0024",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following formulas correctly states the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A\\u2229B)=P(A)+P(B)",
+        "B": "P(A\\u2229B)=P(A)\\u00b7P(B|A)",
+        "C": "P(A\\u2229B)=P(A)-P(B)",
+        "D": "P(A\\u2229B)=P(A)/P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A\\u2229B)=P(A)\\u00b7P(B|A)",
+      "explanation": "The multiplication theorem (also called the general product rule) states that for any two events A and B, the probability that both occur is the probability of A multiplied by the conditional probability of B given A, i.e., P(A\\u2229B)=P(A)P(B|A). Option B expresses this correctly; the other options are unrelated formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "Given P(A)=0.4 and P(B|A)=0.5, what is the joint probability P(A\\u2229B)?",
+      "options": {
+        "A": "0.20",
+        "B": "0.90",
+        "C": "0.50",
+        "D": "0.40"
+      },
+      "correct_option": "A",
+      "answer": "0.20",
+      "explanation": "Using the multiplication theorem, P(A\\u2229B)=P(A)P(B|A)=0.4\\u00b70.5=0.20. The other numbers arise from incorrect operations such as addition or ignoring the conditional factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "For two dependent events A and B, which of the following expressions correctly gives the joint probability P(A\\u2229B)?",
+      "options": {
+        "A": "P(A\\u2229B)=P(A)P(B) (used for independent events)",
+        "B": "P(A\\u2229B)=P(A)P(B|A)",
+        "C": "P(A\\u2229B)=P(B)P(A|B)",
+        "D": "Both B and C are correct"
+      },
+      "correct_option": "D",
+      "answer": "Both B and C are correct",
+      "explanation": "When events are dependent, the joint probability must involve a conditional probability. Both P(A)P(B|A) and P(B)P(A|B) are valid forms of the multiplication theorem for dependent events. Option A applies only to independent events, and option D correctly recognises the two valid forms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Two dice are rolled. Let A be the event that the first die shows 3 and B be the event that the second die shows 5. What is P(A\\u2229B)?",
+      "options": {
+        "A": "1/12",
+        "B": "1/36",
+        "C": "1/6",
+        "D": "1/3"
+      },
+      "correct_option": "B",
+      "answer": "1/36",
+      "explanation": "The two dice are independent. P(A)=1/6 and P(B)=1/6. By the multiplication theorem for independent events, P(A\\u2229B)=P(A)P(B)=1/6\\u00b71/6=1/36. The other fractions result from incorrect multiplication or addition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "A card is drawn from a standard deck of 52 cards and then, without replacement, a second card is drawn. Find the probability that the first card is an ace and the second card is a king.",
+      "options": {
+        "A": "4/663",
+        "B": "1/13",
+        "C": "4/51",
+        "D": "1/52"
+      },
+      "correct_option": "A",
+      "answer": "4/663",
+      "explanation": "P(first ace)=4/52=1/13. After removing an ace, 51 cards remain with 4 kings, so P(second king|first ace)=4/51. Using the multiplication theorem, P= (1/13)\\u00b7(4/51)=4/663. Options B, C, D ignore the conditional step or use incorrect denominators.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A bag contains 3 red, 2 blue, and 5 green balls. Two balls are drawn successively without replacement. What is the probability that both balls drawn are red?",
+      "options": {
+        "A": "1/15",
+        "B": "1/10",
+        "C": "2/15",
+        "D": "3/20"
+      },
+      "correct_option": "A",
+      "answer": "1/15",
+      "explanation": "P(first red)=3/10. After removing one red, 2 red remain out of 9 balls, so P(second red|first red)=2/9. Joint probability = (3/10)\\u00b7(2/9)=6/90=1/15. The other options arise from forgetting the conditional factor or using wrong counts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Consider two events A and B with P(A)=0.3 and P(B)=0.4. A student claims that for dependent events, P(A\\u2229B)=0.12. Which statement best identifies the error in this claim?",
+      "options": {
+        "A": "The statement is always true.",
+        "B": "The statement is true only if A and B are independent.",
+        "C": "The statement is false because we need conditional probability for dependent events.",
+        "D": "The statement is true if P(B|A)=0.4."
+      },
+      "correct_option": "C",
+      "answer": "The statement is false because we need conditional probability for dependent events.",
+      "explanation": "For dependent events, P(A\\u2229B)=P(A)P(B|A), not simply P(A)P(B). Multiplying 0.3 and 0.4 gives 0.12, which would be correct only if the events were independent. Since dependence is specified, the conditional probability must be used, making the student's claim incorrect. Option C points out this exact mistake.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Two fair coins are tossed. Let A be the event that the first coin shows heads and B be the event that the second coin shows heads. Which reasoning correctly justifies that P(A\\u2229B)=P(A)\\u00b7P(B)?",
+      "options": {
+        "A": "Because the outcomes are mutually exclusive.",
+        "B": "Because the events are independent, the occurrence of one does not affect the probability of the other.",
+        "C": "Because P(A|B)=0.",
+        "D": "Because the total probability must sum to 1."
+      },
+      "correct_option": "B",
+      "answer": "Because the events are independent, the occurrence of one does not affect the probability of the other.",
+      "explanation": "When two events are independent, the probability of both occurring equals the product of their individual probabilities. Tossing one coin does not influence the result of the other, so P(A\\u2229B)=P(A)P(B). Options A, C, and D describe unrelated concepts (mutual exclusivity, zero conditional probability, and total probability).",
+      "difficulty": "medium"
+    }
+  ]
+}

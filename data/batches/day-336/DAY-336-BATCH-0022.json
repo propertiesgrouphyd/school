@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "A card is drawn from a standard deck of 52 cards and then a second card is drawn without replacement. Which statement correctly states the multiplication theorem that should be used to find the probability of drawing an ace first and a king second?",
+      "options": {
+        "A": "P(A∩B)=P(A)·P(B|A)",
+        "B": "P(A∩B)=P(A)+P(B|A)",
+        "C": "P(A∩B)=P(A|B)·P(B)",
+        "D": "P(A∩B)=P(A)·P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A∩B)=P(A)·P(B|A)",
+      "explanation": "The multiplication theorem states that the probability of two events occurring together equals the probability of the first event multiplied by the conditional probability of the second event given that the first has occurred: P(A∩B)=P(A)·P(B|A). This is the formula needed for the ace‑then‑king problem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A bag contains 3 red and 2 blue balls. Two balls are drawn successively without replacement. What is the joint probability that both drawn balls are red?",
+      "options": {
+        "A": "3/10",
+        "B": "1/5",
+        "C": "2/5",
+        "D": "3/8"
+      },
+      "correct_option": "A",
+      "answer": "3/10",
+      "explanation": "First draw: P(Red)=3/5. After removing one red, remaining reds=2, total balls=4, so P(Red on second|first red)=2/4=1/2. Joint probability = (3/5)·(1/2)=3/10.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Statement: \"If events A and B are dependent, then P(A∩B)=P(A)·P(B).\" Is this statement true or false?",
+      "options": {
+        "A": "The statement is true.",
+        "B": "The statement is false.",
+        "C": "Both statements are true.",
+        "D": "Both statements are false."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false.",
+      "explanation": "For dependent events the multiplication theorem uses a conditional probability: P(A∩B)=P(A)·P(B|A). The product P(A)·P(B) is valid only when A and B are independent. Hence the given statement is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Two fair dice are rolled. Let A be the event ‘the sum of the dice is 7’ and B be the event ‘the first die shows 4’. Using the multiplication theorem, what is P(A∩B)?",
+      "options": {
+        "A": "1/12",
+        "B": "1/36",
+        "C": "1/6",
+        "D": "1/18"
+      },
+      "correct_option": "B",
+      "answer": "1/36",
+      "explanation": "P(A)=6/36=1/6, P(B)=1/6. The intersection requires first die =4 and second die =3, which occurs in 1 out of 36 equally likely outcomes, so P(A∩B)=1/36. Since 1/36 = (1/6)*(1/6), A and B are independent, confirming the multiplication theorem for independent events.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following correctly compares the multiplication theorem for independent and for dependent events?",
+      "options": {
+        "A": "For independent events, P(A∩B)=P(A)·P(B); for dependent events, P(A∩B)=P(A)·P(B|A).",
+        "B": "For independent events, P(A∩B)=P(A)+P(B); for dependent events, P(A∩B)=P(A)·P(B|A).",
+        "C": "For independent events, P(A∩B)=P(A|B)·P(B); for dependent events, P(A∩B)=P(A)+P(B|A).",
+        "D": "Both statements are incorrect."
+      },
+      "correct_option": "A",
+      "answer": "For independent events, P(A∩B)=P(A)·P(B); for dependent events, P(A∩B)=P(A)·P(B|A).",
+      "explanation": "The multiplication theorem states: if events are independent, the joint probability is the product of their individual probabilities. If they are dependent, the joint probability equals the probability of the first event times the conditional probability of the second given the first. Option A captures both cases correctly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "In a class of 40 students, 22 study Mathematics, 18 study Physics, and 10 study both subjects. A student is selected at random. What is the probability that the selected student studies both Mathematics and Physics?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "5/8",
+        "D": "3/8"
+      },
+      "correct_option": "B",
+      "answer": "1/4",
+      "explanation": "Number of students studying both = 10. Total students = 40. Joint probability = 10/40 = 1/4. This directly uses the definition of joint probability; the multiplication theorem would give the same result if the conditional probability were known.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which expression correctly represents the multiplication theorem for two dependent events A and B?",
+      "options": {
+        "A": "P(A∩B)=P(A)·P(B)",
+        "B": "P(A∩B)=P(A)·P(B|A)",
+        "C": "P(A∩B)=P(A|B)·P(B|A)",
+        "D": "P(A∩B)=P(A)+P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)·P(B|A)",
+      "explanation": "When events are dependent, the occurrence of one influences the probability of the other. The multiplication theorem therefore uses the conditional probability of the second event given the first: P(A∩B)=P(A)·P(B|A). Option B states this correctly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "If two events A and B are independent, which formula gives their joint probability according to the multiplication theorem?",
+      "options": {
+        "A": "P(A∩B)=P(A)·P(B|A)",
+        "B": "P(A∩B)=P(A)·P(B)",
+        "C": "P(A∩B)=P(A|B)+P(B)",
+        "D": "P(A∩B)=P(A)+P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)·P(B)",
+      "explanation": "Independence means the occurrence of A does not affect the probability of B, so P(B|A)=P(B). Substituting into the general multiplication theorem yields P(A∩B)=P(A)·P(B). Option B reflects this relationship.",
+      "difficulty": "easy"
+    }
+  ]
+}

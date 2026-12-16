@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-336-57",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following statements correctly expresses the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A ∩ B) = P(A) + P(B)",
+        "B": "P(A ∩ B) = P(A)·P(B)",
+        "C": "P(A ∩ B) = P(A|B)·P(B)",
+        "D": "P(A ∩ B) = P(B|A) + P(A)"
+      },
+      "correct_option": "C",
+      "answer": "P(A ∩ B) = P(A|B)·P(B)",
+      "explanation": "The multiplication theorem states that the probability of both A and B occurring equals the probability of B multiplied by the conditional probability of A given B, i.e., P(A ∩ B) = P(A|B)·P(B). Option B is only valid when A and B are independent, and the other options are incorrect formulations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-336-58",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A box contains 4 white and 6 black balls. One ball is drawn without replacement and a second ball is drawn. What is the probability that both balls drawn are white?",
+      "options": {
+        "A": "2/15",
+        "B": "4/10",
+        "C": "3/10",
+        "D": "1/5"
+      },
+      "correct_option": "A",
+      "answer": "2/15",
+      "explanation": "First draw white: 4/10 = 2/5. After removing one white, 3 white remain out of 9 balls, so second draw white: 3/9 = 1/3. Joint probability = (2/5)*(1/3) = 2/15. The other options do not account for the change in composition after the first draw.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-59",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which of the following pairs of events are dependent, requiring the use of the multiplication theorem in the form P(A ∩ B) = P(A)·P(B|A)?",
+      "options": {
+        "A": "Drawing a king from a deck and then drawing a queen without replacement",
+        "B": "Rolling a die and flipping a coin",
+        "C": "Drawing two balls from an urn with replacement",
+        "D": "Choosing a card, noting its color, replacing it, and drawing again"
+      },
+      "correct_option": "A",
+      "answer": "Drawing a king from a deck and then drawing a queen without replacement",
+      "explanation": "When the first card is not replaced, the composition of the deck changes, making the second draw dependent on the first. Hence P(queen after king) = P(king)·P(queen|king). Options B, C, and D involve independent events where the outcome of the first does not affect the second.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-60",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A student guesses randomly on two different multiple‑choice questions, each having four options. What is the probability that both answers are correct?",
+      "options": {
+        "A": "1/8",
+        "B": "1/16",
+        "C": "1/4",
+        "D": "1/2"
+      },
+      "correct_option": "B",
+      "answer": "1/16",
+      "explanation": "Each guess has probability 1/4 of being correct. Since the questions are independent, P(both correct) = (1/4)·(1/4) = 1/16. The other fractions correspond to incorrect multiplications or unrelated probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-61",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "The multiplication theorem for two events A and B states that:",
+      "options": {
+        "A": "P(A ∩ B) = P(A) + P(B)",
+        "B": "P(A ∩ B) = P(A)·P(B)",
+        "C": "P(A ∩ B) = P(A)·P(B|A)",
+        "D": "P(A ∩ B) = P(B) - P(A)"
+      },
+      "correct_option": "C",
+      "answer": "P(A ∩ B) = P(A)·P(B|A)",
+      "explanation": "The correct formulation of the multiplication theorem is P(A ∩ B) = P(A)·P(B|A) (or equivalently P(B)·P(A|B)). Option B holds only when A and B are independent, while the other options are not valid probability identities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-62",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "If P(A)=0.3 and P(B|A)=0.5, what is P(A ∩ B)?",
+      "options": {
+        "A": "0.15",
+        "B": "0.8",
+        "C": "0.5",
+        "D": "0.3"
+      },
+      "correct_option": "A",
+      "answer": "0.15",
+      "explanation": "Using the multiplication theorem, P(A ∩ B)=P(A)·P(B|A)=0.3×0.5=0.15. The other numbers arise from misapplying the formula or ignoring the conditional probability.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-63",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Which statement correctly distinguishes dependent events from independent events in the context of the multiplication theorem?",
+      "options": {
+        "A": "For dependent events, P(A ∩ B)=P(A)·P(B); for independent events, P(A ∩ B)=P(A)·P(B|A).",
+        "B": "For dependent events, P(A ∩ B)=P(A)·P(B|A); for independent events, P(A ∩ B)=P(A)·P(B).",
+        "C": "Dependent events have P(A|B)=P(A); independent events have P(A|B)≠P(A).",
+        "D": "Dependent events cannot be expressed using the multiplication theorem."
+      },
+      "correct_option": "B",
+      "answer": "For dependent events, P(A ∩ B)=P(A)·P(B|A); for independent events, P(A ∩ B)=P(A)·P(B).",
+      "explanation": "When events are dependent, the occurrence of one influences the probability of the other, so we use the conditional probability: P(A ∩ B)=P(A)·P(B|A). If events are independent, P(B|A)=P(B), giving P(A ∩ B)=P(A)·P(B). Options A, C, and D are incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-64",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "A fair coin is tossed twice. What is the probability of obtaining heads on both tosses?",
+      "options": {
+        "A": "1/2",
+        "B": "1/4",
+        "C": "1/8",
+        "D": "3/4"
+      },
+      "correct_option": "B",
+      "answer": "1/4",
+      "explanation": "Each toss is independent with P(H)=1/2. Using the multiplication theorem for independent events: P(H on first and H on second)= (1/2)·(1/2)=1/4. The other options correspond to incorrect multiplications.",
+      "difficulty": "easy"
+    }
+  ]
+}
