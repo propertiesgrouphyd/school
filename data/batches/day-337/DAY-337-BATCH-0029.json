@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-337-17",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Use vector form of Coulomb's law",
+      "question": "Two point charges q1 = +2 µC at the origin and q2 = –3 µC at (4 m, 0). Using the vector form of Coulomb's law, what is the force vector acting on q2 due to q1?",
+      "options": {
+        "A": "+0.0034 i N",
+        "B": "–0.0034 i N",
+        "C": "+0.0034 j N",
+        "D": "–0.0034 j N"
+      },
+      "correct_option": "B",
+      "answer": "–0.0034 i N",
+      "explanation": "Coulomb's law in vector form is \\(\\mathbf{F}_{12}=k\\frac{q_1q_2}{r^2}\\hat{\\mathbf r}_{12}\\). Here \\(r=4\\) m, \\(\\hat{\\mathbf r}_{12}=\\hat i\\). The product \\(q_1q_2 = (+2\\times10^{-6})(-3\\times10^{-6}) = -6\\times10^{-12}\\) C², giving a magnitude \\(F = 9\\times10^{9}\\times6\\times10^{-12}/16 = 3.375\\times10^{-3}\\) N. Because the product is negative, the force is opposite to \\(\\hat i\\), i.e., –i direction. Hence the correct vector is –0.0034 i N.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-337-18",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Understand dependence on charge and distance",
+      "question": "If the electrostatic force between two point charges is F, what will be the new force when each charge is doubled and the separation distance is halved?",
+      "options": {
+        "A": "2 F",
+        "B": "4 F",
+        "C": "8 F",
+        "D": "16 F"
+      },
+      "correct_option": "D",
+      "answer": "16 F",
+      "explanation": "Coulomb's law gives \\(F\\propto \\frac{q_1q_2}{r^2}\\). Doubling each charge multiplies the numerator by 4. Halving the distance makes \\(r^2\\) become \\((\\tfrac12 r)^2 = \\tfrac14 r^2\\), which divides the denominator by 4. Overall factor = 4 ÷ (1/4) = 16, so the new force is 16 F.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-337-19",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Apply superposition principle",
+      "question": "Three point charges are placed at the vertices of an equilateral triangle of side a: q1 = +Q at A, q2 = +Q at B, and q3 = –Q at C. Using the superposition principle, what is the magnitude of the net force on the charge at C?",
+      "options": {
+        "A": "\\(\\sqrt{2}\\,kQ^2/a^2\\)",
+        "B": "\\(\\sqrt{3}\\,kQ^2/a^2\\)",
+        "C": "2\\,kQ^2/a^2",
+        "D": "kQ^2/a^2"
+      },
+      "correct_option": "B",
+      "answer": "\\(\\sqrt{3}\\,kQ^2/a^2\\)",
+      "explanation": "Each of the two +Q charges exerts an attractive force \\(F = kQ^2/a^2\\) on –Q at C. The forces are separated by 60°. By vector addition, \\(|\\mathbf F_{net}| = \\sqrt{F^2+F^2+2F^2\\cos60°}=\\sqrt{3}\\,F = \\sqrt{3}\\,kQ^2/a^2\\).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-337-20",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Solve multi-charge problems",
+      "question": "Four point charges are placed at the corners of a square of side 0.20 m. The charges are: (0,0) +2 µC, (0,0.20) –2 µC, (0.20,0) +2 µC, (0.20,0.20) –2 µC. What is the magnitude of the net electrostatic force on the charge at the origin?",
+      "options": {
+        "A": "0.90 N",
+        "B": "1.35 N",
+        "C": "1.80 N",
+        "D": "2.70 N"
+      },
+      "correct_option": "B",
+      "answer": "1.35 N",
+      "explanation": "Compute forces on the origin charge (+2 µC):\n- From (0,0.20) –2 µC: attractive, magnitude 0.9 N upward (+j).\n- From (0.20,0) +2 µC: repulsive, magnitude 0.9 N leftward (–i).\n- From (0.20,0.20) –2 µC: attractive, distance \\(\\sqrt{2}\\times0.20 = 0.2828\\) m, magnitude 0.45 N along \\((+i,+j)/\\sqrt2\\) giving components 0.318 N each.\nSumming components: \\(F_x = -0.9 + 0.318 = -0.582\\) N, \\(F_y = 0.9 + 0.318 = 1.218\\) N.\nResultant magnitude \\(\\sqrt{(-0.582)^2 + (1.218)^2} \\approx 1.35\\) N.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-337-21",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "State Coulomb's law",
+      "question": "Which expression correctly states Coulomb's law for the magnitude of the electrostatic force between two point charges q₁ and q₂ separated by a distance r in vacuum?",
+      "options": {
+        "A": "F = k\\,\\frac{q_1 q_2}{r}",
+        "B": "F = k\\,\\frac{q_1 q_2}{r^{2}}",
+        "C": "F = k\\,\\frac{|q_1 - q_2|}{r^{2}}",
+        "D": "F = k\\,q_1 q_2\\,r^{2}"
+      },
+      "correct_option": "B",
+      "answer": "F = k\\,\\frac{q_1 q_2}{r^{2}}",
+      "explanation": "Coulomb's law states that the magnitude of the force is proportional to the product of the charges and inversely proportional to the square of the separation: \\(F = k\\frac{q_1 q_2}{r^2}\\). Options A, C, and D are incorrect forms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-337-22",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Use vector form of Coulomb's law",
+      "question": "The vector form of Coulomb's law for the force on charge q₂ due to q₁ is:",
+      "options": {
+        "A": "\\(\\mathbf F_{12}=k\\frac{q_1 q_2}{r^{2}}\\hat{\\mathbf r}_{12}\\)",
+        "B": "\\(\\mathbf F_{12}=k\\frac{q_1 q_2}{r^{2}}(-\\hat{\\mathbf r}_{12})\\)",
+        "C": "\\(\\mathbf F_{12}=k\\frac{q_1 q_2}{r}\\hat{\\mathbf r}_{12}\\)",
+        "D": "\\(\\mathbf F_{12}=k\\,q_1 q_2\\,\\hat{\\mathbf r}_{12}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\mathbf F_{12}=k\\frac{q_1 q_2}{r^{2}}\\hat{\\mathbf r}_{12}\\)",
+      "explanation": "In vector form, \\(\\hat{\\mathbf r}_{12}\\) is the unit vector pointing from q₁ to q₂. The magnitude factor is \\(k q_1 q_2 / r^2\\). Option A captures this correctly; the other options have wrong dependence on r or sign.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-337-23",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Understand dependence on charge and distance",
+      "question": "If the magnitude of each of two point charges is tripled while the separation distance between them is doubled, how does the electrostatic force between them change?",
+      "options": {
+        "A": "It increases by a factor of 1.5",
+        "B": "It increases by a factor of 2.25",
+        "C": "It decreases by a factor of 2",
+        "D": "It remains unchanged"
+      },
+      "correct_option": "B",
+      "answer": "It increases by a factor of 2.25",
+      "explanation": "Force \\(F\\propto q_1 q_2 / r^2\\). Tripling each charge multiplies the numerator by 3×3 = 9. Doubling the distance makes \\(r^2\\) four times larger. Net factor = 9/4 = 2.25, so the force becomes 2.25 times the original.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-337-24",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Apply superposition principle",
+      "question": "A test charge of +1 µC is placed at point P. A source charge of +2 µC is 0.10 m to the right of P and a source charge of –3 µC is 0.10 m to the left of P. What is the net electrostatic force on the test charge?",
+      "options": {
+        "A": "0.9 N to the right",
+        "B": "0.9 N to the left",
+        "C": "1.8 N to the right",
+        "D": "2.7 N to the left"
+      },
+      "correct_option": "A",
+      "answer": "0.9 N to the right",
+      "explanation": "Force from +2 µC (repulsive) is \\(F_1 = k(1\\times10^{-6})(2\\times10^{-6})/0.01 = 1.8\\) N directed left. Force from –3 µC (attractive) is \\(F_2 = k(1\\times10^{-6})(3\\times10^{-6})/0.01 = 2.7\\) N directed right. Net force = 2.7 N – 1.8 N = 0.9 N to the right.",
+      "difficulty": "easy"
+    }
+  ]
+}

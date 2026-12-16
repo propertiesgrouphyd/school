@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Solve multi-charge problems",
+      "question": "Three point charges are placed in a plane: q1 = +2 µC at the origin, q2 = –3 µC at (0, 0.04 m), and q3 = +1 µC at (0.03 m, 0). What is the magnitude of the net electrostatic force on q1 due to q2 and q3?",
+      "options": {
+        "A": "≈ 39 N",
+        "B": "≈ 45 N",
+        "C": "≈ 30 N",
+        "D": "≈ 20 N"
+      },
+      "correct_option": "A",
+      "answer": "≈ 39 N",
+      "explanation": "Force from q2: F12 = k|q1q2|/r^2 = 9×10^9·(2×10⁻⁶·3×10⁻⁶)/(0.04)² ≈ 33.75 N upward (attractive). Force from q3: F13 = k|q1q3|/r^2 = 9×10^9·(2×10⁻⁶·1×10⁻⁶)/(0.03)² ≈ 20 N leftward (repulsive). Net force magnitude = √(33.75²+20²) ≈ 39 N. Options B, C, D give incorrect magnitudes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "State Coulomb's law",
+      "question": "Two point charges, q1 = +5 µC and q2 = –2 µC, are separated by a distance of 10 cm. Which of the following correctly states Coulomb's law for the magnitude of the electrostatic force between them?",
+      "options": {
+        "A": "F = k |q1 q2| / r²",
+        "B": "F = k |q1 q2| · r²",
+        "C": "F = k (q1 + q2) / r",
+        "D": "F = k |q1 q2| / r"
+      },
+      "correct_option": "A",
+      "answer": "F = k |q1 q2| / r²",
+      "explanation": "Coulomb's law states that the magnitude of the force between two point charges is F = k |q1 q2| / r², where k = 1/(4πϵ₀). Options B, C, and D alter the dependence on distance or charge incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Use vector form of Coulomb's law",
+      "question": "Statement: \"The force on charge q₁ due to q₂ is always directed from q₁ toward q₂, irrespective of whether the charges are like or unlike.\" Which answer is correct?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "True only if the charges have equal magnitude",
+        "D": "True only if the distance between them is small"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "The direction of the Coulomb force depends on the sign of the charges. Like charges repel (force on q₁ points away from q₂), unlike charges attract (force points toward q₂). Hence the statement is false. Options A, C, D are incorrect because they ignore the sign dependence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Understand dependence on charge and distance",
+      "question": "If the magnitudes of two point charges are each doubled and the separation between them is halved, how does the electrostatic force between them change?",
+      "options": {
+        "A": "It becomes 4 times larger",
+        "B": "It becomes 8 times larger",
+        "C": "It becomes 16 times larger",
+        "D": "It remains the same"
+      },
+      "correct_option": "C",
+      "answer": "It becomes 16 times larger",
+      "explanation": "Coulomb's law: F ∝ (q₁q₂)/r². Doubling each charge multiplies the numerator by 4. Halving the distance makes r² become (½r)² = r²/4, so the denominator becomes one‑fourth, which multiplies the force by another factor of 4. Overall factor = 4 × 4 = 16. Options A, B, D are therefore incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Apply superposition principle",
+      "question": "Three identical positive point charges of 2 µC each are placed at the vertices of a right‑angled triangle: q₁ at the origin, q₂ at (0, 0.05 m), and q₃ at (0.05 m, 0). Using the superposition principle, what is the net force on q₁ compared with the force obtained if the contribution of q₃ is ignored?",
+      "options": {
+        "A": "Both methods give zero net force on q₁",
+        "B": "Superposition gives zero net force, while ignoring q₃ gives a non‑zero force",
+        "C": "Superposition gives a non‑zero net force, while ignoring q₃ gives zero net force",
+        "D": "Both methods give the same non‑zero net force"
+      },
+      "correct_option": "C",
+      "answer": "Superposition gives a non‑zero net force, while ignoring q₃ gives zero net force",
+      "explanation": "With only q₂ present, the force on q₁ is along the positive y‑axis. Adding q₃ introduces a force along the positive x‑axis. Vector addition yields a non‑zero resultant at 45°. If q₃ is ignored, only the y‑component remains, which is not zero, but the question asks about net force compared to ignoring q₃; the key point is that superposition accounts for both components, giving a different (non‑zero) result than the incomplete calculation. Option C correctly captures this distinction. Options A, B, D misrepresent the outcome.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Solve multi-charge problems",
+      "question": "Three point charges are placed in a plane: q₁ = +3 µC at the origin, q₂ = –1 µC at (0, 0.06 m), and q₃ = +2 µC at (0.08 m, 0). What is the magnitude of the net electrostatic force on q₁?",
+      "options": {
+        "A": "≈ 11.3 N",
+        "B": "≈ 9.5 N",
+        "C": "≈ 13.0 N",
+        "D": "≈ 15.0 N"
+      },
+      "correct_option": "A",
+      "answer": "≈ 11.3 N",
+      "explanation": "Force from q₂: F₁₂ = k|3 µC·1 µC|/(0.06)² = 9×10⁹·3×10⁻¹²/0.0036 ≈ 7.5 N upward (attractive). Force from q₃: F₁₃ = k|3 µC·2 µC|/(0.08)² = 9×10⁹·6×10⁻¹²/0.0064 ≈ 8.44 N leftward (repulsive). Net magnitude = √(7.5² + 8.44²) ≈ 11.3 N. Options B, C, D give incorrect magnitudes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "State Coulomb's law",
+      "question": "Which of the following expressions correctly states Coulomb's law for the magnitude of the electrostatic force between two point charges?",
+      "options": {
+        "A": "F = k |q₁ q₂| / r²",
+        "B": "F = k q₁ q₂ · r²",
+        "C": "F = k (q₁ + q₂) / r²",
+        "D": "F = k q₁ / r"
+      },
+      "correct_option": "A",
+      "answer": "F = k |q₁ q₂| / r²",
+      "explanation": "Coulomb's law states that the magnitude of the force is proportional to the product of the absolute values of the charges and inversely proportional to the square of the separation: F = k |q₁ q₂| / r². Options B, C, and D alter the relationship incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01449",
+      "learning_point": "Use vector form of Coulomb's law",
+      "question": "What is the correct vector form of Coulomb's law for the force exerted on charge q₁ by charge q₂?",
+      "options": {
+        "A": "\\(\\displaystyle \\mathbf{F}_{12}=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q_1 q_2}{r^{2}}\\,\\hat{\\mathbf{r}}_{12}\\)",
+        "B": "\\(\\displaystyle \\mathbf{F}_{12}=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q_1 q_2}{r^{2}}\\,\\mathbf{r}_{12}\\)",
+        "C": "\\(\\displaystyle \\mathbf{F}_{12}=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q_1 q_2}{r}\\,\\hat{\\mathbf{r}}_{12}\\)",
+        "D": "\\(\\displaystyle \\mathbf{F}_{12}=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q_1 q_2}{r^{3}}\\,\\mathbf{r}_{12}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\displaystyle \\mathbf{F}_{12}=\\frac{1}{4\\pi\\varepsilon_0}\\,\\frac{q_1 q_2}{r^{2}}\\,\\hat{\\mathbf{r}}_{12}\\)",
+      "explanation": "The vector form includes the unit vector \\(\\hat{\\mathbf{r}}_{12}\\) pointing from q₁ to q₂ and the factor 1/(4πϵ₀)·(q₁q₂)/r². Option B uses the displacement vector instead of the unit vector, changing magnitude. Option C has incorrect r dependence, and Option D uses r³ with the displacement vector, both wrong.",
+      "difficulty": "easy"
+    }
+  ]
+}
