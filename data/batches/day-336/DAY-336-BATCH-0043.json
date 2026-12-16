@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease affects 1% of the population. A diagnostic test for the disease is 95% accurate for detecting the disease when it is present (sensitivity) and gives a false‑positive result for 5% of healthy people. If a randomly selected person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.16",
+        "B": "0.50",
+        "C": "0.95",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "0.16",
+      "explanation": "Using Bayes theorem: P(D|+) = [P(+|D)P(D)] / [P(+|D)P(D) + P(+|¬D)P(¬D)] = (0.95×0.01) / (0.95×0.01 + 0.05×0.99) = 0.0095 / 0.059 ≈ 0.161, i.e., about 0.16. Options B, C, D ignore the effect of false positives or use the prior directly, so they are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In a workshop, two machines A and B produce widgets. Machine A produces 60% of the widgets and Machine B produces 40%. The probability that a widget from A is defective is 0.02, while from B it is 0.05. Write the Bayes theorem expression for the probability that a defective widget came from Machine A.",
+      "options": {
+        "A": "P(A|D)=\\frac{P(D|A)P(A)}{P(D|A)P(A)+P(D|B)P(B)}",
+        "B": "P(A|D)=P(D|A)P(A)",
+        "C": "P(A|D)=\\frac{P(A) }{P(D)}",
+        "D": "P(A|D)=\\frac{P(D) }{P(A)}"
+      },
+      "correct_option": "A",
+      "answer": "P(A|D)=\\frac{P(D|A)P(A)}{P(D|A)P(A)+P(D|B)P(B)}",
+      "explanation": "Bayes theorem for two mutually exclusive causes A and B is P(A|D)=P(D|A)P(A)/[P(D|A)P(A)+P(D|B)P(B)]. Option A matches this formula. Options B, C, D are incomplete or incorrect rearrangements.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which statement about prior probability is correct?",
+      "options": {
+        "A": "It is the probability of an event after new evidence has been taken into account.",
+        "B": "It is the same as the posterior probability.",
+        "C": "It is the probability assigned to a hypothesis before observing the current evidence.",
+        "D": "It can only be 0 or 1."
+      },
+      "correct_option": "C",
+      "answer": "It is the probability assigned to a hypothesis before observing the current evidence.",
+      "explanation": "Prior probability refers to the initial probability of a hypothesis before any new data are considered. Option A describes posterior probability, B confuses the two, and D is false because priors can take any value between 0 and 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "A hypothesis H has prior probability P(H)=0.4. An experiment yields evidence E such that P(E|H)=0.7 and P(E|¬H)=0.2. What is the posterior probability P(H|E)?",
+      "options": {
+        "A": "0.70",
+        "B": "0.40",
+        "C": "0.28",
+        "D": "0.60"
+      },
+      "correct_option": "A",
+      "answer": "0.70",
+      "explanation": "Bayes theorem: P(H|E)=P(E|H)P(H)/[P(E|H)P(H)+P(E|¬H)P(¬H)] = (0.7×0.4)/(0.7×0.4+0.2×0.6)=0.28/(0.28+0.12)=0.28/0.40=0.70. Options B, C, D are either the prior, the numerator, or an unrelated value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Let {A1, A2, A3} be a partition of the sample space. Which of the following correctly expresses the total probability of an event E?",
+      "options": {
+        "A": "P(E)=P(E|A1)P(A1)+P(E|A2)P(A2)+P(E|A3)P(A3)",
+        "B": "P(E)=P(A1|E)P(A1)+P(A2|E)P(A2)+P(A3|E)P(A3)",
+        "C": "P(E)=P(E|A1)+P(E|A2)+P(E|A3)",
+        "D": "P(E)=P(A1)P(A2)P(A3)"
+      },
+      "correct_option": "A",
+      "answer": "P(E)=P(E|A1)P(A1)+P(E|A2)P(A2)+P(E|A3)P(A3)",
+      "explanation": "The law of total probability states that for a partition {Ai}, P(E)=Σ P(E|Ai)P(Ai). Option A follows this exactly. Option B mixes conditional directions, C omits the weighting by P(Ai), and D multiplies the probabilities of the partition events, which is unrelated.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A factory uses three machines M1, M2 and M3. They produce 20%, 30% and 50% of the total output respectively. Their defect rates are 1%, 2% and 5% respectively. A randomly selected item is found to be defective. What is the probability that it was produced by M3?",
+      "options": {
+        "A": "0.76",
+        "B": "0.50",
+        "C": "0.25",
+        "D": "0.10"
+      },
+      "correct_option": "A",
+      "answer": "0.76",
+      "explanation": "Apply Bayes theorem: P(M3|D)=P(D|M3)P(M3)/[P(D|M1)P(M1)+P(D|M2)P(M2)+P(D|M3)P(M3)] = (0.05×0.5)/(0.01×0.2+0.02×0.3+0.05×0.5) = 0.025/(0.002+0.006+0.025)=0.025/0.033≈0.7576≈0.76. Other options ignore contributions from other machines or miscalculate the denominator.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following formulas correctly states Bayes theorem for events A and B with P(B)>0?",
+      "options": {
+        "A": "P(A|B)=\\frac{P(B|A)P(A)}{P(B)}",
+        "B": "P(A|B)=P(A)P(B)",
+        "C": "P(A|B)=\\frac{P(A) }{P(B|A)}",
+        "D": "P(A|B)=\\frac{P(B) }{P(A)}"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)=\\frac{P(B|A)P(A)}{P(B)}",
+      "explanation": "Bayes theorem relates conditional probabilities as P(A|B)=P(B|A)P(A)/P(B). Option A matches this expression. Options B, C, D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In Bayesian analysis, the term \"prior probability\" refers to:",
+      "options": {
+        "A": "The probability of a hypothesis after observing new data",
+        "B": "The probability assigned to a hypothesis before any new evidence is considered",
+        "C": "The probability that an event will definitely occur",
+        "D": "The complement of the posterior probability"
+      },
+      "correct_option": "B",
+      "answer": "The probability assigned to a hypothesis before any new evidence is considered",
+      "explanation": "A prior probability is the initial degree of belief in a hypothesis before incorporating the current evidence. Option A describes posterior probability, C is false because probabilities are not certain unless 1, and D is incorrect as prior and posterior are not complements.",
+      "difficulty": "easy"
+    }
+  ]
+}

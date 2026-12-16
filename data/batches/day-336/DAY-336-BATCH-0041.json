@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-009",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Given a partition of the sample space into mutually exclusive and exhaustive events A₁, A₂, A₃, which of the following options is NOT equivalent to the law of total probability for an event B?",
+      "options": {
+        "A": "P(B) = P(B|A₁)P(A₁) + P(B|A₂)P(A₂) + P(B|A₃)P(A₃)",
+        "B": "P(B) = P(A₁|B)P(B) + P(A₂|B)P(B) + P(A₃|B)P(B)",
+        "C": "P(B) = Σ_{i=1}^{3} P(B|A_i)P(A_i)",
+        "D": "P(B) = P(B∩A₁) + P(B∩A₂) + P(B∩A₃)"
+      },
+      "correct_option": "B",
+      "answer": "P(B) = P(A₁|B)P(B) + P(A₂|B)P(B) + P(A₃|B)P(B)",
+      "explanation": "The law of total probability states that P(B) = Σ P(B|A_i)P(A_i) or equivalently P(B) = Σ P(B∩A_i). Option B incorrectly uses P(A_i|B)P(B), which expands to P(A_i∩B) and then sums to P(B) only if the A_i are a partition of B, not of the whole sample space. Hence B is not equivalent.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-010",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease affects 1% of the population. A diagnostic test for the disease is 95% sensitive (true‑positive rate) and has a 2% false‑positive rate. If a randomly selected person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.95",
+        "B": "0.324",
+        "C": "0.02",
+        "D": "0.01"
+      },
+      "correct_option": "B",
+      "answer": "0.324",
+      "explanation": "Let D be the event \"person has disease\" and T⁺ the event \"test is positive\". Prior P(D)=0.01, P(¬D)=0.99. Sensitivity P(T⁺|D)=0.95, false‑positive P(T⁺|¬D)=0.02. Total probability of a positive test: P(T⁺)=0.95·0.01+0.02·0.99=0.0095+0.0198=0.0293. Bayes gives P(D|T⁺)=0.0095/0.0293≈0.324 (32.4%). Option B is the correct value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-011",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following formulas correctly states Bayes theorem for events A and B with P(B) > 0?",
+      "options": {
+        "A": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+        "B": "P(A|B) = [P(A)·P(B)] / P(B|A)",
+        "C": "P(A|B) = [P(B)·P(A)] / P(A|B)",
+        "D": "P(A|B) = P(B|A) / [P(A)·P(B)]"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+      "explanation": "Bayes theorem relates the posterior probability P(A|B) to the likelihood P(B|A), the prior P(A), and the evidence P(B) by the formula P(A|B)=P(B|A)·P(A)/P(B). Option A matches this expression; the other options are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-012",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In Bayes theorem, the term 'prior probability' refers to:",
+      "options": {
+        "A": "The probability of the evidence before it is observed",
+        "B": "The probability of the hypothesis before observing the evidence",
+        "C": "The probability of the hypothesis after observing the evidence",
+        "D": "The probability of the complement of the hypothesis"
+      },
+      "correct_option": "B",
+      "answer": "The probability of the hypothesis before observing the evidence",
+      "explanation": "The prior probability is the initial degree of belief in a hypothesis (event A) before any new data (event B) is taken into account. It is denoted by P(A). Option B captures this definition; the other options describe likelihood, posterior, or unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-013",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly distinguishes prior probability from posterior probability?",
+      "options": {
+        "A": "Prior probability is computed after observing evidence, while posterior is before.",
+        "B": "Prior probability refers to P(A), whereas posterior probability refers to P(A|B).",
+        "C": "Prior probability equals P(B|A), posterior equals P(B).",
+        "D": "Prior and posterior probabilities are always equal."
+      },
+      "correct_option": "B",
+      "answer": "Prior probability refers to P(A), whereas posterior probability refers to P(A|B).",
+      "explanation": "The prior P(A) expresses belief before seeing data. After observing evidence B, the updated belief is the posterior P(A|B). Option B states this distinction accurately; the other options invert or confuse the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-014",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Machine M₁ produces 20% of the items, M₂ produces 30%, and M₃ produces 50%. Their respective defective rates are 1%, 2%, and 3%. What is the probability that a randomly selected item from the combined output is defective?",
+      "options": {
+        "A": "0.023",
+        "B": "0.020",
+        "C": "0.030",
+        "D": "0.050"
+      },
+      "correct_option": "A",
+      "answer": "0.023",
+      "explanation": "Using the law of total probability: P(defective) = 0.20·0.01 + 0.30·0.02 + 0.50·0.03 = 0.002 + 0.006 + 0.015 = 0.023 (2.3%). Option A matches this calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-015",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A bag contains 4 red and 6 blue balls. Two balls are drawn with replacement. Given that at least one of the drawn balls is red, what is the probability that both balls are red?",
+      "options": {
+        "A": "0.25",
+        "B": "0.40",
+        "C": "0.50",
+        "D": "0.16"
+      },
+      "correct_option": "A",
+      "answer": "0.25",
+      "explanation": "P(both red) = (4/10)·(4/10) = 0.16. P(at least one red) = 1 – P(no red) = 1 – (6/10)·(6/10) = 1 – 0.36 = 0.64. Conditional probability = 0.16 / 0.64 = 0.25. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-016",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In an email system, 30% of incoming messages are spam. The word \"offer\" appears in 70% of spam emails and in 10% of non‑spam emails. Using Bayes theorem, what is the probability that an email containing the word \"offer\" is spam?",
+      "options": {
+        "A": "0.75",
+        "B": "0.30",
+        "C": "0.21",
+        "D": "0.28"
+      },
+      "correct_option": "A",
+      "answer": "0.75",
+      "explanation": "Let S = spam, O = contains \"offer\". P(S)=0.30, P(¬S)=0.70, P(O|S)=0.70, P(O|¬S)=0.10. Total probability of O: P(O)=0.70·0.30+0.10·0.70=0.21+0.07=0.28. Bayes: P(S|O)=0.70·0.30 / 0.28 = 0.21/0.28 = 0.75. Option A gives the correct posterior probability.",
+      "difficulty": "medium"
+    }
+  ]
+}

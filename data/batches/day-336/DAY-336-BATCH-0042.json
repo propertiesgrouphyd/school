@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "A certain disease affects 1% of the population. A diagnostic test for the disease is 99% accurate for detecting the disease when it is present and 95% accurate for correctly identifying a healthy person. What is the prior probability that a randomly selected individual has the disease?",
+      "options": {
+        "A": "1%",
+        "B": "5%",
+        "C": "95%",
+        "D": "99%"
+      },
+      "correct_option": "A",
+      "answer": "1%",
+      "explanation": "The prior probability is the probability of the hypothesis before any test results are considered. It is simply the prevalence of the disease in the population, which is given as 1%. The other percentages refer to test accuracies, not the prior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Using the same disease scenario as above (prevalence 1%, test sensitivity 99%, test specificity 95%), what is the posterior probability that a person actually has the disease given that the test result is positive?",
+      "options": {
+        "A": "Approximately 16.7%",
+        "B": "50%",
+        "C": "99%",
+        "D": "1%"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 16.7%",
+      "explanation": "Posterior probability = P(Disease|Positive) = [P(Positive|Disease)·P(Disease)] / P(Positive). \nP(Positive) = 0.01·0.99 + 0.99·0.05 = 0.0594. \nThus, posterior = 0.0099 / 0.0594 ≈ 0.1667, i.e., about 16.7%. The other options ignore the effect of false positives.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "In a factory, Machine A produces 60% of the widgets with a defect rate of 2%, while Machine B produces 40% with a defect rate of 5%. Which expression correctly gives the overall probability that a randomly selected widget is defective?",
+      "options": {
+        "A": "P(defect) = 0.6 × 0.02 + 0.4 × 0.05",
+        "B": "P(defect) = 0.6 + 0.02 + 0.4 + 0.05",
+        "C": "P(defect) = (0.6 × 0.02) ÷ (0.4 × 0.05)",
+        "D": "P(defect) = 0.6 × 0.05 + 0.4 × 0.02"
+      },
+      "correct_option": "A",
+      "answer": "P(defect) = 0.6 × 0.02 + 0.4 × 0.05",
+      "explanation": "The law of total probability states that the overall probability is the sum of the probabilities of each mutually exclusive way the event can occur. Here, defect can arise from Machine A or B, so we add the products of each machine's production share and its defect rate. Options B, C, and D misuse arithmetic operations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "In a city, 30% of taxis belong to company X (green) and 70% to company Y (yellow). A witness identifies a taxi involved in a hit‑and‑run as green. The witness correctly identifies the colour 80% of the time. What is the probability that the taxi was actually from company X?",
+      "options": {
+        "A": "Approximately 63.2%",
+        "B": "80%",
+        "C": "30%",
+        "D": "20%"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 63.2%",
+      "explanation": "Let G be the event taxi is green (company X).\nP(G)=0.3, P(Y)=0.7.\nP(Witness says green|G)=0.8, P(Witness says green|Y)=0.2.\nTotal probability of saying green = 0.3·0.8 + 0.7·0.2 = 0.38.\nPosterior = (0.3·0.8)/0.38 ≈ 0.6316 ≈ 63.2%.\nThe other options ignore the effect of false identification.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes theorem for events A and B with P(B) > 0?",
+      "options": {
+        "A": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+        "B": "P(A|B) = [P(A)·P(B)] / P(B|A)",
+        "C": "P(A|B) = P(B|A) / [P(A)·P(B)]",
+        "D": "P(A|B) = P(A) + P(B) - P(A∩B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+      "explanation": "Bayes theorem relates the conditional probability of A given B to the likelihood P(B|A), the prior P(A), and the marginal probability P(B). Option A matches the standard formula. The other options are algebraically incorrect or represent unrelated formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In Bayes theorem, the term 'prior probability' refers to:",
+      "options": {
+        "A": "The probability of the hypothesis before any new evidence is taken into account.",
+        "B": "The probability of observing the evidence after the hypothesis is known.",
+        "C": "The probability of the hypothesis after the evidence has been observed.",
+        "D": "The probability of the complement of the hypothesis."
+      },
+      "correct_option": "A",
+      "answer": "The probability of the hypothesis before any new evidence is taken into account.",
+      "explanation": "The prior probability is the initial degree of belief in a hypothesis, based solely on existing information before the current evidence is considered. Option B describes the likelihood, C describes the posterior, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly distinguishes posterior probability from prior probability?",
+      "options": {
+        "A": "Posterior probability is evaluated after observing evidence; prior probability is evaluated before observing evidence.",
+        "B": "Posterior probability is evaluated before evidence; prior probability is evaluated after evidence.",
+        "C": "Both posterior and prior probabilities are evaluated after evidence, but posterior uses a different formula.",
+        "D": "Posterior probability refers to the complement of the prior probability."
+      },
+      "correct_option": "A",
+      "answer": "Posterior probability is evaluated after observing evidence; prior probability is evaluated before observing evidence.",
+      "explanation": "The prior reflects belief before data; the posterior updates that belief after incorporating the observed data via Bayes theorem. Options B, C, and D misstate the temporal order or meaning.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A factory uses two machines: Machine M1 produces 70% of the items with a defect rate of 1%, and Machine M2 produces 30% of the items with a defect rate of 3%. Which expression correctly represents the total probability that a randomly selected item is defective?",
+      "options": {
+        "A": "P(defective) = 0.7 × 0.01 + 0.3 × 0.03",
+        "B": "P(defective) = 0.7 + 0.01 + 0.3 + 0.03",
+        "C": "P(defective) = (0.7 × 0.01) ÷ (0.3 × 0.03)",
+        "D": "P(defective) = 0.7 × 0.03 + 0.3 × 0.01"
+      },
+      "correct_option": "A",
+      "answer": "P(defective) = 0.7 × 0.01 + 0.3 × 0.03",
+      "explanation": "The law of total probability adds the contributions from each mutually exclusive source: the proportion of items from each machine multiplied by its respective defect rate. Options B and C misuse addition/division, while D swaps the defect rates.",
+      "difficulty": "easy"
+    }
+  ]
+}

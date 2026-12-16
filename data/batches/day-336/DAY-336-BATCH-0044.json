@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "In Bayes theorem, the posterior probability is best described as which of the following?",
+      "options": {
+        "A": "The probability of the evidence given the hypothesis.",
+        "B": "The updated probability of the hypothesis after observing the evidence.",
+        "C": "The initial probability of the hypothesis before any evidence.",
+        "D": "The probability that the evidence occurs irrespective of any hypothesis."
+      },
+      "correct_option": "B",
+      "answer": "The updated probability of the hypothesis after observing the evidence.",
+      "explanation": "The posterior probability is the probability of the hypothesis after taking the new evidence into account, calculated by Bayes theorem. Option B states this definition. Option A describes the likelihood, C describes the prior, and D describes the marginal probability of the evidence, none of which are the posterior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A disease can be caused by two viruses: V1 accounts for 60% of cases and V2 for 40%. The probability of a positive test given V1 is 0.9 and given V2 is 0.8. What is the overall probability that a randomly selected patient tests positive?",
+      "options": {
+        "A": "0.74",
+        "B": "0.86",
+        "C": "0.68",
+        "D": "0.92"
+      },
+      "correct_option": "B",
+      "answer": "0.86",
+      "explanation": "Using the law of total probability: P(positive)=P(V1)P(positive|V1)+P(V2)P(positive|V2)=0.6×0.9+0.4×0.8=0.54+0.32=0.86. Hence option B is correct. The other options result from incorrect arithmetic or omitting a term.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A factory produces 2% defective items. A test detects a defect with 95% accuracy (true positive) and gives a false positive rate of 5%. If an item tests positive, what is the probability that it is actually defective?",
+      "options": {
+        "A": "0.28",
+        "B": "0.45",
+        "C": "0.95",
+        "D": "0.02"
+      },
+      "correct_option": "A",
+      "answer": "0.28",
+      "explanation": "Let D be defect, T+ positive. P(D)=0.02, P(T+|D)=0.95, P(T+|¬D)=0.05. P(T+)=0.02×0.95+0.98×0.05=0.019+0.049=0.068. Posterior P(D|T+)=0.019/0.068≈0.279≈0.28, so option A is correct. Options B, C, D are either overestimates or the prior without updating.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In a city, 1% of the population has disease X. A diagnostic test is 99% sensitive (true positive) and 98% specific (true negative). Which expression correctly gives the probability that a person has disease X given a positive test result?",
+      "options": {
+        "A": "(0.99 × 0.01) / (0.99 × 0.01 + 0.02 × 0.01)",
+        "B": "(0.99 × 0.01) / (0.99 × 0.01 + 0.02 × 0.99)",
+        "C": "(0.98 × 0.01) / (0.98 × 0.01 + 0.01 × 0.99)",
+        "D": "(0.99 × 0.99) / (0.99 × 0.99 + 0.02 × 0.01)"
+      },
+      "correct_option": "B",
+      "answer": "(0.99 × 0.01) / (0.99 × 0.01 + 0.02 × 0.99)",
+      "explanation": "Bayes theorem: P(D|+) = [P(+|D)·P(D)] / [P(+|D)·P(D) + P(+|¬D)·P(¬D)]. Here P(+|D)=0.99, P(D)=0.01, false‑positive rate =1‑specificity=0.02, P(¬D)=0.99. Option B matches this formula. Options A and C use wrong denominators, and D mixes sensitivity with prior incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which statement about prior probability is correct?",
+      "options": {
+        "A": "It is the probability of an event after considering new evidence.",
+        "B": "It is the initial probability assigned to a hypothesis before any evidence is taken into account.",
+        "C": "It is always equal to the posterior probability.",
+        "D": "It is the probability of the evidence occurring irrespective of any hypothesis."
+      },
+      "correct_option": "B",
+      "answer": "It is the initial probability assigned to a hypothesis before any evidence is taken into account.",
+      "explanation": "The prior probability reflects our belief about a hypothesis before observing new data. Option B states this. Option A describes posterior probability, C is false because prior and posterior differ after evidence, and D describes the marginal probability of the evidence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "A test for a disease has a false‑negative rate of 10% and a false‑positive rate of 5%. The disease prevalence is 2%. If a person tests negative, which statement best describes the posterior probability that the person actually has the disease?",
+      "options": {
+        "A": "Approximately 0.2%",
+        "B": "Approximately 2%",
+        "C": "Approximately 5%",
+        "D": "Approximately 10%"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 0.2%",
+      "explanation": "We need P(D|-) = P(-|D)P(D)/P(-). P(-|D)=0.10, P(D)=0.02, P(-|¬D)=0.95, P(¬D)=0.98. P(-)=0.10×0.02+0.95×0.98=0.002+0.931=0.933. Posterior =0.002/0.933≈0.00214≈0.2%. Hence option A is correct. The other percentages ignore the effect of the low false‑negative rate and prevalence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Which of the following correctly represents the total probability of event B when it can occur due to three mutually exclusive causes C1, C2, and C3?",
+      "options": {
+        "A": "P(B)=P(B|C1)+P(B|C2)+P(B|C3)",
+        "B": "P(B)=P(B|C1)P(C1)+P(B|C2)P(C2)+P(B|C3)P(C3)",
+        "C": "P(B)=P(C1|B)P(C1)+P(C2|B)P(C2)+P(C3|B)P(C3)",
+        "D": "P(B)=P(C1)P(C2)P(C3)"
+      },
+      "correct_option": "B",
+      "answer": "P(B)=P(B|C1)P(C1)+P(B|C2)P(C2)+P(B|C3)P(C3)",
+      "explanation": "The law of total probability multiplies each conditional probability by the probability of its cause and sums them. Option B follows this rule. Option A omits the priors P(Ci), C incorrectly uses posterior terms, and D multiplies unrelated probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "In a city, 1% of drivers are under the influence of alcohol at night. A breathalyzer correctly identifies an intoxicated driver 95% of the time and falsely flags a sober driver 3% of the time. If a driver tests positive, what is the probability that the driver is actually intoxicated? (Give answer to two decimal places.)",
+      "options": {
+        "A": "0.24",
+        "B": "0.35",
+        "C": "0.50",
+        "D": "0.95"
+      },
+      "correct_option": "A",
+      "answer": "0.24",
+      "explanation": "Let I be intoxicated. P(I)=0.01, P(+|I)=0.95, P(+|¬I)=0.03, P(¬I)=0.99. P(+)=0.01×0.95+0.99×0.03=0.0095+0.0297=0.0392. Posterior P(I|+)=0.0095/0.0392≈0.2423≈0.24. Option A matches. The other options are either overestimates or ignore the low base rate.",
+      "difficulty": "hard"
+    }
+  ]
+}

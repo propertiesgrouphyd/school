@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-41",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes theorem for two events A and B?",
+      "options": {
+        "A": "P(A|B)=\\frac{P(B|A)\\,P(A)}{P(B)}",
+        "B": "P(A|B)=\\frac{P(A)}{P(B|A)}",
+        "C": "P(A|B)=P(B|A)\\times P(A)",
+        "D": "P(A|B)=\\frac{P(B)\\,P(A)}{P(B|A)}"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)=\\frac{P(B|A)\\,P(A)}{P(B)}",
+      "explanation": "Bayes theorem relates the conditional probability P(A|B) to the likelihood P(B|A), the prior P(A) and the marginal probability of the evidence P(B) as P(A|B)=P(B|A)P(A)/P(B). Option A matches this formula; the other options either omit the denominator or place terms incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-42",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In the formula of Bayes theorem, the term P(A) is called the:",
+      "options": {
+        "A": "Prior probability",
+        "B": "Posterior probability",
+        "C": "Likelihood",
+        "D": "Marginal probability"
+      },
+      "correct_option": "A",
+      "answer": "Prior probability",
+      "explanation": "P(A) represents the probability of the hypothesis before any new evidence is taken into account; this is the prior probability. Posterior is P(A|B), likelihood is P(B|A), and marginal probability refers to P(B).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-43",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly describes the posterior probability in Bayes theorem?",
+      "options": {
+        "A": "It is the probability of the hypothesis after taking the observed evidence into account.",
+        "B": "It is the probability of the evidence before any hypothesis is considered.",
+        "C": "It is identical to the likelihood function.",
+        "D": "It is the same as the prior probability."
+      },
+      "correct_option": "A",
+      "answer": "It is the probability of the hypothesis after taking the observed evidence into account.",
+      "explanation": "The posterior probability, P(A|B), updates the prior belief P(A) using the observed evidence B. Options B, C, and D describe other concepts: marginal probability, likelihood, and prior respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-44",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A factory produces items from two machines: Machine X (produces 40% of items) and Machine Y (produces 60%). The probability that an item is defective is 0.02 if made by X and 0.05 if made by Y. Which expression gives the overall probability that a randomly selected item is defective?",
+      "options": {
+        "A": "P(D)=0.02\\times0.4+0.05\\times0.6",
+        "B": "P(D)=0.02+0.05",
+        "C": "P(D)=\\frac{0.02\\times0.4}{0.05\\times0.6}",
+        "D": "P(D)=0.4\\times0.6"
+      },
+      "correct_option": "A",
+      "answer": "P(D)=0.02\\times0.4+0.05\\times0.6",
+      "explanation": "By the law of total probability, P(D)=P(D|X)P(X)+P(D|Y)P(Y)=0.02·0.4+0.05·0.6. The other options either add probabilities without weighting or misuse multiplication/division.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-45",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease affects 1% of the population. A test for the disease is 95% sensitive (true positive rate) and has a 5% false‑positive rate. If a person tests positive, what is the probability that they actually have the disease?",
+      "options": {
+        "A": "0.16",
+        "B": "0.50",
+        "C": "0.01",
+        "D": "0.95"
+      },
+      "correct_option": "A",
+      "answer": "0.16",
+      "explanation": "Using Bayes theorem: P(D|+) = (0.95×0.01) / [(0.95×0.01)+(0.05×0.99)] = 0.0095 / 0.059 ≈ 0.161, i.e., about 0.16 (16%). The other options are either the prevalence, the test sensitivity, or an unrealistic 50% chance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-46",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "A box contains 3 red balls and 2 blue balls (Box 1) and another box contains 1 red ball and 4 blue balls (Box 2). A box is chosen at random and a ball drawn from it is observed to be red. Which of the following correctly expresses the probability that the ball came from Box 1 using Bayes theorem?",
+      "options": {
+        "A": "P(Box1|Red)=\\frac{P(Red|Box1)\\,P(Box1)}{P(Red)}",
+        "B": "P(Box1|Red)=\\frac{P(Box1)\\,P(Box2)}{P(Red|Box1)}",
+        "C": "P(Box1|Red)=P(Red|Box1)\\times P(Box1)",
+        "D": "P(Box1|Red)=\\frac{P(Red)\\,P(Box1)}{P(Red|Box1)}"
+      },
+      "correct_option": "A",
+      "answer": "P(Box1|Red)=\\frac{P(Red|Box1)\\,P(Box1)}{P(Red)}",
+      "explanation": "Bayes theorem states P(H|E)=P(E|H)P(H)/P(E). Here H is \"Box1\" and E is \"Red ball\". Option A follows this form; the others misplace terms or omit the denominator.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-336-47",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which of the following statements about prior probability is a common misconception?",
+      "options": {
+        "A": "The prior probability is the initial probability before any evidence is considered.",
+        "B": "The prior probability remains unchanged after observing new evidence.",
+        "C": "The prior probability can be updated using Bayes theorem to obtain the posterior probability.",
+        "D": "The prior probability is required to apply Bayes theorem."
+      },
+      "correct_option": "B",
+      "answer": "The prior probability remains unchanged after observing new evidence.",
+      "explanation": "The prior probability is indeed the initial belief, but it is *updated* after new evidence, yielding the posterior. Therefore, statement B is the misconception; the other statements are correct descriptions of the role of prior probability.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-336-48",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Suppose P(A)=0.30, P(B|A)=0.60 and P(B|A')=0.20. What is the posterior probability P(A|B)?",
+      "options": {
+        "A": "0.56",
+        "B": "0.30",
+        "C": "0.60",
+        "D": "0.20"
+      },
+      "correct_option": "A",
+      "answer": "0.56",
+      "explanation": "First compute P(B)=P(B|A)P(A)+P(B|A')P(A')=0.6×0.3+0.2×0.7=0.18+0.14=0.32. Then P(A|B)=P(B|A)P(A)/P(B)=0.18/0.32≈0.5625≈0.56. Options B, C, D are unrelated values.",
+      "difficulty": "medium"
+    }
+  ]
+}
