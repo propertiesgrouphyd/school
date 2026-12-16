@@ -1,0 +1,78 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "For two events A and B with P(A)=0.4, P(B)=0.5 and P(A∩B)=0.25, which of the following statements correctly tests whether A and B are independent?",
+      "options": {
+        "A": "Check if P(A∩B) = P(A) + P(B).",
+        "B": "Check if P(A∩B) = P(A) × P(B).",
+        "C": "Check if P(A|B) = P(B|A).",
+        "D": "Check if P(A) = P(B)."
+      },
+      "correct_option": "B",
+      "answer": "Check if P(A∩B) = P(A) × P(B).",
+      "explanation": "Two events are independent exactly when the probability of their intersection equals the product of their individual probabilities, i.e., P(A∩B)=P(A)P(B). Here P(A)P(B)=0.4×0.5=0.20, which is not equal to the given P(A∩B)=0.25, so the events are not independent. Option B states the correct test; the other options describe unrelated conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Two fair dice are rolled. Let A be the event ‘the sum of the dice is 7’ and B be the event ‘the first die shows 3’. Which reasoning correctly shows that A and B are independent?",
+      "options": {
+        "A": "P(A)=6/36, P(B)=1/6, P(A∩B)=1/36, and 1/36 = (6/36)×(1/6).",
+        "B": "P(A)=6/36, P(B)=1/6, P(A∩B)=2/36, and 2/36 ≠ (6/36)×(1/6).",
+        "C": "Since the outcome of the first die does not affect the sum, the events are automatically independent.",
+        "D": "Because both events involve the number 3, they must be dependent."
+      },
+      "correct_option": "A",
+      "answer": "P(A)=6/36, P(B)=1/6, P(A∩B)=1/36, and 1/36 = (6/36)×(1/6).",
+      "explanation": "For independence we need P(A∩B)=P(A)P(B). Here P(A)=6/36=1/6, P(B)=1/6, and the only way to have sum 7 with first die 3 is when the second die is 4, giving P(A∩B)=1/36. The product P(A)P(B) = (1/6)*(1/6)=1/36, which matches, confirming independence. Options B, C, and D are either numerically wrong or misuse the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which of the following statements correctly distinguishes independent events from mutually exclusive events?",
+      "options": {
+        "A": "If two events are mutually exclusive, they are always independent.",
+        "B": "Two events can be both mutually exclusive and independent only when at least one of them has probability zero.",
+        "C": "Independent events must have P(A∩B)=0.",
+        "D": "Mutually exclusive events satisfy P(A∩B)=P(A)P(B) for all probabilities."
+      },
+      "correct_option": "B",
+      "answer": "Two events can be both mutually exclusive and independent only when at least one of them has probability zero.",
+      "explanation": "Mutually exclusive events cannot occur together, so P(A∩B)=0. For independence we need P(A∩B)=P(A)P(B). Both conditions can hold simultaneously only if P(A)=0 or P(B)=0, making the product zero. Hence statement B is correct. Statement A is false because mutually exclusive events with positive probabilities are not independent. Statement C confuses independence with exclusivity. Statement D incorrectly states the independence condition for mutually exclusive events.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red, 2 blue and 5 green balls. Two balls are drawn **with replacement**. What is the probability that the first ball drawn is red and the second ball drawn is blue, and are the two events independent?",
+      "options": {
+        "A": "Probability = 3/10 × 2/10 = 3/50; the events are independent.",
+        "B": "Probability = 3/10 × 2/9 = 1/15; the events are not independent.",
+        "C": "Probability = 2/10 × 3/10 = 3/50; the events are independent.",
+        "D": "Probability = 3/10 + 2/10 = 1/2; the events are not independent."
+      },
+      "correct_option": "A",
+      "answer": "Probability = 3/10 × 2/10 = 3/50; the events are independent.",
+      "explanation": "With replacement, the composition of the bag remains unchanged after the first draw. Hence P(first red)=3/10 and P(second blue)=2/10. The joint probability is the product: (3/10)*(2/10)=6/100=3/50. Because the outcome of the second draw is unaffected by the first (replacement restores the original proportions), the two events are independent. Option B uses without‑replacement probabilities, C swaps the order, and D adds probabilities, which is incorrect.",
+      "difficulty": "hard"
+    }
+  ]
+}

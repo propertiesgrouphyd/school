@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0040",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01445-MCQ-01",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes theorem for events A and B?",
+      "options": {
+        "A": "P(A|B) = \\frac{P(B|A)\\,P(A)}{P(B)}",
+        "B": "P(A|B) = \\frac{P(A)}{P(B|A)}",
+        "C": "P(A|B) = P(B)\\,P(A|B)",
+        "D": "P(A|B) = P(A)\\,P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = \\frac{P(B|A)\\,P(A)}{P(B)}",
+      "explanation": "Bayes theorem relates the conditional probability P(A|B) to the likelihood P(B|A), the prior P(A) and the marginal probability P(B) as P(A|B) = P(B|A)·P(A)/P(B). Options B, C, and D are algebraically incorrect forms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01445-MCQ-02",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In the context of Bayes theorem, the term P(A) is called the:",
+      "options": {
+        "A": "Prior probability",
+        "B": "Posterior probability",
+        "C": "Likelihood",
+        "D": "Marginal probability"
+      },
+      "correct_option": "A",
+      "answer": "Prior probability",
+      "explanation": "P(A) represents the probability of the hypothesis A before observing any new evidence; this is known as the prior probability. Posterior probability is P(A|B), likelihood is P(B|A), and marginal probability is P(B).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01445-MCQ-03",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "What does the posterior probability represent in Bayes theorem?",
+      "options": {
+        "A": "The updated probability of the hypothesis after considering the evidence.",
+        "B": "The original probability of the hypothesis before any evidence is observed.",
+        "C": "The probability of observing the evidence regardless of the hypothesis.",
+        "D": "The probability of the evidence given the hypothesis."
+      },
+      "correct_option": "A",
+      "answer": "The updated probability of the hypothesis after considering the evidence.",
+      "explanation": "Posterior probability, denoted P(A|B), is the probability of the hypothesis A after the evidence B has been taken into account. Option B describes the prior, C describes the marginal probability of evidence, and D is the likelihood.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01445-MCQ-04",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A factory produces widgets from two machines, M1 and M2. The probability that a randomly chosen widget comes from M1 is 0.6 and from M2 is 0.4. If a widget is defective, the probability of defect given it came from M1 is 0.02 and from M2 is 0.05. Which expression correctly gives the overall probability that a randomly selected widget is defective?",
+      "options": {
+        "A": "P(D) = 0.6 × 0.02 + 0.4 × 0.05",
+        "B": "P(D) = 0.6 + 0.02 + 0.4 + 0.05",
+        "C": "P(D) = (0.6 × 0.02) / (0.4 × 0.05)",
+        "D": "P(D) = 0.6 × 0.4 × 0.02 × 0.05"
+      },
+      "correct_option": "A",
+      "answer": "P(D) = 0.6 × 0.02 + 0.4 × 0.05",
+      "explanation": "The law of total probability states P(D) = P(M1)·P(D|M1) + P(M2)·P(D|M2). Substituting the given numbers yields 0.6·0.02 + 0.4·0.05. The other options misuse addition, division, or multiplication of unrelated probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01445-MCQ-05",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease affects 1% of the population. A test for the disease is 99% accurate: it gives a positive result for 99% of diseased persons (sensitivity) and a negative result for 99% of healthy persons (specificity). If a randomly selected person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.50",
+        "B": "0.67",
+        "C": "0.99",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "0.50",
+      "explanation": "Let D be disease, + be positive test. P(D)=0.01, P(+|D)=0.99, P(+|¬D)=0.01 (since specificity 99%). Using Bayes: P(D|+)= (0.99×0.01) / [(0.99×0.01)+(0.01×0.99)] = 0.0099 / (0.0099+0.0099)=0.0099/0.0198≈0.5. Hence the probability is about 50%. Options B, C, D are incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01445-MCQ-06",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "A box contains 3 red balls and 2 blue balls. A ball is drawn at random, its color noted, and then it is replaced. The experiment is repeated twice, and the sequence of colors observed is Red, Blue. What is the probability that the first draw was Red given that the second draw was Blue? Choose the correct Bayes expression for this conditional probability.",
+      "options": {
+        "A": "P(R₁|B₂) = \\frac{P(B₂|R₁)\\,P(R₁)}{P(B₂)}",
+        "B": "P(R₁|B₂) = \\frac{P(R₁)\\,P(B₂)}{P(B₂|R₁)}",
+        "C": "P(R₁|B₂) = P(R₁) + P(B₂)",
+        "D": "P(R₁|B₂) = \\frac{P(R₁) - P(B₂)}{P(B₂|R₁)}"
+      },
+      "correct_option": "A",
+      "answer": "P(R₁|B₂) = \\frac{P(B₂|R₁)\\,P(R₁)}{P(B₂)}",
+      "explanation": "Bayes theorem for events R₁ (first draw red) and B₂ (second draw blue) is P(R₁|B₂) = P(B₂|R₁)·P(R₁) / P(B₂). Option A matches this form. The other options rearrange the formula incorrectly or add/subtract probabilities, which is not valid.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01445-MCQ-07",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which of the following statements reflects a common misconception about prior probability in Bayes theorem?",
+      "options": {
+        "A": "The prior probability changes automatically after observing new evidence.",
+        "B": "The prior probability represents knowledge before any new data is considered.",
+        "C": "The prior probability is combined with the likelihood to compute the posterior.",
+        "D": "The prior probability can be based on historical or theoretical information."
+      },
+      "correct_option": "A",
+      "answer": "The prior probability changes automatically after observing new evidence.",
+      "explanation": "The prior probability is fixed before the evidence is taken into account; it does not change automatically. After observing evidence, we compute the posterior probability, which may differ from the prior. Options B, C, and D correctly describe the role of the prior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01445-MCQ-08",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "A diagnostic test for a condition has a high likelihood ratio, meaning P(Positive|Condition) is much larger than P(Positive|No Condition). Which reasoning correctly explains why the posterior probability P(Condition|Positive) will be higher than the prior probability P(Condition)?",
+      "options": {
+        "A": "Because the large likelihood ratio increases the numerator of Bayes formula relative to the denominator, raising the posterior.",
+        "B": "Because the prior probability is multiplied by the marginal probability of the evidence, which always reduces the value.",
+        "C": "Because Bayes theorem subtracts the likelihood from the prior, leading to a higher posterior.",
+        "D": "Because the posterior probability is independent of the likelihood and depends only on the prior."
+      },
+      "correct_option": "A",
+      "answer": "Because the large likelihood ratio increases the numerator of Bayes formula relative to the denominator, raising the posterior.",
+      "explanation": "Bayes theorem: P(Condition|Positive) = P(Positive|Condition)·P(Condition) / P(Positive). A high likelihood ratio (large P(Positive|Condition) relative to P(Positive|No Condition)) makes the numerator much larger, so the posterior exceeds the prior. Options B, C, and D misstate the mathematical relationship.",
+      "difficulty": "medium"
+    }
+  ]
+}

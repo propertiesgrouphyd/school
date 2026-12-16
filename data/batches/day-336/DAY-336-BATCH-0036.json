@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which of the following statements correctly defines independent events and gives the formula for the probability of their intersection?",
+      "options": {
+        "A": "Two events A and B are independent if the occurrence of A does not affect the probability of B, and P(A∩B)=P(A)·P(B).",
+        "B": "Two events A and B are independent if they cannot occur together, and P(A∩B)=0.",
+        "C": "Two events A and B are independent if P(A)=P(B), and P(A∩B)=P(A)+P(B).",
+        "D": "Two events A and B are independent if P(A|B)=P(A)+P(B), and P(A∩B)=P(A)·P(B)."
+      },
+      "correct_option": "A",
+      "answer": "Two events A and B are independent if the occurrence of A does not affect the probability of B, and P(A∩B)=P(A)·P(B).",
+      "explanation": "Independence means the occurrence of one event does not change the probability of the other. Hence the joint probability equals the product of the individual probabilities, P(A∩B)=P(A)·P(B). Options B, C, and D either describe mutually exclusive events or give incorrect formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Consider the following pairs of events. Which pair is independent but not mutually exclusive?",
+      "options": {
+        "A": "Drawing a king from a deck and drawing a queen from the same deck without replacement.",
+        "B": "Getting a head on a coin toss and getting a tail on the same toss.",
+        "C": "Rolling a die and getting an even number, and rolling the same die and getting a number greater than 4.",
+        "D": "Selecting a red card from a deck and selecting a black card from the same deck without replacement."
+      },
+      "correct_option": "C",
+      "answer": "Rolling a die and getting an even number, and rolling the same die and getting a number greater than 4.",
+      "explanation": "Event A = {2,4,6} (even), P(A)=3/6=0.5. Event B = {5,6} (greater than 4), P(B)=2/6≈0.333. Intersection = {6}, P(A∩B)=1/6≈0.167, which equals P(A)·P(B)=0.5×0.333≈0.167, so they are independent. They are not mutually exclusive because they can occur together (the outcome 6). The other options are either mutually exclusive or not independent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A box contains 3 red and 2 blue balls. Two balls are drawn successively with replacement. Let A be the event 'first ball is red' and B be the event 'second ball is blue'. What is P(A∩B)?",
+      "options": {
+        "A": "6/25",
+        "B": "3/10",
+        "C": "1/5",
+        "D": "2/5"
+      },
+      "correct_option": "A",
+      "answer": "6/25",
+      "explanation": "With replacement, P(A)=3/5 and P(B)=2/5. Since the draws are independent, P(A∩B)=P(A)·P(B)= (3/5)*(2/5)=6/25. The other options arise from incorrect multiplication or addition of probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "A fair coin is tossed twice. Let event A be 'first toss is heads' and event B be 'second toss is heads'. Which statement correctly defines the relationship between A and B?",
+      "options": {
+        "A": "A and B are independent because P(A∩B)=P(A)·P(B).",
+        "B": "A and B are mutually exclusive because they cannot occur together.",
+        "C": "A and B are dependent because the outcome of the first toss influences the second.",
+        "D": "A and B are independent only if the coin is biased."
+      },
+      "correct_option": "A",
+      "answer": "A and B are independent because P(A∩B)=P(A)·P(B).",
+      "explanation": "Each toss of a fair coin does not affect the other; therefore the events are independent. P(A)=P(B)=1/2 and P(A∩B)=1/4, which equals (1/2)*(1/2). Options B and C describe mutually exclusive or dependent events, which is incorrect. Option D adds an unnecessary condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Which of the following statements reflects a common misconception about testing independence of two events?",
+      "options": {
+        "A": "If P(A∩B)=P(A)·P(B), the events are independent.",
+        "B": "If P(A∩B)=0, the events must be independent.",
+        "C": "If P(A|B)=P(A), the events are independent.",
+        "D": "If P(A)=0.5 and P(B)=0.4, and P(A∩B)=0.2, the events are independent."
+      },
+      "correct_option": "B",
+      "answer": "If P(A∩B)=0, the events must be independent.",
+      "explanation": "P(A∩B)=0 indicates the events are mutually exclusive, not independent. Independent events can intersect with non‑zero probability. Option A is the correct test for independence, C is also correct (P(A|B)=P(A) is equivalent), and D satisfies the product rule (0.5×0.4=0.2), so they are independent. Only B is a misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Given P(A)=0.3, P(B)=0.5, and P(A∩B)=0.15, which reasoning correctly determines whether A and B are independent?",
+      "options": {
+        "A": "Yes, because P(A∩B)=P(A)·P(B)=0.15, which matches the given intersection probability.",
+        "B": "No, because P(A∩B) should be 0.3+0.5=0.8 for independence.",
+        "C": "Yes, because P(A|B)=0.3, which equals P(A).",
+        "D": "No, because P(A∩B) is less than both P(A) and P(B)."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B)=P(A)·P(B)=0.15, which matches the given intersection probability.",
+      "explanation": "Independence requires P(A∩B)=P(A)·P(B). Here 0.3×0.5=0.15, exactly the given P(A∩B), so the events are independent. Option B uses incorrect addition, C is true but not derived from the given data, and D confuses the condition for independence with a size comparison.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which statement correctly contrasts independent events with mutually exclusive events?",
+      "options": {
+        "A": "Independent events can occur together and satisfy P(A∩B)=P(A)·P(B); mutually exclusive events cannot occur together and have P(A∩B)=0.",
+        "B": "Both independent and mutually exclusive events satisfy P(A∩B)=0.",
+        "C": "If events are independent, they must be mutually exclusive.",
+        "D": "Mutually exclusive events always satisfy P(A∩B)=P(A)·P(B)."
+      },
+      "correct_option": "A",
+      "answer": "Independent events can occur together and satisfy P(A∩B)=P(A)·P(B); mutually exclusive events cannot occur together and have P(A∩B)=0.",
+      "explanation": "Independent events may happen simultaneously; their joint probability is the product of individual probabilities. Mutually exclusive events cannot happen together, so their intersection probability is zero. Options B, C, and D incorrectly mix the definitions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "In a certain exam, a student attempts two multiple‑choice questions. For each question, the probability of answering correctly is 0.6, independently of the other. What is the probability that the student answers at least one question correctly?",
+      "options": {
+        "A": "0.84",
+        "B": "0.36",
+        "C": "0.60",
+        "D": "0.72"
+      },
+      "correct_option": "A",
+      "answer": "0.84",
+      "explanation": "The complement event is 'both answers are wrong'. P(wrong)=1‑0.6=0.4. Since the attempts are independent, P(both wrong)=0.4×0.4=0.16. Therefore, P(at least one correct)=1‑0.16=0.84. The other options arise from incorrect calculations.",
+      "difficulty": "hard"
+    }
+  ]
+}
