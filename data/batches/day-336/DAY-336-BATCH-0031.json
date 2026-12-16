@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which of the following equations correctly expresses the probability of the intersection of two independent events A and B?",
+      "options": {
+        "A": "P(A∩B) = P(A) + P(B)",
+        "B": "P(A∩B) = P(A)·P(B)",
+        "C": "P(A∩B) = P(A) – P(B)",
+        "D": "P(A∩B) = P(A) / P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B) = P(A)·P(B)",
+      "explanation": "For independent events the occurrence of one does not affect the probability of the other, and the definition of independence is P(A∩B) = P(A)·P(B). Options A, C, and D are formulas for other situations and are therefore incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which statement correctly distinguishes independent events from mutually exclusive events?",
+      "options": {
+        "A": "If two events are mutually exclusive, they are always independent.",
+        "B": "If two events are independent, they cannot be mutually exclusive unless at least one of them has probability zero.",
+        "C": "Mutually exclusive events satisfy P(A∩B) = P(A)·P(B).",
+        "D": "Independent events must have P(A∩B) = 0."
+      },
+      "correct_option": "B",
+      "answer": "If two events are independent, they cannot be mutually exclusive unless at least one of them has probability zero.",
+      "explanation": "Independent events have P(A∩B)=P(A)P(B). If they were mutually exclusive, P(A∩B)=0, which would force P(A)P(B)=0, meaning at least one event has zero probability. Hence B is correct. A is false because mutually exclusive events are generally dependent. C and D misuse the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A fair die is rolled once. Let A be the event ‘the outcome is even’ and B be the event ‘the outcome is greater than 4’. Are A and B independent?",
+      "options": {
+        "A": "Yes, because P(A∩B) = P(A)·P(B).",
+        "B": "No, because P(A∩B) ≠ P(A)·P(B).",
+        "C": "Yes, because the events are mutually exclusive.",
+        "D": "No, because the events are mutually exclusive."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B) = P(A)·P(B).",
+      "explanation": "P(A)=3/6=0.5, P(B)=2/6=1/3, and P(A∩B)=1/6≈0.1667. The product P(A)·P(B)=0.5·1/3=1/6, which equals P(A∩B). Hence the events are independent. Options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Two coins are tossed simultaneously. Event A: the first coin shows heads. Event B: the second coin shows tails. Which definition best describes the relationship between A and B?",
+      "options": {
+        "A": "Events are independent if the occurrence of one changes the probability of the other.",
+        "B": "Events are independent if the occurrence of one does not affect the probability of the other.",
+        "C": "Events are independent if they cannot occur together.",
+        "D": "Events are independent if their probabilities add up to 1."
+      },
+      "correct_option": "B",
+      "answer": "Events are independent if the occurrence of one does not affect the probability of the other.",
+      "explanation": "Independence means the outcome of one experiment does not influence the outcome of the other. In tossing two coins, the result of the first coin does not affect the second, satisfying definition B. Options A, C, and D describe other concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Statement: If P(A∩B)=0, then events A and B are independent. Which of the following is correct?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined from the given information",
+        "D": "True only if P(A)=0 or P(B)=0"
+      },
+      "correct_option": "D",
+      "answer": "True only if P(A)=0 or P(B)=0",
+      "explanation": "Independence requires P(A∩B)=P(A)·P(B). If P(A∩B)=0, the product P(A)·P(B) must also be zero, which happens only when at least one of the events has probability zero. Therefore the statement is not generally true; it holds only under the condition in option D. Options A and B are too absolute, and C ignores the necessary condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "If P(A)=0.4, P(B)=0.5 and A and B are independent, what is P(A ∪ B)?",
+      "options": {
+        "A": "0.7",
+        "B": "0.9",
+        "C": "0.5",
+        "D": "0.6"
+      },
+      "correct_option": "A",
+      "answer": "0.7",
+      "explanation": "For independent events, P(A∪B)=P(A)+P(B)-P(A)P(B). Substituting the values: 0.4+0.5-0.4·0.5 = 0.9-0.2 = 0.7. Options B, C, and D are incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which statement correctly contrasts independent events with mutually exclusive events?",
+      "options": {
+        "A": "For independent events, P(A∩B)=P(A)+P(B); for mutually exclusive events, P(A∩B)=P(A)·P(B).",
+        "B": "Independent events can occur together, while mutually exclusive events cannot.",
+        "C": "If P(A)=0.3 and P(B)=0.4, then they are mutually exclusive because P(A∩B)=0.12.",
+        "D": "For mutually exclusive events, P(A∪B)=P(A)+P(B); for independent events, P(A∪B)=P(A)+P(B)-P(A)·P(B)."
+      },
+      "correct_option": "D",
+      "answer": "For mutually exclusive events, P(A∪B)=P(A)+P(B); for independent events, P(A∪B)=P(A)+P(B)-P(A)·P(B).",
+      "explanation": "Option D correctly states the union formulas for the two types of events. Option A misstates the definitions. Option B is partially true but does not give the precise probabilistic distinction. Option C incorrectly uses the product of probabilities to claim mutual exclusivity; mutual exclusivity requires P(A∩B)=0, not 0.12.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "Two cards are drawn with replacement from a standard 52‑card deck. Event A: the first card drawn is a heart. Event B: the second card drawn is a king. What is the probability that both A and B occur?",
+      "options": {
+        "A": "1/52",
+        "B": "1/13",
+        "C": "1/4",
+        "D": "1/16"
+      },
+      "correct_option": "A",
+      "answer": "1/52",
+      "explanation": "Because the draws are with replacement, the events are independent. P(A)=13/52=1/4. P(B)=4/52=1/13. Hence P(A∩B)=P(A)·P(B)= (1/4)*(1/13)=1/52. The other options correspond to incorrect multiplications or misinterpretations.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red, 2 blue and 2 green balls. Two balls are drawn with replacement. What is the probability that both balls drawn are red?",
+      "options": {
+        "A": "9/49",
+        "B": "6/49",
+        "C": "3/7",
+        "D": "1/7"
+      },
+      "correct_option": "A",
+      "answer": "9/49",
+      "explanation": "Because the draws are with replacement, the two draws are independent. P(red)=3/7 for each draw, so P(both red)= (3/7)*(3/7)=9/49. The other options result from incorrect multiplication or omission of replacement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "In a survey, event A is that a randomly selected person is left‑handed and event B is that the same person was born in July. Which statement correctly defines independence of A and B?",
+      "options": {
+        "A": "P(A∩B)=P(A)P(B)",
+        "B": "P(A∩B)=0",
+        "C": "P(A|B)=P(A)",
+        "D": "Both A and C are correct"
+      },
+      "correct_option": "D",
+      "answer": "Both A and C are correct",
+      "explanation": "Independence means the occurrence of one event does not affect the probability of the other, which can be expressed as P(A∩B)=P(A)P(B) or equivalently P(A|B)=P(A). Both statements are valid definitions, making option D correct. Options A and C alone are each correct but the question asks for the statement that fully captures the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Which of the following statements is FALSE about testing independence of two events A and B?",
+      "options": {
+        "A": "If P(A∩B)=P(A)P(B) then A and B are independent.",
+        "B": "If A and B are mutually exclusive then they are independent.",
+        "C": "Independence can be tested using the equality P(A|B)=P(A).",
+        "D": "If P(A)=0 then A is independent of any event B."
+      },
+      "correct_option": "B",
+      "answer": "If A and B are mutually exclusive then they are independent.",
+      "explanation": "Mutually exclusive events cannot occur together, so P(A∩B)=0. Unless one of the events has probability zero, P(A)P(B) is positive, making the equality false; therefore mutually exclusive events are generally not independent. The other statements are true criteria for independence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Two fair dice are rolled. Let A be the event that the first die shows an even number and B be the event that the sum of the dice is 7. Are A and B independent? Use P(A∩B)=P(A)P(B) to justify your answer.",
+      "options": {
+        "A": "Yes, because P(A∩B)=P(A)P(B).",
+        "B": "No, because P(A∩B)≠P(A)P(B).",
+        "C": "Yes, because the events are mutually exclusive.",
+        "D": "No, because the conditional probability differs from the unconditional probability."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B)=P(A)P(B).",
+      "explanation": "P(A)=3/6=1/2, P(B)=6/36=1/6. The outcomes satisfying both are (2,5),(4,3),(6,1) → 3/36=1/12. Since (1/2)*(1/6)=1/12, the equality holds, confirming independence. Options B, C, D are incorrect for the reasons stated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which of the following pairs of events are mutually exclusive but not independent?",
+      "options": {
+        "A": "Drawing a heart and drawing a spade from a single draw of a standard deck of cards.",
+        "B": "Getting a 2 on a die and getting an even number on the same die.",
+        "C": "Selecting a male student and selecting a student who studies physics from a class.",
+        "D": "Rolling a 3 on the first die and rolling a 4 on the second die when two dice are tossed."
+      },
+      "correct_option": "A",
+      "answer": "Drawing a heart and drawing a spade from a single draw of a standard deck of cards.",
+      "explanation": "The two events cannot occur together, so they are mutually exclusive (P=0). Since each has probability 1/4, P(A)P(B)=1/16 ≠0, the events are not independent. Option B is not mutually exclusive (2 is even), C can overlap, and D involves different dice and is independent, not mutually exclusive.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A student attempts two multiple‑choice questions. The probability of answering the first correctly is 0.6 and the probability of answering the second correctly is 0.7. Assuming the two events are independent, what is the probability that the student answers both correctly?",
+      "options": {
+        "A": "0.42",
+        "B": "0.13",
+        "C": "0.70",
+        "D": "0.60"
+      },
+      "correct_option": "A",
+      "answer": "0.42",
+      "explanation": "For independent events, P(both)=P(first)*P(second)=0.6*0.7=0.42. The other options arise from adding probabilities or ignoring independence.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Two events A and B are said to be independent if",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)P(B)",
+        "C": "P(A∩B)=0",
+        "D": "P(A|B)=0"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)P(B)",
+      "explanation": "Independence is defined by the product rule: the probability that both occur equals the product of their individual probabilities. Option A is the addition rule for mutually exclusive events, C describes mutual exclusivity, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Which of the following is a correct method to test whether two events A and B are independent?",
+      "options": {
+        "A": "Check if P(A∩B)=P(A)+P(B)",
+        "B": "Check if P(A∩B)=P(A)P(B)",
+        "C": "Check if P(A|B)=0",
+        "D": "Check if P(A)=P(B)"
+      },
+      "correct_option": "B",
+      "answer": "Check if P(A∩B)=P(A)P(B)",
+      "explanation": "The product rule P(A∩B)=P(A)P(B) is the standard test for independence. Option A is the rule for mutually exclusive events, C would imply impossibility, and D is unrelated to independence.",
+      "difficulty": "easy"
+    }
+  ]
+}

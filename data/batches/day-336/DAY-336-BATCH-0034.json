@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0034",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "For two events A and B, P(A)=0.4, P(B)=0.5, and P(A∩B)=0.25. Which statement correctly describes the independence of A and B?",
+      "options": {
+        "A": "A and B are independent because P(A∩B)=P(A)P(B).",
+        "B": "A and B are independent because P(A∩B)=0.2.",
+        "C": "A and B are not independent because P(A∩B)≠P(A)P(B).",
+        "D": "A and B are not independent because P(A)+P(B)>1."
+      },
+      "correct_option": "C",
+      "answer": "A and B are not independent because P(A∩B)≠P(A)P(B).",
+      "explanation": "Independence requires P(A∩B)=P(A)P(B). Here P(A)P(B)=0.4×0.5=0.20, whereas P(A∩B)=0.25. Since the two values differ, the events are not independent. Option C states this correctly; the other options either give an incorrect reason or use unrelated criteria.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "A fair six‑sided die is rolled once. Let A be the event \"the outcome is even\" and B be the event \"the outcome is greater than 3\". Assuming A and B are independent, what is P(A∩B)?",
+      "options": {
+        "A": "1/6",
+        "B": "1/3",
+        "C": "1/4",
+        "D": "1/2"
+      },
+      "correct_option": "C",
+      "answer": "1/4",
+      "explanation": "P(A)=3/6=1/2 (even numbers 2,4,6). P(B)=3/6=1/2 (numbers 4,5,6). For independent events, P(A∩B)=P(A)P(B)=1/2×1/2=1/4. Option C matches this value; the other fractions are results of incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which statement correctly distinguishes independent events from mutually exclusive events?",
+      "options": {
+        "A": "Independent events cannot occur together, while mutually exclusive events can.",
+        "B": "For independent events, P(A∩B)=P(A)P(B); for mutually exclusive events, P(A∩B)=0.",
+        "C": "Mutually exclusive events satisfy P(A∩B)=P(A)P(B).",
+        "D": "Independent events always have probabilities that add up to 1."
+      },
+      "correct_option": "B",
+      "answer": "For independent events, P(A∩B)=P(A)P(B); for mutually exclusive events, P(A∩B)=0.",
+      "explanation": "Independence is defined by the product rule P(A∩B)=P(A)P(B). Mutually exclusive events cannot occur together, so their intersection probability is zero. Option B states both definitions accurately. Options A, C, and D contain false statements about the concepts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "From a bag containing 3 red, 2 blue and 5 green balls, two balls are drawn successively without replacement. Let A be the event that the first ball drawn is red and B be the event that the second ball drawn is red. Which statement is true?",
+      "options": {
+        "A": "A and B are independent because P(A∩B)=P(A)P(B).",
+        "B": "A and B are independent because P(A)=P(B).",
+        "C": "A and B are not independent because P(A∩B)≠P(A)P(B).",
+        "D": "A and B are mutually exclusive."
+      },
+      "correct_option": "C",
+      "answer": "A and B are not independent because P(A∩B)≠P(A)P(B).",
+      "explanation": "Total balls =10. P(A)=3/10. After a red ball is drawn, 2 reds remain out of 9, so P(B|A)=2/9. Hence P(A∩B)=3/10×2/9=1/15≈0.0667. Unconditionally, P(B)=3/10=0.3, so P(A)P(B)=0.09. Since 0.0667≠0.09, the events are not independent. Option C captures this correctly; the other options either misuse the independence condition or incorrectly label the events as mutually exclusive.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Two events A and B are said to be independent if:",
+      "options": {
+        "A": "P(A∩B)=0",
+        "B": "P(A∩B)=P(A)+P(B)",
+        "C": "P(A∩B)=P(A)P(B)",
+        "D": "P(A|B)=P(A)+P(B)"
+      },
+      "correct_option": "C",
+      "answer": "P(A∩B)=P(A)P(B)",
+      "explanation": "The definition of independence for two events is that the probability of their intersection equals the product of their individual probabilities. Option C states this definition precisely; the other options describe unrelated or incorrect relationships.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Which of the following is the correct method to test whether two events A and B are independent?",
+      "options": {
+        "A": "Verify that P(A∩B)=P(A)+P(B).",
+        "B": "Verify that P(A∩B)=P(A)P(B).",
+        "C": "Verify that P(A|B)=0.",
+        "D": "Verify that P(A)=P(B)."
+      },
+      "correct_option": "B",
+      "answer": "Verify that P(A∩B)=P(A)P(B).",
+      "explanation": "Testing independence involves checking the product rule: the probability of both events occurring together must equal the product of their separate probabilities. Option B describes this test. Options A, C, and D are unrelated to the definition of independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "If events A and B are independent, which expression correctly gives the probability that both A and B occur?",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)P(B)",
+        "C": "P(A∩B)=P(A|B)",
+        "D": "P(A∩B)=P(A)-P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)P(B)",
+      "explanation": "For independent events, the joint probability equals the product of the individual probabilities, i.e., P(A∩B)=P(A)P(B). Option B states this directly. The other options either add, subtract, or misuse conditional probability, which are not valid for independent events.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "In a single roll of a fair die, let event A be \"the outcome is an even number\" and event B be \"the outcome is a multiple of 3\". Which statement correctly describes the relationship between A and B?",
+      "options": {
+        "A": "A and B are mutually exclusive and independent.",
+        "B": "A and B are mutually exclusive but not independent.",
+        "C": "A and B are independent but not mutually exclusive.",
+        "D": "A and B are neither independent nor mutually exclusive."
+      },
+      "correct_option": "C",
+      "answer": "A and B are independent but not mutually exclusive.",
+      "explanation": "Even numbers: {2,4,6}; multiples of 3: {3,6}. Their intersection is {6}, so they are not mutually exclusive. P(A)=3/6=0.5, P(B)=2/6≈0.333, and P(A∩B)=1/6≈0.1667, which equals 0.5×0.333. Hence the product rule holds, indicating independence. Option C captures both facts correctly; the other options misstate either mutual exclusivity or independence.",
+      "difficulty": "easy"
+    }
+  ]
+}

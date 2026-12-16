@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Which of the following statements correctly defines independent events?",
+      "options": {
+        "A": "Two events are independent if the occurrence of one changes the probability of the other",
+        "B": "Two events are independent if they cannot occur together",
+        "C": "Two events are independent if the occurrence of one does not change the probability of the other",
+        "D": "Two events are independent if their probabilities are equal"
+      },
+      "correct_option": "C",
+      "answer": "Two events are independent if the occurrence of one does not change the probability of the other",
+      "explanation": "Independent events are those for which the occurrence of one event has no effect on the probability of the other. Hence the probability of the second event remains the same whether the first event occurs or not, which is expressed in option C. Options A and B describe dependent and mutually exclusive events respectively, and D is unrelated to independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "For events A and B, P(A)=0.4, P(B)=0.5 and P(A∩B)=0.2. Are A and B independent?",
+      "options": {
+        "A": "Yes, because P(A∩B)=P(A)·P(B)",
+        "B": "No, because P(A∩B)≠P(A)+P(B)",
+        "C": "Cannot be determined without more information",
+        "D": "They are mutually exclusive"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B)=P(A)·P(B)",
+      "explanation": "To test independence we check whether P(A∩B) equals P(A)×P(B). Here P(A)×P(B)=0.4×0.5=0.2, which matches the given P(A∩B). Therefore the events are independent. Option B uses the addition rule, which is irrelevant. Option C is unnecessary, and D is false because P(A∩B) is not zero.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which of the following statements correctly uses the formula for independent events?",
+      "options": {
+        "A": "For independent events, P(A∩B)=P(A)+P(B)",
+        "B": "For independent events, P(A∩B)=P(A)·P(B)",
+        "C": "For mutually exclusive events, P(A∩B)=P(A)·P(B)",
+        "D": "For any two events, P(A∩B)=P(A)·P(B)"
+      },
+      "correct_option": "B",
+      "answer": "For independent events, P(A∩B)=P(A)·P(B)",
+      "explanation": "The defining property of independent events is that the probability of both occurring equals the product of their individual probabilities, i.e., P(A∩B)=P(A)P(B). Option A confuses the addition rule, C incorrectly applies the product rule to mutually exclusive events (where P(A∩B)=0), and D is false because the product rule holds only for independent events.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which pair of events is mutually exclusive but not independent?",
+      "options": {
+        "A": "Getting a head on the first toss of a coin and a tail on the second toss",
+        "B": "Drawing a king and drawing a queen from a single draw without replacement",
+        "C": "Selecting a red card and then another red card from a deck with replacement",
+        "D": "Rolling a die and getting an even number and getting a number greater than 4"
+      },
+      "correct_option": "B",
+      "answer": "Drawing a king and drawing a queen from a single draw without replacement",
+      "explanation": "In a single draw without replacement, drawing a king and drawing a queen cannot both happen; they are mutually exclusive (P=0). Since both have positive individual probabilities, P(A)P(B)>0, so they are not independent. Option A describes independent tosses, C describes independent draws with replacement, and D describes events that can occur together, so they are neither mutually exclusive nor necessarily independent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red, 2 blue and 5 green balls. Two balls are drawn with replacement. What is the probability that both balls drawn are red?",
+      "options": {
+        "A": "0.09",
+        "B": "0.06",
+        "C": "0.12",
+        "D": "0.15"
+      },
+      "correct_option": "A",
+      "answer": "0.09",
+      "explanation": "With replacement, each draw is independent. Probability of red on one draw = 3/10 = 0.3. Probability both are red = 0.3 × 0.3 = 0.09. Option B corresponds to 0.3×0.2, C to 0.3×0.4, D to 0.3×0.5, none of which match the correct calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "In a large population, let event A be \"a person is left‑handed\" and event B be \"the person likes chocolate\". Which statement correctly expresses the independence of A and B?",
+      "options": {
+        "A": "P(likes chocolate | left‑handed)=P(likes chocolate)",
+        "B": "P(likes chocolate | left‑handed)>P(likes chocolate)",
+        "C": "P(likes chocolate | left‑handed)<P(likes chocolate)",
+        "D": "P(likes chocolate | left‑handed)=0"
+      },
+      "correct_option": "A",
+      "answer": "P(likes chocolate | left‑handed)=P(likes chocolate)",
+      "explanation": "Independence means that knowing event A has occurred does not change the probability of event B. Hence the conditional probability equals the unconditional probability, as stated in option A. Options B and C imply dependence, while D is unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "If for two events A and B we have P(A∩B)=0, does it imply that A and B are independent?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Cannot be determined without knowing P(A) and P(B)",
+        "D": "Only if P(A)=0 or P(B)=0"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "P(A∩B)=0 indicates the events are mutually exclusive. For independence we require P(A∩B)=P(A)P(B). Unless one of the events has probability zero, the product P(A)P(B) will be positive, contradicting P(A∩B)=0. Therefore the statement is false. Option D is a special case where independence could hold, but the general claim is false.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Given P(A)=0.3 and P(B)=0.6 and that A and B are independent, what is P(A∪B)?",
+      "options": {
+        "A": "0.72",
+        "B": "0.90",
+        "C": "0.50",
+        "D": "0.18"
+      },
+      "correct_option": "A",
+      "answer": "0.72",
+      "explanation": "For independent events, P(A∩B)=P(A)P(B)=0.3×0.6=0.18. Then P(A∪B)=P(A)+P(B)−P(A∩B)=0.3+0.6−0.18=0.72. Option B adds the probabilities, C subtracts too much, and D is just the intersection probability.",
+      "difficulty": "medium"
+    }
+  ]
+}
