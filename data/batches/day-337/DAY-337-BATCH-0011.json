@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "In a binomial experiment with 5 independent trials where the probability of success in each trial is 0.6, what is the probability of obtaining exactly 3 successes?",
+      "options": {
+        "A": "0.3456",
+        "B": "0.2592",
+        "C": "0.384",
+        "D": "0.432"
+      },
+      "correct_option": "A",
+      "answer": "0.3456",
+      "explanation": "The binomial probability formula is P(X=k)=C(n,k)p^k(1-p)^{n-k}. Here n=5, k=3, p=0.6. C(5,3)=10, p^3=0.216, (1-p)^2=0.16. Multiplying gives 10*0.216*0.16=0.3456. The other options result from incorrect arithmetic or omitting the combination factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "What is the mean (expected number of successes) of a binomial distribution with n = 8 trials and success probability p = 0.25 per trial?",
+      "options": {
+        "A": "2",
+        "B": "1.5",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "A",
+      "answer": "2",
+      "explanation": "For a binomial distribution, the mean μ = n·p. Substituting n=8 and p=0.25 gives μ = 8×0.25 = 2. The other choices use incorrect multiplications.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "A binomial random variable has parameters n = 10 and p = 0.3. What is its variance?",
+      "options": {
+        "A": "2.1",
+        "B": "2.7",
+        "C": "3.0",
+        "D": "1.5"
+      },
+      "correct_option": "A",
+      "answer": "2.1",
+      "explanation": "Variance of a binomial variable is σ² = n·p·(1-p). Here σ² = 10×0.3×0.7 = 2.1. Options B, C, D arise from using wrong formulas or arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A basketball player makes each free‑throw with probability 0.8. If she attempts 4 free‑throws, what is the probability she makes exactly 2 of them?",
+      "options": {
+        "A": "0.1536",
+        "B": "0.2048",
+        "C": "0.4096",
+        "D": "0.1024"
+      },
+      "correct_option": "A",
+      "answer": "0.1536",
+      "explanation": "Use the binomial formula with n=4, k=2, p=0.8. C(4,2)=6, p^2=0.64, (1-p)^2=0.04. Product: 6×0.64×0.04=0.1536. Other options miss the combination factor or use wrong powers.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is a binomial experiment?",
+      "options": {
+        "A": "Toss a fair coin 5 times and count the number of heads.",
+        "B": "Measure the time until the first success in a series of trials.",
+        "C": "Select a card from a deck without replacement and note if it is a heart.",
+        "D": "Roll a die repeatedly until a 6 appears and count the rolls."
+      },
+      "correct_option": "A",
+      "answer": "Toss a fair coin 5 times and count the number of heads.",
+      "explanation": "A binomial experiment requires a fixed number of independent identical trials, each with two outcomes (success/failure). Option A satisfies all conditions. B is a geometric setting, C lacks independence due to no replacement, D has a variable number of trials.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a quality‑control test, each item produced has a 5% chance of being defective. If a sample of 20 items is inspected, what are the values of n and p for the corresponding binomial model?",
+      "options": {
+        "A": "n = 20, p = 0.05",
+        "B": "n = 5, p = 0.20",
+        "C": "n = 20, p = 0.95",
+        "D": "n = 0.05, p = 20"
+      },
+      "correct_option": "A",
+      "answer": "n = 20, p = 0.05",
+      "explanation": "n represents the number of independent trials (items inspected) = 20. p is the probability of success (here, a defect) per trial = 0.05. The other options mix up the values or invert them.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "In a binomial experiment with n = 3 trials and success probability p = 0.5, a student forgets to include the combination factor and computes the probability of exactly 2 successes as (0.5)^2(0.5)^1 = 0.125. What is the correct probability?",
+      "options": {
+        "A": "0.375",
+        "B": "0.5",
+        "C": "0.25",
+        "D": "0.125"
+      },
+      "correct_option": "A",
+      "answer": "0.375",
+      "explanation": "The correct calculation uses the combination C(3,2)=3: P = 3×(0.5)^2×(0.5)=3×0.25×0.5=0.375. Option D reflects the student's mistake of omitting the combination. Options B and C are unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "The mean of a binomial distribution is known to be 6 and the probability of success in each trial is 0.3. What is the number of trials n?",
+      "options": {
+        "A": "20",
+        "B": "18",
+        "C": "15",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "20",
+      "explanation": "Mean μ = n·p. Solving for n gives n = μ/p = 6/0.3 = 20. The other options result from incorrect division or rounding errors.",
+      "difficulty": "medium"
+    }
+  ]
+}

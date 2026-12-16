@@ -1,0 +1,78 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following scenarios is NOT a binomial experiment?",
+      "options": {
+        "A": "Tossing a fair coin 5 times and counting the number of heads.",
+        "B": "Drawing a card from a standard deck, noting if it is a heart, replacing it, and repeating this 10 times.",
+        "C": "Rolling a die 8 times and counting the number of times a 6 appears.",
+        "D": "Selecting 4 students from a class without replacement and counting how many are girls."
+      },
+      "correct_option": "D",
+      "answer": "Selecting 4 students from a class without replacement and counting how many are girls.",
+      "explanation": "A binomial experiment requires a fixed number of independent trials, each with only two outcomes (success/failure) and a constant probability of success. Options A, B, and C satisfy these conditions. Option D involves sampling without replacement, so the trials are not independent and the probability of success changes after each selection; therefore it is NOT a binomial experiment.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial setting where the probability of success on each trial is 0.2 and the experiment consists of 12 independent trials, what are the correct values of the parameters n and p?",
+      "options": {
+        "A": "n = 12, p = 0.2",
+        "B": "n = 0.2, p = 12",
+        "C": "n = 12, p = 0.8",
+        "D": "n = 20, p = 0.12"
+      },
+      "correct_option": "A",
+      "answer": "n = 12, p = 0.2",
+      "explanation": "For a binomial distribution, n denotes the fixed number of trials and p denotes the constant probability of success in each trial. The problem states there are 12 trials (n = 12) and each trial has a success probability of 0.2 (p = 0.2). Hence option A is correct; the other options either swap the values or change them incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "Let X be a binomial random variable with parameters n = 5 and p = 0.4. Which statement about the probabilities is true?",
+      "options": {
+        "A": "P(X = 2) = P(X = 3)",
+        "B": "P(X = 2) > P(X = 3)",
+        "C": "P(X = 2) < P(X = 3)",
+        "D": "P(X = 2) + P(X = 3) = 0.5"
+      },
+      "correct_option": "B",
+      "answer": "P(X = 2) > P(X = 3)",
+      "explanation": "Compute the probabilities: P(X=2)=C(5,2)(0.4)^2(0.6)^3=10·0.16·0.216=0.3456. P(X=3)=C(5,3)(0.4)^3(0.6)^2=10·0.064·0.36=0.2304. Since 0.3456 > 0.2304, option B is correct. Option A is false because the probabilities are not equal. Option C is the opposite of the truth. Option D is false because the sum is 0.576, not 0.5.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A student attempts a multiple‑choice test with 20 questions. The probability of guessing any question correctly is 0.25. What is the expected (mean) number of correct answers?",
+      "options": {
+        "A": "4",
+        "B": "5",
+        "C": "6",
+        "D": "7"
+      },
+      "correct_option": "B",
+      "answer": "5",
+      "explanation": "For a binomial distribution, the mean μ = n p. Here n = 20 questions and p = 0.25 chance of a correct guess, so μ = 20 × 0.25 = 5. Therefore the expected number of correct answers is 5, which corresponds to option B. The other options result from incorrect multiplication or rounding.",
+      "difficulty": "hard"
+    }
+  ]
+}

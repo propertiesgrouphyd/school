@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "Let X ~ Bin(n1, p1) and Y ~ Bin(n2, p2). Which of the following statements about their variances is always true?",
+      "options": {
+        "A": "If n1 > n2 and p1 = p2, then Var(X) > Var(Y).",
+        "B": "If n1 = n2 and p1 > p2, then Var(X) > Var(Y).",
+        "C": "If p1 = 0.5 and p2 = 0.5, then Var(X) = Var(Y) regardless of n1 and n2.",
+        "D": "If n1 < n2 and p1 > p2, then Var(X) > Var(Y)."
+      },
+      "correct_option": "A",
+      "answer": "If n1 > n2 and p1 = p2, then Var(X) > Var(Y).",
+      "explanation": "The variance of a binomial variable is Var = n·p·(1‑p). When p is the same for both variables, the variance is directly proportional to n. Hence a larger number of trials (n1 > n2) gives a larger variance. Options B, C, and D are not universally true because the variance also depends on the factor (1‑p).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A multiple‑choice question has four options, only one of which is correct. If a student guesses on each of 5 independent questions, what is the probability that he gets at least 3 answers correct?",
+      "options": {
+        "A": "0.1035",
+        "B": "0.1250",
+        "C": "0.1500",
+        "D": "0.2000"
+      },
+      "correct_option": "A",
+      "answer": "0.1035",
+      "explanation": "Here n = 5, p = 1/4 = 0.25. P(X ≥ 3) = Σ_{k=3}^{5} C(5,k) (0.25)^k (0.75)^{5‑k}. Calculating: for k=3 → 0.08789, k=4 → 0.01465, k=5 → 0.00098. Sum ≈ 0.1035. The other options are larger than the correct probability.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is a binomial experiment?",
+      "options": {
+        "A": "Drawing a card from a deck, noting its suit, and not replacing it.",
+        "B": "Counting the number of heads obtained when a fair coin is tossed three times.",
+        "C": "Measuring the time until the first failure of a light bulb.",
+        "D": "Recording the number of cars that pass a checkpoint in one hour."
+      },
+      "correct_option": "B",
+      "answer": "Counting the number of heads obtained when a fair coin is tossed three times.",
+      "explanation": "A binomial experiment requires a fixed number of independent trials, each with two outcomes (success/failure) and constant success probability. Tossing a coin three times meets all criteria. Options A, C, and D do not satisfy the fixed‑trials, two‑outcome, or constant‑probability conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In the notation X ~ Bin(n, p) for a binomial random variable, what do the parameters n and p represent?",
+      "options": {
+        "A": "n is the number of trials and p is the probability of success in each trial.",
+        "B": "n is the number of successes and p is the probability of failure in each trial.",
+        "C": "n is the number of trials and p is the probability of failure in each trial.",
+        "D": "n is the number of failures and p is the probability of success in each trial."
+      },
+      "correct_option": "A",
+      "answer": "n is the number of trials and p is the probability of success in each trial.",
+      "explanation": "The binomial model is defined by a fixed number of independent trials (n) and a constant probability of success (p) for each trial. The other options mix up successes with failures or misidentify the parameters.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A biased die is rolled 4 times. The probability of obtaining a six on any single roll is 0.6. What is the probability of getting exactly two sixes?",
+      "options": {
+        "A": "0.3456",
+        "B": "0.2592",
+        "C": "0.4096",
+        "D": "0.2304"
+      },
+      "correct_option": "A",
+      "answer": "0.3456",
+      "explanation": "Here n = 4, p = 0.6, k = 2. Using the binomial formula: P = C(4,2)·(0.6)^2·(0.4)^2 = 6·0.36·0.16 = 0.3456. The other options arise from incorrect arithmetic or using the wrong power of p or (1‑p).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A basketball player makes a free throw with probability 0.70. If he attempts 10 free throws, what is the expected number of successful shots?",
+      "options": {
+        "A": "5",
+        "B": "6",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "C",
+      "answer": "7",
+      "explanation": "The mean (expected value) of a binomial variable is μ = n·p. Here n = 10 and p = 0.70, so μ = 10·0.70 = 7. The other numbers correspond to different values of p or n.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "For a binomial experiment with n = 12 trials and success probability p = 0.30, what is the variance of the number of successes?",
+      "options": {
+        "A": "2.52",
+        "B": "2.10",
+        "C": "3.00",
+        "D": "2.80"
+      },
+      "correct_option": "A",
+      "answer": "2.52",
+      "explanation": "Variance of a binomial variable is σ² = n·p·(1‑p). Substituting n = 12 and p = 0.30 gives σ² = 12·0.30·0.70 = 12·0.21 = 2.52. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A factory has a defect rate of 2% for its products. If a random sample of 50 items is inspected, what is the probability that at most one item is defective?",
+      "options": {
+        "A": "0.73",
+        "B": "0.55",
+        "C": "0.85",
+        "D": "0.65"
+      },
+      "correct_option": "A",
+      "answer": "0.73",
+      "explanation": "Let X ~ Bin(50, 0.02). P(X ≤ 1) = P(0) + P(1). P(0) = 0.98^50 ≈ 0.364. P(1) = 50·0.02·0.98^49 ≈ 1·0.371 = 0.371. Sum ≈ 0.735, rounded to 0.73. The other options are either too low or too high.",
+      "difficulty": "medium"
+    }
+  ]
+}
