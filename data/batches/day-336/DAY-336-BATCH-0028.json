@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-9",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which of the following statements correctly distinguishes independent events from mutually exclusive events?",
+      "options": {
+        "A": "Independent events cannot occur together, whereas mutually exclusive events can occur together.",
+        "B": "Independent events can occur together, whereas mutually exclusive events cannot occur together.",
+        "C": "Independent events are always equally likely, while mutually exclusive events have different probabilities.",
+        "D": "Independent events affect each other's probabilities, while mutually exclusive events do not."
+      },
+      "correct_option": "B",
+      "answer": "Independent events can occur together, whereas mutually exclusive events cannot occur together.",
+      "explanation": "Independent events have no influence on each other's probabilities, so both can happen simultaneously. Mutually exclusive events cannot happen at the same time; their intersection is empty. Option B states this correctly. Options A, C, and D contain incorrect statements about the nature of independence and mutual exclusivity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-10",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red, 2 blue, and 5 green balls. Two balls are drawn successively with replacement. What is the probability that both drawn balls are red?",
+      "options": {
+        "A": "9/100",
+        "B": "3/10",
+        "C": "6/100",
+        "D": "1/25"
+      },
+      "correct_option": "A",
+      "answer": "9/100",
+      "explanation": "Because the draws are with replacement, each draw is independent. Probability of red on a single draw = 3/(3+2+5) = 3/10. For two independent draws, multiply: (3/10) × (3/10) = 9/100. The other options either ignore independence or compute the probability incorrectly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-11",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "How are independent events defined in probability theory?",
+      "options": {
+        "A": "Two events are independent if the occurrence of one does not affect the probability of the other.",
+        "B": "Two events are independent if they cannot occur at the same time.",
+        "C": "Two events are independent if the probability of their union equals the sum of their probabilities.",
+        "D": "Two events are independent if P(A∩B)=0."
+      },
+      "correct_option": "A",
+      "answer": "Two events are independent if the occurrence of one does not affect the probability of the other.",
+      "explanation": "The definition of independence states that the occurrence of one event leaves the probability of the other unchanged, which leads to the formula P(A∩B)=P(A)·P(B). Options B, C, and D describe mutually exclusive events or unrelated properties.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-12",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Given P(A)=0.4, P(B)=0.5, and P(A∩B)=0.2, which statement is true regarding the relationship between events A and B?",
+      "options": {
+        "A": "A and B are independent because P(A∩B)=P(A)·P(B).",
+        "B": "A and B are mutually exclusive because P(A∩B)≠0.",
+        "C": "A and B are dependent because P(A∩B) is less than P(A).",
+        "D": "No conclusion can be drawn about independence."
+      },
+      "correct_option": "A",
+      "answer": "A and B are independent because P(A∩B)=P(A)·P(B).",
+      "explanation": "For independence we require P(A∩B)=P(A)·P(B). Here P(A)·P(B)=0.4×0.5=0.2, which equals the given P(A∩B). Hence A and B are independent. Option B confuses independence with mutual exclusivity, and C and D are incorrect interpretations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-13",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which of the following equations correctly represents the probability of the intersection of two independent events A and B?",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)·P(B)",
+        "C": "P(A∩B)=P(A)−P(B)",
+        "D": "P(A∩B)=P(A)/P(B)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)·P(B)",
+      "explanation": "For independent events, the probability that both occur equals the product of their individual probabilities, i.e., P(A∩B)=P(A)·P(B). Options A, C, and D are formulas for other concepts (union, difference, conditional probability) and do not apply to independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-14",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which pair of events is independent but not mutually exclusive?",
+      "options": {
+        "A": "Getting a head on a coin toss and getting a tail on the same toss.",
+        "B": "Rolling a die and getting an even number on the same die.",
+        "C": "Drawing a heart from a deck of cards and drawing a spade from the same deck without replacement.",
+        "D": "Getting a head on a coin toss and rolling an even number on a die."
+      },
+      "correct_option": "D",
+      "answer": "Getting a head on a coin toss and rolling an even number on a die.",
+      "explanation": "The outcome of a coin toss does not affect the outcome of a die roll, so the events are independent. Both can occur together (head and even number), so they are not mutually exclusive. Option A describes mutually exclusive outcomes of the same experiment. Option B refers to a single die roll, not two separate events. Option C involves drawing without replacement, making the events dependent.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-15",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A fair six‑sided die is rolled and a card is drawn from a standard 52‑card deck (with replacement). What is the probability that the die shows 5 and the card drawn is a king?",
+      "options": {
+        "A": "1/78",
+        "B": "1/13",
+        "C": "1/12",
+        "D": "1/312"
+      },
+      "correct_option": "A",
+      "answer": "1/78",
+      "explanation": "The two experiments are independent. Probability die shows 5 = 1/6. Probability of drawing a king = 4/52 = 1/13. Multiply: (1/6) × (1/13) = 1/78. Options B, C, and D result from incorrect multiplication or omission of independence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-16",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "In a scenario where a student answers two different multiple‑choice questions, each with four options, and the correctness of one question does not influence the other, which statement best defines the relationship between the two events?",
+      "options": {
+        "A": "The events are independent because the outcome of one does not change the probability of the other.",
+        "B": "The events are mutually exclusive because both cannot be correct simultaneously.",
+        "C": "The events are dependent because the student’s overall performance affects each answer.",
+        "D": "The events are identical because they have the same probability of being correct."
+      },
+      "correct_option": "A",
+      "answer": "The events are independent because the outcome of one does not change the probability of the other.",
+      "explanation": "Independence means the occurrence (or correctness) of one event does not affect the probability of the other. Here the two questions are separate, so the events are independent. Option B confuses independence with mutual exclusivity, C incorrectly labels them dependent, and D misinterprets identical events.",
+      "difficulty": "medium"
+    }
+  ]
+}

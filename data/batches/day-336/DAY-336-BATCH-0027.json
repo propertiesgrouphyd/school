@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-1",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Which of the following best defines independent events?",
+      "options": {
+        "A": "Two events are independent if the occurrence of one changes the probability of the other.",
+        "B": "Two events are independent if the occurrence of one does not affect the probability of the other.",
+        "C": "Two events are independent if they cannot occur together.",
+        "D": "Two events are independent if their probabilities are equal."
+      },
+      "correct_option": "B",
+      "answer": "Two events are independent if the occurrence of one does not affect the probability of the other.",
+      "explanation": "Independence means that knowing that one event has occurred gives no information about the likelihood of the other; therefore the probability of the second event remains unchanged. Option B states this definition correctly. Options A, C, and D describe other concepts (dependence, mutual exclusivity, and equal probabilities) which are not the definition of independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-2",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "If P(A)=0.4, P(B)=0.5 and P(A∩B)=0.2, are events A and B independent?",
+      "options": {
+        "A": "Yes, because P(A∩B)=P(A)·P(B).",
+        "B": "No, because P(A∩B)≠P(A)+P(B).",
+        "C": "Cannot be determined without P(A∪B).",
+        "D": "Only if P(A∪B)=0.7."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B)=P(A)·P(B).",
+      "explanation": "For independence we require P(A∩B)=P(A)P(B). Here 0.4×0.5=0.20, which equals the given P(A∩B). Hence the events are independent. Options B, C, and D refer to unrelated conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-3",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which equation correctly represents the condition for independence of two events A and B?",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)·P(B)",
+        "C": "P(A∩B)=P(A)-P(B)",
+        "D": "P(A∩B)=\\frac{|A∩B|}{|S|}"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)·P(B)",
+      "explanation": "Independence is characterized by the multiplicative rule P(A∩B)=P(A)P(B). Option B states this rule. Option A is the addition rule for mutually exclusive events, C is incorrect algebra, and D is the general definition of probability, not a condition for independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-4",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which of the following statements is true?",
+      "options": {
+        "A": "If two events are mutually exclusive, they are always independent.",
+        "B": "If two events are independent, they cannot be mutually exclusive unless one of them has probability zero.",
+        "C": "Independent events must have equal probabilities.",
+        "D": "Mutually exclusive events satisfy P(A∩B)=P(A)·P(B)."
+      },
+      "correct_option": "B",
+      "answer": "If two events are independent, they cannot be mutually exclusive unless one of them has probability zero.",
+      "explanation": "For independent events, P(A∩B)=P(A)P(B). If they were mutually exclusive, P(A∩B)=0, which would force P(A)P(B)=0, meaning at least one event has probability zero. Hence statement B is correct. Statements A and D confuse the two concepts, and C is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-5",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red and 2 blue balls. Two balls are drawn with replacement. What is the probability that both drawn balls are red, and are the two draws independent?",
+      "options": {
+        "A": "3/25, and the draws are independent.",
+        "B": "9/25, and the draws are independent.",
+        "C": "9/25, but the draws are not independent.",
+        "D": "3/25, but the draws are not independent."
+      },
+      "correct_option": "B",
+      "answer": "9/25, and the draws are independent.",
+      "explanation": "Probability of red on a single draw = 3/5. With replacement, the second draw has the same composition, so the draws are independent. Hence P(both red)= (3/5)*(3/5)=9/25. Option B states the correct probability and correctly identifies independence. Options A and D use the wrong probability, and C incorrectly claims dependence.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-6",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "A fair die is rolled twice. Let A be the event ‘the first roll shows an even number’ and B be the event ‘the second roll shows a multiple of 3’. Are events A and B independent?",
+      "options": {
+        "A": "Yes, because the outcome of the first roll does not affect the outcome of the second roll.",
+        "B": "No, because the two events involve the same die.",
+        "C": "Yes, but only if the die is biased toward even numbers.",
+        "D": "No, because the events share the number 6."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because the outcome of the first roll does not affect the outcome of the second roll.",
+      "explanation": "Successive rolls of a fair die are independent experiments; the result of the first roll gives no information about the second. Therefore events A and B are independent. Options B, C, and D incorrectly suggest a dependence that does not exist.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-336-7",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Statement: If P(A∩B)=0, then events A and B are independent. Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "True only when P(A)=0",
+        "D": "Cannot be determined without additional information"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "P(A∩B)=0 indicates that A and B are mutually exclusive, not independent. For independence we need P(A∩B)=P(A)P(B). Unless one of the events has probability zero, the product P(A)P(B) would be positive, contradicting P(A∩B)=0. Hence the statement is false. Option B is correct; the other options misinterpret the relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-336-8",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Given P(A)=0.6 and P(B|A)=0.6, what is the value of P(A∩B)?",
+      "options": {
+        "A": "0.36",
+        "B": "0.6",
+        "C": "0.12",
+        "D": "0.0"
+      },
+      "correct_option": "A",
+      "answer": "0.36",
+      "explanation": "By definition, P(A∩B)=P(A)·P(B|A). Substituting the given values: 0.6 × 0.6 = 0.36. Option A is correct. Option B ignores the conditional probability, C would correspond to P(A)·(1‑P(B|A)), and D is unrelated.",
+      "difficulty": "medium"
+    }
+  ]
+}

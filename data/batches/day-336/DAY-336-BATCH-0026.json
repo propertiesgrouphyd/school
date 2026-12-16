@@ -1,0 +1,78 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "State multiplication theorem",
+      "question": "Which of the following statements correctly states the multiplication theorem for two events A and B?",
+      "options": {
+        "A": "P(A\\u2229B)=P(A)+P(B)",
+        "B": "P(A\\u2229B)=P(A)\\u00b7P(B)",
+        "C": "P(A\\u2229B)=P(A|B)\\u00b7P(B)",
+        "D": "P(A\\u2229B)=P(A|B)+P(B)"
+      },
+      "correct_option": "C",
+      "answer": "P(A\\u2229B)=P(A|B)\\u00b7P(B)",
+      "explanation": "The multiplication theorem expresses the joint probability as the product of a conditional probability and the probability of the conditioning event: P(A\\u2229B)=P(A|B)P(B)=P(B|A)P(A). Option C states this correctly. Option B is a special case that holds only when A and B are independent, not the general theorem. Options A and D are incorrect formulations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Calculate joint probabilities",
+      "question": "A box contains 3 red, 2 blue, and 5 green balls. Two balls are drawn successively without replacement. What is the probability that both drawn balls are red?",
+      "options": {
+        "A": "\\u2153",
+        "B": "\\u2155",
+        "C": "\\u215b",
+        "D": "\\u2156"
+      },
+      "correct_option": "B",
+      "answer": "\\u2155",
+      "explanation": "First draw: P(red)=3/10. After removing one red, remaining reds=2, total balls=9, so P(red on second draw|first red)=2/9. Joint probability = (3/10)*(2/9)=6/90=1/15, which is \\u2155. Option B is correct; the other fractions correspond to different calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to dependent events",
+      "question": "Consider two events A and B that are dependent. Which statement correctly describes the possible relationship between P(A\\u2229B) and the product P(A)P(B)?",
+      "options": {
+        "A": "P(A\\u2229B)=P(A)P(B) for all dependent events",
+        "B": "If the dependence is positive, then P(A\\u2229B)>P(A)P(B)",
+        "C": "If the dependence is negative, then P(A\\u2229B)<P(A)P(B)",
+        "D": "Both B and C can occur depending on the nature of the dependence"
+      },
+      "correct_option": "D",
+      "answer": "Both B and C can occur depending on the nature of the dependence",
+      "explanation": "When events are dependent, the joint probability may be larger or smaller than the product of their individual probabilities. Positive dependence (events tend to occur together) makes P(A\\u2229B) greater than P(A)P(B); negative dependence makes it smaller. Hence both B and C are possible, making D the correct choice. Option A is false because equality holds only for independent events.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01443",
+      "learning_point": "Apply theorem to independent events",
+      "question": "Two fair dice are rolled. Let A be the event that the sum of the dice is 7, and let B be the event that the first die shows a 4. Assuming independence, what is P(A\\u2229B)?",
+      "options": {
+        "A": "\\u215b",
+        "B": "\\u2153",
+        "C": "\\u2154",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "\\u215b",
+      "explanation": "P(A)=6/36=1/6 (six combinations give sum 7). P(B)=1/6 (first die is 4). Since the events are independent, P(A\\u2229B)=P(A)P(B)=(1/6)*(1/6)=1/36, which is \\u215b. Option A is correct. The other options represent different probabilities: 1/3, 1/4, and impossibility, none of which match the calculation.",
+      "difficulty": "hard"
+    }
+  ]
+}

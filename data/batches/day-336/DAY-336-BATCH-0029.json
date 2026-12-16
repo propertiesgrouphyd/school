@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-336-17",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "Given P(A)=0.4, P(B)=0.5 and P(A∩B)=0.2, are events A and B independent?",
+      "options": {
+        "A": "Yes, because 0.4 × 0.5 = 0.2",
+        "B": "No, because the probabilities do not add up to 1",
+        "C": "Cannot be determined without more information",
+        "D": "They are mutually exclusive"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because 0.4 × 0.5 = 0.2",
+      "explanation": "Two events are independent when P(A∩B)=P(A)P(B). Here 0.4 × 0.5 = 0.20, which equals the given P(A∩B). Hence the events are independent. Option B confuses independence with the complement rule, C is unnecessary, and D is false because P(A∩B) is not zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-336-18",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Two dice are rolled. Let A be the event that the sum of the dice is 7 and B be the event that the first die shows 4. Are A and B independent?",
+      "options": {
+        "A": "Yes, because P(A∩B)=P(A)P(B)",
+        "B": "No, because the events influence each other",
+        "C": "Insufficient information to decide",
+        "D": "They are mutually exclusive"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because P(A∩B)=P(A)P(B)",
+      "explanation": "P(A)=6/36=1/6 (six ways to get sum 7). P(B)=1/6 (first die is 4). The only outcome satisfying both is (4,3), so P(A∩B)=1/36. Since (1/6)*(1/6)=1/36, the equality holds, confirming independence. Options B and D are incorrect because the events do not affect each other, and C is unnecessary.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-19",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "Which statement is always true for two mutually exclusive events?",
+      "options": {
+        "A": "They can also be independent",
+        "B": "Their intersection probability is zero",
+        "C": "Occurrence of one increases the probability of the other",
+        "D": "Their probabilities must add up to 1"
+      },
+      "correct_option": "B",
+      "answer": "Their intersection probability is zero",
+      "explanation": "Mutually exclusive events cannot occur together, so P(A∩B)=0, which is statement B. Statement A is false except when one event has probability zero. Statement C is opposite of the definition. Statement D is only true when the events are also exhaustive, which is not required for mutual exclusivity.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-20",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Solve independence problems",
+      "question": "A bag contains 3 red, 2 blue and 5 green balls. Two balls are drawn successively without replacement. What is the probability that the first ball is red and the second ball is blue, and are these two events independent?",
+      "options": {
+        "A": "1/15, independent",
+        "B": "1/15, not independent",
+        "C": "2/15, independent",
+        "D": "2/15, not independent"
+      },
+      "correct_option": "B",
+      "answer": "1/15, not independent",
+      "explanation": "P(first red)=3/10. After removing a red ball, 9 balls remain with 2 blue, so P(second blue|first red)=2/9. Joint probability = (3/10)*(2/9)=6/90=1/15. Because the draws are without replacement, the second event depends on the first, so they are not independent. Option A incorrectly claims independence, while C and D use the wrong probability.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-21",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Define independent events",
+      "question": "Two events A and B are independent if and only if:",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)P(B)",
+        "C": "P(A∪B)=P(A)+P(B)",
+        "D": "P(A|B)=0"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)P(B)",
+      "explanation": "The defining condition for independence is that the probability of both occurring equals the product of their individual probabilities. Option A is the addition rule for mutually exclusive events, C is the addition rule for any two events, and D describes mutually exclusive events, not independence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-22",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Test independence",
+      "question": "If P(A)=0.3, P(B)=0.5 and P(A∩B)=0.15, are A and B independent?",
+      "options": {
+        "A": "Yes, because 0.3 × 0.5 = 0.15",
+        "B": "No, because the product is different",
+        "C": "Cannot be decided without P(A|B)",
+        "D": "They are mutually exclusive"
+      },
+      "correct_option": "A",
+      "answer": "Yes, because 0.3 × 0.5 = 0.15",
+      "explanation": "Independence requires P(A∩B)=P(A)P(B). Here 0.3 × 0.5 = 0.15, which matches the given joint probability, so the events are independent. Option B contradicts the calculation, C is unnecessary, and D is false because the joint probability is not zero.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-23",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Use P(A∩B)=P(A)P(B)",
+      "question": "Which expression correctly states the condition for two events A and B to be independent?",
+      "options": {
+        "A": "P(A∩B)=P(A)+P(B)",
+        "B": "P(A∩B)=P(A)P(B)",
+        "C": "P(A∪B)=P(A)P(B)",
+        "D": "P(A|B)=P(A)"
+      },
+      "correct_option": "B",
+      "answer": "P(A∩B)=P(A)P(B)",
+      "explanation": "The product rule P(A∩B)=P(A)P(B) is the hallmark of independence. Option A is the addition rule for mutually exclusive events, C is not a standard probability identity, and D is another way to express independence but the question asks for the product form.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-24",
+      "learning_unit_id": "LU-01444",
+      "learning_point": "Distinguish independent and mutually exclusive events",
+      "question": "From a standard deck of 52 cards, let X be the event \"draw an ace\" and Y be the event \"draw a king\" in a single draw. Which description is correct?",
+      "options": {
+        "A": "X and Y are independent",
+        "B": "X and Y are mutually exclusive",
+        "C": "X and Y are both independent and mutually exclusive",
+        "D": "X and Y are neither independent nor mutually exclusive"
+      },
+      "correct_option": "B",
+      "answer": "X and Y are mutually exclusive",
+      "explanation": "An ace and a king cannot be drawn simultaneously in one draw, so the events are mutually exclusive (P(X∩Y)=0). They are not independent because P(X)P(Y)= (4/52)*(4/52) > 0, which does not equal P(X∩Y). Hence option B is correct; A and C are false, and D is false because they are mutually exclusive.",
+      "difficulty": "easy"
+    }
+  ]
+}
