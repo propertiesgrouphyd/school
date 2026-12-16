@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0006",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-337-41",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "A binomial random variable X has parameters n = 10 and probability of success p = 0.3. What is the variance of X?",
+      "options": {
+        "A": "2.1",
+        "B": "3.0",
+        "C": "2.7",
+        "D": "1.5"
+      },
+      "correct_option": "A",
+      "answer": "2.1",
+      "explanation": "For a binomial distribution, variance = n p (1 − p). Here n = 10, p = 0.3, so variance = 10 × 0.3 × 0.7 = 2.1. The other options use incorrect calculations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-337-42",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A student guesses on a 5‑question multiple‑choice quiz where each question has 4 options. The probability of guessing a question correctly is 0.25. What is the probability that the student gets exactly 2 questions correct?",
+      "options": {
+        "A": "0.2637",
+        "B": "0.3125",
+        "C": "0.1875",
+        "D": "0.5000"
+      },
+      "correct_option": "A",
+      "answer": "0.2637",
+      "explanation": "The situation follows a binomial distribution with n = 5, p = 0.25. P(X = 2) = C(5,2)(0.25)^2(0.75)^3 = 10 × 0.0625 × 0.421875 ≈ 0.2637. The other numbers arise from different values of k or incorrect formulas.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-337-43",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is NOT a binomial experiment?",
+      "options": {
+        "A": "Flipping a fair coin 8 times and counting heads",
+        "B": "Drawing a card from a deck with replacement and counting aces",
+        "C": "Rolling a die 6 times and counting the number of times a 3 appears",
+        "D": "Measuring the time until the first success in a series of trials"
+      },
+      "correct_option": "D",
+      "answer": "Measuring the time until the first success in a series of trials",
+      "explanation": "A binomial experiment counts the number of successes in a fixed number of independent trials. Options A, B, and C satisfy this. Option D counts trials until the first success, which follows a geometric distribution, not binomial.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-337-44",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial distribution, what do the parameters n and p represent?",
+      "options": {
+        "A": "n is the number of trials, p is the probability of success in each trial",
+        "B": "n is the number of successes, p is the probability of failure",
+        "C": "n is the number of possible outcomes, p is the proportion of favorable outcomes",
+        "D": "n is the sample size, p is the population proportion"
+      },
+      "correct_option": "A",
+      "answer": "n is the number of trials, p is the probability of success in each trial",
+      "explanation": "In a binomial setting, n denotes how many independent identical trials are performed, and p denotes the constant probability of obtaining a success on any single trial. The other options mix up the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-337-45",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A factory produces items, and each item is defective with probability 0.1 independently. If a batch contains 12 items, what is the probability that at most one item is defective?",
+      "options": {
+        "A": "0.659",
+        "B": "0.735",
+        "C": "0.521",
+        "D": "0.842"
+      },
+      "correct_option": "A",
+      "answer": "0.659",
+      "explanation": "Let X ~ Binomial(12, 0.1). P(X ≤ 1) = P(X = 0) + P(X = 1) = (0.9)^12 + 12·0.1·(0.9)^11 ≈ 0.2824 + 0.3766 = 0.659. The other options result from rounding errors or omitting one term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-337-46",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A fair coin is tossed 8 times. Let X be the number of heads obtained. What is the expected value (mean) of X?",
+      "options": {
+        "A": "4",
+        "B": "3",
+        "C": "5",
+        "D": "6"
+      },
+      "correct_option": "A",
+      "answer": "4",
+      "explanation": "For a binomial variable, mean = n p. Here n = 8, p = 0.5, so mean = 8 × 0.5 = 4. The other numbers correspond to incorrect n or p values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-337-47",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "A student claims that for a binomial random variable with parameters n = 15 and p = 0.4, the variance is given by np = 6. What is the correct variance?",
+      "options": {
+        "A": "6",
+        "B": "3.6",
+        "C": "9.0",
+        "D": "5.4"
+      },
+      "correct_option": "B",
+      "answer": "3.6",
+      "explanation": "The correct formula is variance = n p (1 − p). Substituting n = 15, p = 0.4 gives 15 × 0.4 × 0.6 = 3.6. The student's answer omitted the factor (1 − p). Options C and D are results of using wrong multipliers.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-337-48",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "In a quality‑control test, each product is inspected and has a 0.05 probability of being defective. If 20 products are inspected, what is the probability that exactly 2 are defective? Choose the correct expression.",
+      "options": {
+        "A": "C(20,2)(0.05)^2(0.95)^18",
+        "B": "C(20,2)(0.05)^2",
+        "C": "(0.05)^2(0.95)^18",
+        "D": "C(20,2)(0.95)^2(0.05)^18"
+      },
+      "correct_option": "A",
+      "answer": "C(20,2)(0.05)^2(0.95)^18",
+      "explanation": "The scenario follows a binomial distribution with n = 20, p = 0.05. The probability of exactly k = 2 successes is given by C(n,k) p^k (1‑p)^{n‑k}. Option A matches this formula. Options B and C miss the combination factor, and D swaps the powers of p and (1‑p).",
+      "difficulty": "medium"
+    }
+  ]
+}

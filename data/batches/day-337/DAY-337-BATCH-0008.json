@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0008",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A fair coin is tossed 5 times. What is the probability of obtaining exactly 3 heads?",
+      "options": {
+        "A": "0.125",
+        "B": "0.3125",
+        "C": "0.5",
+        "D": "0.1875"
+      },
+      "correct_option": "B",
+      "answer": "0.3125",
+      "explanation": "The number of ways to choose 3 heads out of 5 tosses is C(5,3)=10. Each specific sequence has probability (0.5)^3(0.5)^2 = (0.5)^5 = 1/32. Hence P = 10 × 1/32 = 10/32 = 5/16 = 0.3125. Option A (0.125) is a common mistake where the student forgets the combination factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "For a binomial random variable with n = 12 trials and probability of success p = 0.3, what is the expected number of successes?",
+      "options": {
+        "A": "3.6",
+        "B": "2.4",
+        "C": "4.2",
+        "D": "3.0"
+      },
+      "correct_option": "A",
+      "answer": "3.6",
+      "explanation": "The mean (expected value) of a binomial distribution is μ = n p. Here μ = 12 × 0.3 = 3.6. The other options arise from using incorrect formulas or rounding errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "Let X ~ Binomial(n = 10, p = 0.2) and Y ~ Binomial(n = 8, p = 0.5). Which statement is true about their variances?",
+      "options": {
+        "A": "Variance of X is greater than variance of Y",
+        "B": "Variance of Y is greater than variance of X",
+        "C": "Both variances are equal",
+        "D": "The variances cannot be compared without more information"
+      },
+      "correct_option": "B",
+      "answer": "Variance of Y is greater than variance of X",
+      "explanation": "Variance of a binomial variable is σ² = n p (1‑p). For X: 10×0.2×0.8 = 1.6. For Y: 8×0.5×0.5 = 2.0. Since 2.0 > 1.6, Y has the larger variance. Options A and C are therefore incorrect, and D is unnecessary because the formula gives a direct comparison.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A multiple‑choice question has four options, only one of which is correct. If a student guesses on each of 6 independent questions, what is the probability that she gets at least 4 questions correct?",
+      "options": {
+        "A": "0.0376",
+        "B": "0.1250",
+        "C": "0.2500",
+        "D": "0.5000"
+      },
+      "correct_option": "A",
+      "answer": "0.0376",
+      "explanation": "Here n = 6, p = 0.25. We need P(X ≥ 4) = Σ_{k=4}^{6} C(6,k) p^k (1‑p)^{6‑k}. Calculations: P(4)=15·0.25^4·0.75^2≈0.03296, P(5)=6·0.25^5·0.75≈0.00439, P(6)=0.25^6≈0.00024. Sum ≈0.0376. The other options are common approximations or unrelated probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is a binomial experiment?",
+      "options": {
+        "A": "Drawing a card from a deck without replacement",
+        "B": "Counting the number of heads in 8 tosses of a fair coin",
+        "C": "Measuring the time until the first success in a series of trials",
+        "D": "Counting the number of cars that pass a checkpoint in one hour"
+      },
+      "correct_option": "B",
+      "answer": "Counting the number of heads in 8 tosses of a fair coin",
+      "explanation": "A binomial experiment requires a fixed number of independent trials, each with two outcomes (success/failure) and constant success probability. Option B satisfies all three conditions. Option A lacks constant probability because of no replacement, C is a geometric experiment, and D does not have a fixed number of trials.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial distribution, what does the parameter p represent?",
+      "options": {
+        "A": "The total number of trials",
+        "B": "The probability of success on each trial",
+        "C": "The expected number of successes",
+        "D": "The variance of the distribution"
+      },
+      "correct_option": "B",
+      "answer": "The probability of success on each trial",
+      "explanation": "Parameter p is the constant probability of obtaining a success in any single trial. Parameter n denotes the number of trials. Expected value and variance are derived from n and p, not equal to them.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "Which formula correctly gives the probability of obtaining exactly k successes in n independent Bernoulli trials with success probability p?",
+      "options": {
+        "A": "C(n, k)·p^k·(1‑p)^{n‑k}",
+        "B": "p^k·(1‑p)^{n‑k}",
+        "C": "C(n, k)·p^{n‑k}·(1‑p)^k",
+        "D": "C(n, k)·p^{k‑1}·(1‑p)^{n‑k+1}"
+      },
+      "correct_option": "A",
+      "answer": "C(n, k)·p^k·(1‑p)^{n‑k}",
+      "explanation": "The binomial probability mass function is P(X = k) = C(n, k) p^k (1‑p)^{n‑k}. Option B omits the combination factor, C swaps the exponents, and D uses incorrect exponents, leading to wrong probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A binomial experiment consists of 15 independent trials, each with a success probability of 0.4. What is the expected number of successes?",
+      "options": {
+        "A": "6",
+        "B": "5",
+        "C": "7",
+        "D": "8"
+      },
+      "correct_option": "A",
+      "answer": "6",
+      "explanation": "Mean μ = n p = 15 × 0.4 = 6. The other options arise from mis‑multiplying or rounding incorrectly.",
+      "difficulty": "easy"
+    }
+  ]
+}

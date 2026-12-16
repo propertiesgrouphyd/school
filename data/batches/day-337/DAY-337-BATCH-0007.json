@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following is NOT a binomial experiment?",
+      "options": {
+        "A": "A fair die is rolled 10 times and the number of times a six appears is recorded.",
+        "B": "A card is drawn from a standard deck, its suit noted, the card is replaced, and the process is repeated 5 times.",
+        "C": "A student answers 8 multiple‑choice questions, each with four options, and the number of correct answers is counted.",
+        "D": "A basketball player shoots until he makes 3 baskets, and the total number of shots taken is recorded."
+      },
+      "correct_option": "D",
+      "answer": "A basketball player shoots until he makes 3 baskets, and the total number of shots taken is recorded.",
+      "explanation": "A binomial experiment requires a fixed number of independent trials, each with only two outcomes and a constant probability of success. Options A, B and C satisfy these conditions. Option D does not have a fixed number of trials because shooting continues until 3 successes occur, so it is not a binomial experiment.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial experiment, the probability of obtaining exactly 2 successes in 5 trials is 0.2048. What are the values of the parameters n and p?",
+      "options": {
+        "A": "n = 5, p = 0.2",
+        "B": "n = 5, p = 0.4",
+        "C": "n = 6, p = 0.2",
+        "D": "n = 5, p = 0.1"
+      },
+      "correct_option": "A",
+      "answer": "n = 5, p = 0.2",
+      "explanation": "For a binomial distribution P(X=2)=C(5,2)p^2(1-p)^3=10p^2(1-p)^3. Setting this equal to 0.2048 and testing p=0.2 gives 10(0.04)(0.8)^3=10*0.04*0.512=0.2048, which matches. Hence n=5 and p=0.2. The other options do not satisfy the given probability.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A binomial experiment has n = 4 trials and probability of success p = 0.5. What is the probability of obtaining exactly 3 successes?",
+      "options": {
+        "A": "0.125",
+        "B": "0.25",
+        "C": "0.5",
+        "D": "0.75"
+      },
+      "correct_option": "B",
+      "answer": "0.25",
+      "explanation": "P(X=3)=C(4,3)p^3(1-p)^{1}=4*(0.5)^3*(0.5)=4*0.125*0.5=0.25. Option B is correct; the other values result from incorrect combinations of the formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "For a binomial random variable with parameters n and p, what is the mean (expected value)?",
+      "options": {
+        "A": "n + p",
+        "B": "n p",
+        "C": "n (1 – p)",
+        "D": "p / n"
+      },
+      "correct_option": "B",
+      "answer": "n p",
+      "explanation": "The expected value of a binomial variable X~Bin(n,p) is E[X]=np. This follows from summing the expectations of the n independent Bernoulli trials. The other expressions are not the correct formula for the mean.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "The variance of a binomial random variable X with parameters n and p is given by:",
+      "options": {
+        "A": "n p",
+        "B": "n p (1 – p)",
+        "C": "n (1 – p)",
+        "D": "p (1 – p)"
+      },
+      "correct_option": "B",
+      "answer": "n p (1 – p)",
+      "explanation": "For X~Bin(n,p), Var(X)=np(1-p). This measures the spread of the distribution. Option B states the correct formula; the other options omit either n or (1-p).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "Each item produced by a factory is defective with probability 0.02. In a random sample of 50 items, what is the probability that at most one item is defective?",
+      "options": {
+        "A": "0.364",
+        "B": "0.735",
+        "C": "0.950",
+        "D": "0.120"
+      },
+      "correct_option": "B",
+      "answer": "0.735",
+      "explanation": "Let X~Bin(50,0.02). P(X≤1)=P(X=0)+P(X=1). P(X=0)=0.98^{50}≈0.364. P(X=1)=C(50,1)·0.02·0.98^{49}=50·0.02·0.98^{49}≈0.371. Sum≈0.735. Hence option B is correct; the other numbers correspond to individual terms or unrelated probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "A student attempts 6 true/false questions, guessing each answer randomly. The number of correct answers is recorded. Is this situation a binomial experiment?",
+      "options": {
+        "A": "Yes, because it satisfies all conditions of a binomial experiment.",
+        "B": "No, because the trials are not independent.",
+        "C": "No, because there are more than two possible outcomes per trial.",
+        "D": "No, because the number of trials is not fixed."
+      },
+      "correct_option": "A",
+      "answer": "Yes, because it satisfies all conditions of a binomial experiment.",
+      "explanation": "The experiment has a fixed number of trials (6), each trial has two outcomes (correct/incorrect), the probability of success (0.5) is constant, and trials are independent. Therefore it meets all criteria for a binomial experiment. Options B‑D describe violations that do not occur here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "A quality inspector examines 20 products selected at random from a production line. Each product is either acceptable (success) or defective (failure). The probability that a product is acceptable is 0.95. What are the values of n and p for the corresponding binomial model?",
+      "options": {
+        "A": "n = 20, p = 0.95",
+        "B": "n = 20, p = 0.05",
+        "C": "n = 0.95, p = 20",
+        "D": "n = 25, p = 0.95"
+      },
+      "correct_option": "A",
+      "answer": "n = 20, p = 0.95",
+      "explanation": "The number of trials is the number of inspected items, n = 20. Success is an acceptable product, whose probability is p = 0.95. Hence option A correctly identifies the parameters. Option B uses the failure probability, and C and D are nonsensical for a binomial setting.",
+      "difficulty": "medium"
+    }
+  ]
+}

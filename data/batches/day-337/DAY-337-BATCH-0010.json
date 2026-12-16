@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following is an example of a binomial experiment?",
+      "options": {
+        "A": "Rolling a die once and recording the number obtained.",
+        "B": "Selecting a student at random from a class and noting gender.",
+        "C": "Tossing a fair coin 5 times and counting the number of heads.",
+        "D": "Measuring the time taken for a chemical reaction."
+      },
+      "correct_option": "C",
+      "answer": "Tossing a fair coin 5 times and counting the number of heads.",
+      "explanation": "A binomial experiment requires a fixed number of independent identical trials, each resulting in either success or failure. Tossing a coin 5 times meets these criteria, with ‘head’ as success. Options A and D are not two‑outcome experiments, and B does not involve repeated trials.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial experiment where a biased coin with probability of heads p = 0.3 is tossed n = 8 times, what are the values of the parameters n and p?",
+      "options": {
+        "A": "n = 8, p = 0.3",
+        "B": "n = 0.3, p = 8",
+        "C": "n = 8, p = 0.5",
+        "D": "n = 1, p = 0.3"
+      },
+      "correct_option": "A",
+      "answer": "n = 8, p = 0.3",
+      "explanation": "In a binomial setting, n denotes the total number of trials (here 8 tosses) and p denotes the probability of success on each trial (here 0.3 for heads). The other options swap or change these values incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "A student guesses on each of 6 multiple‑choice questions, each having 4 options with only one correct. What is the probability that exactly 2 answers are correct?",
+      "options": {
+        "A": "0.2966",
+        "B": "0.2500",
+        "C": "0.3750",
+        "D": "0.1250"
+      },
+      "correct_option": "A",
+      "answer": "0.2966",
+      "explanation": "Here n = 6, p = 1/4 = 0.25. Using the binomial formula: P(X=2) = C(6,2)(0.25)^2(0.75)^4 = 15 × 0.0625 × 0.31640625 ≈ 0.2966. The other options correspond to different incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A basketball player makes a free throw with probability 0.8. If she attempts 12 free throws, what is the expected number of successful shots?",
+      "options": {
+        "A": "9.6",
+        "B": "8",
+        "C": "10",
+        "D": "12"
+      },
+      "correct_option": "A",
+      "answer": "9.6",
+      "explanation": "The mean (expected value) of a binomial variable is μ = n p. Here μ = 12 × 0.8 = 9.6. Options B, C, D use incorrect formulas or ignore the probability factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "For a binomial variable with n = 10 and p = 0.4, which expression correctly gives its variance?",
+      "options": {
+        "A": "np = 4",
+        "B": "np(1‑p) = 2.4",
+        "C": "n(1‑p) = 6",
+        "D": "n²p = 40"
+      },
+      "correct_option": "B",
+      "answer": "np(1‑p) = 2.4",
+      "explanation": "Variance of a binomial distribution is σ² = n p (1‑p). Substituting gives 10 × 0.4 × 0.6 = 2.4. Option A mistakenly uses only np (the mean), while C and D are unrelated formulas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A factory produces light bulbs, each having a 2% chance of being defective. If a batch of 50 bulbs is inspected, what is the probability that at most 1 bulb is defective?",
+      "options": {
+        "A": "0.73",
+        "B": "0.55",
+        "C": "0.90",
+        "D": "0.40"
+      },
+      "correct_option": "A",
+      "answer": "0.73",
+      "explanation": "Let X ~ Binomial(n=50, p=0.02). P(X≤1) = P(0) + P(1) = (0.98)^50 + 50·0.02·(0.98)^49 ≈ 0.364 + 0.371 ≈ 0.735 ≈ 0.73. The other options are far from the correct cumulative probability.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following pairs correctly distinguishes a binomial experiment from a non‑binomial one?",
+      "options": {
+        "A": "(i) Tossing a coin 4 times and counting heads. (ii) Rolling a die until a six appears.",
+        "B": "(i) Selecting 3 students without replacement and noting if they passed a test. (ii) Tossing a coin 5 times and counting heads.",
+        "C": "(i) Tossing a coin 5 times and counting heads. (ii) Measuring the weight of a randomly chosen apple.",
+        "D": "(i) Rolling a die 3 times and recording the number of times a 2 appears. (ii) Selecting a card from a deck, noting if it is a heart, and replacing it, repeating 4 times."
+      },
+      "correct_option": "A",
+      "answer": "(i) Tossing a coin 4 times and counting heads. (ii) Rolling a die until a six appears.",
+      "explanation": "Option A: The first scenario satisfies the binomial criteria (fixed number of independent trials with two outcomes). The second scenario is a geometric experiment because trials continue until the first success. Options B, C, and D either have non‑identical trials or both parts are binomial, so they do not provide the required distinction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a certain exam, a student attempts 20 multiple‑choice questions. For the first 10 questions, the probability of guessing a correct answer is 0.25, while for the remaining 10 questions, the probability rises to 0.5 due to better preparation. Which statement about modeling the total number of correct answers as a binomial variable is true?",
+      "options": {
+        "A": "It can be modeled as a binomial variable with n = 20 and p = 0.375 (the average of the two probabilities).",
+        "B": "It cannot be modeled as a binomial variable because the probability of success is not the same for all trials.",
+        "C": "It can be modeled as a binomial variable with n = 10 and p = 0.25.",
+        "D": "It can be modeled as a binomial variable with n = 10 and p = 0.5."
+      },
+      "correct_option": "B",
+      "answer": "It cannot be modeled as a binomial variable because the probability of success is not the same for all trials.",
+      "explanation": "A binomial model requires a constant probability of success p for every trial. Here p changes after the first 10 questions, violating that condition, so the total correct answers cannot be represented by a single binomial distribution. Options A, C, and D incorrectly assume a constant p.",
+      "difficulty": "hard"
+    }
+  ]
+}

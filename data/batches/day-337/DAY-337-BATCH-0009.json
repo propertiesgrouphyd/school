@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "A binomial random variable X has parameters n = 10 and probability of success p = 0.3. What is the variance of X?",
+      "options": {
+        "A": "2.1",
+        "B": "2.7",
+        "C": "3.0",
+        "D": "3.5"
+      },
+      "correct_option": "A",
+      "answer": "2.1",
+      "explanation": "For a binomial distribution the variance is given by np(1-p). Here n=10 and p=0.3, so variance = 10×0.3×(1‑0.3)=10×0.3×0.7=2.1. The other options use incorrect calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "In a manufacturing process each item is defective with probability 0.05, independently. If a quality inspector randomly selects 20 items, what is the expected number of defective items in the sample?",
+      "options": {
+        "A": "0.5",
+        "B": "1",
+        "C": "1.5",
+        "D": "2"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "The expected number (mean) of successes in a binomial setting is np. Here n=20 and p=0.05, so mean = 20×0.05 = 1 defective item. The other options do not follow the np formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Identify binomial experiments",
+      "question": "Which of the following situations is NOT a binomial experiment?",
+      "options": {
+        "A": "Tossing a fair coin 8 times and counting the number of heads.",
+        "B": "Rolling a die 10 times and counting the number of times a 6 appears.",
+        "C": "Selecting 5 students from a class without replacement and counting how many are girls.",
+        "D": "Conducting 12 independent trials of a medical test where each trial has probability 0.2 of being positive, and counting the positives."
+      },
+      "correct_option": "C",
+      "answer": "Selecting 5 students from a class without replacement and counting how many are girls.",
+      "explanation": "A binomial experiment requires independent, identical trials with a constant probability of success. Options A, B, and D satisfy these conditions. Option C involves sampling without replacement, so the probability of success changes after each draw, violating the independence requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Understand parameters n and p",
+      "question": "In a binomial experiment, the parameter p denotes:",
+      "options": {
+        "A": "The number of trials",
+        "B": "The probability of success in a single trial",
+        "C": "The mean number of successes",
+        "D": "The variance of the distribution"
+      },
+      "correct_option": "B",
+      "answer": "The probability of success in a single trial",
+      "explanation": "The parameter p in a binomial distribution is the constant probability of obtaining a success on any single trial. It does not represent the number of trials (n), nor does it directly give the mean or variance, which are derived from both n and p.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate binomial probabilities",
+      "question": "For a binomial random variable X with n = 8 and p = 0.5, which statement is true?",
+      "options": {
+        "A": "P(X = 3) > P(X \\le 3)",
+        "B": "P(X = 3) = P(X \\le 3)",
+        "C": "P(X = 3) < P(X \\le 3)",
+        "D": "P(X = 3) = 0"
+      },
+      "correct_option": "C",
+      "answer": "P(X = 3) < P(X \\le 3)",
+      "explanation": "P(X = 3) = C(8,3)(0.5)^8 = 56/256 ≈ 0.219. P(X \\le 3) = (C(8,0)+C(8,1)+C(8,2)+C(8,3))(0.5)^8 = 93/256 ≈ 0.363. Hence the probability of exactly 3 successes is less than the probability of at most 3 successes. Options A and B are therefore incorrect, and D is false because the probability is not zero.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate mean",
+      "question": "A binomial experiment consists of 25 independent trials with probability of success 0.12 in each trial. What is the mean (expected number of successes)?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "answer": "3",
+      "explanation": "The mean of a binomial distribution is given by np. Here n = 25 and p = 0.12, so mean = 25 × 0.12 = 3. The other options result from incorrect multiplication or rounding.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Calculate variance",
+      "question": "Which formula gives the variance of a binomial random variable?",
+      "options": {
+        "A": "np(1-p)",
+        "B": "np",
+        "C": "n(1-p)",
+        "D": "p(1-p)"
+      },
+      "correct_option": "A",
+      "answer": "np(1-p)",
+      "explanation": "For a binomial distribution with parameters n and p, variance = np(1‑p). Option B is the mean, while C and D are not complete expressions for variance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01447",
+      "learning_point": "Solve application problems",
+      "question": "A quiz has 5 independent questions. The probability of answering any question correctly is 0.6. What is the expected number of correct answers?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "B",
+      "answer": "3",
+      "explanation": "The expected number of successes in a binomial setting is np. Here n = 5 and p = 0.6, so expected correct answers = 5 × 0.6 = 3. The other options do not follow the np calculation.",
+      "difficulty": "easy"
+    }
+  ]
+}
