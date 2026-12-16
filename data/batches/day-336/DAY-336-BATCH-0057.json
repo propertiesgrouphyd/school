@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following is NOT a required condition for a valid probability distribution of a discrete random variable?",
+      "options": {
+        "A": "All probabilities are non‑negative",
+        "B": "The sum of all probabilities equals 1",
+        "C": "Each probability must be less than or equal to 0.5",
+        "D": "Each possible value of the variable has an associated probability"
+      },
+      "correct_option": "C",
+      "answer": "Each probability must be less than or equal to 0.5",
+      "explanation": "For a discrete probability distribution the required conditions are: (i) every probability p_i ≥ 0, (ii) the sum Σp_i = 1, and (iii) each possible value of the variable is assigned a probability. There is no requirement that each probability be ≤0.5; probabilities can be larger as long as the total sum is 1. Hence option C is not a required condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable X takes values 0, 1 and 2 with probabilities 0.2, 0.5 and 0.3 respectively. What is the mean (expected value) of X?",
+      "options": {
+        "A": "0.9",
+        "B": "1.1",
+        "C": "1.3",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "1.1",
+      "explanation": "The mean E[X] = Σ x·P(X=x) = 0·0.2 + 1·0.5 + 2·0.3 = 0 + 0.5 + 0.6 = 1.1. Therefore option B is correct. The other options result from incorrect arithmetic or forgetting to multiply the values by their probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "For the same variable X in the previous question (values 0,1,2 with probabilities 0.2,0.5,0.3), what is the variance of X?",
+      "options": {
+        "A": "0.49",
+        "B": "0.64",
+        "C": "0.81",
+        "D": "1.00"
+      },
+      "correct_option": "A",
+      "answer": "0.49",
+      "explanation": "First compute the mean μ = 1.1. Then E[X^2] = 0^2·0.2 + 1^2·0.5 + 2^2·0.3 = 0 + 0.5 + 1.2 = 1.7. Variance = E[X^2] – μ^2 = 1.7 – (1.1)^2 = 1.7 – 1.21 = 0.49. Hence option A is correct. The other options correspond to miscalculations of E[X^2] or forgetting to subtract μ^2.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "In a quality‑control test, the number of defective items X in a batch of 5 follows the distribution: X=0 with probability 0.5, X=1 with probability 0.3, X=2 with probability 0.2. What is the standard deviation of X (rounded to two decimal places)?",
+      "options": {
+        "A": "0.61",
+        "B": "0.78",
+        "C": "0.88",
+        "D": "1.00"
+      },
+      "correct_option": "B",
+      "answer": "0.78",
+      "explanation": "Mean μ = 0·0.5 + 1·0.3 + 2·0.2 = 0.7. E[X^2] = 0·0.5 + 1·0.3 + 4·0.2 = 1.1. Variance σ^2 = 1.1 – (0.7)^2 = 1.1 – 0.49 = 0.61. Standard deviation σ = √0.61 ≈ 0.781, which rounds to 0.78. Option B is correct. Options A gives the variance, C and D are larger than the correct value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which statement correctly defines a random variable in the context of probability theory?",
+      "options": {
+        "A": "A random variable is a function that assigns a real number to each outcome of a random experiment.",
+        "B": "A random variable is the same as the sample space of the experiment.",
+        "C": "A random variable must be continuous; discrete variables are not random variables.",
+        "D": "A random variable is the probability of an event occurring."
+      },
+      "correct_option": "A",
+      "answer": "A random variable is a function that assigns a real number to each outcome of a random experiment.",
+      "explanation": "A random variable is precisely a real‑valued function defined on the sample space, mapping each outcome to a numerical value. It can be discrete or continuous, so options B, C, and D are misconceptions. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair coin is tossed twice. Let X denote the number of heads obtained. Which of the following tables correctly gives the probability distribution of X?",
+      "options": {
+        "A": "X : 0 1 2\nP(X) : 0.25 0.50 0.25",
+        "B": "X : 0 1 2\nP(X) : 0.50 0.25 0.25",
+        "C": "X : 0 1 2\nP(X) : 0.33 0.33 0.34",
+        "D": "X : 0 1 2\nP(X) : 0.20 0.60 0.20"
+      },
+      "correct_option": "A",
+      "answer": "X : 0 1 2\nP(X) : 0.25 0.50 0.25",
+      "explanation": "With two independent fair tosses, the possible outcomes are HH, HT, TH, TT. The number of heads X can be 0 (TT) with probability 1/4, 1 (HT or TH) with probability 2/4 = 0.5, and 2 (HH) with probability 1/4. Table A reflects these probabilities and satisfies ΣP = 1. The other tables either give incorrect probabilities or do not sum to 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Two tables are proposed as probability distributions for a discrete random variable Y.\nTable I: Y = 1,2,3 with probabilities 0.2, 0.5, 0.3.\nTable II: Y = 0,1,2 with probabilities 0.4, 0.4, 0.3.\nWhich statement is true?",
+      "options": {
+        "A": "Both Table I and Table II satisfy all probability‑distribution conditions.",
+        "B": "Only Table I satisfies the conditions.",
+        "C": "Only Table II satisfies the conditions.",
+        "D": "Neither table satisfies the conditions."
+      },
+      "correct_option": "B",
+      "answer": "Only Table I satisfies the conditions.",
+      "explanation": "A valid probability distribution requires all probabilities to be non‑negative and to sum to 1. Table I: 0.2+0.5+0.3 = 1, all non‑negative – valid. Table II: 0.4+0.4+0.3 = 1.1, which exceeds 1, violating the total‑probability condition. Hence only Table I is valid, making option B correct. Options A and C are false because Table II is invalid; option D is false because Table I is valid.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable Z takes values -1, 0, 1, 2 with probabilities 1/6, 1/3, 1/3, 1/6 respectively. What is the expected value E[Z]?",
+      "options": {
+        "A": "0",
+        "B": "0.5",
+        "C": "1",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "0.5",
+      "explanation": "E[Z] = (-1)(1/6) + 0(1/3) + 1(1/3) + 2(1/6) = -1/6 + 0 + 1/3 + 2/6 = (-1 + 2 + 4)/6 = 5/6 = 0.833? Wait recalc: 1/3 = 2/6, 2(1/6)=2/6. Sum: -1/6 + 2/6 + 2/6 = 3/6 = 0.5. Hence the expected value is 0.5, so option B is correct. The other options result from ignoring some probabilities or arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0058",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "For a discrete random variable X with values 0, 1 and 2 having probabilities 0.2, 0.5 and 0.3 respectively, what is the variance of X?",
+      "options": {
+        "A": "0.49",
+        "B": "0.58",
+        "C": "0.71",
+        "D": "0.84"
+      },
+      "correct_option": "A",
+      "answer": "0.49",
+      "explanation": "First find the mean μ = 0·0.2 + 1·0.5 + 2·0.3 = 1.1. Then compute E[X^2] = 0^2·0.2 + 1^2·0.5 + 2^2·0.3 = 1.7. Variance = E[X^2] – μ^2 = 1.7 – (1.1)^2 = 1.7 – 1.21 = 0.49. Options B, C and D result from arithmetic errors such as forgetting to square the mean or using wrong probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "Using the same distribution as in the previous question (values 0, 1, 2 with probabilities 0.2, 0.5, 0.3), what is the standard deviation of X?",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "0.9",
+        "D": "1.1"
+      },
+      "correct_option": "B",
+      "answer": "0.7",
+      "explanation": "The variance was found to be 0.49. Standard deviation is the square root of variance: √0.49 = 0.7. The other options correspond to taking the square root of incorrect variance values or confusing variance with standard deviation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following statements correctly defines a random variable?",
+      "options": {
+        "A": "A function that assigns a real number to each outcome of a random experiment.",
+        "B": "A fixed number that describes the outcome of an experiment.",
+        "C": "The probability of an event occurring.",
+        "D": "The set of all possible outcomes of an experiment."
+      },
+      "correct_option": "A",
+      "answer": "A function that assigns a real number to each outcome of a random experiment.",
+      "explanation": "A random variable is precisely a real‑valued function on the sample space, mapping each outcome to a numerical value. Option B describes a constant, not a variable. Option C describes probability, and option D describes the sample space.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair six‑sided die is rolled once. Let X denote the number shown on the top face. Which of the following gives the correct probability distribution of X?",
+      "options": {
+        "A": "X can be 1,2,3,4,5,6 each with probability 1/6.",
+        "B": "X can be 1,2,3,4,5,6 each with probability 1/3.",
+        "C": "X can be 0 or 1 each with probability 0.5.",
+        "D": "X can be 2,4,6 each with probability 1/3."
+      },
+      "correct_option": "A",
+      "answer": "X can be 1,2,3,4,5,6 each with probability 1/6.",
+      "explanation": "For a fair die every face is equally likely, so each of the six possible values occurs with probability 1/6. Options B, C and D describe different experiments or incorrect probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Consider the following table for a discrete random variable Y:\n\nValue of Y : 0 , 1 , 2\nProbability : 0.2 , 0.3 , 0.6\n\nWhich condition required for a valid probability distribution is violated?",
+      "options": {
+        "A": "All probabilities are non‑negative.",
+        "B": "The sum of the probabilities equals 1.",
+        "C": "Each probability is at most 1.",
+        "D": "The random variable takes integer values only."
+      },
+      "correct_option": "B",
+      "answer": "The sum of the probabilities equals 1.",
+      "explanation": "Adding the probabilities gives 0.2 + 0.3 + 0.6 = 1.1, which is greater than 1. Hence the total‑probability condition is violated. Options A and C are satisfied (all probabilities are between 0 and 1). Option D is not a requirement for a probability distribution.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A bag contains 3 red, 5 blue and 2 green balls (total 10). One ball is drawn at random. Let X be 1 if the ball drawn is red and 0 otherwise. What is the mean (expected value) of X?",
+      "options": {
+        "A": "0.2",
+        "B": "0.3",
+        "C": "0.5",
+        "D": "0.7"
+      },
+      "correct_option": "B",
+      "answer": "0.3",
+      "explanation": "P(X=1) = probability of drawing a red ball = 3/10 = 0.3. Since X can only be 0 or 1, E[X] = 1·0.3 + 0·0.7 = 0.3. Options A, C and D correspond to incorrect counting of red balls or mis‑application of the formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "For the distribution X = {0,1,2} with probabilities {0.2,0.5,0.3}, a student computes variance as 0.2·0² + 0.5·1² + 0.3·2² = 1.7. Which of the following identifies the error in this calculation?",
+      "options": {
+        "A": "The student forgot to subtract the square of the mean.",
+        "B": "The probabilities were added instead of multiplied.",
+        "C": "The values of X were entered incorrectly.",
+        "D": "There is no error; 1.7 is the correct variance."
+      },
+      "correct_option": "A",
+      "answer": "The student forgot to subtract the square of the mean.",
+      "explanation": "Variance is E[X²] – (E[X])². The student correctly found E[X²] = 1.7 but omitted subtracting μ² = (1.1)² = 1.21. The correct variance is 1.7 – 1.21 = 0.49. Options B and C describe unrelated mistakes, and D is false because the variance is not 1.7.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "If a discrete random variable Z has variance 4, what is its standard deviation?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "4",
+        "D": "8"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "Standard deviation is the square root of variance. √4 = 2. Option A would be the result if variance were 1, option C repeats the variance, and option D is the square of the variance, all incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

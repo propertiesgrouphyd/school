@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following statements is NOT a required condition for a set of numbers to form a valid probability distribution of a discrete random variable?",
+      "options": {
+        "A": "All probabilities must be non‑negative.",
+        "B": "The sum of all probabilities must equal 1.",
+        "C": "Some probabilities may be greater than 1 as long as the sum is 1.",
+        "D": "Each probability corresponds to a distinct outcome of the experiment."
+      },
+      "correct_option": "C",
+      "answer": "Some probabilities may be greater than 1 as long as the sum is 1.",
+      "explanation": "For a discrete probability distribution the two essential conditions are: (i) each probability p_i ≥ 0, and (ii) Σ p_i = 1. Option C violates condition (i) by allowing probabilities >1, so it is not a valid condition. Options A, B and D correctly describe required features.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable X takes the values 0, 1 and 2 with probabilities 0.2, 0.5 and 0.3 respectively. What is the mean (expected value) of X?",
+      "options": {
+        "A": "0.9",
+        "B": "1.1",
+        "C": "1.3",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "1.1",
+      "explanation": "The mean E[X] = Σ x·P(X=x) = 0·0.2 + 1·0.5 + 2·0.3 = 0 + 0.5 + 0.6 = 1.1. Hence option B is correct. The other options result from arithmetic errors such as forgetting the weight of 2 or mis‑adding the products.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Consider two discrete random variables. Variable A takes values 0 and 1 each with probability 0.5. Variable B takes values -2, 0, 2 each with probability 1/3. Which variable has the larger variance?",
+      "options": {
+        "A": "Variable A",
+        "B": "Variable B",
+        "C": "Both have the same variance",
+        "D": "Cannot be determined without more information"
+      },
+      "correct_option": "B",
+      "answer": "Variable B",
+      "explanation": "For A: mean μ_A = 0·0.5+1·0.5 = 0.5. E[X^2]=0·0.5+1·0.5=0.5. Variance = 0.5‑(0.5)^2 = 0.25. For B: mean μ_B = (-2)(1/3)+0(1/3)+2(1/3)=0. E[X^2]=4·(1/3)+0+4·(1/3)=8/3≈2.667. Variance = 8/3‑0 = 8/3≈2.667, which is larger than 0.25. Hence B has the larger variance.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "A discrete random variable X has the following probability mass function: X=0 with p=0.2, X=1 with p=0.5, X=2 with p=0.3. What is the standard deviation of X?",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "0.9",
+        "D": "1.1"
+      },
+      "correct_option": "B",
+      "answer": "0.7",
+      "explanation": "First compute the mean: μ = 0·0.2+1·0.5+2·0.3 = 1.1. Next E[X^2] = 0^2·0.2+1^2·0.5+2^2·0.3 = 0+0.5+1.2 = 1.7. Variance = E[X^2]‑μ^2 = 1.7‑(1.1)^2 = 1.7‑1.21 = 0.49. Standard deviation = √0.49 = 0.7. Option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following best defines a random variable in the context of probability theory?",
+      "options": {
+        "A": "A function that assigns a numerical value to each outcome of a random experiment.",
+        "B": "The set of all possible outcomes of an experiment.",
+        "C": "The probability of a particular event occurring.",
+        "D": "A rule that determines which outcomes are favorable."
+      },
+      "correct_option": "A",
+      "answer": "A function that assigns a numerical value to each outcome of a random experiment.",
+      "explanation": "A random variable is precisely a mapping from the sample space (the set of outcomes) to real numbers, allowing numerical analysis of random experiments. Options B, C, and D describe related but distinct concepts (sample space, probability, and event definition).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair coin is tossed twice. Let X denote the number of heads obtained. Which table correctly represents the probability distribution of X?",
+      "options": {
+        "A": "X=0 → 0.25, X=1 → 0.50, X=2 → 0.25",
+        "B": "X=0 → 0.20, X=1 → 0.60, X=2 → 0.20",
+        "C": "X=0 → 0.33, X=1 → 0.33, X=2 → 0.34",
+        "D": "X=0 → 0.40, X=1 → 0.40, X=2 → 0.20"
+      },
+      "correct_option": "A",
+      "answer": "X=0 → 0.25, X=1 → 0.50, X=2 → 0.25",
+      "explanation": "With two independent fair tosses, the outcomes HH, HT, TH, TT are equally likely (probability 1/4 each). X=0 occurs for TT (1/4), X=1 occurs for HT or TH (2/4 = 0.5), X=2 occurs for HH (1/4). Hence option A is the correct distribution. The other options assign incorrect probabilities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which statement correctly distinguishes the two fundamental conditions that any discrete probability distribution must satisfy?",
+      "options": {
+        "A": "All probabilities must be non‑negative and their sum must equal 1.",
+        "B": "All probabilities must be between 0 and 1 inclusive, and the sum may be less than or equal to 1.",
+        "C": "Each probability must be greater than 0, and the sum of probabilities must be exactly 1.",
+        "D": "Probabilities can be any real numbers as long as their sum is 1."
+      },
+      "correct_option": "A",
+      "answer": "All probabilities must be non‑negative and their sum must equal 1.",
+      "explanation": "The two essential conditions are (i) p_i ≥ 0 for every outcome, and (ii) Σ p_i = 1. Option A states both precisely. Option B incorrectly allows the sum to be less than 1. Option C wrongly requires each probability to be strictly >0 (zero is allowed). Option D permits negative probabilities, which is invalid.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "In a quality‑control check, the number of defective items X in a small batch can be 0, 1, 2 or 3 with probabilities 0.4, 0.3, 0.2 and 0.1 respectively. What is the expected number of defective items per batch?",
+      "options": {
+        "A": "0.8",
+        "B": "1.0",
+        "C": "1.2",
+        "D": "1.4"
+      },
+      "correct_option": "B",
+      "answer": "1.0",
+      "explanation": "E[X] = 0·0.4 + 1·0.3 + 2·0.2 + 3·0.1 = 0 + 0.3 + 0.4 + 0.3 = 1.0. Therefore the expected (mean) number of defective items is 1.0, corresponding to option B. The other options result from mis‑weighting the probabilities.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-336-49",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following statements correctly compares a random variable with a deterministic quantity?",
+      "options": {
+        "A": "A random variable is a fixed constant, whereas a deterministic quantity can change with each trial.",
+        "B": "A random variable assigns a numerical value to each outcome of a random experiment, while a deterministic quantity has the same value for all outcomes.",
+        "C": "A random variable assigns a numerical value to each outcome of a random experiment, whereas a deterministic quantity has a single fixed value that does not depend on the outcome.",
+        "D": "A random variable is always an integer, while a deterministic quantity is always a real number."
+      },
+      "correct_option": "C",
+      "answer": "A random variable assigns a numerical value to each outcome of a random experiment, whereas a deterministic quantity has a single fixed value that does not depend on the outcome.",
+      "explanation": "Option C correctly captures the definition: a random variable is a function from the sample space to numbers, so its value can vary with the outcome. A deterministic (non‑random) quantity does not depend on the outcome and remains fixed. Options A, B and D contain inaccurate statements about constancy or the nature of the values.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-336-50",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair coin is tossed twice. Let X denote the number of heads obtained. Which of the following is the correct probability distribution of X?",
+      "options": {
+        "A": "X=0 with 0.5, X=1 with 0.25, X=2 with 0.25",
+        "B": "X=0 with 0.25, X=1 with 0.5, X=2 with 0.25",
+        "C": "X=0 with 0.33, X=1 with 0.33, X=2 with 0.34",
+        "D": "X=0 with 0.2, X=1 with 0.6, X=2 with 0.2"
+      },
+      "correct_option": "B",
+      "answer": "X=0 with 0.25, X=1 with 0.5, X=2 with 0.25",
+      "explanation": "When a fair coin is tossed twice, the sample space has four equally likely outcomes: HH, HT, TH, TT. The number of heads X can be 0 (TT) with probability 1/4, 1 (HT or TH) with probability 2/4 = 1/2, and 2 (HH) with probability 1/4. Option B matches these probabilities. The other options give incorrect probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-336-51",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following is NOT a required condition for a set of numbers to be a valid probability distribution of a discrete random variable?",
+      "options": {
+        "A": "All probabilities must be non‑negative.",
+        "B": "The sum of all probabilities must equal 1.",
+        "C": "Each individual probability must be less than or equal to 1.",
+        "D": "All probabilities must be integers."
+      },
+      "correct_option": "D",
+      "answer": "All probabilities must be integers.",
+      "explanation": "For a probability distribution, probabilities can be any real numbers between 0 and 1 inclusive; they need not be integers. Conditions A, B, and C are mandatory, while D is not required. Hence option D is the correct choice.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-336-52",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "A discrete random variable X takes values 0, 1 and 2 with probabilities 0.2, 0.5 and 0.3 respectively. What is the mean (expected value) of X?",
+      "options": {
+        "A": "0.9",
+        "B": "1.0",
+        "C": "1.1",
+        "D": "1.2"
+      },
+      "correct_option": "C",
+      "answer": "1.1",
+      "explanation": "The mean E[X] = Σ x·P(X=x) = 0·0.2 + 1·0.5 + 2·0.3 = 0 + 0.5 + 0.6 = 1.1. Option C gives the correct value. The other options result from arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-336-53",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Which statement correctly defines the variance of a discrete random variable and distinguishes it from the mean?",
+      "options": {
+        "A": "Variance is the average of the squared values of the variable; the mean is the average of the values themselves.",
+        "B": "Variance is the sum of the probabilities; the mean is the weighted sum of the values.",
+        "C": "Variance measures the spread of the variable around its mean, calculated as Σ (x‑μ)²·P(X=x); the mean is Σ x·P(X=x).",
+        "D": "Variance and mean are the same; both equal Σ x·P(X=x)."
+      },
+      "correct_option": "C",
+      "answer": "Variance measures the spread of the variable around its mean, calculated as Σ (x‑μ)²·P(X=x); the mean is Σ x·P(X=x).",
+      "explanation": "Option C correctly states that variance quantifies dispersion about the mean using the squared deviations, while the mean is the first moment. Option A confuses variance with the second raw moment, B is incorrect about definitions, and D falsely claims they are identical.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-336-54",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "If the variance of a discrete random variable is 2.25, what is its standard deviation?",
+      "options": {
+        "A": "1.0",
+        "B": "1.5",
+        "C": "2.0",
+        "D": "2.25"
+      },
+      "correct_option": "B",
+      "answer": "1.5",
+      "explanation": "Standard deviation is the square root of variance. √2.25 = 1.5, so option B is correct. The other options either ignore the square‑root step or miscalculate it.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-336-55",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following is a correct example of a random variable?",
+      "options": {
+        "A": "The number of students present in a class on a particular day.",
+        "B": "The fixed capacity of the classroom (e.g., 40 seats).",
+        "C": "The day of the week (e.g., Monday).",
+        "D": "The name of the class teacher."
+      },
+      "correct_option": "A",
+      "answer": "The number of students present in a class on a particular day.",
+      "explanation": "The number of students present varies with the outcome of the random experiment (the day's attendance), so it is a random variable. Options B, C, and D describe fixed attributes that do not change with experimental outcomes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-336-56",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A fair six‑sided die is rolled once. Let Y denote the number shown on the top face. Which of the following correctly gives the probability distribution of Y?",
+      "options": {
+        "A": "Y=1,2,3,4,5,6 each with probability 1/6",
+        "B": "Y=1,2,3,4,5,6 each with probability 1/5",
+        "C": "Y=1 with 0.5, Y=2–6 each with 0.1",
+        "D": "Y=1 with 0.2, Y=2 with 0.2, Y=3 with 0.2, Y=4 with 0.2, Y=5 with 0.1, Y=6 with 0.1"
+      },
+      "correct_option": "A",
+      "answer": "Y=1,2,3,4,5,6 each with probability 1/6",
+      "explanation": "A fair die has six equally likely outcomes, so each face (1 through 6) occurs with probability 1/6. Option A reflects this. The other options assign unequal or incorrect probabilities, violating the uniform distribution of a fair die.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0056",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Consider the experiment of tossing a fair die once. Let X denote the number that appears on the top face. Which of the following statements correctly defines a random variable?",
+      "options": {
+        "A": "X is the outcome of the die toss.",
+        "B": "X is the number of heads obtained when a coin is tossed.",
+        "C": "X is a function that assigns a real number to each outcome of the experiment.",
+        "D": "X is the probability of each possible outcome."
+      },
+      "correct_option": "C",
+      "answer": "X is a function that assigns a real number to each outcome of the experiment.",
+      "explanation": "A random variable is a function that maps every elementary outcome of a random experiment to a real number. Option C captures this definition, while the other options describe unrelated concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "A factory produces light bulbs. In a random sample of three bulbs, let Y denote the number of defective bulbs. The probabilities are: P(Y=0)=0.6, P(Y=1)=0.3, P(Y=2)=0.09, P(Y=3)=0.01. Which of the following correctly lists the probability distribution of Y?",
+      "options": {
+        "A": "Y : 0 1 2 3  P(Y) : 0.6 0.3 0.09 0.01",
+        "B": "Y : 0 1 2 3  P(Y) : 0.5 0.3 0.1 0.1",
+        "C": "Y : 0 1 2 3  P(Y) : 0.7 0.2 0.05 0.05",
+        "D": "Y : 0 1 2 3  P(Y) : 0.4 0.4 0.1 0.1"
+      },
+      "correct_option": "A",
+      "answer": "Y : 0 1 2 3  P(Y) : 0.6 0.3 0.09 0.01",
+      "explanation": "The probability distribution must list each possible value of Y together with its probability. Option A matches the given probabilities and satisfies the conditions (non‑negative and sum = 1). The other options give incorrect probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Check probability-distribution conditions",
+      "question": "Which of the following is NOT a required condition for a set of numbers to be a probability distribution of a discrete random variable?",
+      "options": {
+        "A": "All probabilities must be non‑negative.",
+        "B": "The sum of all probabilities must equal 1.",
+        "C": "Each probability must be an integer.",
+        "D": "Each probability must be less than or equal to 1."
+      },
+      "correct_option": "C",
+      "answer": "Each probability must be an integer.",
+      "explanation": "Probability values can be any real numbers between 0 and 1; they need not be integers. Options A, B, and D are essential conditions, while C is a common misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate mean",
+      "question": "Given the probability distribution of a discrete random variable X: X=0 with P=0.2, X=1 with P=0.5, X=2 with P=0.3, what is the mean (expected value) of X?",
+      "options": {
+        "A": "0.9",
+        "B": "1.1",
+        "C": "1.3",
+        "D": "1.5"
+      },
+      "correct_option": "B",
+      "answer": "1.1",
+      "explanation": "The mean E[X] = Σ x·P(x) = 0·0.2 + 1·0.5 + 2·0.3 = 0 + 0.5 + 0.6 = 1.1. The other options result from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate variance",
+      "question": "Two discrete random variables A and B have the following probability distributions:\n\nA: X = 0 (0.5), X = 1 (0.5)\nB: X = 0 (0.5), X = 2 (0.5)\n\nWhich variable has the larger variance?",
+      "options": {
+        "A": "Variable A",
+        "B": "Variable B",
+        "C": "Both have equal variance",
+        "D": "Cannot be determined from the information"
+      },
+      "correct_option": "B",
+      "answer": "Variable B",
+      "explanation": "For A, mean = 0.5, variance = (0‑0.5)²·0.5 + (1‑0.5)²·0.5 = 0.25. For B, mean = 1, variance = (0‑1)²·0.5 + (2‑1)²·0.5 = 1. Hence B has the larger variance.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Calculate standard deviation",
+      "question": "For a discrete random variable X with distribution: X=1 (0.2), X=2 (0.5), X=3 (0.3), find the standard deviation of X.",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "0.9",
+        "D": "1.1"
+      },
+      "correct_option": "B",
+      "answer": "0.7",
+      "explanation": "First compute the mean: μ = 1·0.2 + 2·0.5 + 3·0.3 = 2.1. Variance = Σ (x‑μ)²·P(x) = (1‑2.1)²·0.2 + (2‑2.1)²·0.5 + (3‑2.1)²·0.3 = 0.242 + 0.005 + 0.243 = 0.49. Standard deviation = √0.49 = 0.7. The other options are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Define random variable",
+      "question": "Which of the following best describes a random variable in probability theory?",
+      "options": {
+        "A": "A variable that can take any integer value.",
+        "B": "A function that assigns a numerical value to each outcome of a random experiment.",
+        "C": "The probability associated with an event.",
+        "D": "The set of all possible outcomes."
+      },
+      "correct_option": "B",
+      "answer": "A function that assigns a numerical value to each outcome of a random experiment.",
+      "explanation": "A random variable is precisely a function mapping each elementary outcome of a random experiment to a real number. Option B captures this definition; the others describe unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01446",
+      "learning_point": "Construct probability distribution",
+      "question": "Which of the following tables represents a valid probability distribution for a discrete random variable X that can take the values 0, 1, and 2?",
+      "options": {
+        "A": "X : 0 1 2  P(X) : 0.2 0.5 0.4",
+        "B": "X : 0 1 2  P(X) : 0.3 0.4 0.3",
+        "C": "X : 0 1 2  P(X) : -0.1 0.6 0.5",
+        "D": "X : 0 1 2  P(X) : 0.5 0.5 0.0"
+      },
+      "correct_option": "B",
+      "answer": "X : 0 1 2  P(X) : 0.3 0.4 0.3",
+      "explanation": "A valid probability distribution must have non‑negative probabilities that sum to 1. Option B satisfies both conditions (0.3+0.4+0.3 = 1). Option A sums to 1.1, C contains a negative probability, and D, while summing to 1, assigns zero probability to a possible value, which is permissible but the question asks for the best example; B is the standard fully positive distribution.",
+      "difficulty": "easy"
+    }
+  ]
+}
