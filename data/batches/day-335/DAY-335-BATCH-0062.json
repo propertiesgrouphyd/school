@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0062",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "In a linear programming model for a production problem, which of the following correctly represents the objective function and constraints?",
+      "options": {
+        "A": "Maximize profit = 5x + 3y subject to 2x + y ≤ 100, x + 3y ≤ 120, x, y ≥ 0.",
+        "B": "Minimize cost = 5x + 3y subject to 2x + y ≥ 100, x + 3y ≥ 120, x, y ≥ 0.",
+        "C": "Maximize profit = 5x + 3y subject to 2x + y ≥ 100, x + 3y ≤ 120, x, y ≥ 0.",
+        "D": "Minimize cost = 5x + 3y subject to 2x + y ≤ 100, x + 3y ≤ 120, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "Maximize profit = 5x + 3y subject to 2x + y ≤ 100, x + 3y ≤ 120, x, y ≥ 0.",
+      "explanation": "A production problem usually seeks to maximise profit. The resource limits are expressed as ≤ inequalities because the available resources cannot be exceeded. Option A follows this pattern, while the other options either minimise cost or use ≥ where ≤ is required.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A dietician wants to select a combination of two foods, Food A and Food B, to meet daily nutritional requirements of at least 30 units of protein and 20 units of vitamin C at minimum cost. Food A provides 2 units protein and 1 unit vitamin C and costs $3 per kg. Food B provides 1 unit protein and 2 units vitamin C and costs $2 per kg. Which set of linear inequalities correctly formulates the diet problem?",
+      "options": {
+        "A": "2x + y ≥ 30, x + 2y ≥ 20, minimise 3x + 2y, x, y ≥ 0.",
+        "B": "2x + y ≤ 30, x + 2y ≤ 20, minimise 3x + 2y, x, y ≥ 0.",
+        "C": "2x + y ≥ 30, x + 2y ≥ 20, maximise 3x + 2y, x, y ≥ 0.",
+        "D": "2x + y ≤ 30, x + 2y ≤ 20, maximise 3x + 2y, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "2x + y ≥ 30, x + 2y ≥ 20, minimise 3x + 2y, x, y ≥ 0.",
+      "explanation": "The diet must satisfy minimum nutrient requirements, so the constraints are ‘≥’. The objective is to minimise total cost, which is 3x + 2y. Option A captures both the nutrient constraints and the cost‑minimisation correctly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A factory produces tables (x) and chairs (y). Each table requires 3 hours of carpentry and 2 hours of finishing. Each chair requires 2 hours of carpentry and 1 hour of finishing. The factory has at most 120 carpentry hours and 80 finishing hours per week. Which of the following sets of constraints correctly represents the resource‑allocation problem?",
+      "options": {
+        "A": "3x + 2y ≤ 120, 2x + y ≤ 80, x, y ≥ 0.",
+        "B": "3x + 2y ≤ 120, 2x + y ≤ 80, x, y ≤ 0.",
+        "C": "3x + 2y ≥ 120, 2x + y ≥ 80, x, y ≥ 0.",
+        "D": "3x + 2y ≥ 120, 2x + y ≤ 80, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "3x + 2y ≤ 120, 2x + y ≤ 80, x, y ≥ 0.",
+      "explanation": "The constraints must ensure that the total hours used do not exceed the available hours, hence ‘≤’. Both decision variables must be non‑negative. Option A satisfies these conditions; the other options either reverse the inequality or impose impossible sign restrictions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "An LP model for a bakery yields the optimal solution x = 40 (cakes) and y = 30 (pastries) with a maximum profit of $5,800. Which interpretation is correct?",
+      "options": {
+        "A": "The bakery should produce exactly 40 cakes and 30 pastries to achieve the maximum profit.",
+        "B": "The bakery can produce any number of cakes and pastries as long as total profit does not exceed $5,800.",
+        "C": "Producing more than 40 cakes will increase profit beyond $5,800.",
+        "D": "The solution indicates that profit is independent of the number of pastries produced."
+      },
+      "correct_option": "A",
+      "answer": "The bakery should produce exactly 40 cakes and 30 pastries to achieve the maximum profit.",
+      "explanation": "An optimal solution gives the specific quantities of decision variables that attain the best (maximum) value of the objective function. Hence the bakery must produce exactly those quantities. Options B, C, and D misinterpret the meaning of optimality.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which of the following statements reflects a common misconception when formulating a linear‑programming production problem?",
+      "options": {
+        "A": "The objective function should always be maximised for profit.",
+        "B": "Constraints must be written as ≤ for resource limits.",
+        "C": "Decision variables can take negative values.",
+        "D": "All coefficients must be positive."
+      },
+      "correct_option": "C",
+      "answer": "Decision variables can take negative values.",
+      "explanation": "In production problems, quantities of items cannot be negative; variables must be constrained to be ≥ 0. The other statements are generally correct: profit is maximised, resource limits are expressed with ≤, and coefficients are usually non‑negative but can be zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "In a diet problem, why is it necessary to include constraints that the quantities of each food item be non‑negative?",
+      "options": {
+        "A": "Because negative quantities would represent selling food, which is not allowed in the model.",
+        "B": "Because linear programming requires all variables to be integers.",
+        "C": "Because the objective function would become unbounded otherwise.",
+        "D": "Because nutrients cannot be negative."
+      },
+      "correct_option": "A",
+      "answer": "Because negative quantities would represent selling food, which is not allowed in the model.",
+      "explanation": "Variables in a diet model denote amounts of food to be consumed; they cannot be negative. Option A correctly captures this reasoning. Options B and C are unrelated to the non‑negativity requirement, and D, while true, does not explain why the decision variables themselves must be non‑negative.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Consider two linear programming formulations for allocating a limited budget of $10,000 among projects P1 (x) and P2 (y).\nFormulation I: Maximise Z = 5x + 4y subject to 2x + 3y ≤ 10, x, y ≥ 0.\nFormulation II: Maximise Z = 5x + 4y subject to 2x + 3y ≤ 10, x ≥ 0, y ≥ 0, and x + y ≤ 8.\nWhich statement correctly compares the two formulations?",
+      "options": {
+        "A": "Both formulations represent the same resource‑allocation problem.",
+        "B": "Formulation II adds an extra constraint limiting total number of projects, making it a stricter allocation problem.",
+        "C": "Formulation I incorrectly uses ≤ sign; it should be ≥.",
+        "D": "Formulation II removes a necessary constraint, thus enlarging the feasible region."
+      },
+      "correct_option": "B",
+      "answer": "Formulation II adds an extra constraint limiting total number of projects, making it a stricter allocation problem.",
+      "explanation": "Formulation II contains all constraints of Formulation I plus the additional constraint x + y ≤ 8, which further restricts feasible solutions. Therefore it is a stricter (more constrained) version. Option A is false because of the extra constraint, C misstates the inequality direction, and D incorrectly claims a constraint is removed.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A linear programming problem has objective function Max Z = 3x + 4y subject to constraints x + y ≤ 10, 2x + y ≤ 14, x, y ≥ 0. The optimal solution is found at (x, y) = (6, 4). What is the maximum value of Z?",
+      "options": {
+        "A": "34",
+        "B": "36",
+        "C": "38",
+        "D": "40"
+      },
+      "correct_option": "A",
+      "answer": "34",
+      "explanation": "Substituting the optimal values into the objective function: Z = 3(6) + 4(4) = 18 + 16 = 34. Hence option A is correct. The other options result from arithmetic errors.",
+      "difficulty": "hard"
+    }
+  ]
+}

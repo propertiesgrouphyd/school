@@ -1,0 +1,78 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-335-97",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "In formulating a linear programming model for a factory that produces two products, which of the following statements is a common misconception?",
+      "options": {
+        "A": "The objective function should represent the total profit, and its coefficients must be the profit contribution per unit of each product.",
+        "B": "All constraints must be written as ≤ type because resources are limited.",
+        "C": "Decision variables must be non‑negative because negative production is not physically possible.",
+        "D": "The coefficients in the objective function can be negative if a product incurs a loss per unit."
+      },
+      "correct_option": "B",
+      "answer": "All constraints must be written as ≤ type because resources are limited.",
+      "explanation": "While many resource constraints are of the ≤ type, it is not mandatory for every constraint. Minimum demand, market share, or quality requirements may lead to ≥ or = constraints. Therefore, stating that all constraints must be ≤ is a misconception. Options A, C, and D are valid statements in LP formulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-335-98",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A diet problem requires at least 30 units of protein and at most 20 units of fat per day. Food X provides 5 units protein, 2 units fat per serving and costs $3. Food Y provides 3 units protein, 1 unit fat per serving and costs $2. Let x and y denote the number of servings of X and Y respectively. Which of the following correctly formulates the linear programming model to minimize daily cost while satisfying the nutritional requirements?",
+      "options": {
+        "A": "Minimize Z = 3x + 2y; subject to 5x + 3y ≥ 30, 2x + y ≤ 20, x, y ≥ 0.",
+        "B": "Minimize Z = 3x + 2y; subject to 5x + 3y ≤ 30, 2x + y ≥ 20, x, y ≥ 0.",
+        "C": "Maximize Z = 3x + 2y; subject to 5x + 3y ≥ 30, 2x + y ≤ 20, x, y ≥ 0.",
+        "D": "Minimize Z = 3x + 2y; subject to 5x + 3y = 30, 2x + y = 20, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "Minimize Z = 3x + 2y; subject to 5x + 3y ≥ 30, 2x + y ≤ 20, x, y ≥ 0.",
+      "explanation": "The objective is to minimise cost, so Z = 3x + 2y is correct. The protein requirement is a minimum, giving the constraint 5x + 3y ≥ 30. The fat requirement is a maximum, giving 2x + y ≤ 20. Non‑negativity of servings is required. Options B and D reverse the inequality signs, and C incorrectly maximises cost.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-335-99",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "Two factories produce gadgets G1 and G2. Factory A has 100 labour‑hours and 80 kg of material. Each unit of G1 needs 2 hrs labour and 1 kg material; each unit of G2 needs 1 hr labour and 2 kg material. Factory B must produce at least 30 units of G1 and at least 20 units of G2, while also not exceeding 150 labour‑hours and 120 kg material. Which pair of linear programming formulations correctly represents the two situations?",
+      "options": {
+        "A": "A: Max Z = p₁x + p₂y; 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0.\nB: Max Z = p₁x + p₂y; x ≥ 30, y ≥ 20, 2x + y ≤ 150, x + 2y ≤ 120, x, y ≥ 0.",
+        "B": "A: Max Z = p₁x + p₂y; 2x + y ≥ 100, x + 2y ≥ 80, x, y ≥ 0.\nB: Max Z = p₁x + p₂y; x ≤ 30, y ≤ 20, 2x + y ≤ 150, x + 2y ≤ 120, x, y ≥ 0.",
+        "C": "A: Max Z = p₁x + p₂y; 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0.\nB: Max Z = p₁x + p₂y; x ≤ 30, y ≤ 20, 2x + y ≤ 150, x + 2y ≤ 120, x, y ≥ 0.",
+        "D": "A: Max Z = p₁x + p₂y; 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0.\nB: Max Z = p₁x + p₂y; x ≥ 30, y ≥ 20, 2x + y ≥ 150, x + 2y ≥ 120, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "A: Max Z = p₁x + p₂y; 2x + y ≤ 100, x + 2y ≤ 80, x, y ≥ 0.\nB: Max Z = p₁x + p₂y; x ≥ 30, y ≥ 20, 2x + y ≤ 150, x + 2y ≤ 120, x, y ≥ 0.",
+      "explanation": "Factory A’s problem only has upper‑bound resource constraints, so the inequalities are ≤. Factory B has both lower‑bound production (minimum demand) constraints x ≥ 30, y ≥ 20 and the same upper‑bound resource constraints. Option A captures this correctly. Options B and C misuse ≥ for resource limits or replace minimum demand with upper bounds. Option D incorrectly makes the resource constraints ≥, which would represent a minimum resource availability, not a limitation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-335-100",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A linear programming model for a textile unit has decision variables x = number of shirts, y = number of trousers. Objective: Maximise profit Z = 20x + 30y. Constraints: 2x + 3y ≤ 120 (labour hours), x + y ≤ 50 (machine hours), x, y ≥ 0. The optimal solution obtained is x = 30, y = 20 with maximum profit $1,200. Which of the following statements is a correct interpretation of this optimal solution?",
+      "options": {
+        "A": "Producing 30 shirts and 20 trousers uses all available labour and machine hours, and no other feasible production plan can yield higher profit.",
+        "B": "Producing 30 shirts and 20 trousers leaves some labour hours unused, indicating the solution is not optimal.",
+        "C": "The profit can be increased by producing more trousers while reducing shirts, because trousers have higher profit per unit.",
+        "D": "The solution violates the machine hour constraint, so it is infeasible."
+      },
+      "correct_option": "A",
+      "answer": "Producing 30 shirts and 20 trousers uses all available labour and machine hours, and no other feasible production plan can yield higher profit.",
+      "explanation": "At (x, y) = (30, 20): Labour used = 2·30 + 3·20 = 60 + 60 = 120 (exactly the labour limit). Machine hours used = 30 + 20 = 50 (exactly the machine limit). Both constraints are binding, meaning the resources are fully utilised. Since the simplex method reports this as the optimal corner point, no other feasible point can give a higher profit. Options B, C, and D are false: labour is fully used, shifting production to more trousers would breach the machine‑hour limit, and the solution satisfies all constraints.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 335,
+  "batch_id": "DAY-335-BATCH-0064",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Consider two linear programming production problems. Problem 1: A factory produces two items, X and Y, earning a profit of $3 per unit of X and $5 per unit of Y. Problem 2: The same factory wants to minimize total production cost, where the cost per unit is $2 for X and $4 for Y. Which statement correctly compares the objective functions of the two problems?",
+      "options": {
+        "A": "Both problems have objective functions that are maximization problems.",
+        "B": "Problem 1 is a maximization problem, while Problem 2 is a minimization problem.",
+        "C": "Problem 1 is a minimization problem, while Problem 2 is a maximization problem.",
+        "D": "Both problems are minimization problems."
+      },
+      "correct_option": "B",
+      "answer": "Problem 1 is a maximization problem, while Problem 2 is a minimization problem.",
+      "explanation": "In linear programming, a production problem that seeks the highest profit is formulated as a maximization problem (Problem 1). When the goal is to achieve the lowest possible cost, the formulation is a minimization problem (Problem 2). Hence option B correctly captures the nature of each objective function. Options A, C and D misclassify one or both objectives.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A dietician must design a diet that provides at least 60 units of protein and at least 50 units of vitamin C at minimum cost. Food A supplies 4 units of protein and 2 units of vitamin C per serving and costs $3 per serving. Food B supplies 2 units of protein and 5 units of vitamin C per serving and costs $4 per serving. Which of the following correctly represents the linear programming formulation of this diet problem?",
+      "options": {
+        "A": "Minimize 3x + 4y subject to 4x + 2y ≥ 60, 2x + 5y ≥ 50, x, y ≥ 0.",
+        "B": "Maximize 3x + 4y subject to 4x + 2y ≤ 60, 2x + 5y ≤ 50, x, y ≥ 0.",
+        "C": "Minimize 3x + 4y subject to 4x + 2y ≤ 60, 2x + 5y ≤ 50, x, y ≥ 0.",
+        "D": "Maximize 3x + 4y subject to 4x + 2y ≥ 60, 2x + 5y ≥ 50, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "Minimize 3x + 4y subject to 4x + 2y ≥ 60, 2x + 5y ≥ 50, x, y ≥ 0.",
+      "explanation": "The diet problem seeks the least cost, so the objective is to minimize total cost (3x + 4y). The nutritional requirements are lower bounds, giving the constraints 4x + 2y ≥ 60 (protein) and 2x + 5y ≥ 50 (vitamin C). Non‑negativity of servings is required. Option A captures all these elements correctly. Options B and D incorrectly use maximization, and option C uses ≤ instead of the required ≥ for nutrient constraints.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A company has 100 labor‑hours and 80 material units available. Product P requires 2 labor‑hours and 1 material unit per unit, while product Q requires 1 labor‑hour and 2 material units per unit. Which pair of inequalities correctly represents the resource‑availability constraints?",
+      "options": {
+        "A": "2x + y ≤ 100, x + 2y ≤ 80",
+        "B": "2x + y ≥ 100, x + 2y ≥ 80",
+        "C": "2x + y ≤ 80, x + 2y ≤ 100",
+        "D": "2x + y ≥ 80, x + 2y ≥ 100"
+      },
+      "correct_option": "A",
+      "answer": "2x + y ≤ 100, x + 2y ≤ 80",
+      "explanation": "Labor constraint: 2 units of labor per P and 1 per Q gives 2x + y ≤ 100. Material constraint: 1 unit per P and 2 per Q gives x + 2y ≤ 80. Both must be ≤ because the resources cannot be exceeded. Option A states these correctly. Options B and D use ≥, which would allow exceeding resources, and option C swaps the limits.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "The optimal solution of a linear programming model is x = 30, y = 20 with a maximum profit of $500. What does this solution tell you?",
+      "options": {
+        "A": "Producing 30 units of X and 20 units of Y yields the highest possible profit of $500.",
+        "B": "The profit will increase if more than 30 units of X are produced.",
+        "C": "The solution is infeasible because profit cannot be $500.",
+        "D": "Only one of the variables can be positive in an optimal solution."
+      },
+      "correct_option": "A",
+      "answer": "Producing 30 units of X and 20 units of Y yields the highest possible profit of $500.",
+      "explanation": "An optimal solution gives the values of decision variables that achieve the best (maximum or minimum) objective value while satisfying all constraints. Here, x = 30 and y = 20 achieve the maximum profit of $500, so option A is correct. Option B contradicts optimality, option C is unfounded, and option D is false for most LPs.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate production problems",
+      "question": "Which statement correctly distinguishes a production problem from a diet problem in linear programming?",
+      "options": {
+        "A": "A production problem seeks to maximize profit or minimize cost of manufacturing goods, whereas a diet problem seeks to satisfy nutritional requirements at minimum cost.",
+        "B": "A production problem always uses ≤ constraints, while a diet problem always uses ≥ constraints.",
+        "C": "Both problems aim to maximize profit, but a diet problem includes health constraints.",
+        "D": "A diet problem involves integer variables only, while a production problem uses continuous variables."
+      },
+      "correct_option": "A",
+      "answer": "A production problem seeks to maximize profit or minimize cost of manufacturing goods, whereas a diet problem seeks to satisfy nutritional requirements at minimum cost.",
+      "explanation": "The essential difference lies in the objective and context: production problems focus on profit maximization or cost minimization of goods, while diet problems are about meeting nutrient minima at the lowest cost. Option A captures this distinction. Option B is inaccurate because both problem types can have ≤ or ≥ constraints depending on formulation. Option C misstates the diet objective, and option D incorrectly imposes integrality on diet problems.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate diet problems",
+      "question": "A student wants a daily diet providing at least 30 g of protein and 20 g of calcium. Food C supplies 5 g protein and 2 g calcium per serving and costs $1. Food D supplies 3 g protein and 4 g calcium per serving and costs $2. Which linear programming model correctly minimizes the daily cost?",
+      "options": {
+        "A": "Minimize 1x + 2y subject to 5x + 3y ≥ 30, 2x + 4y ≥ 20, x, y ≥ 0.",
+        "B": "Minimize 1x + 2y subject to 5x + 3y ≤ 30, 2x + 4y ≤ 20, x, y ≥ 0.",
+        "C": "Maximize 1x + 2y subject to 5x + 3y ≥ 30, 2x + 4y ≥ 20, x, y ≥ 0.",
+        "D": "Minimize 1x + 2y subject to 5x + 3y ≥ 20, 2x + 4y ≥ 30, x, y ≥ 0."
+      },
+      "correct_option": "A",
+      "answer": "Minimize 1x + 2y subject to 5x + 3y ≥ 30, 2x + 4y ≥ 20, x, y ≥ 0.",
+      "explanation": "The goal is to minimize cost, so the objective is 1x + 2y. Protein requirement gives 5x + 3y ≥ 30, calcium requirement gives 2x + 4y ≥ 20, and servings cannot be negative. Option A reflects all these correctly. Option B uses ≤, violating the minimum‑requirement nature. Option C incorrectly maximizes cost. Option D swaps the nutrient thresholds.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Formulate resource-allocation problems",
+      "question": "A workshop has 120 machine‑hours and 150 labor‑hours available each week. Product M requires 3 machine‑hours and 2 labor‑hours per unit. Product N requires 2 machine‑hours and 4 labor‑hours per unit. Which set of constraints correctly models the weekly resource limits?",
+      "options": {
+        "A": "3x + 2y ≤ 120, 2x + 4y ≤ 150",
+        "B": "3x + 2y ≥ 120, 2x + 4y ≥ 150",
+        "C": "3x + 2y ≤ 150, 2x + 4y ≤ 120",
+        "D": "3x + 2y ≥ 150, 2x + 4y ≥ 120"
+      },
+      "correct_option": "A",
+      "answer": "3x + 2y ≤ 120, 2x + 4y ≤ 150",
+      "explanation": "Machine‑hour constraint: 3 hours per M and 2 per N gives 3x + 2y ≤ 120. Labor‑hour constraint: 2 hours per M and 4 per N gives 2x + 4y ≤ 150. Both are ≤ because the workshop cannot exceed the available resources. Option A states these correctly. Options B and D use ≥, allowing over‑use, and option C swaps the limits.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01441",
+      "learning_point": "Interpret optimal solutions",
+      "question": "A bakery solves a linear programming model and obtains the optimal solution x = 40 (cakes) and y = 60 (bread) with a maximum profit of $7,200. Which interpretation is correct?",
+      "options": {
+        "A": "Baking 40 cakes and 60 breads yields the highest possible profit of $7,200 under the given constraints.",
+        "B": "Producing more than 40 cakes will increase the profit beyond $7,200.",
+        "C": "The solution is infeasible because the profit exceeds $5,000.",
+        "D": "Only cakes should be produced to achieve maximum profit."
+      },
+      "correct_option": "A",
+      "answer": "Baking 40 cakes and 60 breads yields the highest possible profit of $7,200 under the given constraints.",
+      "explanation": "An optimal solution indicates the specific production quantities that give the best (maximum) profit while satisfying all constraints. Here, 40 cakes and 60 breads achieve the maximum profit of $7,200, making option A correct. Option B contradicts optimality, option C is unfounded, and option D ignores the contribution of bread to profit.",
+      "difficulty": "medium"
+    }
+  ]
+}
