@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In a medical test for a disease that affects 1% of the population, the test is 99% accurate (i.e., it gives a correct result 99% of the time). Which statement correctly describes the prior probability of the disease?",
+      "options": {
+        "A": "It is the probability that a randomly chosen person has the disease before any test result is known.",
+        "B": "It is the probability that the test will be positive before the test is performed.",
+        "C": "It is the probability of obtaining a false‑positive result.",
+        "D": "It is the same as the posterior probability after the test result is observed."
+      },
+      "correct_option": "A",
+      "answer": "It is the probability that a randomly chosen person has the disease before any test result is known.",
+      "explanation": "The prior probability refers to the likelihood of the hypothesis (here, having the disease) before any new evidence (the test result) is taken into account. Options B, C, and D describe other concepts: B is the pre‑test probability of a positive result, C is the false‑positive rate, and D confuses prior with posterior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "According to Bayes’ theorem, which expression correctly gives the posterior probability of a hypothesis H after observing evidence E?",
+      "options": {
+        "A": "P(H|E) = [P(E|H)·P(H)] / P(E)",
+        "B": "P(H|E) = P(H) / P(E|H)",
+        "C": "P(H|E) = P(E)·P(H)",
+        "D": "P(H|E) = P(E|H) / P(H)"
+      },
+      "correct_option": "A",
+      "answer": "P(H|E) = [P(E|H)·P(H)] / P(E)",
+      "explanation": "Bayes’ theorem states that the posterior probability P(H|E) equals the likelihood P(E|H) times the prior P(H), divided by the marginal probability of the evidence P(E). Options B, C, and D are algebraically incorrect forms of the theorem.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "If events C₁ and C₂ are mutually exclusive and exhaustive causes of event B, which of the following correctly represents the total‑probability formula for P(B)?",
+      "options": {
+        "A": "P(B) = P(B|C₁) + P(B|C₂)",
+        "B": "P(B) = P(B|C₁)·P(C₁) + P(B|C₂)·P(C₂)",
+        "C": "P(B) = P(C₁|B)·P(C₁) + P(C₂|B)·P(C₂)",
+        "D": "P(B) = P(B|C₁)·P(C₂) + P(B|C₂)·P(C₁)"
+      },
+      "correct_option": "B",
+      "answer": "P(B) = P(B|C₁)·P(C₁) + P(B|C₂)·P(C₂)",
+      "explanation": "The law of total probability multiplies each conditional probability by the probability of its corresponding cause and sums them. Option A omits the cause probabilities, C mixes posterior and prior terms, and D incorrectly pairs the wrong cause probabilities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A factory manufactures two types of widgets: Type A (70% of production) and Type B (30% of production). The defect rates are 1% for Type A and 4% for Type B. A randomly selected widget is found to be defective. What is the probability that it came from Type B?",
+      "options": {
+        "A": "0.30",
+        "B": "0.40",
+        "C": "0.63",
+        "D": "0.70"
+      },
+      "correct_option": "C",
+      "answer": "0.63",
+      "explanation": "Using Bayes’ theorem: P(B|def) = [P(def|B)·P(B)] / [P(def|A)·P(A) + P(def|B)·P(B)] = (0.04·0.30) / (0.01·0.70 + 0.04·0.30) = 0.012 / 0.019 ≈ 0.6316 ≈ 0.63. Options A, B, and D are results of common miscalculations (ignoring priors or using wrong numerators).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes’ theorem for events A and B with P(B) > 0?",
+      "options": {
+        "A": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+        "B": "P(A|B) = P(A)·P(B)",
+        "C": "P(A|B) = P(B) / P(A)",
+        "D": "P(A|B) = P(A ∩ B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = [P(B|A)·P(A)] / P(B)",
+      "explanation": "Bayes’ theorem relates the posterior P(A|B) to the likelihood P(B|A), the prior P(A), and the marginal probability P(B). Options B and C are not derived from probability rules, and D gives the joint probability, not the conditional.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In the context of Bayes’ theorem, the term “prior probability” refers to:",
+      "options": {
+        "A": "The probability of the hypothesis before any new evidence is taken into account.",
+        "B": "The probability of the hypothesis after the evidence has been observed.",
+        "C": "The probability of observing the evidence given the hypothesis.",
+        "D": "One minus the posterior probability."
+      },
+      "correct_option": "A",
+      "answer": "The probability of the hypothesis before any new evidence is taken into account.",
+      "explanation": "The prior probability is the initial belief about a hypothesis, independent of the current evidence. Option B describes the posterior, C the likelihood, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "How does posterior probability differ from prior probability in Bayes’ theorem?",
+      "options": {
+        "A": "Prior probability is assessed before evidence; posterior probability is assessed after evidence.",
+        "B": "Prior probability is assessed after evidence; posterior probability is assessed before evidence.",
+        "C": "Both probabilities are identical; they just use different notation.",
+        "D": "Prior probability is the probability of the evidence; posterior probability is the probability of the hypothesis."
+      },
+      "correct_option": "A",
+      "answer": "Prior probability is assessed before evidence; posterior probability is assessed after evidence.",
+      "explanation": "The prior reflects belief before data, while the posterior updates that belief after incorporating the observed evidence. Options B, C, and D misstate the definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A box contains two types of coins. Type I coins make up 60% of the box and give heads with probability 0.5; Type II coins make up 40% of the box and give heads with probability 0.8. If a coin is chosen at random, what is the total probability of obtaining heads?",
+      "options": {
+        "A": "0.50",
+        "B": "0.62",
+        "C": "0.68",
+        "D": "0.74"
+      },
+      "correct_option": "B",
+      "answer": "0.62",
+      "explanation": "Apply the law of total probability: P(Heads) = 0.6·0.5 + 0.4·0.8 = 0.30 + 0.32 = 0.62. Options A, C, and D result from omitting one term or using incorrect weights.",
+      "difficulty": "easy"
+    }
+  ]
+}

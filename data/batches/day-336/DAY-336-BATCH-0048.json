@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease affects 1% of the population. A diagnostic test for the disease is 95% sensitive (it is positive for 95% of diseased persons) and 90% specific (it is negative for 90% of healthy persons). If a randomly selected person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.088",
+        "B": "0.50",
+        "C": "0.95",
+        "D": "0.01"
+      },
+      "correct_option": "A",
+      "answer": "0.088",
+      "explanation": "Using Bayes theorem: P(D|+) = [P(+|D)P(D)] / [P(+|D)P(D)+P(+|¬D)P(¬D)] = (0.95×0.01) / (0.95×0.01 + 0.10×0.99) = 0.0095 / 0.1085 ≈ 0.0876 ≈ 0.088. Hence option A is correct. The other options ignore the false‑positive rate or give the prior or sensitivity directly, which are not the required posterior probability.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In a factory, Machine A produces 60% of the items and Machine B produces 40%. The defect rate of Machine A is 2% and that of Machine B is 5%. If a randomly selected item is found to be defective, which expression correctly gives the probability that it was produced by Machine A?",
+      "options": {
+        "A": "P(A|D)= [P(D|A)·P(A)] / [P(D|A)·P(A)+P(D|B)·P(B)]",
+        "B": "P(A|D)= [P(A)·P(B)] / P(D)",
+        "C": "P(A|D)= P(D|A) / [P(D|A)+P(D|B)]",
+        "D": "P(A|D)= P(A) / [P(A)+P(B)]"
+      },
+      "correct_option": "A",
+      "answer": "P(A|D)= [P(D|A)·P(A)] / [P(D|A)·P(A)+P(D|B)·P(B)]",
+      "explanation": "Bayes theorem for two mutually exclusive causes A and B states: P(A|D)=P(D|A)P(A) / [P(D|A)P(A)+P(D|B)P(B)]. Option A matches this formula. Options B, C, and D either omit necessary terms or misuse the theorem, leading to incorrect probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which of the following statements about prior probability is a common misconception?",
+      "options": {
+        "A": "The prior probability represents the likelihood of a hypothesis before any new data are considered.",
+        "B": "The prior probability changes after we observe new evidence.",
+        "C": "The prior probability can be based on historical frequency of the event.",
+        "D": "The prior probability is independent of the outcome of the current experiment."
+      },
+      "correct_option": "B",
+      "answer": "The prior probability changes after we observe new evidence.",
+      "explanation": "A prior probability is assigned before observing the current evidence; it does not change until the evidence is taken into account, at which point we compute the posterior. Therefore statement B is a misconception. Statements A, C, and D correctly describe the nature of a prior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "A disease has a prevalence of 2% in a population. A diagnostic test for the disease is 90% sensitive and 95% specific. If a person tests positive twice on two independent tests, what is the posterior probability that the person actually has the disease after the second positive result?",
+      "options": {
+        "A": "0.87",
+        "B": "0.27",
+        "C": "0.02",
+        "D": "0.95"
+      },
+      "correct_option": "A",
+      "answer": "0.87",
+      "explanation": "First test posterior: P(D|+) = (0.9×0.02)/(0.9×0.02+0.05×0.98)=0.018/0.067≈0.269. This becomes the prior for the second test. Second posterior: P(D|++) = (0.9×0.269)/(0.9×0.269+0.05×0.731)=0.2421/0.2786≈0.868≈0.87. Hence option A is correct. The other options correspond to the prior, the first‑test posterior, or an unrealistic value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Which of the following correctly expresses the total probability of an event E when {A₁, A₂, …, Aₙ} forms a partition of the sample space?",
+      "options": {
+        "A": "P(E)= Σᵢ P(E|Aᵢ)·P(Aᵢ)",
+        "B": "P(E)= Σᵢ P(Aᵢ|E)·P(E)",
+        "C": "P(E)= Σᵢ P(Aᵢ) / P(E|Aᵢ)",
+        "D": "P(E)= Σᵢ P(E)·P(Aᵢ|E)"
+      },
+      "correct_option": "A",
+      "answer": "P(E)= Σᵢ P(E|Aᵢ)·P(Aᵢ)",
+      "explanation": "The law of total probability states that for a partition {Aᵢ}, P(E)=∑ P(E|Aᵢ)P(Aᵢ). Option A matches this statement. Options B, C, and D misuse conditional probabilities and do not represent the total‑probability formula.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A particular symptom can be caused by three diseases: D₁, D₂, D₃. Their prior probabilities are P(D₁)=0.20, P(D₂)=0.50, P(D₃)=0.30. The probabilities of the symptom given each disease are P(S|D₁)=0.80, P(S|D₂)=0.60, P(S|D₃)=0.10. If a patient shows the symptom, what is the probability that the disease is D₂?",
+      "options": {
+        "A": "0.61",
+        "B": "0.50",
+        "C": "0.30",
+        "D": "0.80"
+      },
+      "correct_option": "A",
+      "answer": "0.61",
+      "explanation": "Apply Bayes theorem: P(D₂|S)=P(S|D₂)P(D₂)/[P(S|D₁)P(D₁)+P(S|D₂)P(D₂)+P(S|D₃)P(D₃)] = (0.60×0.50)/(0.80×0.20+0.60×0.50+0.10×0.30)=0.30/(0.16+0.30+0.03)=0.30/0.49≈0.612≈0.61. Hence option A is correct. The other options either ignore the contributions of other diseases or give the prior directly.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following is the correct statement of Bayes theorem for events A and B with P(B)>0?",
+      "options": {
+        "A": "P(A|B)= [P(B|A)·P(A)] / P(B)",
+        "B": "P(A|B)= [P(A)·P(B)] / P(B|A)",
+        "C": "P(A|B)= P(A∩B) / P(A)",
+        "D": "P(A|B)= P(B) / P(A|B)"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B)= [P(B|A)·P(A)] / P(B)",
+      "explanation": "Bayes theorem relates the conditional probability P(A|B) to the likelihood P(B|A) and the prior P(A) via P(A|B)=P(B|A)P(A)/P(B). Option A matches this formula. Options B, C, and D are algebraically incorrect representations of Bayes theorem.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "What best describes a prior probability in the context of Bayesian inference?",
+      "options": {
+        "A": "The probability of an event after observing new data",
+        "B": "The probability of a hypothesis before any new evidence is taken into account",
+        "C": "The probability of observing the data given the hypothesis",
+        "D": "The complement of the posterior probability"
+      },
+      "correct_option": "B",
+      "answer": "The probability of a hypothesis before any new evidence is taken into account",
+      "explanation": "A prior probability reflects our belief about a hypothesis before seeing the current evidence. Option B states this definition. Option A describes posterior probability, C describes likelihood, and D is not a standard definition.",
+      "difficulty": "easy"
+    }
+  ]
+}

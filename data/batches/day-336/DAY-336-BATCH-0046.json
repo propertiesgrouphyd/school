@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0046",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "Given events A₁, A₂, A₃ that form a partition of the sample space and an event B, which of the following correctly expresses the total probability of B?",
+      "options": {
+        "A": "P(B)=P(A₁)·P(B|A₁)+P(A₂)·P(B|A₂)+P(A₃)·P(B|A₃)",
+        "B": "P(B)=P(A₁|B)+P(A₂|B)+P(A₃|B)",
+        "C": "P(B)=P(B|A₁)+P(B|A₂)+P(B|A₃)",
+        "D": "P(B)=P(A₁)+P(A₂)+P(A₃)-P(B)"
+      },
+      "correct_option": "A",
+      "answer": "P(B)=P(A₁)·P(B|A₁)+P(A₂)·P(B|A₂)+P(A₃)·P(B|A₃)",
+      "explanation": "The law of total probability states that if {A₁,A₂,A₃} is a partition of the sample space, then P(B)=∑P(A_i)P(B|A_i). Option A follows this formula; the other options either omit the conditional probabilities or misuse addition/subtraction.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A certain disease occurs in 1% of the population. A diagnostic test for the disease is 99% sensitive (true‑positive rate) and 95% specific (true‑negative rate). If a randomly selected person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "0.166 (approximately 16.7%)",
+        "B": "0.05 (5%)",
+        "C": "0.99 (99%)",
+        "D": "0.01 (1%)"
+      },
+      "correct_option": "A",
+      "answer": "0.166 (approximately 16.7%)",
+      "explanation": "Using Bayes’ theorem: P(D|+) = [P(+|D)·P(D)] / [P(+|D)·P(D) + P(+|¬D)·P(¬D)] = (0.99·0.01) / (0.99·0.01 + 0.05·0.99) = 0.0099 / 0.0594 ≈ 0.166. Hence about 16.7% chance. The other options ignore the false‑positive contribution or confuse sensitivity with prevalence.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following formulas correctly states Bayes’ theorem for a partition {A₁, A₂, …, Aₙ} and an event B?",
+      "options": {
+        "A": "P(A_i|B)=\\frac{P(B|A_i)\\,P(A_i)}{\\sum_{j=1}^{n}P(B|A_j)\\,P(A_j)}",
+        "B": "P(A_i|B)=\\frac{P(A_i)}{P(B|A_i)}",
+        "C": "P(A_i|B)=\\frac{P(B)\\,P(A_i|B)}{P(A_i)}",
+        "D": "P(A_i|B)=\\frac{P(B|A_i)}{P(A_i)}"
+      },
+      "correct_option": "A",
+      "answer": "P(A_i|B)=\\frac{P(B|A_i)\\,P(A_i)}{\\sum_{j=1}^{n}P(B|A_j)\\,P(A_j)}",
+      "explanation": "Bayes’ theorem relates the posterior P(A_i|B) to the prior P(A_i) and the likelihood P(B|A_i) via the normalising denominator Σ_j P(B|A_j)P(A_j). Options B, C, and D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In the context of Bayes’ theorem, what is meant by the term “prior probability”?",
+      "options": {
+        "A": "The probability of a hypothesis before any new evidence is taken into account",
+        "B": "The probability of the hypothesis after the evidence has been observed",
+        "C": "The complement of the posterior probability",
+        "D": "The probability of observing the evidence given the hypothesis"
+      },
+      "correct_option": "A",
+      "answer": "The probability of a hypothesis before any new evidence is taken into account",
+      "explanation": "The prior reflects our initial belief about an event or hypothesis before we incorporate the current data. Option B describes the posterior, C is unrelated, and D describes the likelihood, not the prior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly distinguishes prior probability from posterior probability in Bayesian analysis?",
+      "options": {
+        "A": "Prior is the probability before observing evidence; posterior is the updated probability after incorporating the evidence",
+        "B": "Prior is the probability after observing evidence; posterior is the probability before observing evidence",
+        "C": "Both prior and posterior refer to the same probability and are interchangeable",
+        "D": "Prior is the probability of the evidence; posterior is the probability of the hypothesis"
+      },
+      "correct_option": "A",
+      "answer": "Prior is the probability before observing evidence; posterior is the updated probability after incorporating the evidence",
+      "explanation": "The prior represents initial belief; the posterior is the revised belief after applying Bayes’ theorem with the observed data. Options B, C, and D misstate these definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A factory uses three machines M₁, M₂, M₃ to produce items. The probabilities that a randomly chosen item comes from M₁, M₂, M₃ are 0.5, 0.3, 0.2 respectively. The defect probabilities for the machines are 0.01, 0.03, and 0.04 respectively. Which expression correctly gives the overall probability that a randomly selected item is defective?",
+      "options": {
+        "A": "P(D)=0.5·0.01+0.3·0.03+0.2·0.04",
+        "B": "P(D)=0.5+0.3+0.2·0.04",
+        "C": "P(D)=0.01+0.03+0.04",
+        "D": "P(D)=0.5·0.04+0.3·0.01+0.2·0.03"
+      },
+      "correct_option": "A",
+      "answer": "P(D)=0.5·0.01+0.3·0.03+0.2·0.04",
+      "explanation": "By the law of total probability, P(D)=∑P(M_i)·P(D|M_i). Option A follows this; the others either omit multiplication or mix terms incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "Two boxes are equally likely to be chosen. Box A contains 2 red and 3 blue balls; Box B contains 5 red and 5 blue balls. A ball drawn from the selected box is red. What is the probability that the chosen box was Box A?",
+      "options": {
+        "A": "4/9",
+        "B": "1/2",
+        "C": "5/9",
+        "D": "2/5"
+      },
+      "correct_option": "A",
+      "answer": "4/9",
+      "explanation": "Let A be the event “Box A chosen”. Prior P(A)=0.5. Likelihood P(Red|A)=2/5=0.4, P(Red|B)=5/10=0.5. Posterior P(A|Red)= (0.5·0.4)/(0.5·0.4+0.5·0.5)=0.2/0.45=4/9. The other options result from incorrect arithmetic or ignoring the prior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "A manufacturer produces gadgets on two production lines: Line L₁ (60% of output) with a defect rate of 2%, and Line L₂ (40% of output) with a defect rate of 5%. If a randomly selected gadget is found defective, which formula should be used to find the probability that it came from Line L₂?",
+      "options": {
+        "A": "P(L₂|D)=\\frac{P(D|L₂)\\,P(L₂)}{P(D|L₁)\\,P(L₁)+P(D|L₂)\\,P(L₂)}",
+        "B": "P(L₂|D)=\\frac{P(L₂)}{P(D|L₂)}",
+        "C": "P(L₂|D)=\\frac{P(D|L₂)}{P(L₂)}",
+        "D": "P(L₂|D)=P(D|L₁)\\,P(L₁)+P(D|L₂)\\,P(L₂)"
+      },
+      "correct_option": "A",
+      "answer": "P(L₂|D)=\\frac{P(D|L₂)\\,P(L₂)}{P(D|L₁)\\,P(L₁)+P(D|L₂)\\,P(L₂)}",
+      "explanation": "Bayes’ theorem gives the posterior probability of a cause (Line L₂) given evidence (defect) as the likelihood times prior divided by the total probability of the evidence. Option A matches this; B and C invert the relationship, and D is the denominator only, not the posterior.",
+      "difficulty": "medium"
+    }
+  ]
+}

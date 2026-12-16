@@ -1,0 +1,150 @@
+{
+  "day": 336,
+  "batch_id": "DAY-336-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "Which of the following equations correctly states Bayes theorem for events A and B?",
+      "options": {
+        "A": "P(A|B) = [P(B|A) × P(A)] / P(B)",
+        "B": "P(A|B) = P(A) / P(B|A)",
+        "C": "P(A|B) = [P(A) × P(B)] / P(B|A)",
+        "D": "P(A|B) = P(B) / [P(B|A) × P(A)]"
+      },
+      "correct_option": "A",
+      "answer": "P(A|B) = [P(B|A) × P(A)] / P(B)",
+      "explanation": "Bayes theorem relates the conditional probability P(A|B) to the likelihood P(B|A), the prior P(A), and the marginal probability P(B) as P(A|B) = (P(B|A)·P(A))/P(B). Option A matches this formula; the other options rearrange terms incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "In the context of Bayes theorem, the term \"prior probability\" refers to:",
+      "options": {
+        "A": "The probability of the hypothesis before any new evidence is taken into account.",
+        "B": "The probability of observing the evidence given the hypothesis.",
+        "C": "The probability of the hypothesis after the evidence has been considered.",
+        "D": "The overall probability of the evidence occurring."
+      },
+      "correct_option": "A",
+      "answer": "The probability of the hypothesis before any new evidence is taken into account.",
+      "explanation": "The prior probability is the initial belief about a hypothesis (event A) before observing any new data (event B). It is denoted by P(A). Options B, C, and D describe likelihood, posterior, and marginal probability respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Which statement correctly defines the posterior probability in Bayes theorem?",
+      "options": {
+        "A": "It is the probability of the hypothesis after taking the new evidence into account.",
+        "B": "It is the probability of the evidence before any hypothesis is considered.",
+        "C": "It is identical to the prior probability.",
+        "D": "It is the probability of the evidence given the hypothesis."
+      },
+      "correct_option": "A",
+      "answer": "It is the probability of the hypothesis after taking the new evidence into account.",
+      "explanation": "The posterior probability, denoted P(A|B), updates the prior belief using the observed evidence. It differs from the prior (before evidence) and from the likelihood P(B|A). Options B, C, and D describe other concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Construct total-probability expressions",
+      "question": "A disease can be caused by virus X (30% of cases) or virus Y (70% of cases). If the probability of showing symptom S given virus X is 0.8 and given virus Y is 0.5, what is the overall probability that a randomly selected patient shows symptom S?",
+      "options": {
+        "A": "0.59",
+        "B": "0.65",
+        "C": "0.45",
+        "D": "0.71"
+      },
+      "correct_option": "A",
+      "answer": "0.59",
+      "explanation": "Using the law of total probability: P(S) = P(X)·P(S|X) + P(Y)·P(S|Y) = 0.3·0.8 + 0.7·0.5 = 0.24 + 0.35 = 0.59. The other options result from incorrect arithmetic or omitted terms.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Solve Bayes-theorem problems",
+      "question": "A medical test is 99% sensitive (true positive) and 95% specific (true negative). The disease prevalence is 1%. If a person tests positive, what is the probability that the person actually has the disease?",
+      "options": {
+        "A": "Approximately 16.7%",
+        "B": "50%",
+        "C": "99%",
+        "D": "5%"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 16.7%",
+      "explanation": "Let D be disease, + be positive test. P(D)=0.01, P(+|D)=0.99, P(+|¬D)=0.05. P(+) = 0.01·0.99 + 0.99·0.05 = 0.0099 + 0.0495 = 0.0594. Posterior P(D|+) = 0.0099 / 0.0594 ≈ 0.1667 ≈ 16.7%. The other options ignore false positives or misinterpret sensitivity/specificity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "State Bayes theorem",
+      "question": "In a bag, the probability of drawing a red ball is 0.4 and a blue ball is 0.6. An observed characteristic occurs with probability 0.7 for red balls and 0.2 for blue balls. Using Bayes theorem, which expression gives the probability that the drawn ball is red given the observed characteristic?",
+      "options": {
+        "A": "(0.7 × 0.4) / [(0.7 × 0.4) + (0.2 × 0.6)]",
+        "B": "(0.4 × 0.2) / [(0.4 × 0.2) + (0.7 × 0.6)]",
+        "C": "(0.7 + 0.4) / (0.2 + 0.6)",
+        "D": "(0.7 × 0.6) / [(0.7 × 0.6) + (0.2 × 0.4)]"
+      },
+      "correct_option": "A",
+      "answer": "(0.7 × 0.4) / [(0.7 × 0.4) + (0.2 × 0.6)]",
+      "explanation": "Bayes theorem: P(Red|Obs) = P(Obs|Red)·P(Red) / [P(Obs|Red)·P(Red) + P(Obs|Blue)·P(Blue)]. Substituting the numbers gives option A. Options B, C, D misuse the formula or swap probabilities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand prior probability",
+      "question": "Which of the following statements about prior probability reflects a common misconception?",
+      "options": {
+        "A": "The prior probability changes after new evidence is observed.",
+        "B": "The prior probability represents the initial belief before seeing any evidence.",
+        "C": "The prior probability is independent of the observed data.",
+        "D": "The prior probability is the same as the posterior probability."
+      },
+      "correct_option": "A",
+      "answer": "The prior probability changes after new evidence is observed.",
+      "explanation": "A prior probability is fixed before the evidence is taken into account; it does not change with new data. It is updated to become the posterior. Option B and C correctly describe the prior, while D is also false but the question asks for the common misconception, which is that the prior changes after evidence (option A).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01445",
+      "learning_point": "Understand posterior probability",
+      "question": "Given P(A)=0.2, P(B|A)=0.5, and P(B|A')=0.1, what is the posterior probability P(A|B)?",
+      "options": {
+        "A": "0.56 (approximately)",
+        "B": "0.45",
+        "C": "0.20",
+        "D": "0.50"
+      },
+      "correct_option": "A",
+      "answer": "0.56 (approximately)",
+      "explanation": "First compute P(B) = P(A)·P(B|A) + P(A')·P(B|A') = 0.2·0.5 + 0.8·0.1 = 0.10 + 0.08 = 0.18. Then P(A|B) = P(B|A)·P(A) / P(B) = 0.5·0.2 / 0.18 ≈ 0.10 / 0.18 ≈ 0.555..., which rounds to 0.56. The other options are results of incorrect calculations.",
+      "difficulty": "medium"
+    }
+  ]
+}
