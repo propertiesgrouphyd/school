@@ -1,0 +1,78 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-337-97",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Calculate field due to point charge",
+      "question": "A point charge of +5 µC is placed at the origin. What is the magnitude of the electric field at a point 0.20 m on the positive x‑axis? (Take k = 9×10⁹ N·m²/C²)",
+      "options": {
+        "A": "1.1×10⁶ N/C",
+        "B": "2.3×10⁵ N/C",
+        "C": "5.6×10⁵ N/C",
+        "D": "9.0×10⁵ N/C"
+      },
+      "correct_option": "A",
+      "answer": "1.1×10⁶ N/C",
+      "explanation": "The electric field of a point charge is E = kQ/r². Substituting k = 9×10⁹, Q = 5×10⁻⁶ C and r = 0.20 m gives E = 9×10⁹·5×10⁻⁶ / (0.20)² = 1.125×10⁶ N/C ≈ 1.1×10⁶ N/C. Option B results from mistakenly using r instead of r², a common misconception. The other options are incorrect magnitudes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-337-98",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Use superposition of electric fields",
+      "question": "Two point charges are placed on the x‑axis: +3 µC at x = –0.10 m and –3 µC at x = +0.10 m. What is the net electric field at the origin? (k = 9×10⁹ N·m²/C²)",
+      "options": {
+        "A": "Zero (fields cancel)",
+        "B": "2.7×10⁶ N/C to the right",
+        "C": "2.7×10⁶ N/C to the left",
+        "D": "5.4×10⁶ N/C to the right"
+      },
+      "correct_option": "A",
+      "answer": "Zero (fields cancel)",
+      "explanation": "Each charge is 0.10 m from the origin. The magnitude of the field from each charge is E = kQ/r² = 9×10⁹·3×10⁻⁶ / (0.10)² = 2.7×10⁶ N/C. The field from the positive charge points to the right, while the field from the negative charge points to the left, giving equal magnitude opposite directions, so they cancel. Hence the net field is zero. Options B, C, D ignore vector direction or superposition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-337-99",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Determine direction of electric field",
+      "question": "A dipole consists of +Q at (–a, 0) and –Q at (+a, 0). At a point P located on the perpendicular bisector of the dipole (the y‑axis) at a distance y > 0 from the origin, what is the direction of the net electric field?",
+      "options": {
+        "A": "Upward (along +y)",
+        "B": "Downward (along –y)",
+        "C": "To the right (along +x)",
+        "D": "To the left (along –x)"
+      },
+      "correct_option": "A",
+      "answer": "Upward (along +y)",
+      "explanation": "The field due to the positive charge at P points away from +Q, i.e., upward and slightly right. The field due to the negative charge points toward –Q, i.e., upward and slightly left. Their horizontal components cancel, while the vertical components add, giving a net field directed upward along the +y axis. Hence option A is correct; the other directions are inconsistent with vector addition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-337-100",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Understand field due to continuous charge distributions",
+      "question": "A thin circular ring of radius R carries a uniform total charge Q. What is the magnitude of the electric field on the axis of the ring at a point P located a distance x (where x ≫ R) from the centre of the ring? (k = 1/4πϵ₀)",
+      "options": {
+        "A": "k Q / x²",
+        "B": "k Q R² / x³",
+        "C": "Zero",
+        "D": "k Q / (x²+R²)"
+      },
+      "correct_option": "A",
+      "answer": "k Q / x²",
+      "explanation": "The exact field on the axis is E = k Q x / (x²+R²)^{3/2}. For x ≫ R, (x²+R²)^{3/2} ≈ x³, so E ≈ k Q x / x³ = k Q / x², the same as that of a point charge Q at the origin. Option B is the next‑order term, option C is incorrect, and option D is the un‑approximated expression.",
+      "difficulty": "hard"
+    }
+  ]
+}
