@@ -1,0 +1,78 @@
+{
+  "day": 339,
+  "batch_id": "DAY-339-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01458",
+      "learning_point": "Define capacitance",
+      "question": "Which of the following statements correctly defines capacitance of a capacitor?",
+      "options": {
+        "A": "Capacitance is the amount of charge stored on a capacitor.",
+        "B": "Capacitance is the ratio of the charge stored on the plates to the potential difference between them.",
+        "C": "Capacitance is the product of the electric field between the plates and the area of the plates.",
+        "D": "Capacitance is the voltage required to store a unit charge on the capacitor."
+      },
+      "correct_option": "B",
+      "answer": "Capacitance is the ratio of the charge stored on the plates to the potential difference between them.",
+      "explanation": "Capacitance (C) is defined as C = Q/V, i.e., the charge Q stored per unit potential difference V between the plates. Option B states this definition exactly. Option A confuses capacitance with charge, Option C mixes unrelated quantities, and Option D describes the reciprocal of capacitance (voltage per unit charge).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01458",
+      "learning_point": "Calculate capacitance of parallel-plate capacitor",
+      "question": "A parallel‑plate capacitor has plate area 2.0 m² and plate separation 0.5 mm. Using vacuum permittivity ε₀ = 8.85×10⁻¹² F m⁻¹, what is its capacitance?",
+      "options": {
+        "A": "1.77 nF",
+        "B": "35.4 nF",
+        "C": "17.7 nF",
+        "D": "3.54 µF"
+      },
+      "correct_option": "B",
+      "answer": "35.4 nF",
+      "explanation": "For a parallel‑plate capacitor C = ε₀A/d. Convert d = 0.5 mm = 5×10⁻⁴ m. C = (8.85×10⁻¹² F m⁻¹ × 2.0 m²) / (5×10⁻⁴ m) = 1.77×10⁻¹¹ F / 5×10⁻⁴ = 3.54×10⁻⁸ F = 35.4 nF. Option B matches this value. The other options result from arithmetic errors such as forgetting to convert mm to meters or misplacing the decimal point.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01458",
+      "learning_point": "Understand effect of dielectric",
+      "question": "A parallel‑plate capacitor is filled with a dielectric material of dielectric constant k = 4. Which of the following statements is true about the capacitor compared to the same capacitor with vacuum between the plates?",
+      "options": {
+        "A": "Its capacitance remains unchanged, but the maximum charge it can hold increases.",
+        "B": "Its capacitance increases by a factor of 4, while the electric field between the plates for a given charge decreases by a factor of 4.",
+        "C": "Its capacitance decreases by a factor of 4, and the stored energy for a given voltage doubles.",
+        "D": "Its capacitance increases by a factor of 4, but the voltage across the capacitor for a given charge also increases by a factor of 4."
+      },
+      "correct_option": "B",
+      "answer": "Its capacitance increases by a factor of 4, while the electric field between the plates for a given charge decreases by a factor of 4.",
+      "explanation": "Introducing a dielectric multiplies the capacitance by the dielectric constant k, so C becomes 4C₀. For a fixed charge Q, the voltage V = Q/C drops by the same factor, making the electric field E = V/d also drop by a factor of 4. Option B captures both effects. Option A incorrectly says capacitance is unchanged. Option C reverses the effect on capacitance and energy. Option D incorrectly states that voltage increases for a given charge, whereas it actually decreases.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01458",
+      "learning_point": "Calculate capacitance combinations",
+      "question": "Capacitors C₁ = 2 µF and C₂ = 3 µF are connected in series, and this combination is connected in parallel with C₃ = 6 µF. What is the equivalent capacitance of the whole arrangement?",
+      "options": {
+        "A": "5.0 µF",
+        "B": "7.2 µF",
+        "C": "8.5 µF",
+        "D": "9.0 µF"
+      },
+      "correct_option": "B",
+      "answer": "7.2 µF",
+      "explanation": "First find the series combination of C₁ and C₂: 1/Cs = 1/2 + 1/3 = (3+2)/6 = 5/6 ⇒ Cs = 6/5 = 1.2 µF. This series pair is in parallel with C₃, so Ceq = Cs + C₃ = 1.2 µF + 6 µF = 7.2 µF. Option B is correct. The other options arise from neglecting the series reduction or adding all three directly.",
+      "difficulty": "hard"
+    }
+  ]
+}
