@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-9",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Which of the following statements correctly compares Gauss's law with Coulomb's law?",
+      "options": {
+        "A": "Gauss's law relates the electric flux through a closed surface to the enclosed charge, whereas Coulomb's law gives the force between two point charges.",
+        "B": "Gauss's law directly gives the magnitude of the electric force between charges, while Coulomb's law provides the electric flux through a surface.",
+        "C": "Both Gauss's law and Coulomb's law are applicable only to spherically symmetric charge distributions.",
+        "D": "Gauss's law is a special case of Coulomb's law that applies only to infinite plane sheets of charge."
+      },
+      "correct_option": "A",
+      "answer": "Gauss's law relates the electric flux through a closed surface to the enclosed charge, whereas Coulomb's law gives the force between two point charges.",
+      "explanation": "Gauss's law states that the total electric flux through any closed surface equals the enclosed charge divided by ε₀. Coulomb's law, on the other hand, gives the magnitude and direction of the force between two point charges. The other options mix up the definitions or impose incorrect restrictions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-10",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "For applying Gauss's law to find the electric field due to an infinitely long straight line charge with uniform linear charge density λ, which Gaussian surface is most suitable?",
+      "options": {
+        "A": "A spherical surface centred on the line charge",
+        "B": "A cylindrical surface coaxial with the line charge",
+        "C": "A cubic surface with one face intersecting the line charge",
+        "D": "A planar surface perpendicular to the line charge"
+      },
+      "correct_option": "B",
+      "answer": "A cylindrical surface coaxial with the line charge",
+      "explanation": "A cylinder coaxial with the line charge exploits the cylindrical symmetry: the electric field is radial and has the same magnitude at every point on the curved surface, while the flux through the end caps is zero. This makes the calculation straightforward. The other shapes do not respect the symmetry and lead to incorrect or cumbersome flux evaluations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-11",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A solid sphere of radius R carries a uniform charge Q distributed throughout its volume. What is the magnitude of the electric field at a point distance r (where r > R) from the centre of the sphere?",
+      "options": {
+        "A": "E = (1/4π ε₀)·Q / r²",
+        "B": "E = (1/4π ε₀)·Q·r / R³",
+        "C": "E = 0",
+        "D": "E = (1/4π ε₀)·Q / R²"
+      },
+      "correct_option": "A",
+      "answer": "E = (1/4π ε₀)·Q / r²",
+      "explanation": "For points outside a uniformly charged sphere, the charge distribution can be treated as a point charge Q at the centre (by Gauss's law). Hence the field follows the inverse‑square law, E = kQ/r² where k = 1/4π ε₀. Options B, C, and D either give incorrect distance dependence or assume the field is constant inside the sphere.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-12",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "An infinite line charge has a uniform linear charge density λ. What is the magnitude of the electric field at a perpendicular distance r from the line?",
+      "options": {
+        "A": "E = (1/2π ε₀)·λ / r",
+        "B": "E = (1/4π ε₀)·λ / r²",
+        "C": "E = (1/2π ε₀)·λ·r",
+        "D": "E = 0"
+      },
+      "correct_option": "A",
+      "answer": "E = (1/2π ε₀)·λ / r",
+      "explanation": "Using a cylindrical Gaussian surface of radius r and length L, Gauss's law gives Φ = E·(2π r L) = λ L / ε₀, leading to E = λ / (2π ε₀ r). The field falls off as 1/r, not 1/r², and is non‑zero for any finite r.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-13",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "Which of the following correctly distinguishes the electric field due to an infinite uniformly charged plane sheet (surface charge density σ) from that due to a point charge?",
+      "options": {
+        "A": "The plane sheet field is independent of distance, whereas the point charge field varies as 1/r².",
+        "B": "The plane sheet field varies as 1/r, while the point charge field is independent of distance.",
+        "C": "Both fields vary as 1/r².",
+        "D": "Both fields are independent of distance."
+      },
+      "correct_option": "A",
+      "answer": "The plane sheet field is independent of distance, whereas the point charge field varies as 1/r².",
+      "explanation": "For an infinite plane sheet, Gauss's law gives E = σ / (2ε₀), a constant that does not depend on the distance from the sheet. A point charge produces a field E = kQ / r², which decreases with the square of the distance. Options B, C, and D misrepresent these dependencies.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-14",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "A thin spherical shell carries a uniform surface charge density. To find the electric field at a point outside the shell using Gauss's law, which symmetry argument justifies choosing a spherical Gaussian surface?",
+      "options": {
+        "A": "The charge distribution is spherically symmetric, so the electric field is radial and has the same magnitude at all points equidistant from the centre.",
+        "B": "The charge distribution is cylindrical, so a cylindrical Gaussian surface is required.",
+        "C": "The charge distribution is planar, so a planar Gaussian surface gives the correct result.",
+        "D": "No symmetry exists; any arbitrary surface will give the same flux."
+      },
+      "correct_option": "A",
+      "answer": "The charge distribution is spherically symmetric, so the electric field is radial and has the same magnitude at all points equidistant from the centre.",
+      "explanation": "A uniformly charged spherical shell possesses spherical symmetry; therefore the field at a given radius points radially outward and is the same everywhere on a spherical surface of that radius. This symmetry allows the use of a concentric spherical Gaussian surface, simplifying the flux calculation. The other options incorrectly identify the symmetry or claim none exists.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-15",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "A uniform electric field of magnitude E = 5 N·C⁻¹ is directed perpendicular to a square surface of side 0.20 m. What is the electric flux through the square?",
+      "options": {
+        "A": "0.20 N·m²·C⁻¹",
+        "B": "0.50 N·m²·C⁻¹",
+        "C": "1.00 N·m²·C⁻¹",
+        "D": "2.00 N·m²·C⁻¹"
+      },
+      "correct_option": "A",
+      "answer": "0.20 N·m²·C⁻¹",
+      "explanation": "Electric flux Φ = E·A·cosθ. Here θ = 0° (field perpendicular), so cosθ = 1. Area A = (0.20 m)² = 0.04 m². Thus Φ = 5 N·C⁻¹ × 0.04 m² = 0.20 N·m²·C⁻¹. Options B‑D result from incorrect area or field values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-16",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "A closed spherical surface encloses a net charge of +3 μC. According to Gauss's law, what is the total electric flux through the surface?",
+      "options": {
+        "A": "3.0 × 10⁵ N·m²·C⁻¹",
+        "B": "3.0 × 10⁴ N·m²·C⁻¹",
+        "C": "3.0 × 10⁶ N·m²·C⁻¹",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "3.0 × 10⁵ N·m²·C⁻¹",
+      "explanation": "Gauss's law states Φ = Q_enc / ε₀. With Q = 3 μC = 3 × 10⁻⁶ C and ε₀ = 8.854 × 10⁻¹² C²·N⁻¹·m⁻², Φ ≈ 3 × 10⁻⁶ / 8.854 × 10⁻¹² ≈ 3.39 × 10⁵ N·m²·C⁻¹, which is closest to 3.0 × 10⁵ among the options. The flux is non‑zero because a net charge is enclosed; option D is therefore incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

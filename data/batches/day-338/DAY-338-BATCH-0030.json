@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "LU-01453-25",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A solid sphere of radius R carries a uniform total charge Q. Using Gauss's law, what is the magnitude of the electric field at a point P located at a distance r = 2R from the centre of the sphere?",
+      "options": {
+        "A": "(1/4πϵ₀) × Q / (4R²)",
+        "B": "(1/4πϵ₀) × Q / ((2R)²)",
+        "C": "(1/4πϵ₀) × Q / ((2R)³)",
+        "D": "Zero"
+      },
+      "correct_option": "B",
+      "answer": "(1/4πϵ₀) × Q / ((2R)²)",
+      "explanation": "For points outside a uniformly charged sphere, the sphere behaves like a point charge at its centre. The electric field magnitude is E = (1/4πϵ₀)·Q/r². Substituting r = 2R gives E = (1/4πϵ₀)·Q/(4R²), which is option B. Options A and C are algebraically the same as B but written differently; option D is incorrect because the field is not zero outside the sphere.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01453-26",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "An infinitely long straight wire carries a uniform linear charge density λ = 5 μC/m. Using Gauss's law, what is the magnitude of the electric field at a point 3 cm away from the wire?",
+      "options": {
+        "A": "3.0 × 10⁵ N/C",
+        "B": "3.0 × 10⁶ N/C",
+        "C": "3.0 × 10⁷ N/C",
+        "D": "Zero"
+      },
+      "correct_option": "B",
+      "answer": "3.0 × 10⁶ N/C",
+      "explanation": "For an infinite line charge, Gauss's law gives E·(2πrL) = λL/ϵ₀ ⇒ E = λ/(2πϵ₀r). Substituting λ = 5×10⁻⁶ C/m, r = 0.03 m and ϵ₀ = 8.854×10⁻¹² F/m, E ≈ 3.0×10⁶ N/C. Hence option B is correct. Options A and C differ by factors of ten, and D is wrong because the field is non‑zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01453-27",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "A student claims that the electric field due to an infinitely large uniformly charged plane sheet decreases with distance from the sheet. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The field is zero everywhere because the charges cancel.",
+        "B": "The field follows an inverse‑square law with distance.",
+        "C": "The field is constant and independent of the distance from the sheet.",
+        "D": "The field increases linearly with distance."
+      },
+      "correct_option": "C",
+      "answer": "The field is constant and independent of the distance from the sheet.",
+      "explanation": "Gauss's law applied to a Gaussian pillbox that straddles an infinite uniformly charged plane gives Φ = E·2A = σA/ϵ₀, leading to E = σ/(2ϵ₀), a constant value independent of distance. Therefore option C is correct. Options A, B, and D contradict the result derived from Gauss's law.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01453-28",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "Which Gaussian surface should be chosen to calculate the electric field of an infinitely long uniformly charged cylindrical shell of radius a using Gauss's law?",
+      "options": {
+        "A": "A sphere of radius r > a centred on the axis",
+        "B": "A coaxial cylinder of radius r > a and length L",
+        "C": "A cube of side r > a with one face parallel to the axis",
+        "D": "A torus that encloses the shell"
+      },
+      "correct_option": "B",
+      "answer": "A coaxial cylinder of radius r > a and length L",
+      "explanation": "The charge distribution is translationally symmetric along the axis and rotationally symmetric about it. A coaxial cylindrical Gaussian surface respects both symmetries, making the electric field uniform over the curved surface and zero on the end caps. This allows direct application of Gauss's law. The sphere, cube, and torus do not match the symmetry, leading to a more complicated flux calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "LU-01453-29",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Which of the following expressions correctly defines the electric flux Φ_E through a closed surface S?",
+      "options": {
+        "A": "Φ_E = ∮_S E · dA",
+        "B": "Φ_E = ∮_S E · dℓ",
+        "C": "Φ_E = ∮_S B · dA",
+        "D": "Φ_E = ∮_S ρ dV"
+      },
+      "correct_option": "A",
+      "answer": "Φ_E = ∮_S E · dA",
+      "explanation": "Electric flux through a surface is the surface integral of the electric field vector dotted with the differential area vector, Φ_E = ∮_S E·dA. Option B uses a line element, C uses magnetic field, and D mixes charge density with volume, none of which represent electric flux.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01453-30",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "In the SI system, Gauss's law for electricity is expressed as ∮_S E·dA = ?",
+      "options": {
+        "A": "Q_enclosed / ε₀",
+        "B": "ε₀ × Q_enclosed",
+        "C": "Q_enclosed",
+        "D": "Zero"
+      },
+      "correct_option": "A",
+      "answer": "Q_enclosed / ε₀",
+      "explanation": "Gauss's law relates the total electric flux through a closed surface to the net charge enclosed: ∮_S E·dA = Q_enclosed/ε₀. Option B incorrectly multiplies by ε₀, C omits ε₀, and D would imply no charge produces flux, all of which are wrong.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01453-31",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "For a point charge placed at the centre of a sphere, which Gaussian surface allows the simplest application of Gauss's law to find the electric field at a distance r from the charge?",
+      "options": {
+        "A": "A cube of side r centred on the charge",
+        "B": "A sphere of radius r centred on the charge",
+        "C": "A cylinder of radius r with its axis through the charge",
+        "D": "A torus whose centre coincides with the charge"
+      },
+      "correct_option": "B",
+      "answer": "A sphere of radius r centred on the charge",
+      "explanation": "A spherical Gaussian surface matches the radial symmetry of a point charge, making the electric field magnitude constant over the surface and directed radially outward. This yields E·4πr² = Q/ε₀ directly. The other shapes break the symmetry, complicating the flux evaluation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01453-32",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "Inside a uniformly charged solid sphere of total charge Q and radius R, the electric field at a distance r (where r < R) from the centre varies as:",
+      "options": {
+        "A": "Directly proportional to r",
+        "B": "Inversely proportional to r",
+        "C": "Independent of r",
+        "D": "Proportional to r²"
+      },
+      "correct_option": "A",
+      "answer": "Directly proportional to r",
+      "explanation": "Using Gauss's law for a spherical Gaussian surface of radius r inside the sphere, only the charge enclosed (Q_enclosed = Q · (r³/R³)) contributes. Hence E·4πr² = Q_enclosed/ε₀ ⇒ E = (Q r)/(4πϵ₀ R³), showing E ∝ r. Options B, C, and D do not follow from the derivation.",
+      "difficulty": "easy"
+    }
+  ]
+}
