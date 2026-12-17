@@ -1,0 +1,78 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01454",
+      "learning_point": "Calculate potential due to point charge",
+      "question": "A point charge +Q is placed at the origin. What is the electric potential at a point P located a distance r from the charge when a test charge is brought from infinity?",
+      "options": {
+        "A": "V = kQ/r",
+        "B": "V = -kQ/r",
+        "C": "V = kQq/r",
+        "D": "V = kQ/(rq)"
+      },
+      "correct_option": "A",
+      "answer": "V = kQ/r",
+      "explanation": "The electric potential due to a point charge is defined as the work done per unit test charge in bringing the test charge from infinity to the point. It depends only on the source charge and the distance: V = kQ/r. It does not depend on the sign or magnitude of the test charge, so options C and D are incorrect. Option B has the wrong sign; the potential is positive for a positive source charge. Hence option A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01454",
+      "learning_point": "Calculate potential due to multiple charges",
+      "question": "Two point charges, +Q and -Q, are placed 0.40 m apart. What is the electric potential at the point exactly midway between them?",
+      "options": {
+        "A": "0",
+        "B": "kQ/0.20",
+        "C": "-kQ/0.20",
+        "D": "2kQ/0.20"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "At the midpoint each charge is at the same distance r = 0.20 m. The potentials due to the charges add algebraically: V = k(+Q)/r + k(-Q)/r = kQ/r - kQ/r = 0. Therefore the net potential is zero. Options B, C and D ignore the contribution of the opposite charge, so they are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01454",
+      "learning_point": "Understand potential due to dipole",
+      "question": "An electric dipole consists of charges +q and -q separated by a small distance d (d << r). At a point P located a distance r from the dipole centre, which statement about the electric potential is correct?",
+      "options": {
+        "A": "The potential on the axial line is twice that on the equatorial line.",
+        "B": "The potential on the axial line is zero while that on the equatorial line is non‑zero.",
+        "C": "The potential on the axial line is non‑zero while that on the equatorial line is zero.",
+        "D": "The potentials on the axial and equatorial lines are equal."
+      },
+      "correct_option": "C",
+      "answer": "The potential on the axial line is non‑zero while that on the equatorial line is zero.",
+      "explanation": "For a dipole, V = (1/4πϵ₀)(p·r̂)/r², where p = qd points from the negative to the positive charge. On the axial line (θ = 0°) p·r̂ = p, giving a non‑zero V. On the equatorial line (θ = 90°) p·r̂ = 0, so V = 0. Hence option C is correct. Options A, B and D contradict the angular dependence of the dipole potential.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01454",
+      "learning_point": "Relate potential and electric field",
+      "question": "In a region the electric potential is given by V(r) = 5 /r (V, r in meters). What is the magnitude of the electric field at r = 2 m?",
+      "options": {
+        "A": "1.25 V/m",
+        "B": "2.5 V/m",
+        "C": "5 V/m",
+        "D": "0.625 V/m"
+      },
+      "correct_option": "A",
+      "answer": "1.25 V/m",
+      "explanation": "The electric field magnitude is the absolute value of the spatial derivative of the potential: E = |dV/dr|. Here V = 5 r⁻¹, so dV/dr = -5 r⁻². At r = 2 m, |dV/dr| = 5/(2²) = 5/4 = 1.25 V/m. Option A matches this value. Option B is twice the correct value, C ignores the derivative, and D is half the correct value.",
+      "difficulty": "hard"
+    }
+  ]
+}
