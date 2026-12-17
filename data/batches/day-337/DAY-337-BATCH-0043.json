@@ -1,0 +1,150 @@
+{
+  "day": 337,
+  "batch_id": "DAY-337-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Understand field due to continuous charge distributions",
+      "question": "A thin rod of length L carries a uniform linear charge density \\(\\lambda\\). What is the expression for the magnitude of the electric field at a point P located a distance a from one end of the rod, along the extension of the rod (a > 0)?",
+      "options": {
+        "A": "E = (1/4\\u03c0\\u03b5_0) \\u03bb \\left(\\frac{1}{a} - \\frac{1}{a+L}\\right) directed away from the rod",
+        "B": "E = (1/4\\u03c0\\u03b5_0) \\u03bb \\left(\\frac{1}{a} + \\frac{1}{a+L}\\right) directed away from the rod",
+        "C": "E = (1/4\\u03c0\\u03b5_0) \\u03bb \\left(\\frac{1}{a+L} - \\frac{1}{a}\\right) directed toward the rod",
+        "D": "E = (1/4\\u03c0\\u03b5_0) \\u03bb \\frac{L}{a(a+L)} directed away from the rod"
+      },
+      "correct_option": "A",
+      "answer": "E = (1/4\\u03c0\\u03b5_0) \\u03bb \\left(\\frac{1}{a} - \\frac{1}{a+L}\\right) directed away from the rod",
+      "explanation": "For a uniformly charged rod, integrate the contribution dE = k\\u03bb dx / r^2 where r varies from a to a+L. The result is E = k\\u03bb (1/a - 1/(a+L)). The field points away from the rod for a positive linear charge density. Options B and D have incorrect algebraic forms, and C has the sign reversed, giving a direction toward the rod, which is wrong for a positive \\(\\lambda\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Define electric field",
+      "question": "A small positive test charge +q is placed 0.20 m to the right of a point charge +Q. The test charge experiences a force of magnitude F directed to the right. Which statement correctly defines the electric field at the location of the test charge?",
+      "options": {
+        "A": "The electric field is the force per unit positive test charge; thus E = F/q directed to the right.",
+        "B": "The electric field is the force per unit negative test charge; thus E = -F/q.",
+        "C": "The electric field is the force per unit charge irrespective of sign; thus its magnitude is F/q but its direction is undefined.",
+        "D": "The electric field is the gradient of electric potential and cannot be obtained from the force on a test charge."
+      },
+      "correct_option": "A",
+      "answer": "The electric field is the force per unit positive test charge; thus E = F/q directed to the right.",
+      "explanation": "By definition, the electric field at a point is the force that a positive test charge would experience per unit charge, i.e., \\(\\mathbf{E}=\\mathbf{F}/q\\). Since the observed force is to the right, the field is also to the right. Option B uses a negative test charge incorrectly, C claims direction is undefined, and D confuses field with potential gradient.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Calculate field due to point charge",
+      "question": "A point charge of -5 \\u03bcC creates an electric field at a point 10 cm away. Which of the following statements about the direction of the electric field at that point is correct?",
+      "options": {
+        "A": "The field points radially outward from the charge.",
+        "B": "The field points radially inward toward the charge.",
+        "C": "The field is zero because the charge is negative.",
+        "D": "The direction of the field depends on the sign of the test charge placed there."
+      },
+      "correct_option": "B",
+      "answer": "The field points radially inward toward the charge.",
+      "explanation": "The electric field due to a negative source charge points toward the charge (i.e., radially inward). The sign of the test charge does not affect the direction of the field; it only determines the direction of the force on the test charge. Options A and C are incorrect, and D reflects the common misconception that the test charge sign changes the field direction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Use superposition of electric fields",
+      "question": "Two point charges are placed on the y‑axis: a charge +Q at the origin and a charge -Q at (0, d). What is the direction of the net electric field at the midpoint (0, d/2) on the line joining them?",
+      "options": {
+        "A": "Upward along the +y direction",
+        "B": "Downward along the -y direction",
+        "C": "Zero; the fields cancel",
+        "D": "Horizontal along the +x direction"
+      },
+      "correct_option": "A",
+      "answer": "Upward along the +y direction",
+      "explanation": "At the midpoint, the field due to +Q points away from +Q (upward), and the field due to -Q points toward -Q (also upward). Both contributions have the same magnitude, so they add constructively, giving a net field upward. Option B is opposite, C would be true only if the charges were equal and of the same sign, and D is unrelated to the geometry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Determine direction of electric field",
+      "question": "Which of the following correctly compares the direction of the electric field produced by a positive source charge with that produced by a negative source charge at the same observation point?",
+      "options": {
+        "A": "For a positive source charge the field points away from the charge; for a negative source charge the field points toward the charge.",
+        "B": "Both positive and negative source charges produce fields that point away from the charge.",
+        "C": "Both positive and negative source charges produce fields that point toward the charge.",
+        "D": "The direction of the field is independent of the sign of the source charge."
+      },
+      "correct_option": "A",
+      "answer": "For a positive source charge the field points away from the charge; for a negative source charge the field points toward the charge.",
+      "explanation": "By definition, the electric field lines emerge from positive charges and terminate on negative charges. Hence the direction is outward for positive sources and inward for negative sources. Options B and C ignore the sign dependence, and D is false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Understand field due to continuous charge distributions",
+      "question": "A thin circular ring of radius R carries a uniform total charge Q. What is the magnitude of the electric field at the geometric centre of the ring?",
+      "options": {
+        "A": "Zero, because the contributions from all charge elements cancel symmetrically",
+        "B": "E = (1/4\\u03c0\\u03b5_0) \\frac{Q}{R^2} directed radially outward",
+        "C": "E = (1/4\\u03c0\\u03b5_0) \\frac{Q}{2\\pi R^2} upward",
+        "D": "E = (1/4\\u03c0\\u03b5_0) \\frac{Q}{R^3} directed radially inward"
+      },
+      "correct_option": "A",
+      "answer": "Zero, because the contributions from all charge elements cancel symmetrically",
+      "explanation": "At the centre of a uniformly charged ring, each infinitesimal charge element has an opposite counterpart producing an equal and opposite field component. By symmetry, the vector sum is zero. Options B, C, and D incorrectly assume a net field exists.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Define electric field",
+      "question": "Which statement gives the correct definition of the electric field at a point in space?",
+      "options": {
+        "A": "Electric field is the force experienced by a unit positive test charge placed at that point.",
+        "B": "Electric field is the electric potential energy per unit charge at that point.",
+        "C": "Electric field is the magnetic field produced by moving charges.",
+        "D": "Electric field is the current per unit cross‑sectional area."
+      },
+      "correct_option": "A",
+      "answer": "Electric field is the force experienced by a unit positive test charge placed at that point.",
+      "explanation": "The electric field \\(\\mathbf{E}\\) is defined as \\(\\mathbf{E}=\\mathbf{F}/q\\) where \\(q\\) is a positive test charge. Options B describes electric potential, C confuses with magnetic field, and D describes current density.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01450",
+      "learning_point": "Calculate field due to point charge",
+      "question": "A point charge of +2 \\u03bcC is placed 0.50 m away from a point P. What is the magnitude of the electric field at P? (Take \\(k = 9\\times10^9\\) N·m²/C²)",
+      "options": {
+        "A": "7.2 \\u00d7 10^4 N/C directed radially outward",
+        "B": "3.6 \\u00d7 10^4 N/C directed radially inward",
+        "C": "1.8 \\u00d7 10^5 N/C directed radially outward",
+        "D": "0 N/C"
+      },
+      "correct_option": "A",
+      "answer": "7.2 \\u00d7 10^4 N/C directed radially outward",
+      "explanation": "E = kQ/r² = (9\\u00d710^9)(2\\u00d710^{-6})/(0.5)² = 9\\u00d710^9 \\times 8\\u00d710^{-6} = 7.2\\u00d710^4 N/C. The field points away from a positive charge, so outward. Options B has wrong direction and half magnitude, C has a factor of 2.5 error, D is incorrect.",
+      "difficulty": "easy"
+    }
+  ]
+}
