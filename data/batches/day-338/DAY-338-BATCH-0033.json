@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "Which of the following statements correctly compares the usefulness of symmetry arguments when applying Gauss's law to the given charge distributions?",
+      "options": {
+        "A": "For an infinite line charge, cylindrical symmetry allows a simple Gaussian surface, whereas for a finite line charge no symmetry simplifies the calculation.",
+        "B": "For a uniformly charged sphere, spherical symmetry is useful, but for a uniformly charged infinite plane sheet symmetry is not useful.",
+        "C": "Both an infinite plane sheet and a finite rectangular sheet provide the same level of symmetry for Gauss's law.",
+        "D": "Symmetry arguments are equally ineffective for an infinite line charge and a point charge."
+      },
+      "correct_option": "A",
+      "answer": "For an infinite line charge, cylindrical symmetry allows a simple Gaussian surface, whereas for a finite line charge no symmetry simplifies the calculation.",
+      "explanation": "An infinite line charge possesses perfect cylindrical symmetry, so a coaxial cylindrical Gaussian surface makes the flux calculation straightforward. A finite line lacks such symmetry, preventing a simple Gaussian surface. The other options either misstate the role of symmetry for the plane sheet or claim equal ineffectiveness, which is incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Electric flux through a closed surface is defined as:",
+      "options": {
+        "A": "Φ_E = ∮_S E·dA, the surface integral of the electric field over the closed surface.",
+        "B": "Φ_E = ∮_S B·dA, the surface integral of the magnetic field over the closed surface.",
+        "C": "Φ_E = ∮_S (∇·E) dV, the volume integral of the divergence of the electric field.",
+        "D": "Φ_E = ∮_S (E × dA), the surface integral of the cross product of electric field and area vector."
+      },
+      "correct_option": "A",
+      "answer": "Φ_E = ∮_S E·dA, the surface integral of the electric field over the closed surface.",
+      "explanation": "Electric flux Φ_E through a closed surface S is the scalar product of the electric field and the outward area element integrated over the surface: Φ_E = ∮_S E·dA. Option B refers to magnetic flux, C mixes Gauss's divergence theorem, and D is not a definition of flux.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Gauss's law states that:",
+      "options": {
+        "A": "The net electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+        "B": "The electric field inside a conductor is zero in electrostatic equilibrium.",
+        "C": "The potential difference between two points equals the negative integral of the electric field.",
+        "D": "The magnetic flux through a closed surface is always zero."
+      },
+      "correct_option": "A",
+      "answer": "The net electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+      "explanation": "Gauss's law (integral form) is Φ_E = ∮_S E·dA = Q_enc/ε₀. Options B and C describe other electrostatic facts, while D is Gauss's law for magnetism, not electricity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "Which of the following is an appropriate Gaussian surface to determine the electric field due to a uniformly charged infinite line charge?",
+      "options": {
+        "A": "A cylindrical surface coaxial with the line charge.",
+        "B": "A spherical surface centered on the line charge.",
+        "C": "A cube with the line charge passing through one of its corners.",
+        "D": "A flat rectangular surface parallel to the line charge."
+      },
+      "correct_option": "A",
+      "answer": "A cylindrical surface coaxial with the line charge.",
+      "explanation": "A coaxial cylinder respects the cylindrical symmetry of an infinite line charge, making the electric field magnitude constant over the curved surface and zero through the end caps. The other shapes break the symmetry, complicating the flux evaluation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "For a uniformly charged solid sphere of radius R, which statement correctly distinguishes the electric field at a point inside (r < R) and outside (r > R) the sphere?",
+      "options": {
+        "A": "Inside the field increases linearly with r, while outside it decreases as 1/r².",
+        "B": "Inside the field is zero, while outside it increases linearly with r.",
+        "C": "Inside the field decreases as 1/r², while outside it is constant.",
+        "D": "Both inside and outside the sphere the field is zero."
+      },
+      "correct_option": "A",
+      "answer": "Inside the field increases linearly with r, while outside it decreases as 1/r².",
+      "explanation": "Using Gauss's law, for r < R the enclosed charge is proportional to r³, giving E = (1/4π ε₀)(Q_enc/r²) ∝ r. For r > R the entire charge Q is enclosed, yielding the familiar point‑charge form E ∝ 1/r². The other options misrepresent the radial dependence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "An infinite line charge has linear charge density λ = 2 μC m⁻¹. What is the magnitude of the electric field at a point 5 cm from the line? (ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻²)",
+      "options": {
+        "A": "7.2 × 10⁵ N C⁻¹",
+        "B": "3.6 × 10⁵ N C⁻¹",
+        "C": "1.44 × 10⁶ N C⁻¹",
+        "D": "2.3 × 10⁵ N C⁻¹"
+      },
+      "correct_option": "A",
+      "answer": "7.2 × 10⁵ N C⁻¹",
+      "explanation": "For an infinite line charge, E = λ/(2π ε₀ r). Substituting λ = 2 × 10⁻⁶ C m⁻¹ and r = 0.05 m gives E ≈ 2 × 10⁻⁶ / (2π × 8.85 × 10⁻¹² × 0.05) ≈ 7.2 × 10⁵ N C⁻¹. The other options result from arithmetic errors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "A large conducting sheet carries a uniform surface charge density σ = 5 × 10⁻⁸ C m⁻². What is the magnitude of the electric field a short distance away from the sheet?",
+      "options": {
+        "A": "2.8 × 10³ N C⁻¹",
+        "B": "5.6 × 10³ N C⁻¹",
+        "C": "1.4 × 10³ N C⁻¹",
+        "D": "8.0 × 10² N C⁻¹"
+      },
+      "correct_option": "A",
+      "answer": "2.8 × 10³ N C⁻¹",
+      "explanation": "For an infinite plane sheet, E = σ/(2ε₀). Substituting σ = 5 × 10⁻⁸ C m⁻² and ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻² gives E ≈ 5 × 10⁻⁸ / (2 × 8.85 × 10⁻¹²) ≈ 2.8 × 10³ N C⁻¹. Options B, C, D arise from using wrong factors (e.g., missing 2 or using 4π).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "A student wants to find the electric field due to a uniformly charged infinite plane sheet using Gauss's law. Which Gaussian surface should the student choose to exploit symmetry most effectively?",
+      "options": {
+        "A": "A closed cylindrical surface with its axis perpendicular to the sheet.",
+        "B": "A spherical surface centered on a point on the sheet.",
+        "C": "A rectangular box with one face parallel to the sheet.",
+        "D": "A toroidal surface surrounding the sheet."
+      },
+      "correct_option": "A",
+      "answer": "A closed cylindrical surface with its axis perpendicular to the sheet.",
+      "explanation": "A cylinder whose flat ends are parallel to the sheet captures equal flux through both ends and zero flux through the curved side, directly using the planar symmetry. The sphere and toroid do not respect the planar symmetry, and a rectangular box gives unequal flux contributions, making the calculation cumbersome.",
+      "difficulty": "medium"
+    }
+  ]
+}

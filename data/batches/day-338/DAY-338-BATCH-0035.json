@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Which of the following statements correctly states Gauss's law?",
+      "options": {
+        "A": "The net electric flux through any closed surface equals the total charge enclosed divided by ε₀.",
+        "B": "The electric field at any point on a closed surface is proportional to the charge inside the surface.",
+        "C": "The total electric flux through an open surface equals the charge enclosed divided by 4π ε₀.",
+        "D": "Gauss's law relates magnetic flux to electric charge."
+      },
+      "correct_option": "A",
+      "answer": "The net electric flux through any closed surface equals the total charge enclosed divided by ε₀.",
+      "explanation": "Gauss's law states that Φ_E = ∮_S E·dA = Q_enclosed/ε₀ for any closed surface. Option A expresses this exactly. Options B, C, and D are incorrect formulations or refer to unrelated concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "A long, straight wire carries a uniform linear charge density λ. Which Gaussian surface would be most suitable to determine the electric field at a distance r from the wire using Gauss's law?",
+      "options": {
+        "A": "A sphere centered on the wire",
+        "B": "A coaxial cylindrical surface of radius r and length L",
+        "C": "A rectangular box surrounding a segment of the wire",
+        "D": "A torus whose central circle coincides with the wire"
+      },
+      "correct_option": "B",
+      "answer": "A coaxial cylindrical surface of radius r and length L",
+      "explanation": "Because the charge distribution is infinitely long and has cylindrical symmetry, a coaxial cylindrical Gaussian surface makes the electric field magnitude constant over the curved surface and zero on the ends, simplifying the flux calculation. The other shapes do not exploit this symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A student claims: \"The electric field inside a uniformly charged solid sphere is zero everywhere, just like inside a conducting sphere.\" Which statement reflects the misconception?",
+      "options": {
+        "A": "The field inside a uniformly charged solid sphere is indeed zero because the charges cancel out.",
+        "B": "The field inside a uniformly charged solid sphere varies linearly with distance from the centre.",
+        "C": "The field inside a uniformly charged solid sphere is the same as that outside the sphere.",
+        "D": "The field inside a uniformly charged solid sphere is non‑zero and points radially outward, increasing with radius."
+      },
+      "correct_option": "A",
+      "answer": "The field inside a uniformly charged solid sphere is indeed zero because the charges cancel out.",
+      "explanation": "Option A states the common misconception. In reality, for a uniformly charged solid sphere the electric field inside grows linearly with distance (E = (Q_enclosed)/(4π ε₀ r²) = ρ r / (3 ε₀)). Options B and D describe the correct behavior, while C is incorrect but not the misconception described.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "Using Gauss's law, the magnitude of the electric field at a perpendicular distance r from an infinite line charge with linear charge density λ is:",
+      "options": {
+        "A": "E = λ / (2π ε₀ r)",
+        "B": "E = λ / (4π ε₀ r²)",
+        "C": "E = λ r / (2π ε₀)",
+        "D": "E = λ / (ε₀ r)"
+      },
+      "correct_option": "A",
+      "answer": "E = λ / (2π ε₀ r)",
+      "explanation": "Choosing a coaxial cylindrical Gaussian surface of radius r and length L, the flux is E·(2π r L). The enclosed charge is λL. Gauss's law gives E·(2π r L) = λL/ε₀ ⇒ E = λ/(2π ε₀ r). Options B, C, and D result from incorrect algebra or geometry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "Which statement correctly compares how the electric field magnitude depends on distance from (i) an infinite line charge and (ii) an infinite uniformly charged plane sheet?",
+      "options": {
+        "A": "For the line charge, E ∝ 1/r; for the plane sheet, E is independent of r.",
+        "B": "For the line charge, E is independent of r; for the plane sheet, E ∝ 1/r.",
+        "C": "Both fields vary as 1/r².",
+        "D": "Both fields are independent of distance."
+      },
+      "correct_option": "A",
+      "answer": "For the line charge, E ∝ 1/r; for the plane sheet, E is independent of r.",
+      "explanation": "Gauss's law gives E = λ/(2π ε₀ r) for an infinite line (inverse with distance) and E = σ/(2 ε₀) for an infinite plane (constant, no r dependence). Options B, C, and D misrepresent these relationships.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "A long cylindrical shell of radius R carries a uniform surface charge density σ. To find the electric field at a point outside the shell (r > R) using Gauss's law, which symmetry arguments justify the choice of a coaxial cylindrical Gaussian surface?",
+      "options": {
+        "A": "Only translational symmetry along the axis of the cylinder.",
+        "B": "Only rotational symmetry about the axis of the cylinder.",
+        "C": "Both translational symmetry along the axis and rotational symmetry about the axis.",
+        "D": "No symmetry is needed; any closed surface will give the same result."
+      },
+      "correct_option": "C",
+      "answer": "Both translational symmetry along the axis and rotational symmetry about the axis.",
+      "explanation": "The charge distribution is uniform along the length (translational symmetry) and around the circumference (rotational symmetry). These symmetries ensure that the electric field is radial and has the same magnitude at every point on the curved surface of a coaxial cylinder, allowing the flux calculation to be straightforward. Option D is false because symmetry simplifies the integral; options A and B are incomplete.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Electric flux through a closed surface is defined as:",
+      "options": {
+        "A": "Φ_E = ∮_S E·dA, the total number of electric field lines crossing the surface.",
+        "B": "Φ_E = ∮_S B·dA, the magnetic flux through the surface.",
+        "C": "Φ_E = ∮_S (∇·E) dV, the divergence of the electric field over the volume.",
+        "D": "Φ_E = ∮_S (E × dA), the circulation of the electric field around the surface."
+      },
+      "correct_option": "A",
+      "answer": "Φ_E = ∮_S E·dA, the total number of electric field lines crossing the surface.",
+      "explanation": "Electric flux is the surface integral of the electric field vector dotted with the differential area vector over a closed surface. Option B describes magnetic flux, C is Gauss's divergence theorem (not the definition), and D is not a standard flux definition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Select the correct statement of Gauss's law:",
+      "options": {
+        "A": "The net electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+        "B": "The electric field at any point on a closed surface is directly proportional to the surface area.",
+        "C": "The total electric flux through an open surface equals the total charge inside the surface.",
+        "D": "Gauss's law relates the magnetic field to electric charge."
+      },
+      "correct_option": "A",
+      "answer": "The net electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+      "explanation": "Gauss's law is expressed as Φ_E = ∮_S E·dA = Q_enclosed/ε₀. Options B, C, and D misstate the law or refer to unrelated concepts.",
+      "difficulty": "easy"
+    }
+  ]
+}

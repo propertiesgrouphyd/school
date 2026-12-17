@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "An infinite uniformly charged plane has surface charge density \\(\\sigma\\). Using Gauss's law, what is the magnitude of the electric field at any point on either side of the plane?",
+      "options": {
+        "A": "E = \\(\\dfrac{\\sigma}{2\\varepsilon_0}\\)",
+        "B": "E = \\(\\dfrac{\\sigma}{\\varepsilon_0}\\)",
+        "C": "E = \\(\\dfrac{2\\sigma}{\\varepsilon_0}\\)",
+        "D": "E = 0"
+      },
+      "correct_option": "A",
+      "answer": "E = \\(\\dfrac{\\sigma}{2\\varepsilon_0}\\)",
+      "explanation": "Gauss's law for a pillbox that straddles the plane gives \\(\\Phi = EA_{top}+EA_{bottom}=\\sigma A/\\varepsilon_0\\). Since the field is the same on both sides and perpendicular, \\(2EA = \\sigma A/\\varepsilon_0\\) leading to \\(E = \\sigma/(2\\varepsilon_0)\\). Options B, C, and D ignore the factor of 1/2 or give an impossible zero field.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "Which of the following charge configurations allows the electric field to be found directly using Gauss's law because of its high symmetry?",
+      "options": {
+        "A": "A uniformly charged solid sphere",
+        "B": "A non‑uniformly charged rod",
+        "C": "A random distribution of point charges",
+        "D": "An irregularly shaped charged object"
+      },
+      "correct_option": "A",
+      "answer": "A uniformly charged solid sphere",
+      "explanation": "A uniformly charged sphere possesses spherical symmetry, so the electric field at a distance r depends only on r. This symmetry lets us choose a spherical Gaussian surface, making Gauss's law straightforward. The other options lack the required symmetry, so Gauss's law does not give the field directly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Electric flux through a closed surface is defined as:",
+      "options": {
+        "A": "The surface integral \\(\\oint \\mathbf{E}\\cdot d\\mathbf{A}\\), i.e., the total number of electric field lines crossing the surface.",
+        "B": "The total charge enclosed within the surface.",
+        "C": "The product of the magnitude of the electric field and the area, irrespective of direction.",
+        "D": "The magnetic field passing through the surface."
+      },
+      "correct_option": "A",
+      "answer": "The surface integral \\(\\oint \\mathbf{E}\\cdot d\\mathbf{A}\\), i.e., the total number of electric field lines crossing the surface.",
+      "explanation": "Electric flux \\(\\Phi_E\\) is defined as \\(\\Phi_E = \\oint \\mathbf{E}\\cdot d\\mathbf{A}\\). It measures how many field lines pass through a surface, taking the angle between \\(\\mathbf{E}\\) and the area vector into account. Option B describes enclosed charge, not flux. Option C ignores direction, and option D refers to magnetic flux.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Gauss's law states that the net electric flux through any closed surface equals:",
+      "options": {
+        "A": "The total charge enclosed divided by the permittivity of free space, \\(Q_{enc}/\\varepsilon_0\\).",
+        "B": "The total charge enclosed multiplied by the permittivity of free space, \\(Q_{enc}\\varepsilon_0\\).",
+        "C": "The product of the surface area and the average electric field on the surface.",
+        "D": "Zero, because electric field lines always form closed loops."
+      },
+      "correct_option": "A",
+      "answer": "The total charge enclosed divided by the permittivity of free space, \\(Q_{enc}/\\varepsilon_0\\).",
+      "explanation": "Gauss's law in integral form is \\(\\oint \\mathbf{E}\\cdot d\\mathbf{A}=Q_{enc}/\\varepsilon_0\\). It links the flux through a closed surface to the charge inside. Option B has the wrong multiplication, C ignores the charge, and D confuses with magnetic field lines.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "Which Gaussian surface is most suitable for applying Gauss's law to find the electric field of an infinitely long straight line charge with uniform linear charge density \\(\\lambda\\)?",
+      "options": {
+        "A": "A coaxial cylinder whose axis coincides with the line charge.",
+        "B": "A sphere centered on the line charge.",
+        "C": "A cube with one edge lying along the line charge.",
+        "D": "A flat rectangular sheet parallel to the line charge."
+      },
+      "correct_option": "A",
+      "answer": "A coaxial cylinder whose axis coincides with the line charge.",
+      "explanation": "The cylindrical surface respects the cylindrical symmetry of an infinite line charge: the field is radial and has the same magnitude at every point on the curved surface, while the flux through the end caps is zero. A sphere (B) does not match the symmetry, a cube (C) gives unequal field contributions, and a flat sheet (D) cannot enclose the charge.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A uniformly charged solid sphere of radius \\(R\\) carries a total charge \\(Q\\). What is the magnitude of the electric field at a point outside the sphere at a distance \\(r\\) (where \\(r>R\\)) from its centre?",
+      "options": {
+        "A": "E = \\(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{r^{2}}\\)",
+        "B": "E = \\(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q\\,r}{R^{3}}\\)",
+        "C": "E = 0",
+        "D": "E = \\(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{R^{2}}\\)"
+      },
+      "correct_option": "A",
+      "answer": "E = \\(\\dfrac{1}{4\\pi\\varepsilon_0}\\dfrac{Q}{r^{2}}\\)",
+      "explanation": "For points outside a spherically symmetric charge distribution, Gauss's law treats the entire charge \\(Q\\) as if it were concentrated at the centre. Using a spherical Gaussian surface of radius \\(r\\) gives \\(\\Phi = EA = Q/\\varepsilon_0\\) → \\(E(4\\pi r^{2}) = Q/\\varepsilon_0\\) → \\(E = Q/(4\\pi\\varepsilon_0 r^{2})\\). Options B and D incorrectly involve \\(R\\), and C is wrong because the field is not zero outside a charged sphere.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "The electric field at a perpendicular distance \\(r\\) from an infinite line charge with linear charge density \\(\\lambda\\) is:",
+      "options": {
+        "A": "E = \\(\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}\\)",
+        "B": "E = \\(\\dfrac{\\lambda}{4\\pi\\varepsilon_0 r^{2}}\\)",
+        "C": "E = \\(\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r^{2}}\\)",
+        "D": "E = \\(\\dfrac{\\lambda}{\\varepsilon_0 r}\\)"
+      },
+      "correct_option": "A",
+      "answer": "E = \\(\\dfrac{\\lambda}{2\\pi\\varepsilon_0 r}\\)",
+      "explanation": "Applying Gauss's law to a cylindrical surface of radius \\(r\\) and length \\(L\\) gives \\(EA = \\lambda L/\\varepsilon_0\\). Since \\(A = 2\\pi r L\\), we obtain \\(E = \\lambda/(2\\pi\\varepsilon_0 r)\\). Options B and C incorrectly use a \\(1/r^{2}\\) dependence, and D misses the factor \\(2\\pi\\).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "Two infinite parallel sheets carry uniform surface charge densities +\\(\\sigma\\) and -\\(\\sigma\\) respectively. What is the magnitude and direction of the net electric field in the region between the sheets?",
+      "options": {
+        "A": "E = \\(\\dfrac{\\sigma}{\\varepsilon_0}\\) directed from the positively charged sheet toward the negatively charged sheet.",
+        "B": "E = \\(\\dfrac{\\sigma}{2\\varepsilon_0}\\) directed away from the positive sheet.",
+        "C": "E = 0 (the fields cancel).",
+        "D": "E = \\(\\dfrac{2\\sigma}{\\varepsilon_0}\\) directed away from both sheets."
+      },
+      "correct_option": "A",
+      "answer": "E = \\(\\dfrac{\\sigma}{\\varepsilon_0}\\) directed from the positively charged sheet toward the negatively charged sheet.",
+      "explanation": "Each sheet alone produces a field of magnitude \\(\\sigma/(2\\varepsilon_0)\\) on each side, directed away from positive and toward negative. Between the sheets, the fields from both sheets point in the same direction (from + to -), so they add: \\(E_{net}=\\sigma/(2\\varepsilon_0)+\\sigma/(2\\varepsilon_0)=\\sigma/\\varepsilon_0\\). Option B gives only one sheet's contribution, C would be true for two identical charges, and D incorrectly doubles the sum.",
+      "difficulty": "medium"
+    }
+  ]
+}
