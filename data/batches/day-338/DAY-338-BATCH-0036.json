@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01453-MCQ-73",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "Which of the following statements correctly defines a Gaussian surface and distinguishes it from an arbitrary closed surface?",
+      "options": {
+        "A": "A Gaussian surface is an imaginary closed surface chosen to exploit symmetry when applying Gauss's law; it need not correspond to any physical object.",
+        "B": "A Gaussian surface is a real conducting surface that must be placed in the electric field to measure flux.",
+        "C": "A Gaussian surface is any closed surface that encloses zero net charge.",
+        "D": "A Gaussian surface must be spherical in shape."
+      },
+      "correct_option": "A",
+      "answer": "A Gaussian surface is an imaginary closed surface chosen to exploit symmetry when applying Gauss's law; it need not correspond to any physical object.",
+      "explanation": "A Gaussian surface is a conceptual closed surface selected for its symmetry so that the electric flux integral simplifies. It does not have to be a physical object, nor must it be spherical or enclose zero charge. Option A captures this definition; the other options describe misconceptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "LU-01453-MCQ-74",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A sphere of radius R carries a total charge Q uniformly distributed over its surface. Using Gauss's law, what is the magnitude of the electric field at a point P located at a distance r (where r > R) from the centre of the sphere?",
+      "options": {
+        "A": "E = (1/4π ε₀) * Q / r²",
+        "B": "E = (1/4π ε₀) * Q / R²",
+        "C": "E = (1/4π ε₀) * Q / (r R)",
+        "D": "E = 0"
+      },
+      "correct_option": "A",
+      "answer": "E = (1/4π ε₀) * Q / r²",
+      "explanation": "For r > R the charged sphere behaves like a point charge Q at its centre. Gauss's law gives Φ = Q/ε₀, and with a spherical Gaussian surface of radius r, Φ = E·4πr², leading to E = Q/(4π ε₀ r²). Options B, C, and D are incorrect because they either use the wrong radius or give zero field.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "LU-01453-MCQ-75",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "An infinitely long straight wire carries a uniform linear charge density λ. Using Gauss's law, what is the magnitude of the electric field at a perpendicular distance r from the wire?",
+      "options": {
+        "A": "E = λ / (2π ε₀ r)",
+        "B": "E = λ / (4π ε₀ r²)",
+        "C": "E = λ / (2 ε₀ r)",
+        "D": "E = 0"
+      },
+      "correct_option": "A",
+      "answer": "E = λ / (2π ε₀ r)",
+      "explanation": "Choosing a coaxial cylindrical Gaussian surface of radius r and length L, the flux is Φ = E·(2π r L). The enclosed charge is λL, so Gauss's law gives E·2π r L = λL/ε₀ → E = λ/(2π ε₀ r). Options B and C have incorrect constants or dependence on r, and D is false because a charged line produces a non‑zero field.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01453-MCQ-76",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "An infinite plane sheet carries a uniform surface charge density σ. What is the magnitude of the electric field at a point a distance d from the sheet (on either side)?",
+      "options": {
+        "A": "E = σ / (2 ε₀)",
+        "B": "E = σ / (ε₀)",
+        "C": "E = σ / (4π ε₀)",
+        "D": "E = 0"
+      },
+      "correct_option": "A",
+      "answer": "E = σ / (2 ε₀)",
+      "explanation": "A Gaussian pillbox that straddles the sheet has two flat faces of area A. The flux through both faces is E·A (same magnitude, opposite directions), giving 2EA = σA/ε₀ → E = σ/(2ε₀). Option B omits the factor ½, C uses the wrong constant, and D contradicts the presence of charge.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01453-MCQ-77",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "When applying Gauss's law to find the electric field due to a uniformly charged infinite line, which symmetry argument is essential?",
+      "options": {
+        "A": "Cylindrical symmetry – the field magnitude depends only on radial distance and points radially outward.",
+        "B": "Spherical symmetry – the field is the same in all directions from the line.",
+        "C": "Planar symmetry – the field is uniform parallel to the line.",
+        "D": "No symmetry is needed; any surface will give the correct result."
+      },
+      "correct_option": "A",
+      "answer": "Cylindrical symmetry – the field magnitude depends only on radial distance and points radially outward.",
+      "explanation": "An infinite line charge is invariant under rotations about its axis and translations along the axis, giving cylindrical symmetry. This allows the use of a coaxial cylindrical Gaussian surface where the field is constant over the curved surface and radial. Spherical or planar symmetry does not apply, and choosing an arbitrary surface without exploiting symmetry leads to a non‑trivial integral.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01453-MCQ-78",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Electric flux through a closed surface is defined as:",
+      "options": {
+        "A": "The surface integral of the electric field vector dotted with the outward area vector, Φ = ∮ E·dA.",
+        "B": "The product of the total charge enclosed and the permittivity of free space.",
+        "C": "The line integral of the electric field around the perimeter of the surface.",
+        "D": "The scalar sum of the magnitudes of the electric field at all points on the surface."
+      },
+      "correct_option": "A",
+      "answer": "The surface integral of the electric field vector dotted with the outward area vector, Φ = ∮ E·dA.",
+      "explanation": "Electric flux quantifies how many field lines pass through a surface and is mathematically Φ = ∮_S E·dA, where dA is an outward‑pointing area element. Options B, C, and D describe unrelated quantities or incorrect operations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "LU-01453-MCQ-79",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Which of the following equations correctly states Gauss's law for electricity?",
+      "options": {
+        "A": "∮_S E·dA = Q_enclosed / ε₀",
+        "B": "∮_S E·dA = ε₀ Q_enclosed",
+        "C": "∮_S E·dA = Q_enclosed",
+        "D": "∮_S E·dA = 4π ε₀ Q_enclosed"
+      },
+      "correct_option": "A",
+      "answer": "∮_S E·dA = Q_enclosed / ε₀",
+      "explanation": "Gauss's law relates the total electric flux through a closed surface to the net charge inside: Φ = Q_enclosed/ε₀. Option A matches this. Option B incorrectly multiplies by ε₀, C omits ε₀, and D adds an extra factor of 4π, which belongs to the integral form of Coulomb's law in Gaussian units, not SI.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01453-MCQ-80",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "A long solid cylinder of radius R carries a uniform volume charge density ρ. To determine the electric field at a point inside the cylinder (r < R) using Gauss's law, which Gaussian surface should be chosen?",
+      "options": {
+        "A": "A coaxial cylindrical surface of radius r and length L.",
+        "B": "A spherical surface of radius r centered on the cylinder axis.",
+        "C": "A rectangular box that encloses the cylinder.",
+        "D": "A planar surface cutting through the cylinder."
+      },
+      "correct_option": "A",
+      "answer": "A coaxial cylindrical surface of radius r and length L.",
+      "explanation": "Inside a uniformly charged infinite cylinder, the field depends only on the radial distance and is directed radially outward, exhibiting cylindrical symmetry. A coaxial cylindrical Gaussian surface aligns with this symmetry, making the flux calculation straightforward. A spherical surface (B) does not respect the geometry, a rectangular box (C) gives a complicated flux, and a planar surface (D) cannot capture the radial symmetry.",
+      "difficulty": "hard"
+    }
+  ]
+}

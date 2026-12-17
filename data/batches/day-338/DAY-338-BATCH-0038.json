@@ -1,0 +1,150 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0038",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "Which of the following statements correctly compares how the magnitude of the electric field depends on distance for (i) an infinite line charge and (ii) an infinite uniformly charged plane sheet?",
+      "options": {
+        "A": "For the line charge, E ∝ 1/r; for the plane sheet, E is independent of r.",
+        "B": "For the line charge, E is independent of r; for the plane sheet, E ∝ 1/r.",
+        "C": "Both fields vary as 1/r².",
+        "D": "Both fields are independent of r."
+      },
+      "correct_option": "A",
+      "answer": "For the line charge, E ∝ 1/r; for the plane sheet, E is independent of r.",
+      "explanation": "An infinite line charge produces a cylindrical field that falls off as E = λ/(2πϵ₀r), so E ∝ 1/r. An infinite uniformly charged plane sheet creates a uniform field E = σ/(2ϵ₀) that does not change with distance. Hence option A correctly captures the different distance dependences.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "A large conducting sheet carries a uniform surface charge density of 5.0×10⁻⁶ C m⁻². What is the magnitude of the electric field just outside the sheet in vacuum? (Take ϵ₀ = 8.85×10⁻¹² F m⁻¹)",
+      "options": {
+        "A": "2.8×10⁵ N C⁻¹",
+        "B": "5.6×10⁵ N C⁻¹",
+        "C": "1.4×10⁵ N C⁻¹",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "2.8×10⁵ N C⁻¹",
+      "explanation": "For an infinite plane sheet, E = σ/(2ϵ₀). Substituting σ = 5.0×10⁻⁶ C m⁻² gives E = 5.0×10⁻⁶ / (2×8.85×10⁻¹²) ≈ 2.82×10⁵ N C⁻¹, which matches option A. The other options are either double, half, or zero, which are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "Which symmetry property allows the use of a cylindrical Gaussian surface to determine the electric field of an infinite line charge?",
+      "options": {
+        "A": "Cylindrical symmetry",
+        "B": "Spherical symmetry",
+        "C": "Planar symmetry",
+        "D": "No symmetry is required"
+      },
+      "correct_option": "A",
+      "answer": "Cylindrical symmetry",
+      "explanation": "An infinite line charge looks the same under rotations about its axis and translations along the axis, which is cylindrical symmetry. This symmetry ensures the field is radial and has the same magnitude at every point equidistant from the line, justifying a cylindrical Gaussian surface. The other symmetries do not apply to a line charge.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Electric flux through a surface is best defined as:",
+      "options": {
+        "A": "The dot product of the electric field vector and the area vector of the surface",
+        "B": "Charge per unit area on the surface",
+        "C": "The potential difference between two points on the surface",
+        "D": "The magnetic field passing through the surface"
+      },
+      "correct_option": "A",
+      "answer": "The dot product of the electric field vector and the area vector of the surface",
+      "explanation": "Electric flux Φ_E = ∮ E·dA, i.e., the surface integral of the dot product of the electric field and the infinitesimal area vector. Options B, C, and D describe surface charge density, electric potential, and magnetic flux respectively, which are unrelated to electric flux.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Gauss's law for electricity can be stated as:",
+      "options": {
+        "A": "The total electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+        "B": "The electric field at a point is proportional to the distance from the source charge.",
+        "C": "Charge is always conserved in any physical process.",
+        "D": "The net magnetic flux through a closed surface is always zero."
+      },
+      "correct_option": "A",
+      "answer": "The total electric flux through any closed surface equals the enclosed charge divided by ε₀.",
+      "explanation": "Gauss's law states Φ_E = Q_enc/ε₀, linking the net electric flux through a closed surface to the charge it encloses. Option B is incorrect (field falls as 1/r² for point charges), C is a statement of charge conservation, and D is Gauss's law for magnetism, not electricity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Understand Gaussian surfaces",
+      "question": "Which Gaussian surface is most appropriate for calculating the electric field just outside an infinite uniformly charged plane sheet?",
+      "options": {
+        "A": "A solid sphere centered on the sheet",
+        "B": "A long cylindrical surface whose axis is parallel to the sheet",
+        "C": "A short cylindrical (pillbox) surface that straddles the sheet",
+        "D": "A cube placed entirely on one side of the sheet"
+      },
+      "correct_option": "C",
+      "answer": "A short cylindrical (pillbox) surface that straddles the sheet",
+      "explanation": "A pillbox Gaussian surface cuts through the plane, giving two flat faces parallel to the sheet where the field is uniform and perpendicular. The curved side contributes no flux. This choice simplifies the calculation. A sphere or cube does not exploit the planar symmetry, and a cylinder parallel to the sheet would enclose no net flux.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to spherical charge distributions",
+      "question": "A solid sphere of radius 0.10 m carries a total charge Q = 2.0 μC uniformly throughout its volume. What is the magnitude of the electric field at a point 0.05 m from the centre of the sphere? (Use 1/(4πϵ₀)=9×10⁹ N m² C⁻²)",
+      "options": {
+        "A": "9×10⁵ N C⁻¹",
+        "B": "4.5×10⁵ N C⁻¹",
+        "C": "1.8×10⁶ N C⁻¹",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "9×10⁵ N C⁻¹",
+      "explanation": "Inside a uniformly charged sphere, E = (1/4πϵ₀)·(Q r/R³). Substituting Q=2.0×10⁻⁶ C, r=0.05 m, R=0.10 m gives E = 9×10⁹·(2.0×10⁻⁶·0.05/0.001) = 9×10⁹·1×10⁻⁴ = 9×10⁵ N C⁻¹. Options B and C are off by factors of 2 and 2 respectively, and D is incorrect because the field inside a uniformly charged sphere is not zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite line charge",
+      "question": "An infinitely long straight wire carries a uniform linear charge density λ = 3.0 μC m⁻¹. What is the magnitude of the electric field at a point 0.20 m perpendicular to the wire? (Take 1/(2πϵ₀)=9×10⁹ N C⁻¹ m⁻¹)",
+      "options": {
+        "A": "2.7×10⁵ N C⁻¹",
+        "B": "5.4×10⁵ N C⁻¹",
+        "C": "1.35×10⁵ N C⁻¹",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "2.7×10⁵ N C⁻¹",
+      "explanation": "For an infinite line charge, E = λ/(2πϵ₀r). Using the given constant 1/(2πϵ₀)=9×10⁹ N C⁻¹ m⁻¹, E = (3.0×10⁻⁶ C m⁻¹)·9×10⁹ / 0.20 m = 2.7×10⁵ N C⁻¹. Option B is double, C is half, and D is zero, all incorrect.",
+      "difficulty": "medium"
+    }
+  ]
+}

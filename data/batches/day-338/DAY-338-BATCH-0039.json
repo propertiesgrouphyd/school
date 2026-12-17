@@ -1,0 +1,78 @@
+{
+  "day": 338,
+  "batch_id": "DAY-338-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-338-97",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Calculate field due to infinite plane sheet",
+      "question": "A uniformly charged infinite plane sheet has surface charge density σ. Which of the following statements about the magnitude of the electric field at any point P (any distance from the sheet) is correct?",
+      "options": {
+        "A": "E = σ / (2ε₀), independent of the distance from the sheet",
+        "B": "E = (σ / (2ε₀)) × distance from the sheet",
+        "C": "E = σ / ε₀, independent of the distance from the sheet",
+        "D": "E = 0 everywhere because the sheet is infinite"
+      },
+      "correct_option": "A",
+      "answer": "E = σ / (2ε₀), independent of the distance from the sheet",
+      "explanation": "Using Gauss’s law with a cylindrical Gaussian surface that cuts the sheet, the flux through the two flat faces is zero and the flux through the curved surface is zero. The total flux equals E·A (one side) + E·A (other side) = 2EA = Q_enc/ε₀ = σA/ε₀, giving E = σ/(2ε₀). The result does not depend on distance, which is a common misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-338-98",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Apply symmetry arguments",
+      "question": "To determine the electric field at a distance r from an infinitely long straight line charge with linear charge density λ using Gauss’s law, which Gaussian surface should be chosen based on symmetry?",
+      "options": {
+        "A": "A coaxial cylindrical surface of radius r and length L",
+        "B": "A spherical surface centered on the line charge",
+        "C": "A cube with one face intersecting the line charge",
+        "D": "A planar surface parallel to the line charge"
+      },
+      "correct_option": "A",
+      "answer": "A coaxial cylindrical surface of radius r and length L",
+      "explanation": "The infinite line charge is translationally symmetric along its length and radially symmetric about its axis. A coaxial cylinder respects both symmetries, giving a uniform field magnitude on the curved surface and zero flux through the end caps. Other surfaces break the symmetry, leading to incorrect or unsolvable flux calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-338-99",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "Define electric flux",
+      "question": "Which statement correctly distinguishes electric flux through a closed surface from electric flux through an open surface?",
+      "options": {
+        "A": "Flux through a closed surface equals the net charge enclosed divided by ε₀, while flux through an open surface depends only on the field lines crossing it and is not directly related to any enclosed charge.",
+        "B": "Flux through a closed surface is always zero, whereas flux through an open surface is always non‑zero.",
+        "C": "Both closed and open surface fluxes are given by ∮E·dA, but only the closed‑surface flux is quantized in units of 1/ε₀.",
+        "D": "Flux through an open surface equals the charge enclosed, while flux through a closed surface is always zero."
+      },
+      "correct_option": "A",
+      "answer": "Flux through a closed surface equals the net charge enclosed divided by ε₀, while flux through an open surface depends only on the field lines crossing it and is not directly related to any enclosed charge.",
+      "explanation": "Gauss’s law states that the total electric flux through a closed surface (∮_S E·dA) equals Q_enc/ε₀. An open surface does not enclose charge, so its flux is simply the surface integral of the field and can be any value depending on the field configuration. The other options misstate the theorem or mix magnetic concepts.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-338-100",
+      "learning_unit_id": "LU-01453",
+      "learning_point": "State Gauss's law",
+      "question": "Gauss’s law, a fundamental principle in electrostatics, is correctly expressed as:",
+      "options": {
+        "A": "∮_S E·dA = Q_enc / ε₀",
+        "B": "∮_S E·dA = ε₀ Q_enc",
+        "C": "∮_S B·dA = 0",
+        "D": "∮_S E·dl = - dΦ_B / dt"
+      },
+      "correct_option": "A",
+      "answer": "∮_S E·dA = Q_enc / ε₀",
+      "explanation": "Gauss’s law relates the total electric flux through a closed surface S to the net charge Q_enc enclosed by that surface: ∮_S E·dA = Q_enc/ε₀. Option B incorrectly places ε₀ in the numerator, option C is Gauss’s law for magnetism, and option D is Faraday’s law of electromagnetic induction.",
+      "difficulty": "hard"
+    }
+  ]
+}
