@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "Which of the following statements correctly describes the arrangement of a Wheatstone bridge?",
+      "options": {
+        "A": "Four resistors are connected in a diamond shape with a galvanometer joining the two opposite junctions.",
+        "B": "All resistors are connected in series across the power source.",
+        "C": "Two resistors are placed in parallel and the other two are in series with the parallel combination.",
+        "D": "The resistors form a circular loop with the galvanometer placed across the whole loop."
+      },
+      "correct_option": "A",
+      "answer": "Four resistors are connected in a diamond shape with a galvanometer joining the two opposite junctions.",
+      "explanation": "A Wheatstone bridge consists of four resistors forming a diamond (or bridge) configuration. A galvanometer (or a detector) is connected between the two opposite nodes of the diamond. This arrangement allows the bridge to be balanced when the ratio of resistances in one pair equals the ratio in the other pair. Options B, C and D describe other circuit configurations that are not characteristic of a Wheatstone bridge.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "When a Wheatstone bridge is balanced (galvanometer shows zero deflection), which relationship among the four resistances is satisfied?",
+      "options": {
+        "A": "R1 + R2 = R3 + R4",
+        "B": "R1 × R2 = R3 × R4",
+        "C": "R1 / R2 = R3 / R4",
+        "D": "R1 = R2 = R3 = R4"
+      },
+      "correct_option": "C",
+      "answer": "R1 / R2 = R3 / R4",
+      "explanation": "In a balanced Wheatstone bridge, no current flows through the galvanometer, which means the potentials at the two junctions it connects are equal. Applying Ohm’s law to the two voltage dividers gives V_AB = V_CD, leading to the ratio condition R1/R2 = R3/R4. The other options are not generally true for a balanced bridge.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "In a Wheatstone bridge, R1 = 10 Ω, R2 = 20 Ω, R3 = 30 Ω and the bridge is balanced. What is the value of the unknown resistance Rx (the fourth arm)?",
+      "options": {
+        "A": "15 Ω",
+        "B": "40 Ω",
+        "C": "60 Ω",
+        "D": "80 Ω"
+      },
+      "correct_option": "C",
+      "answer": "60 Ω",
+      "explanation": "For balance, R1/R2 = R3/Rx. Substituting the known values: 10/20 = 30/Rx → 0.5 = 30/Rx → Rx = 30 / 0.5 = 60 Ω. Hence option C is correct. The other options result from incorrect algebraic manipulation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "A technician wants to measure an unknown resistance using a Wheatstone bridge. Which of the following steps ensures the most accurate measurement?",
+      "options": {
+        "A": "Adjust the known resistor until the galvanometer shows maximum deflection.",
+        "B": "Adjust the known resistor until the galvanometer shows zero deflection.",
+        "C": "Increase the supply voltage until the galvanometer reading stabilizes.",
+        "D": "Replace the galvanometer with an ammeter and record the current."
+      },
+      "correct_option": "B",
+      "answer": "Adjust the known resistor until the galvanometer shows zero deflection.",
+      "explanation": "Accuracy in a Wheatstone bridge measurement comes from achieving the balance condition, which is indicated by zero current (zero deflection) in the galvanometer. At balance, the ratio of the known resistances equals the ratio involving the unknown resistance, eliminating the need to measure current or voltage directly. Options A, C, and D do not lead to the balance condition and therefore give less accurate results.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "True or False: In a Wheatstone bridge, a zero galvanometer deflection implies that the two opposite arms of the bridge have equal resistances.",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "Both statements can be true depending on the supply voltage.",
+        "D": "Both statements are always false."
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "Zero deflection indicates that the bridge is balanced, which requires the ratio R1/R2 to equal R3/R4, not that the opposite arms are individually equal. For example, R1 = 10 Ω and R2 = 20 Ω can balance with R3 = 30 Ω and R4 = 60 Ω, even though the opposite arms are not equal. Hence the statement is false. Options A, C, and D misinterpret the balance condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "Why does the condition R1/R2 = R3/R4 guarantee zero current through the galvanometer in a Wheatstone bridge?",
+      "options": {
+        "A": "Because it makes the total resistance of the bridge infinite.",
+        "B": "Because it equalises the potentials at the two junctions connected by the galvanometer.",
+        "C": "Because it forces the supply voltage to be zero.",
+        "D": "Because it eliminates the need for a galvanometer."
+      },
+      "correct_option": "B",
+      "answer": "Because it equalises the potentials at the two junctions connected by the galvanometer.",
+      "explanation": "When R1/R2 = R3/R4, the voltage drops across R1 and R2 are proportional to those across R3 and R4, making the potentials at the two nodes (where the galvanometer is attached) identical. With no potential difference, no current can flow through the galvanometer, achieving balance. Options A, C, and D are unrelated to the actual electrical reasoning.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "Compared to a simple voltage divider, a Wheatstone bridge is generally more suitable for measuring an unknown resistance because:",
+      "options": {
+        "A": "It requires a higher supply voltage to operate.",
+        "B": "It provides a direct reading of resistance without any calculations.",
+        "C": "A small change in the unknown resistance produces a larger deflection in the galvanometer, increasing sensitivity.",
+        "D": "It eliminates the effect of temperature on resistance measurements."
+      },
+      "correct_option": "C",
+      "answer": "A small change in the unknown resistance produces a larger deflection in the galvanometer, increasing sensitivity.",
+      "explanation": "The Wheatstone bridge translates minute variations in the unknown resistance into a measurable galvanometer deflection, making it more sensitive than a simple voltage divider where the change appears as a small voltage variation. Option A is incorrect; lower voltages can be used. Option B is false because the balance condition still requires calculation. Option D is not a unique advantage of the bridge.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "In a Wheatstone bridge, R1 = 100 Ω, R2 = 200 Ω, R3 = 150 Ω, and the unknown resistance Rx = 250 Ω. The bridge is powered by a 6 V source across points A and C. The galvanometer has a resistance of 10 Ω. What is the current through the galvanometer?",
+      "options": {
+        "A": "0 A (bridge is balanced)",
+        "B": "0.025 A",
+        "C": "0.050 A",
+        "D": "0.075 A"
+      },
+      "correct_option": "B",
+      "answer": "0.025 A",
+      "explanation": "First find the potentials at the two junctions B and D.\n- Potential at B (between R1 and R2): V_B = 6 V × R2/(R1+R2) = 6 × 200/(100+200) = 4 V.\n- Potential at D (between R3 and Rx): V_D = 6 V × Rx/(R3+Rx) = 6 × 250/(150+250) = 6 × 250/400 = 3.75 V.\nThe voltage across the galvanometer is ΔV = V_B – V_D = 0.25 V.\nWith galvanometer resistance 10 Ω, I_G = ΔV / R_G = 0.25 V / 10 Ω = 0.025 A = 25 mA.\nThus option B is correct. Option A would be true only if the bridge were balanced (R1/R2 = R3/Rx), which is not the case here. Options C and D correspond to larger voltage differences that do not arise from the given resistor values.",
+      "difficulty": "hard"
+    }
+  ]
+}

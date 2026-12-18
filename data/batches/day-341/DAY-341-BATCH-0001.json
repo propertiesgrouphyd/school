@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0001",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-341-1",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "In a Wheatstone bridge, which of the following correctly describes the arrangement of the four resistors?",
+      "options": {
+        "A": "All four resistors are connected in series.",
+        "B": "Two resistors are in series on one side and two in series on the other side, with a galvanometer connecting the junctions.",
+        "C": "All four resistors are connected in parallel.",
+        "D": "One resistor is connected across a battery while the other three form a loop."
+      },
+      "correct_option": "B",
+      "answer": "Two resistors are in series on one side and two in series on the other side, with a galvanometer connecting the junctions.",
+      "explanation": "A Wheatstone bridge consists of two series branches (R1‑R2 and Rx‑R3) that are connected across a supply. The mid‑points of the two branches are linked by a galvanometer. This arrangement allows the bridge to be balanced when no current flows through the galvanometer. Options A, C and D describe other configurations that are not a Wheatstone bridge.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-341-2",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "When a Wheatstone bridge is balanced (no current through the galvanometer), which relationship holds among the resistances R1, R2, R3, and Rx?",
+      "options": {
+        "A": "R1 / R2 = Rx / R3",
+        "B": "R1 × R2 = Rx × R3",
+        "C": "R1 + R2 = Rx + R3",
+        "D": "R1 – R2 = Rx – R3"
+      },
+      "correct_option": "A",
+      "answer": "R1 / R2 = Rx / R3",
+      "explanation": "Balance occurs when the potential difference between the two mid‑points is zero, which gives the ratio condition R1/R2 = Rx/R3. This can also be written as R1·R3 = R2·Rx, but the simplest form is the ratio equality. Options B, C, and D are not the correct balance condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-341-3",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "In a balanced Wheatstone bridge, the unknown resistance Rx is determined by which of the following expressions?",
+      "options": {
+        "A": "Rx = (R1 × R3) / R2",
+        "B": "Rx = (R2 × R3) / R1",
+        "C": "Rx = (R1 × R2) / R3",
+        "D": "Rx = R1 + R2 + R3"
+      },
+      "correct_option": "A",
+      "answer": "Rx = (R1 × R3) / R2",
+      "explanation": "From the balance condition R1/R2 = Rx/R3, solving for Rx gives Rx = (R1 × R3) / R2. This formula is used to compute the unknown resistance when the bridge is balanced. Options B and C are algebraic rearrangements that are incorrect, and D does not follow from the balance condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-341-4",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "A technician uses a Wheatstone bridge to measure an unknown resistance. If the known resistors are R1 = 100 Ω, R2 = 200 Ω, and R3 = 150 Ω, and the bridge is balanced, what is the value of the unknown resistance Rx?",
+      "options": {
+        "A": "300 Ω",
+        "B": "75 Ω",
+        "C": "150 Ω",
+        "D": "200 Ω"
+      },
+      "correct_option": "B",
+      "answer": "75 Ω",
+      "explanation": "Using Rx = (R1 × R3) / R2 = (100 Ω × 150 Ω) / 200 Ω = 15000 / 200 = 75 Ω. The bridge is balanced, so this ratio holds. The other options arise from incorrect arithmetic or using the wrong formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-341-5",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "Consider a Wheatstone bridge where the four arms have resistances 50 Ω, 100 Ω, 150 Ω, and an unknown Rx. Which arm should be the unknown resistance to achieve balance without adjusting any other resistor?",
+      "options": {
+        "A": "The 50 Ω arm",
+        "B": "The 100 Ω arm",
+        "C": "The 150 Ω arm",
+        "D": "Any arm can be unknown if the ratio condition is satisfied"
+      },
+      "correct_option": "D",
+      "answer": "Any arm can be unknown if the ratio condition is satisfied",
+      "explanation": "Balance depends only on the ratio of opposite arms: R1/R2 = Rx/R3 (or its equivalent). Whichever arm is chosen as Rx, a specific value can be calculated to satisfy the ratio, leaving the other three resistors unchanged. Therefore, the unknown can be placed in any arm, provided its value meets the balance condition. Options A‑C limit the placement unnecessarily.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-341-6",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "A student connects a Wheatstone bridge with R1 = 120 Ω, R2 = 80 Ω, R3 = 60 Ω, and an unknown Rx. She observes zero deflection in the galvanometer. Which equation did she implicitly satisfy?",
+      "options": {
+        "A": "R1 × R3 = R2 × Rx",
+        "B": "R1 / R2 = Rx / R3",
+        "C": "R1 + R3 = R2 + Rx",
+        "D": "R1 - R2 = Rx - R3"
+      },
+      "correct_option": "B",
+      "answer": "R1 / R2 = Rx / R3",
+      "explanation": "Zero galvanometer current means the bridge is balanced, which is expressed by the ratio condition R1/R2 = Rx/R3. While option A is mathematically equivalent (cross‑multiplying), the question asks for the equation the student “implicitly satisfied”; the ratio form directly reflects the balance condition used in practice. Options C and D are unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-341-7",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "A student incorrectly thinks that for a balanced Wheatstone bridge the unknown resistance Rx equals the sum of the two known resistances on the opposite side. If R1 = 40 Ω, R2 = 60 Ω, and R3 = 80 Ω, what value would the student obtain, and why is it wrong?",
+      "options": {
+        "A": "100 Ω; because the correct relation is a product ratio, not a sum.",
+        "B": "120 Ω; because the student added R1 and R3.",
+        "C": "80 Ω; because the student mistakenly used R2.",
+        "D": "40 Ω; because the student confused series and parallel."
+      },
+      "correct_option": "B",
+      "answer": "120 Ω; because the student added R1 and R3.",
+      "explanation": "The student’s mistaken rule gives Rx = R1 + R3 = 40 Ω + 80 Ω = 120 Ω. The correct method uses the ratio R1/R2 = Rx/R3, leading to Rx = (R1 × R3)/R2 = (40 × 80)/60 ≈ 53.33 Ω. Hence the answer reflects the misconception and explains why it is incorrect. Options A, C, and D describe other errors not matching the stated misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-341-8",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "In a laboratory, a Wheatstone bridge is set up with R1 = 200 Ω, R2 = 300 Ω, and R3 = 150 Ω. The unknown resistance Rx is found to be 100 Ω when the bridge is balanced. Which of the following statements correctly explains why increasing R2 to 600 Ω while keeping other resistances unchanged would require Rx to change to maintain balance?",
+      "options": {
+        "A": "Because the ratio R1/R2 must remain constant, doubling R2 halves the required Rx.",
+        "B": "Because the product R1×R3 must equal R2×Rx, doubling R2 doubles Rx.",
+        "C": "Because the sum R1+R3 must equal R2+Rx, increasing R2 requires Rx to increase by the same amount.",
+        "D": "Because the bridge balance is independent of R2, Rx remains unchanged."
+      },
+      "correct_option": "A",
+      "answer": "Because the ratio R1/R2 must remain constant, doubling R2 halves the required Rx.",
+      "explanation": "Balance requires R1/R2 = Rx/R3. Initially 200/300 = 100/150 = 2/3. If R2 becomes 600 Ω, the ratio 200/600 = 1/3, so Rx must satisfy Rx/150 = 1/3, giving Rx = 50 Ω – exactly half of the original value. Option B misapplies the product form, C uses an incorrect sum condition, and D ignores the dependence on R2.",
+      "difficulty": "medium"
+    }
+  ]
+}
