@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0054",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-340-009",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "Which of the following correctly compares Kirchhoff's junction rule and loop rule in terms of the physical quantity they each conserve?",
+      "options": {
+        "A": "The junction rule conserves charge, while the loop rule conserves energy.",
+        "B": "Both rules conserve charge.",
+        "C": "Both rules conserve energy.",
+        "D": "The junction rule conserves energy, while the loop rule conserves charge."
+      },
+      "correct_option": "A",
+      "answer": "The junction rule conserves charge, while the loop rule conserves energy.",
+      "explanation": "Kirchhoff's junction (or current) rule is derived from the conservation of electric charge: the total current entering a junction equals the total current leaving. Kirchhoff's loop (or voltage) rule follows from the conservation of energy: the algebraic sum of potential differences around any closed loop is zero. Hence option A correctly captures the distinction; the other options mix up the conserved quantities.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-340-010",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, a 10 V battery is connected across the left and right nodes. The four arms have resistances R1 = 10 Ω, R2 = 20 Ω, R3 = 5 Ω and R4 = 10 Ω. A galvanometer of negligible resistance is connected between the junction of R1‑R2 and the junction of R3‑R4. What is the current through the galvanometer?",
+      "options": {
+        "A": "0 A",
+        "B": "0.10 A",
+        "C": "0.20 A",
+        "D": "0.50 A"
+      },
+      "correct_option": "A",
+      "answer": "0 A",
+      "explanation": "The bridge is balanced when R1/R2 = R3/R4. Here 10/20 = 0.5 and 5/10 = 0.5, so the condition is satisfied. In a balanced Wheatstone bridge no potential difference exists between the two mid‑points, therefore the galvanometer carries zero current. Options B‑D assume an unbalanced bridge, which is not the case.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-340-011",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "What does Kirchhoff's junction (current) rule state?",
+      "options": {
+        "A": "The algebraic sum of currents at a junction is zero.",
+        "B": "The sum of voltages around any closed loop is zero.",
+        "C": "Current entering a junction equals current leaving the junction.",
+        "D": "Both A and C are correct."
+      },
+      "correct_option": "D",
+      "answer": "Both A and C are correct.",
+      "explanation": "Kirchhoff's junction rule, also called the current law, expresses conservation of charge: the algebraic sum of currents meeting at a node is zero, which is equivalent to stating that the total current entering a junction equals the total current leaving it. Hence both statements A and C are correct, making option D the right choice.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-340-012",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "According to Kirchhoff's loop (voltage) rule, what is the sum of the potential differences around any closed conducting loop?",
+      "options": {
+        "A": "It equals the total emf in the loop.",
+        "B": "It equals zero.",
+        "C": "It equals the net resistance of the loop.",
+        "D": "It equals the product of current and total resistance."
+      },
+      "correct_option": "B",
+      "answer": "It equals zero.",
+      "explanation": "Kirchhoff's loop rule is a statement of energy conservation: as a charge moves around a closed path, the total gain in electric potential must be balanced by the total loss, so the algebraic sum of all voltage rises and drops is zero. Options A, C, and D misinterpret the rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-340-013",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When applying Kirchhoff's loop rule, which sign convention is correct for a resistor that is traversed in the direction of the current?",
+      "options": {
+        "A": "The voltage drop across the resistor is taken as negative.",
+        "B": "The voltage rise across the resistor is taken as negative.",
+        "C": "The voltage drop across the resistor is taken as positive.",
+        "D": "The voltage rise across the resistor is taken as positive."
+      },
+      "correct_option": "A",
+      "answer": "The voltage drop across the resistor is taken as negative.",
+      "explanation": "In the loop rule, moving in the direction of current through a resistor causes a loss of potential (IR). This loss is represented by a negative sign in the algebraic sum. Therefore option A is correct. Options B, C, and D either reverse the sign or refer to a rise, which does not occur when moving with the current through a passive element.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-340-014",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "In the circuit shown, Loop 1 contains a 10 V source and a 2 Ω resistor (R1). Loop 2 contains a 5 V source and a 3 Ω resistor (R2). Both loops share a 1 Ω resistor (R3). Assuming clockwise currents I1 in Loop 1 and I2 in Loop 2, what is the magnitude of the current through the shared resistor R3?",
+      "options": {
+        "A": "0.5 A",
+        "B": "1.0 A",
+        "C": "1.8 A",
+        "D": "2.5 A"
+      },
+      "correct_option": "C",
+      "answer": "1.8 A",
+      "explanation": "Writing Kirchhoff's equations:\nLoop 1: 10 − 2I1 − 1(I1 − I2) = 0 → 3I1 − I2 = 10.\nLoop 2: 5 − 3I2 − 1(I2 − I1) = 0 → I1 − 4I2 = −5.\nSolving gives I2 ≈ 2.27 A and I1 ≈ 4.09 A. The current through the shared resistor is I1 − I2 ≈ 1.82 A, which rounds to 1.8 A. Option C matches this value; the other options are far from the calculated result.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-340-015",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "A Wheatstone bridge consists of four resistors R1, R2, R3 and R4 forming a diamond shape, with a galvanometer connected between the two opposite junctions. Which condition guarantees that the galvanometer reads zero current?",
+      "options": {
+        "A": "R1 = R2",
+        "B": "R1 / R2 = R3 / R4",
+        "C": "R1 + R2 = R3 + R4",
+        "D": "All four resistances are equal"
+      },
+      "correct_option": "B",
+      "answer": "R1 / R2 = R3 / R4",
+      "explanation": "The bridge is balanced (no potential difference across the galvanometer) when the ratio of the two resistances in one branch equals the ratio in the other branch: R1/R2 = R3/R4. This is the standard balance condition for a Wheatstone bridge. Options A, C, and D are insufficient to guarantee zero galvanometer current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-340-016",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Three wires meet at a junction. Currents I₁ = 2 A and I₂ = 3 A flow into the junction, while a current I₃ leaves the junction. Using Kirchhoff's junction rule, what is the value of I₃?",
+      "options": {
+        "A": "1 A",
+        "B": "2 A",
+        "C": "5 A",
+        "D": "6 A"
+      },
+      "correct_option": "C",
+      "answer": "5 A",
+      "explanation": "Kirchhoff's junction rule states that the sum of currents entering a node equals the sum of currents leaving it. Here, entering currents are 2 A + 3 A = 5 A. Therefore the leaving current I₃ must be 5 A. Option C is correct; the other options do not satisfy the conservation of charge at the junction.",
+      "difficulty": "medium"
+    }
+  ]
+}
