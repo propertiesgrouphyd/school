@@ -1,0 +1,78 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0065",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Consider a closed loop in a circuit. Which of the following statements about Kirchhoff's loop rule reflects a common misconception?",
+      "options": {
+        "A": "The algebraic sum of the potential differences around any closed loop is zero.",
+        "B": "The sum of the magnitudes of the voltage drops around a loop must equal the sum of the magnitudes of the voltage rises.",
+        "C": "If a battery is traversed from negative to positive terminal, the potential change is taken as +V.",
+        "D": "When moving in the direction of current through a resistor, the potential change is taken as -IR."
+      },
+      "correct_option": "B",
+      "answer": "The sum of the magnitudes of the voltage drops around a loop must equal the sum of the magnitudes of the voltage rises.",
+      "explanation": "Kirchhoff's loop rule states that the algebraic sum of all potential differences (taking signs for rises and drops) around a closed loop is zero. It is NOT a statement about the sum of magnitudes alone; ignoring signs leads to the misconception in option B. Option A correctly expresses the rule, while C and D correctly describe sign conventions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "In the circuit shown, a 12 V battery is connected in series with two resistors R1 = 4 Ω and R2 = 6 Ω. The current I flows clockwise. If we assign a positive sign to the voltage rise across the battery and negative signs to the voltage drops across the resistors, which of the following correctly represents the loop equation?",
+      "options": {
+        "A": "+12 V - I·4 Ω - I·6 Ω = 0",
+        "B": "-12 V + I·4 Ω + I·6 Ω = 0",
+        "C": "+12 V + I·4 Ω - I·6 Ω = 0",
+        "D": "-12 V - I·4 Ω + I·6 Ω = 0"
+      },
+      "correct_option": "A",
+      "answer": "+12 V - I·4 Ω - I·6 Ω = 0",
+      "explanation": "Moving clockwise, we first encounter the battery from its negative to positive terminal, a rise of +12 V. Then we pass through R1 and R2 in the direction of current, each giving a drop of IR. Hence the algebraic sum is +12 V - IR1 - IR2 = 0, which is option A. The other options either assign the wrong sign to the battery or to the resistor drops.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "Two circuits each contain two loops. In Circuit A the two loops share a common resistor R3, while in Circuit B the loops are completely independent. Which statement correctly compares the number of independent equations required when applying Kirchhoff's loop rule?",
+      "options": {
+        "A": "Circuit A requires solving two independent equations, whereas Circuit B requires three equations because of the shared resistor.",
+        "B": "Circuit A requires three independent equations because the shared resistor appears in both loops, while Circuit B requires only two independent equations.",
+        "C": "Both circuits require the same number of equations because the number of loops alone determines the number of equations, regardless of shared components.",
+        "D": "Circuit A can be solved without using Kirchhoff's rules, whereas Circuit B cannot be solved without them."
+      },
+      "correct_option": "B",
+      "answer": "Circuit A requires three independent equations because the shared resistor appears in both loops, while Circuit B requires only two independent equations.",
+      "explanation": "For each independent loop we write one loop equation. In Circuit B the two loops are independent, giving two equations. In Circuit A the common resistor R3 belongs to both loops, so the two loop equations involve the same current through R3; an additional equation (often from the junction rule) is needed to relate the currents, giving three independent equations in total. Option B captures this correctly. Options A, C, and D misstate the relationship between shared components and the number of equations.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, resistors R1 and R2 form one branch, R3 and R4 form the opposite branch, and a galvanometer connects the junctions of the two branches. Which condition must be satisfied for the bridge to be balanced (i.e., no current through the galvanometer)?",
+      "options": {
+        "A": "R1 / R2 = R3 / R4",
+        "B": "R1·R2 = R3·R4",
+        "C": "R1 + R2 = R3 + R4",
+        "D": "R1 - R2 = R3 - R4"
+      },
+      "correct_option": "A",
+      "answer": "R1 / R2 = R3 / R4",
+      "explanation": "A Wheatstone bridge is balanced when the potential difference between the two junction points is zero, which occurs when the ratio of the two resistances in one branch equals the ratio in the other branch: R1/R2 = R3/R4. This eliminates current through the galvanometer. Option B (product equality) is incorrect; the correct condition involves ratios, not products. Options C and D have no basis in bridge balance theory.",
+      "difficulty": "hard"
+    }
+  ]
+}

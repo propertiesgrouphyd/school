@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "What does Kirchhoff's junction (current) rule state?",
+      "options": {
+        "A": "The algebraic sum of currents entering a junction equals the sum of currents leaving the junction.",
+        "B": "The sum of emfs in a loop equals the sum of potential drops.",
+        "C": "Total resistance in series is the sum of individual resistances.",
+        "D": "Power supplied equals voltage multiplied by current."
+      },
+      "correct_option": "A",
+      "answer": "The algebraic sum of currents entering a junction equals the sum of currents leaving the junction.",
+      "explanation": "Kirchhoff's junction rule follows from conservation of charge: no charge can accumulate at a point, so the total current flowing into a node must equal the total current flowing out. Options B, C and D describe other concepts, not the junction rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "According to Kirchhoff's loop rule, the algebraic sum of potential differences around any closed loop is:",
+      "options": {
+        "A": "Zero",
+        "B": "Equal to the net emf of the sources in the loop",
+        "C": "Equal to the total resistance of the loop",
+        "D": "Equal to the net current flowing in the loop"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "The loop rule is a statement of energy conservation: as a test charge moves around a closed path, the total gain in electric potential must equal the total loss, giving a net sum of zero. Options B, C, and D misinterpret the rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When applying Kirchhoff's loop rule, how should the potential change be taken if you move in the direction of the current across a resistor?",
+      "options": {
+        "A": "Subtract IR (negative sign) because the potential drops.",
+        "B": "Add IR (positive sign) because the potential rises.",
+        "C": "No change in potential is considered.",
+        "D": "Multiply the potential change by the current value."
+      },
+      "correct_option": "A",
+      "answer": "Subtract IR (negative sign) because the potential drops.",
+      "explanation": "Across a resistor, the electric potential decreases in the direction of conventional current by an amount IR. Therefore, when traversing the resistor in the direction of current, we record a negative sign. Option B would be correct only when moving opposite to the current. Options C and D are not part of the sign convention.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "In the circuit shown, Loop A contains a 10 V source, a 4 Ω resistor, and shares a 2 Ω resistor with Loop B. Loop B contains a 5 V source, a 3 Ω resistor, and the same 2 Ω shared resistor. If the currents I₁ (Loop A) and I₂ (Loop B) are taken clockwise, what is the value of I₁?",
+      "options": {
+        "A": "2.31 A",
+        "B": "1.5 A",
+        "C": "0.8 A",
+        "D": "3.0 A"
+      },
+      "correct_option": "A",
+      "answer": "2.31 A",
+      "explanation": "Writing Kirchhoff's loop equations:\nLoop A: 10 − 4I₁ − 2(I₁ − I₂)=0 → 6I₁ − 2I₂=10 …(1)\nLoop B: 5 − 3I₂ − 2(I₂ − I₁)=0 → 2I₁ − 5I₂=‑5 …(2)\nSolving (1) and (2) gives I₁ = 30/13 ≈ 2.31 A. The other options do not satisfy both equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, resistors R₁=10 Ω, R₂=20 Ω, R₃=30 Ω and R₄ are connected as shown. What value of R₄ will balance the bridge (no current through the galvanometer)?",
+      "options": {
+        "A": "60 Ω",
+        "B": "30 Ω",
+        "C": "20 Ω",
+        "D": "40 Ω"
+      },
+      "correct_option": "A",
+      "answer": "60 Ω",
+      "explanation": "For a balanced Wheatstone bridge, R₁/R₂ = R₃/R₄. Substituting the given values: 10/20 = 30/R₄ → 0.5 = 30/R₄ → R₄ = 60 Ω. The other options do not satisfy the balance condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Three wires meet at a junction. Two currents of 5 A and 3 A enter the junction, while a third current I₃ leaves the junction. What is the magnitude of I₃?",
+      "options": {
+        "A": "2 A",
+        "B": "8 A",
+        "C": "5 A",
+        "D": "3 A"
+      },
+      "correct_option": "B",
+      "answer": "8 A",
+      "explanation": "Kirchhoff's junction rule: Σ entering = Σ leaving. Entering currents = 5 A + 3 A = 8 A, therefore the leaving current I₃ must be 8 A. Options A, C, and D do not satisfy the conservation of charge.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Which of the following statements about Kirchhoff's loop rule is a common misconception?",
+      "options": {
+        "A": "The rule is valid only for circuits containing resistors.",
+        "B": "The sum of the emfs in a loop is always equal to the sum of the potential drops.",
+        "C": "The algebraic sum of all potential differences around a closed loop is zero.",
+        "D": "The loop rule follows from conservation of energy."
+      },
+      "correct_option": "B",
+      "answer": "The sum of the emfs in a loop is always equal to the sum of the potential drops.",
+      "explanation": "The correct statement (option C) is that the algebraic sum of all potential differences (including emfs taken with sign) around a closed loop is zero. Option B incorrectly separates emfs and drops, ignoring sign conventions. Options A and D are true statements, not misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "In a simple circuit, a 12 V battery is connected to a resistor R. If you traverse the resistor opposite to the direction of conventional current, what sign should be assigned to the potential change across the resistor?",
+      "options": {
+        "A": "+IR (potential rise)",
+        "B": "‑IR (potential drop)",
+        "C": "0 (no change)",
+        "D": "+V (the battery voltage)"
+      },
+      "correct_option": "A",
+      "answer": "+IR (potential rise)",
+      "explanation": "When moving opposite to the current direction across a resistor, you experience a potential rise equal to IR, so a positive sign is assigned. Option B describes moving with the current. Option C ignores the voltage change, and option D confuses the resistor with the battery.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0064",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "Which of the following statements correctly compares mesh analysis and nodal analysis for solving multi‑loop circuits?",
+      "options": {
+        "A": "Mesh analysis solves for loop currents, while nodal analysis solves for node voltages; both methods give the same circuit currents when applied correctly.",
+        "B": "Mesh analysis solves for node voltages, while nodal analysis solves for loop currents.",
+        "C": "Mesh analysis can be used only for planar circuits, whereas nodal analysis can be used only for non‑planar circuits.",
+        "D": "Mesh analysis uses Kirchhoff's voltage law and nodal analysis uses Kirchhoff's current law, so they cannot be applied to the same circuit."
+      },
+      "correct_option": "A",
+      "answer": "Mesh analysis solves for loop currents, while nodal analysis solves for node voltages; both methods give the same circuit currents when applied correctly.",
+      "explanation": "Mesh (or loop) analysis writes KVL equations to find loop currents, while nodal analysis writes KCL equations to find node voltages. Both approaches are mathematically equivalent and yield the same physical currents when the circuit is solved correctly. Options B, C and D contain incorrect statements about the methods.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, the bridge is balanced (galvanometer reads zero) when:",
+      "options": {
+        "A": "R1 = R2 and R3 = R4",
+        "B": "R1 / R2 = R3 / R4",
+        "C": "R1 + R2 = R3 + R4",
+        "D": "The galvanometer carries maximum current"
+      },
+      "correct_option": "B",
+      "answer": "R1 / R2 = R3 / R4",
+      "explanation": "Balance condition for a Wheatstone bridge is R1/R2 = R3/R4 (or equivalently R1·R4 = R2·R3). Under this condition the potential difference across the galvanometer is zero, so no current flows. Options A, C and D are not the correct balance criteria.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "What does Kirchhoff's junction (current) rule state?",
+      "options": {
+        "A": "The algebraic sum of voltages around any closed loop is zero.",
+        "B": "The algebraic sum of currents meeting at a junction is zero.",
+        "C": "The total resistance in a series circuit equals the sum of individual resistances.",
+        "D": "The power supplied equals the power dissipated in a circuit."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of currents meeting at a junction is zero.",
+      "explanation": "Kirchhoff's junction rule (also called KCL) says that the sum of currents entering a node equals the sum of currents leaving the node, i.e., the algebraic sum is zero. Option A describes the loop rule, while C and D are unrelated statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "According to Kirchhoff's loop rule, the sum of the potential differences around any closed loop in a circuit is:",
+      "options": {
+        "A": "Zero",
+        "B": "Equal to the total emf present in the loop",
+        "C": "Equal to the total resistance of the loop",
+        "D": "Equal to the total power dissipated in the loop"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "Kirchhoff's loop rule (KVL) states that the algebraic sum of all potential differences (voltage rises and drops) around a closed conducting loop is zero. This reflects conservation of energy. The other options misinterpret the rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When assigning signs to potential differences while traversing a loop, which convention is correct?",
+      "options": {
+        "A": "A rise in potential is taken as positive and a drop as negative.",
+        "B": "A drop in potential is taken as positive and a rise as negative.",
+        "C": "All potential differences are taken as positive irrespective of direction.",
+        "D": "All potential differences are taken as negative irrespective of direction."
+      },
+      "correct_option": "A",
+      "answer": "A rise in potential is taken as positive and a drop as negative.",
+      "explanation": "The standard sign convention for applying KVL is to assign +V for a rise (moving from lower to higher potential) and –V for a drop (moving from higher to lower potential). Option B reverses the convention, while C and D ignore sign assignment altogether.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "In the circuit shown, a 10 V battery is in Loop 1 with a 2 Ω resistor (R1) and a 3 Ω resistor (R2) that is common to Loop 2. Loop 2 contains the same 3 Ω resistor (R2) and a 4 Ω resistor (R3). Using mesh analysis, what is the magnitude of the current through the 3 Ω resistor?",
+      "options": {
+        "A": "0.77 A",
+        "B": "1.15 A",
+        "C": "1.54 A",
+        "D": "2.00 A"
+      },
+      "correct_option": "C",
+      "answer": "1.54 A",
+      "explanation": "Let I1 and I2 be the mesh currents for Loop 1 and Loop 2 (clockwise).\nLoop 1: 10 V – 2I1 – 3(I1 – I2) = 0 → 5I1 – 3I2 = 10.\nLoop 2: –3(I2 – I1) – 4I2 = 0 → 3I1 – 7I2 = 0 → I1 = (7/3)I2.\nSubstituting gives (26/3)I2 = 10 → I2 = 15/13 A ≈ 1.15 A.\nThus I1 = (7/3)·(15/13) = 35/13 A ≈ 2.69 A.\nCurrent through the shared 3 Ω resistor is I1 – I2 = (35/13 – 15/13) A = 20/13 A ≈ 1.54 A.\nTherefore option C is correct. The other values arise from incorrect algebra or neglecting the shared resistor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "A Wheatstone bridge is constructed with R1 = 100 Ω, R2 = 200 Ω, R3 = 150 Ω and R4 = 300 Ω. A 10 V source is connected across the opposite corners and a galvanometer of negligible resistance is placed between the two mid‑points. What is the current through the galvanometer?",
+      "options": {
+        "A": "0 A",
+        "B": "0.02 A",
+        "C": "0.05 A",
+        "D": "0.10 A"
+      },
+      "correct_option": "A",
+      "answer": "0 A",
+      "explanation": "The bridge is balanced because R1/R2 = 100/200 = 0.5 and R3/R4 = 150/300 = 0.5. In a balanced Wheatstone bridge the potential difference between the two mid‑points is zero, so no current flows through the galvanometer. Hence the current is 0 A. The other options would correspond to an unbalanced bridge, which is not the case here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "At a junction three wires meet. Two currents of 2.0 A and 1.5 A enter the junction, and an unknown current leaves the junction. According to Kirchhoff's junction rule, what is the magnitude of the current leaving the junction?",
+      "options": {
+        "A": "0.5 A",
+        "B": "1.0 A",
+        "C": "3.5 A",
+        "D": "4.5 A"
+      },
+      "correct_option": "C",
+      "answer": "3.5 A",
+      "explanation": "Kirchhoff's junction rule states that the algebraic sum of currents at a node is zero: ΣI_in = ΣI_out. The total incoming current is 2.0 A + 1.5 A = 3.5 A, so the outgoing current must be 3.5 A to satisfy the rule. Options A, B and D do not satisfy the conservation of charge at the junction.",
+      "difficulty": "medium"
+    }
+  ]
+}

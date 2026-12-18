@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, resistances are R1 = 100 Ω, R2 = 200 Ω, R3 = 300 Ω and the galvanometer is connected between the junction of R1‑R2 and the junction of R3‑R4. If the bridge is balanced (no current through the galvanometer), what is the value of R4?",
+      "options": {
+        "A": "400 Ω",
+        "B": "600 Ω",
+        "C": "800 Ω",
+        "D": "1000 Ω"
+      },
+      "correct_option": "B",
+      "answer": "600 Ω",
+      "explanation": "For a balanced Wheatstone bridge, the ratio of the two resistances on one side equals the ratio on the other side: R1/R2 = R3/R4. Substituting the given values, 100/200 = 300/R4 → 1/2 = 300/R4 → R4 = 600 Ω. Hence option B is correct; the other values do not satisfy the balance condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "At a junction three currents are present: I₁ = 5 A enters the junction, I₂ = 3 A leaves the junction, and I₃ leaves the junction (value unknown). According to Kirchhoff's junction rule, what is the magnitude of I₃?",
+      "options": {
+        "A": "2 A",
+        "B": "8 A",
+        "C": "-2 A",
+        "D": "5 A"
+      },
+      "correct_option": "A",
+      "answer": "2 A",
+      "explanation": "Kirchhoff's junction rule states that the algebraic sum of currents at a junction is zero: ΣI(in) = ΣI(out). Here, 5 A (in) = 3 A (out) + I₃ (out). Solving gives I₃ = 5 A – 3 A = 2 A. Option A is correct; the other options either ignore the sign convention or give incorrect arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Which of the following statements about Kirchhoff's loop rule is incorrect?",
+      "options": {
+        "A": "The algebraic sum of potential differences around any closed loop is zero.",
+        "B": "The rule applies only to loops that contain resistors.",
+        "C": "The rule follows from the conservation of energy.",
+        "D": "A potential rise is taken as positive while a drop is taken as negative in the loop equation."
+      },
+      "correct_option": "B",
+      "answer": "The rule applies only to loops that contain resistors.",
+      "explanation": "Kirchhoff's loop rule is a consequence of energy conservation and is valid for any closed conducting loop, regardless of the elements present (resistors, batteries, inductors, etc.). Therefore statement B is false. Statements A, C, and D correctly describe the rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "In loop ABCD a current I flows clockwise. Resistor R₁ (10 Ω) is traversed from A to B, and a battery of emf 12 V is traversed from C to D opposite to the direction of its emf. What sign should be assigned to the potential change across the battery when writing the loop equation?",
+      "options": {
+        "A": "+12 V",
+        "B": "-12 V",
+        "C": "0 V",
+        "D": "±12 V"
+      },
+      "correct_option": "B",
+      "answer": "-12 V",
+      "explanation": "When moving opposite to the direction of the emf (from the negative to the positive terminal), the potential change is a drop, which is taken as negative. Hence the battery contributes –12 V to the loop sum. Option B is correct; +12 V would correspond to moving from the negative to the positive terminal in the direction of the emf, which is not the case here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "For a circuit consisting of two meshes that share a common resistor, which analysis method generally requires solving fewer simultaneous equations?",
+      "options": {
+        "A": "Mesh (loop) analysis",
+        "B": "Nodal analysis",
+        "C": "Both methods require the same number of equations",
+        "D": "Neither method can be applied to this circuit"
+      },
+      "correct_option": "A",
+      "answer": "Mesh (loop) analysis",
+      "explanation": "In a two‑mesh circuit with a shared resistor, mesh analysis leads to two independent loop equations, one for each mesh. Nodal analysis would involve writing equations for each node; typically there are three nodes, giving three equations. Therefore mesh analysis usually involves fewer simultaneous equations. Options B, C, and D are therefore incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, R₁ = R, R₂ = 2R, R₃ = 3R and R₄ is unknown. The galvanometer shows zero current. What is the ratio R₄ : R?",
+      "options": {
+        "A": "2 : 1",
+        "B": "3 : 1",
+        "C": "4 : 1",
+        "D": "6 : 1"
+      },
+      "correct_option": "D",
+      "answer": "6 : 1",
+      "explanation": "For a balanced bridge, R₁/R₂ = R₃/R₄. Substituting the given values: R/(2R) = 3R/R₄ → 1/2 = 3R/R₄ → R₄ = 6R. Hence the ratio R₄ : R is 6 : 1, corresponding to option D. The other ratios do not satisfy the balance condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Kirchhoff's junction rule states that at any junction the sum of currents ___.",
+      "options": {
+        "A": "entering the junction equals the sum of currents leaving the junction",
+        "B": "leaving the junction equals the sum of currents entering the junction",
+        "C": "is always zero",
+        "D": "must be equal to the voltage at the junction"
+      },
+      "correct_option": "A",
+      "answer": "entering the junction equals the sum of currents leaving the junction",
+      "explanation": "The junction rule is a statement of charge conservation: the total current flowing into a point must equal the total current flowing out. Option A correctly expresses this; options B, C, and D misstate the principle.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Kirchhoff's loop rule can be expressed as:",
+      "options": {
+        "A": "The algebraic sum of all currents in a closed loop is zero.",
+        "B": "The algebraic sum of all potential differences in a closed loop is zero.",
+        "C": "The product of all resistances in a closed loop is constant.",
+        "D": "The total emf in a loop equals the total resistance."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of all potential differences in a closed loop is zero.",
+      "explanation": "The loop rule follows from energy conservation: moving around any closed path, the total gain in electric potential must equal the total drop, giving a net sum of zero. Option B states this precisely. Option A describes the junction rule, while C and D are unrelated statements.",
+      "difficulty": "easy"
+    }
+  ]
+}
