@@ -1,0 +1,78 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Determine field direction",
+      "question": "A straight wire carries a current in the positive x‑direction. At the point P located on the positive y‑axis (0, a, 0), what is the direction of the magnetic field at P according to the Biot‑Savart law?",
+      "options": {
+        "A": "+z direction",
+        "B": "-z direction",
+        "C": "+x direction",
+        "D": "-x direction"
+      },
+      "correct_option": "B",
+      "answer": "-z direction",
+      "explanation": "Using the right‑hand rule for a current element, point the thumb along the current (+x). Your fingers curl around the wire. At a point above the wire on the +y axis, the curled fingers point into the page, i.e., the -z direction. Hence option B is correct. Options A, C and D correspond to incorrect applications of the right‑hand rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Calculate field due to straight conductor",
+      "question": "An infinitely long straight wire carries a current of 5 A. What is the magnitude of the magnetic field at a point 0.20 m from the wire? (Use μ₀ = 4π × 10⁻⁷ T·m/A)",
+      "options": {
+        "A": "2.5 μT",
+        "B": "5 μT",
+        "C": "10 μT",
+        "D": "20 μT"
+      },
+      "correct_option": "B",
+      "answer": "5 μT",
+      "explanation": "For a straight conductor, B = μ₀I/(2πr). Substituting I = 5 A, r = 0.20 m, μ₀ = 4π × 10⁻⁷ gives B = (4π × 10⁻⁷ × 5)/(2π × 0.20) = 5 × 10⁻⁶ T = 5 μT. Option B matches this result. The other options arise from arithmetic errors such as forgetting the factor 2π or using wrong units.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Calculate field due to circular loop",
+      "question": "A circular loop of radius R carries a steady current I. Which of the following locations has the larger magnetic field magnitude?\n\nA) At the centre of the loop.\nB) On the axis of the loop at a distance equal to R from the centre.\nC) Both locations have the same magnitude.\nD) The magnetic field is zero at both locations.",
+      "options": {
+        "A": "At the centre of the loop.",
+        "B": "On the axis at a distance R from the centre.",
+        "C": "Both locations have the same magnitude.",
+        "D": "The magnetic field is zero at both locations."
+      },
+      "correct_option": "A",
+      "answer": "At the centre of the loop.",
+      "explanation": "For a circular loop, B_center = μ₀I/(2R). On the axis at distance x = R, B_axis = μ₀I R² / [2(R² + R²)^{3/2}] = μ₀I/(2·2^{5/2}R) ≈ μ₀I/(5.66R), which is smaller than μ₀I/(2R). Therefore the field at the centre is larger, making option A correct. Options B, C and D are incorrect because they either underestimate the centre field or claim zero field, which is not true for a current‑carrying loop.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Use superposition",
+      "question": "Two infinitely long straight wires intersect at right angles at the origin. Wire 1 lies along the x‑axis and carries a current I₁ in the +x direction. Wire 2 lies along the y‑axis and carries a current I₂ in the +y direction. What is the direction of the net magnetic field at the point P (0, 0, a) on the positive z‑axis?",
+      "options": {
+        "A": "Along the +x direction",
+        "B": "Along the –y direction",
+        "C": "Along a direction making 45° between +x and –y in the xy‑plane",
+        "D": "Zero (the fields cancel completely)"
+      },
+      "correct_option": "C",
+      "answer": "Along a direction making 45° between +x and –y in the xy‑plane",
+      "explanation": "For wire 1 (current along +x), the magnetic field at P points in the –y direction (right‑hand rule). For wire 2 (current along +y), the field at P points in the +x direction. By superposition, the net field is the vector sum of +x and –y components, giving a resultant lying in the xy‑plane at 45° between +x and –y. Hence option C is correct. Option A ignores the contribution from wire 1, option B ignores wire 2, and option D is wrong because the two perpendicular fields do not cancel; they are orthogonal.",
+      "difficulty": "hard"
+    }
+  ]
+}

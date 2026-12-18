@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0055",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "A long straight current‑carrying wire lies along the z‑axis. To apply Ampere’s law and find the magnetic field at a distance r from the wire, which Amperian loop is the most appropriate?",
+      "options": {
+        "A": "A circular loop of radius r lying in a plane perpendicular to the wire and centred on the wire.",
+        "B": "A square loop of side 2r centred on the wire.",
+        "C": "A rectangular loop with one side parallel to the wire and the opposite side at distance r.",
+        "D": "Any closed loop will give the same result because Ampere’s law is independent of shape."
+      },
+      "correct_option": "A",
+      "answer": "A circular loop of radius r lying in a plane perpendicular to the wire and centred on the wire.",
+      "explanation": "For a straight infinite wire the magnetic field is tangential to circles centred on the wire and has the same magnitude at every point of a given circle. Choosing a circular Amperian loop of radius r makes the integral ∮B·dl = B(2πr), allowing a direct solution. A square or rectangular loop would require evaluating B at points where its direction is not constant, complicating the calculation. Option D is false because the shape matters for simplifying the integral.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "A straight wire carries a current I = 5 A. Using Ampere’s law, what is the magnitude of the magnetic field at a point 0.10 m from the wire? (μ₀ = 4π × 10⁻⁷ T·m/A)",
+      "options": {
+        "A": "10 µT",
+        "B": "5 µT",
+        "C": "20 µT",
+        "D": "2 µT"
+      },
+      "correct_option": "A",
+      "answer": "10 µT",
+      "explanation": "Ampere’s law gives B = μ₀I/(2πr). Substituting the values: B = (4π × 10⁻⁷ T·m/A × 5 A)/(2π × 0.10 m) = (20π × 10⁻⁷)/(0.2π) = 100 × 10⁻⁷ T = 1 × 10⁻⁵ T = 10 µT. The other options result from incorrect arithmetic or missing the factor of 2π.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "Consider two solenoids carrying the same current I and having the same turn density n: (i) an ideal infinitely long solenoid and (ii) a finite long solenoid. Which statement correctly compares the magnetic field inside the two solenoids?",
+      "options": {
+        "A": "Both have an identical uniform field B = μ₀ n I everywhere inside.",
+        "B": "The infinite solenoid has a perfectly uniform field, whereas the finite solenoid’s field is slightly weaker near its ends.",
+        "C": "The finite solenoid produces a stronger field than the infinite one because edge effects add to the field.",
+        "D": "Both have zero field inside because the magnetic field lines cancel each other."
+      },
+      "correct_option": "B",
+      "answer": "The infinite solenoid has a perfectly uniform field, whereas the finite solenoid’s field is slightly weaker near its ends.",
+      "explanation": "For an ideal infinite solenoid, symmetry ensures a uniform magnetic field B = μ₀ n I throughout its interior. A real finite solenoid approximates this only away from the ends; near the ends the field lines spread out, making the field slightly weaker. Option A ignores edge effects, C is opposite to the actual behaviour, and D is incorrect because the field inside a solenoid is not zero.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has N = 500 turns, a mean radius a = 0.10 m and carries a current I = 2 A. Assuming the magnetic field is confined to the core, what is the magnitude of the magnetic field inside the toroid? (μ₀ = 4π × 10⁻⁷ T·m/A)",
+      "options": {
+        "A": "2 mT",
+        "B": "4 mT",
+        "C": "1 mT",
+        "D": "0.5 mT"
+      },
+      "correct_option": "A",
+      "answer": "2 mT",
+      "explanation": "Using Ampere’s law for a toroid: ∮B·dl = B(2πa) = μ₀ N I. Hence B = μ₀ N I / (2πa). Substituting: B = (4π × 10⁻⁷ × 500 × 2)/(2π × 0.10) = (4π × 10⁻⁴)/(0.2π) = 2 × 10⁻³ T = 2 mT. The other options arise from arithmetic errors such as missing the factor of 2π or using the wrong radius.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "Which of the following correctly states Ampère’s circuital law in integral form?",
+      "options": {
+        "A": "∮ B·dl = μ₀ I_enc",
+        "B": "∮ E·dl = V / R",
+        "C": "∮ B·dl = 0",
+        "D": "∮ E·dl = μ₀ ε₀ dΦ_E/dt"
+      },
+      "correct_option": "A",
+      "answer": "∮ B·dl = μ₀ I_enc",
+      "explanation": "Ampère’s circuital law relates the line integral of the magnetic field B around a closed path to the net current I_enc that passes through the surface bounded by the path: ∮ B·dl = μ₀ I_enc. Option B is Ohm’s law, C would be true only for regions with no current, and D is Faraday’s law of electromagnetic induction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "Which Amperian loop is best suited for applying Ampère’s law to find the magnetic field produced by a long straight current‑carrying wire?",
+      "options": {
+        "A": "A circular loop centred on the wire and lying in a plane perpendicular to the wire.",
+        "B": "A rectangular loop with one side parallel to the wire and the opposite side at a distance r.",
+        "C": "A square loop of side 2r centred on the wire.",
+        "D": "Any closed loop, because the result does not depend on the shape of the loop."
+      },
+      "correct_option": "A",
+      "answer": "A circular loop centred on the wire and lying in a plane perpendicular to the wire.",
+      "explanation": "For a straight infinite wire the magnetic field lines are concentric circles around the wire. Choosing a circular Amperian loop of radius r makes the direction of B constant along the loop and its magnitude the same at every point, simplifying the integral to B·2πr. Rectangular or square loops would involve segments where B is not tangent, complicating the calculation. Option D is false because while the integral equals μ₀I_enc for any loop, only the circular loop yields a straightforward evaluation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "The magnetic field at a distance r from a long straight conductor carrying current I is B = μ₀I/(2πr). How does this expression differ from the magnetic field at the centre of a circular loop of radius R carrying the same current I?",
+      "options": {
+        "A": "For the loop, B = μ₀I/(2R), showing a different dependence on the distance.",
+        "B": "For the loop, B = μ₀I/(4πR), which has the same 1/r dependence as the straight wire.",
+        "C": "For the loop, B = μ₀IR/(2π), meaning the field increases with radius.",
+        "D": "For the loop, the magnetic field at the centre is zero."
+      },
+      "correct_option": "A",
+      "answer": "For the loop, B = μ₀I/(2R), showing a different dependence on the distance.",
+      "explanation": "The magnetic field at the centre of a circular loop of radius R carrying current I is given by B = μ₀I/(2R). This differs from the straight‑wire expression, which varies as 1/(2πr). The loop formula lacks the factor π and the dependence is on the loop radius directly, not on the distance from a line. Options B, C, and D are incorrect statements of the loop’s field.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A solenoid 0.5 m long has 1000 turns and carries a current of 3 A. Ignoring edge effects, what is the magnetic field inside the solenoid?",
+      "options": {
+        "A": "7.5 mT",
+        "B": "15 mT",
+        "C": "3.0 mT",
+        "D": "0.75 mT"
+      },
+      "correct_option": "A",
+      "answer": "7.5 mT",
+      "explanation": "For a long solenoid, B = μ₀ n I, where n = N/L = 1000 / 0.5 = 2000 turns/m. Thus B = (4π × 10⁻⁷ T·m/A) × 2000 × 3 ≈ 7.54 × 10⁻³ T ≈ 7.5 mT. Option B would be double the correct value, C is one‑third, and D is one‑tenth, all arising from incorrect n or arithmetic errors.",
+      "difficulty": "easy"
+    }
+  ]
+}
