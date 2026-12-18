@@ -1,0 +1,78 @@
+{
+  "day": 342,
+  "batch_id": "DAY-342-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Relate current to deflection",
+      "question": "A moving‑coil galvanometer shows a deflection of θ when a current I passes through its coil. If the current is increased to 2I while all other conditions remain unchanged, what will be the new deflection?",
+      "options": {
+        "A": "θ/2",
+        "B": "θ",
+        "C": "2θ",
+        "D": "The deflection is independent of the current"
+      },
+      "correct_option": "C",
+      "answer": "2θ",
+      "explanation": "In a moving‑coil galvanometer the magnetic torque τ = NIBA sinφ is directly proportional to the current I. The coil deflection is proportional to this torque. Therefore, when the current is doubled, the torque and consequently the deflection also double, giving 2θ. Option A assumes an inverse relation, B assumes no change, and D reflects the common misconception that deflection does not depend on current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Convert galvanometer into ammeter",
+      "question": "A galvanometer has an internal resistance of 100 Ω and a full‑scale deflection current of 0.5 mA. To convert it into an ammeter that can measure up to 5 A, what shunt resistance must be connected across the galvanometer?",
+      "options": {
+        "A": "0.01 Ω",
+        "B": "0.1 Ω",
+        "C": "1 Ω",
+        "D": "10 Ω"
+      },
+      "correct_option": "A",
+      "answer": "0.01 Ω",
+      "explanation": "When a galvanometer is used as an ammeter, a low‑value shunt resistance R_s is placed in parallel so that most of the current bypasses the coil. The required shunt is given by R_s = (I_g · R_g)/(I_max − I_g). Substituting I_g = 0.5 mA = 5×10⁻⁴ A, R_g = 100 Ω and I_max = 5 A gives R_s = (5×10⁻⁴ × 100)/(5 − 5×10⁻⁴) ≈ 0.01 Ω. Options B, C and D are orders of magnitude larger and would not allow the full 5 A to pass.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Convert galvanometer into voltmeter",
+      "question": "The same galvanometer (R_g = 100 Ω, I_g = 0.5 mA) is to be converted into a voltmeter with a full‑scale voltage of 250 V. Which modification is required?",
+      "options": {
+        "A": "Connect a high resistance of about 5×10⁵ Ω in series with the galvanometer.",
+        "B": "Connect a low‑value shunt resistance across the galvanometer.",
+        "C": "Connect both a series resistance and a shunt resistance.",
+        "D": "No external resistance is needed; the galvanometer can directly measure 250 V."
+      },
+      "correct_option": "A",
+      "answer": "Connect a high resistance of about 5×10⁵ Ω in series with the galvanometer.",
+      "explanation": "To use a galvanometer as a voltmeter, a large series resistance R_s is added so that only the small full‑scale current I_g flows when the maximum voltage V_max is applied. R_s = V_max/I_g – R_g = 250 V / 0.0005 A – 100 Ω = 500 000 Ω – 100 Ω ≈ 4.999×10⁵ Ω, i.e., about 5×10⁵ Ω. A shunt (option B) is used for ammeters, not voltmeters. Option C is unnecessary, and D is impossible because the galvanometer alone cannot withstand 250 V.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Calculate required resistance",
+      "question": "A moving‑coil galvanometer has an internal resistance of 50 Ω and a full‑scale deflection current of 1 mA. It is to be used as a voltmeter to measure up to 5 V. What series resistance must be connected across it?",
+      "options": {
+        "A": "4950 Ω",
+        "B": "5000 Ω",
+        "C": "4500 Ω",
+        "D": "495 Ω"
+      },
+      "correct_option": "A",
+      "answer": "4950 Ω",
+      "explanation": "For a voltmeter, the series resistance R_s is calculated from R_s = V_max/I_g – R_g. Here V_max = 5 V, I_g = 1 mA = 0.001 A, and R_g = 50 Ω. Thus R_s = 5 V / 0.001 A – 50 Ω = 5000 Ω – 50 Ω = 4950 Ω. Option B neglects the internal resistance, C is too low, and D is far too low for the required voltage range.",
+      "difficulty": "hard"
+    }
+  ]
+}
