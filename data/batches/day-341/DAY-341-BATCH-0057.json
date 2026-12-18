@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01469-33",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "According to Ampere's circuital law, the magnetic field at a distance r from a long straight conductor carrying a current I is given by:",
+      "options": {
+        "A": "B = \\u03bc_0 I/(2\\u03c0 r)",
+        "B": "B = \\u03bc_0 I r/(2\\u03c0)",
+        "C": "B = \\u03bc_0 I/(4\\u03c0 r^2)",
+        "D": "B = \\u03bc_0 I/(\\u03c0 r)"
+      },
+      "correct_option": "A",
+      "answer": "B = \\u03bc_0 I/(2\\u03c0 r)",
+      "explanation": "Ampere's law for a straight infinite wire gives \\oint B\\cdot dl = \\mu_0 I_{enc}. Choosing a circular Amperian loop of radius r gives B(2\\pi r)=\\mu_0 I, so B=\\mu_0 I/(2\\pi r). Options B, C and D do not satisfy this relation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "LU-01469-34",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A solenoid 0.50 m long has 1000 turns and carries a current of 2 A. Ignoring edge effects, what is the magnitude of the magnetic field inside the solenoid?",
+      "options": {
+        "A": "5.0 \\u00d7 10^{-3} \\text{ T}",
+        "B": "2.0 \\u00d7 10^{-3} \\text{ T}",
+        "C": "1.0 \\u00d7 10^{-3} \\text{ T}",
+        "D": "8.0 \\u00d7 10^{-3} \\text{ T}"
+      },
+      "correct_option": "A",
+      "answer": "5.0 \\u00d7 10^{-3} \\text{ T}",
+      "explanation": "For a long solenoid, B = \\mu_0 n I where n = N/L = 1000/0.5 = 2000 turns/m. Thus B = 4\\pi\\times10^{-7}\\times2000\\times2 = 1.6\\pi\\times10^{-3} \\text{ T} \\approx 5.0\\times10^{-3} \\text{ T}. The other options are lower or higher than the correct value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "LU-01469-35",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has a mean radius of 10 cm, 500 turns, and carries a current of 3 A. Using Ampere's law, what is the magnetic field inside the core?",
+      "options": {
+        "A": "3 \\u00d7 10^{-3} \\text{ T}",
+        "B": "6 \\u00d7 10^{-3} \\text{ T}",
+        "C": "1.5 \\u00d7 10^{-3} \\text{ T}",
+        "D": "9 \\u00d7 10^{-3} \\text{ T}"
+      },
+      "correct_option": "A",
+      "answer": "3 \\u00d7 10^{-3} \\text{ T}",
+      "explanation": "For a toroid, \\oint B\\cdot dl = \\mu_0 N I. The path length is 2\\pi r = 2\\pi(0.10\\text{ m}) = 0.2\\pi\\text{ m}. Hence B = \\mu_0 N I/(2\\pi r) = 4\\pi\\times10^{-7}\\times(500\\times3)/(0.2\\pi) = 3\\times10^{-3}\\text{ T}. The other choices result from incorrect arithmetic or forgetting the 2\\pi factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01469-36",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "A rectangular Amperian loop encloses a straight wire carrying current I. According to Ampere's law, what is the value of \\oint \\mathbf{B}\\cdot d\\mathbf{l} around the loop?",
+      "options": {
+        "A": "\\mu_0 I",
+        "B": "\\mu_0 I/2",
+        "C": "0",
+        "D": "2\\mu_0 I"
+      },
+      "correct_option": "A",
+      "answer": "\\mu_0 I",
+      "explanation": "Ampere's circuital law states \\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}. The enclosed current is I, so the integral equals \\mu_0 I. Options B, C, and D contradict the law.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01469-37",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "Which Amperian loop is most appropriate for finding the magnetic field at a distance r from an infinitely long straight current-carrying wire?",
+      "options": {
+        "A": "A square loop of side r placed with one side parallel to the wire",
+        "B": "A circular loop of radius r centered on the wire",
+        "C": "A rectangular loop with one side parallel and the opposite side far away",
+        "D": "An elliptical loop whose major axis is r"
+      },
+      "correct_option": "B",
+      "answer": "A circular loop of radius r centered on the wire",
+      "explanation": "Because of cylindrical symmetry, the magnetic field has the same magnitude at every point on a circle centered on the wire and is tangent to the circle. This makes the circular loop the correct choice. The square, rectangular, and elliptical loops break the symmetry and lead to incorrect integrals.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01469-38",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "A long straight wire carries current I. If the observation point is moved from distance r to 2r from the wire, how does the magnetic field magnitude change?",
+      "options": {
+        "A": "It becomes half as large",
+        "B": "It doubles",
+        "C": "It remains unchanged",
+        "D": "It becomes one‑fourth as large"
+      },
+      "correct_option": "A",
+      "answer": "It becomes half as large",
+      "explanation": "From B = \\mu_0 I/(2\\pi r), B is inversely proportional to r. Doubling r makes the denominator twice as large, so B is reduced to 1/2 of its original value. Option B suggests direct proportionality, C ignores the r‑dependence, and D would correspond to a square‑law dependence, which is incorrect for a straight wire.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "LU-01469-39",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "Which statement correctly compares the magnetic field inside a long solenoid with the field outside it?",
+      "options": {
+        "A": "The field inside is uniform and much stronger, while the field outside is practically zero",
+        "B": "The field inside varies linearly with radial distance, whereas the outside field is uniform",
+        "C": "Both inside and outside fields have the same magnitude",
+        "D": "The field outside is stronger than the field inside"
+      },
+      "correct_option": "A",
+      "answer": "The field inside is uniform and much stronger, while the field outside is practically zero",
+      "explanation": "For an ideal long solenoid, Ampere's law gives B = \\mu_0 n I inside, which is nearly uniform. Outside, the field lines spread and the net field is essentially zero. Options B, C, and D contradict the well‑known solenoid behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01469-40",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "For a toroidal coil with N turns carrying current I, the magnetic field inside the core is B = \\mu_0 N I/(2\\pi r). Which of the following statements is FALSE?",
+      "options": {
+        "A": "The magnetic field inside the toroid is independent of the toroid's mean radius",
+        "B": "The field inside varies inversely with the mean radius",
+        "C": "The field outside the toroid is negligible",
+        "D": "The direction of B follows the right‑hand rule around the toroid"
+      },
+      "correct_option": "A",
+      "answer": "The magnetic field inside the toroid is independent of the toroid's mean radius",
+      "explanation": "From the formula B = \\mu_0 N I/(2\\pi r), B clearly depends on r (the mean radius) inversely. Hence statement A is false. Statement B correctly describes the inverse dependence, C is true for an ideal toroid, and D follows from the right‑hand rule applied to the current direction.",
+      "difficulty": "hard"
+    }
+  ]
+}

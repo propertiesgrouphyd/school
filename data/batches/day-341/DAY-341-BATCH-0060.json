@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "When applying Ampere's law to find the magnetic field due to an infinitely long straight current‑carrying wire, which Amperian loop will give the correct result?",
+      "options": {
+        "A": "A square loop with one side parallel to the wire",
+        "B": "A circular loop centred on the wire",
+        "C": "A rectangular loop with one side parallel to the wire and the opposite side far away",
+        "D": "Any arbitrary closed loop"
+      },
+      "correct_option": "B",
+      "answer": "A circular loop centred on the wire",
+      "explanation": "Ampere's law requires a loop where the magnetic field magnitude is constant and its direction is tangent to the path. For a long straight wire the field is circular and has the same magnitude at a given radius, so a circular loop centred on the wire makes the line integral simple: ∮B·dl = B(2πr). A square or arbitrary loop would give a non‑uniform B·dl and complicate the calculation, leading to incorrect results.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "Using Ampere's law, what is the magnitude of the magnetic field 5 cm away from a long straight wire carrying a current of 10 A? (μ₀ = 4π×10⁻⁷ T·m/A)",
+      "options": {
+        "A": "2×10⁻⁵ T",
+        "B": "4×10⁻⁵ T",
+        "C": "8×10⁻⁵ T",
+        "D": "1×10⁻⁴ T"
+      },
+      "correct_option": "B",
+      "answer": "4×10⁻⁵ T",
+      "explanation": "Ampere's law gives B·2πr = μ₀I ⇒ B = μ₀I/(2πr). Substituting μ₀=4π×10⁻⁷, I=10 A and r=0.05 m: B = (4π×10⁻⁷×10)/(2π×0.05)=4×10⁻⁵ T. Option B matches this value. The other options arise from arithmetic errors such as missing the factor 2 or using the wrong radius.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "Which statement correctly compares the magnetic field inside a long tightly wound solenoid with the field outside it?",
+      "options": {
+        "A": "The field inside is uniform and given by μ₀nI, while the field outside is essentially zero.",
+        "B": "The field inside varies with radial distance, whereas the field outside is uniform.",
+        "C": "The field inside is zero and the field outside equals μ₀nI.",
+        "D": "Both inside and outside fields are zero for an ideal solenoid."
+      },
+      "correct_option": "A",
+      "answer": "The field inside is uniform and given by μ₀nI, while the field outside is essentially zero.",
+      "explanation": "For an ideal long solenoid, Ampere's law applied to a rectangular loop that has one side inside the windings gives B = μ₀nI inside, independent of position, and the contribution outside is negligible, making the external field essentially zero. Options B, C, and D contradict this well‑established result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has N = 500 turns, carries a current I = 2 A, and has a mean radius r = 0.10 m. Using Ampere's law, what is the magnetic field inside the core (at the mean radius)? (μ₀ = 4π×10⁻⁷ T·m/A)",
+      "options": {
+        "A": "1 mT",
+        "B": "2 mT",
+        "C": "5 mT",
+        "D": "10 mT"
+      },
+      "correct_option": "B",
+      "answer": "2 mT",
+      "explanation": "For a toroid, ∮B·dl = B(2πr) = μ₀NI. Hence B = μ₀NI/(2πr). Substituting μ₀=4π×10⁻⁷, N=500, I=2 A, r=0.10 m gives B = (4π×10⁻⁷×1000)/(2π×0.10)=2×10⁻³ T = 2 mT. Option B is correct; the other values result from arithmetic mistakes such as omitting the factor 2 or using the wrong radius.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "Ampère's circuital law relates the line integral of the magnetic field around a closed path to which of the following quantities?",
+      "options": {
+        "A": "The total electric charge enclosed by the path",
+        "B": "The total current enclosed by the path",
+        "C": "The magnetic flux through the surface bounded by the path",
+        "D": "The electric field intensity along the path"
+      },
+      "correct_option": "B",
+      "answer": "The total current enclosed by the path",
+      "explanation": "Ampère's law states ∮ B·dl = μ₀ I_enc, where I_enc is the net current passing through the surface bounded by the closed loop. It does not involve electric charge, magnetic flux, or electric field intensity, making options A, C, and D incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "To determine the magnetic field inside a long solenoid using Ampère's law, which shape of Amperian loop is most appropriate?",
+      "options": {
+        "A": "A circular loop coaxial with the solenoid",
+        "B": "A square loop placed entirely inside the solenoid",
+        "C": "A rectangular loop with one side inside the solenoid parallel to its axis and the other side outside",
+        "D": "Any arbitrary closed loop"
+      },
+      "correct_option": "C",
+      "answer": "A rectangular loop with one side inside the solenoid parallel to its axis and the other side outside",
+      "explanation": "Choosing a rectangular loop where one side runs inside the solenoid (parallel to the axis) and the opposite side lies outside (where B≈0) isolates the contribution of the interior field, allowing ∮B·dl = B·l = μ₀nI l. A circular or square loop would intersect the field at varying angles, complicating the integral, while an arbitrary loop does not exploit the symmetry.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "The magnetic field at a distance r from an infinitely long straight current‑carrying wire varies as:",
+      "options": {
+        "A": "1/r²",
+        "B": "1/r",
+        "C": "r",
+        "D": "constant"
+      },
+      "correct_option": "B",
+      "answer": "1/r",
+      "explanation": "From Ampère's law, B = μ₀I/(2πr), showing an inverse linear dependence on distance (∝ 1/r). Hence option B is correct; the field does not fall as 1/r² (that is the electric field of a point charge), nor does it increase with r or stay constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A solenoid has 200 turns per metre and carries a current of 0.5 A. What is the magnitude of the magnetic field inside the solenoid? (μ₀ = 4π×10⁻⁷ T·m/A)",
+      "options": {
+        "A": "1.26×10⁻⁴ T",
+        "B": "2.5×10⁻⁴ T",
+        "C": "5.0×10⁻⁵ T",
+        "D": "0 T"
+      },
+      "correct_option": "A",
+      "answer": "1.26×10⁻⁴ T",
+      "explanation": "For a long solenoid, B = μ₀ n I, where n = 200 turns/m and I = 0.5 A. Substituting gives B = 4π×10⁻⁷ × 200 × 0.5 = 4π×10⁻⁵ ≈ 1.26×10⁻⁴ T. Option A matches this calculation; the other options arise from halving, doubling, or neglecting the μ₀ factor.",
+      "difficulty": "easy"
+    }
+  ]
+}

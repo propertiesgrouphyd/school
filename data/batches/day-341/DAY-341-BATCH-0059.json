@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "Which of the following correctly compares the magnetic field inside a long solenoid with the field outside it?",
+      "options": {
+        "A": "The magnetic field inside is uniform and strong, while the field outside is practically zero.",
+        "B": "The magnetic field inside is zero, while the field outside is uniform and strong.",
+        "C": "Both inside and outside fields are uniform and have the same magnitude.",
+        "D": "Both inside and outside fields are zero."
+      },
+      "correct_option": "A",
+      "answer": "The magnetic field inside is uniform and strong, while the field outside is practically zero.",
+      "explanation": "For an ideal long solenoid the field inside is approximately uniform and given by B = μ₀ n I, where n is turns per unit length. Outside the solenoid the field lines largely cancel, making the external field negligible. Options B, C, and D contradict this well‑known result.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has N = 800 turns, carries a current I = 5 A, and has a mean radius r = 0.15 m. Assuming the cross‑section is small compared to r, what is the magnitude of the magnetic field inside the core?",
+      "options": {
+        "A": "B = μ₀ N I / (2π r)",
+        "B": "B = μ₀ I / (2π r N)",
+        "C": "B = μ₀ N I / (π r)",
+        "D": "B = μ₀ I / (π r)"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ N I / (2π r)",
+      "explanation": "Applying Ampère’s circuital law to a circular path of radius r inside the toroid gives ∮B·dl = B(2πr) = μ₀ N I, so B = μ₀ N I / (2π r). The other expressions arise from algebraic errors and do not satisfy the law.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "Ampère’s circuital law relates the line integral of the magnetic field around a closed path to which of the following?",
+      "options": {
+        "A": "The total charge enclosed by the path.",
+        "B": "The total current enclosed by the path.",
+        "C": "The electric flux through the path.",
+        "D": "The magnetic flux through the path."
+      },
+      "correct_option": "B",
+      "answer": "The total current enclosed by the path.",
+      "explanation": "Ampère’s law states ∮ B·dl = μ₀ I_enc, where I_enc is the net current passing through the surface bounded by the closed loop. It does not involve charge, electric flux, or magnetic flux.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "To determine the magnetic field produced by an infinitely long straight current‑carrying wire using Ampère’s law, which Amperian loop is most appropriate?",
+      "options": {
+        "A": "A circular loop centered on the wire.",
+        "B": "A square loop with one side parallel to the wire.",
+        "C": "A rectangular loop with one side crossing the wire.",
+        "D": "A triangular loop with vertices on the wire."
+      },
+      "correct_option": "A",
+      "answer": "A circular loop centered on the wire.",
+      "explanation": "Because the magnetic field around a straight wire is tangential and has the same magnitude at every point equidistant from the wire, a circular loop exploits this symmetry, making B constant along the path. Other shapes do not keep B constant, complicating the integral.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "What is the expression for the magnetic field at a distance r from a long straight conductor carrying a current I?",
+      "options": {
+        "A": "B = μ₀ I / (2π r)",
+        "B": "B = μ₀ I r / (2π)",
+        "C": "B = μ₀ I / (π r)",
+        "D": "B = μ₀ I / (4π r)"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ I / (2π r)",
+      "explanation": "From Ampère’s law applied to a circular Amperian loop of radius r, ∮B·dl = B(2πr) = μ₀ I, giving B = μ₀ I / (2π r). Options B, C, and D arise from incorrect placement of π or r.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A solenoid of length 0.5 m has 1000 turns and carries a current of 2 A. What is the magnetic field inside the solenoid (ignore edge effects)?",
+      "options": {
+        "A": "B = μ₀ N I / L ≈ 5.0 × 10⁻³ T",
+        "B": "B = μ₀ N I L",
+        "C": "B = μ₀ I / (2π L)",
+        "D": "B = μ₀ N / (I L)"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ N I / L ≈ 5.0 × 10⁻³ T",
+      "explanation": "For a long solenoid, B = μ₀ n I where n = N/L. Substituting N = 1000, I = 2 A, L = 0.5 m gives B = (4π × 10⁻⁷)(1000)(2)/0.5 ≈ 5.0 × 10⁻³ T. The other formulas do not represent the solenoid field.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has 500 turns, a mean radius of 10 cm and carries a current of 2 A. What is the magnetic field inside the toroid?",
+      "options": {
+        "A": "2 × 10⁻³ T",
+        "B": "4 × 10⁻³ T",
+        "C": "1 × 10⁻³ T",
+        "D": "5 × 10⁻⁴ T"
+      },
+      "correct_option": "A",
+      "answer": "2 × 10⁻³ T",
+      "explanation": "Using B = μ₀ N I / (2π r): μ₀ = 4π × 10⁻⁷ H/m, N = 500, I = 2 A, r = 0.10 m. B = (4π × 10⁻⁷ × 500 × 2)/(2π × 0.10) = 2 × 10⁻³ T. The other options correspond to mis‑calculations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "A circular Amperian loop of radius 5 cm is drawn around a straight wire carrying a steady current of 3 A. According to Ampère’s law, what is the value of the line integral ∮ B·dl around the loop?",
+      "options": {
+        "A": "3.77 × 10⁻⁶ T·m",
+        "B": "1.26 × 10⁻⁶ T·m",
+        "C": "6.28 × 10⁻⁶ T·m",
+        "D": "9.42 × 10⁻⁶ T·m"
+      },
+      "correct_option": "A",
+      "answer": "3.77 × 10⁻⁶ T·m",
+      "explanation": "Ampère’s law gives ∮ B·dl = μ₀ I_enc. With μ₀ = 4π × 10⁻⁷ H/m and I = 3 A, ∮ B·dl = 4π × 10⁻⁷ × 3 = 12π × 10⁻⁷ ≈ 3.77 × 10⁻⁶ T·m. The other numbers arise from using incorrect multiples of π or omitting the factor of 4.",
+      "difficulty": "medium"
+    }
+  ]
+}

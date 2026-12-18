@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0058",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "Which of the following statements correctly expresses Ampère's circuital law?",
+      "options": {
+        "A": "The line integral of the magnetic field B around a closed path equals μ₀ times the net current enclosed by the path.",
+        "B": "The magnetic field at any point is proportional to the distance from the current source.",
+        "C": "The magnetic flux through a surface is equal to the product of the magnetic field and the area of the surface.",
+        "D": "The electric field around a closed loop is equal to the rate of change of magnetic flux through the loop."
+      },
+      "correct_option": "A",
+      "answer": "The line integral of the magnetic field B around a closed path equals μ₀ times the net current enclosed by the path.",
+      "explanation": "Ampère's circuital law states that \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\), i.e., the circulation of B around a closed curve equals μ₀ times the total current passing through the surface bounded by that curve. Options B, C, and D describe unrelated concepts (Biot‑Savart distance dependence, magnetic flux, and Faraday's law respectively).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "For a long straight wire carrying a steady current I, which Amperian loop is most suitable for applying Ampère's law to find the magnetic field at a distance r from the wire?",
+      "options": {
+        "A": "A square loop centered on the wire",
+        "B": "A circular loop coaxial with the wire",
+        "C": "A rectangular loop with one side parallel to the wire",
+        "D": "An equilateral triangular loop surrounding the wire"
+      },
+      "correct_option": "B",
+      "answer": "A circular loop coaxial with the wire",
+      "explanation": "A circular loop shares the same symmetry as the magnetic field lines (which are concentric circles). This makes \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=B(2\\pi r)\\) straightforward. Other shapes break the symmetry, requiring piece‑wise integration and do not simplify the calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "Using Ampère's law, the magnitude of the magnetic field at a distance r from a long straight conductor carrying current I is:",
+      "options": {
+        "A": "B = μ₀ I / (2π r)",
+        "B": "B = μ₀ I r / (2π)",
+        "C": "B = μ₀ I / (4π r²)",
+        "D": "B = μ₀ I / (π r)"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ I / (2π r)",
+      "explanation": "Applying Ampère's law to a circular Amperian loop of radius r gives \\(\\oint B dl = B(2π r) = μ₀ I\\). Solving for B yields \\(B = μ₀ I / (2π r)\\). The other options either have incorrect dependence on r or wrong constants.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A long solenoid has n turns per unit length and carries a current I. What is the magnetic field inside the solenoid (away from the ends)?",
+      "options": {
+        "A": "B = μ₀ n I",
+        "B": "B = (μ₀ n I)/2",
+        "C": "B = μ₀ I / (2π r)",
+        "D": "B = μ₀ n I r"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ n I",
+      "explanation": "Choosing a rectangular Amperian loop that follows the axis inside the solenoid and exits outside, only the segment inside contributes. The integral gives \\(B l = μ₀ n I l\\) → \\(B = μ₀ n I\\). Option B incorrectly adds a factor ½, while C and D are formulas for different geometries.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid of mean radius r has N turns and carries a current I. Using Ampère's law, the magnetic field inside the core (along the circular path) is:",
+      "options": {
+        "A": "B = μ₀ N I / (2π r)",
+        "B": "B = μ₀ N I / (4π r²)",
+        "C": "B = μ₀ I / (2π r)",
+        "D": "B = μ₀ N I r / (2π)"
+      },
+      "correct_option": "A",
+      "answer": "B = μ₀ N I / (2π r)",
+      "explanation": "For a toroid, an Amperian circular path of radius r encloses all N turns, so \\(\\oint B dl = B(2π r) = μ₀ N I\\). Solving gives \\(B = μ₀ N I / (2π r)\\). Options B, C, and D misuse the dependence on r or omit the total turn count.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "In a laboratory, a circular Amperian loop of radius 10 cm encloses a straight wire carrying a steady current I = 5 A. According to Ampère's law, the line integral \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}\\) around the loop equals:",
+      "options": {
+        "A": "μ₀ I",
+        "B": "I/μ₀",
+        "C": "μ₀ I²",
+        "D": "0"
+      },
+      "correct_option": "A",
+      "answer": "μ₀ I",
+      "explanation": "Ampère's law states \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=μ₀ I_{enc}\\). The enclosed current is 5 A, so the integral equals μ₀ × 5 A. Options B and C misuse the relationship, while D would be true only if no current were enclosed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "A student argues that for a long straight current‑carrying wire, any closed loop (e.g., a square) can be used directly with Ampère's law because the law depends only on the enclosed current. Which response correctly addresses this misconception?",
+      "options": {
+        "A": "The square loop works equally well; the shape does not affect the result.",
+        "B": "A circular loop aligns with the symmetry of the magnetic field, making the integral easy to evaluate.",
+        "C": "All shapes give the same result without any extra calculation.",
+        "D": "Only rectangular loops are permissible for straight wires."
+      },
+      "correct_option": "B",
+      "answer": "A circular loop aligns with the symmetry of the magnetic field, making the integral easy to evaluate.",
+      "explanation": "While Ampère's law is true for any closed path, choosing a loop that shares the symmetry of the field (a circle for a straight wire) simplifies the integral to \\(B(2π r)\\). With a square loop, the magnetic field is not constant along each side, requiring piece‑wise integration, which is cumbersome. Hence option B correctly clarifies the importance of symmetry.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "If the magnetic field at a distance of 5 cm from a long straight wire is 2.0 × 10⁻⁶ T, what will be the magnetic field at 10 cm from the same wire?",
+      "options": {
+        "A": "1.0 × 10⁻⁶ T",
+        "B": "4.0 × 10⁻⁶ T",
+        "C": "2.0 × 10⁻⁶ T",
+        "D": "0.5 × 10⁻⁶ T"
+      },
+      "correct_option": "A",
+      "answer": "1.0 × 10⁻⁶ T",
+      "explanation": "From Ampère's law, \\(B ∝ 1/r\\). Doubling the distance from 5 cm to 10 cm halves the field: \\(2.0×10⁻⁶ T ÷ 2 = 1.0×10⁻⁶ T\\). Option B incorrectly squares the distance, C assumes no change, and D halves the field again, which is not justified.",
+      "difficulty": "medium"
+    }
+  ]
+}
