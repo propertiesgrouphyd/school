@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0059",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "Consider the following two statements about solving a multi-loop circuit: (1) Mesh analysis always requires fewer equations than the node‑voltage method for circuits that have more branches than nodes. (2) The node‑voltage method can be applied directly to circuits containing only current sources without converting them to voltage sources. Which statement is correct?",
+      "options": {
+        "A": "Both statements are true.",
+        "B": "Both statements are false.",
+        "C": "Only statement 1 is true.",
+        "D": "Only statement 2 is true."
+      },
+      "correct_option": "C",
+      "answer": "Only statement 1 is true.",
+      "explanation": "Mesh (loop) analysis gives one equation per independent mesh, which is often fewer than the number of node equations when the circuit has many branches but relatively few nodes; therefore statement 1 is generally true. The node‑voltage method can handle current sources, but a current source alone may require the use of a supernode; it is not applied \"directly\" without any extra step, making statement 2 false. Hence only statement 1 is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, resistances R1 = 10 Ω, R2 = 20 Ω, R3 = 30 Ω are connected as shown. A galvanometer is placed between the junction of R1‑R2 and the junction of R3‑R4. What value of R4 will balance the bridge (no current through the galvanometer)?",
+      "options": {
+        "A": "60 Ω",
+        "B": "15 Ω",
+        "C": "20 Ω",
+        "D": "40 Ω"
+      },
+      "correct_option": "A",
+      "answer": "60 Ω",
+      "explanation": "For a balanced Wheatstone bridge, the ratio of resistances in one branch equals the ratio in the other: R1/R2 = R3/R4. Substituting the given values, 10/20 = 30/R4 → 0.5 = 30/R4 → R4 = 60 Ω. Only option A satisfies the balance condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Which of the following statements correctly expresses Kirchhoff's junction (current) rule?",
+      "options": {
+        "A": "The algebraic sum of currents at a junction is zero.",
+        "B": "The sum of potential differences around any closed loop is zero.",
+        "C": "Current entering a junction equals current leaving the junction.",
+        "D": "Both A and C are correct."
+      },
+      "correct_option": "A",
+      "answer": "The algebraic sum of currents at a junction is zero.",
+      "explanation": "Kirchhoff's junction rule (also called the current law) states that the algebraic sum of all currents meeting at a node is zero, which is equivalent to saying that the total current entering equals the total current leaving. Option A directly states this rule; option C is a verbal restatement but the exact wording required by the rule is given in A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Kirchhoff's loop rule can be stated as:",
+      "options": {
+        "A": "The sum of emf's equals the sum of resistive drops in a loop.",
+        "B": "The algebraic sum of potential differences around any closed loop is zero.",
+        "C": "Current is the same in all elements of a series circuit.",
+        "D": "Potential difference across a resistor equals I R."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of potential differences around any closed loop is zero.",
+      "explanation": "The loop rule (Kirchhoff's voltage law) asserts that when one traverses a closed conducting loop, the algebraic sum of all voltage rises and drops encountered is zero. This is exactly option B. Options A, C, and D describe related but distinct concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When writing a Kirchhoff loop equation, what sign is assigned to the voltage drop across a resistor when the loop direction is the same as the direction of the current through that resistor?",
+      "options": {
+        "A": "Negative (‑IR)",
+        "B": "Positive (‑IR is taken as a rise)",
+        "C": "Positive (+IR)",
+        "D": "Zero, because drops are not counted"
+      },
+      "correct_option": "A",
+      "answer": "Negative (‑IR)",
+      "explanation": "If the loop traversal follows the direction of current, the resistor causes a potential drop; in the loop equation this drop is taken as a negative term (‑IR). Therefore option A is correct. Option C would be used if the traversal were opposite to the current direction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "In the circuit below, two meshes share a 1 Ω resistor (R3). Mesh 1 contains a 10 V source and a 2 Ω resistor (R1). Mesh 2 contains a 5 V source and a 3 Ω resistor (R2). Using mesh analysis, what is the magnitude of the current through the shared resistor R3?",
+      "options": {
+        "A": "2 A",
+        "B": "1.8 A",
+        "C": "1 A",
+        "D": "0 A"
+      },
+      "correct_option": "B",
+      "answer": "1.8 A",
+      "explanation": "Let I1 and I2 be the mesh currents (clockwise). For Mesh 1: 10 − 2I1 − 1(I1 − I2)=0 → 3I1 − I2=10. For Mesh 2: 5 − 3I2 − 1(I2 − I1)=0 → I1 − 4I2=‑5. Solving gives I2≈2.27 A and I1≈4.09 A. The current through R3 is I1 − I2≈1.82 A, which rounds to 1.8 A. Hence option B is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In the bridge circuit shown, R1 = 12 Ω, R2 = 8 Ω, R3 = 6 Ω and the galvanometer shows zero deflection. What is the value of the unknown resistor R4?",
+      "options": {
+        "A": "4 Ω",
+        "B": "9 Ω",
+        "C": "12 Ω",
+        "D": "16 Ω"
+      },
+      "correct_option": "A",
+      "answer": "4 Ω",
+      "explanation": "Zero deflection means the bridge is balanced, so R1/R2 = R3/R4. Substituting the known values: 12/8 = 6/R4 → 1.5 = 6/R4 → R4 = 6/1.5 = 4 Ω. Option A matches this result.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "At a junction three conductors meet. A current of 5 A enters the junction through conductor A, while a current of 3 A leaves through conductor B. Which of the following statements must be true according to Kirchhoff's junction rule?",
+      "options": {
+        "A": "A current of 2 A leaves through conductor C.",
+        "B": "A current of 8 A enters through conductor C.",
+        "C": "A current of 5 A enters through conductor C.",
+        "D": "A current of 3 A leaves through conductor C."
+      },
+      "correct_option": "A",
+      "answer": "A current of 2 A leaves through conductor C.",
+      "explanation": "Kirchhoff's junction rule requires that the total current entering a node equals the total current leaving it. Here, 5 A enters, 3 A leaves, so the remaining 2 A must leave through the third conductor to satisfy the rule. Therefore option A is correct; the other options violate the conservation of charge at the junction.",
+      "difficulty": "medium"
+    }
+  ]
+}

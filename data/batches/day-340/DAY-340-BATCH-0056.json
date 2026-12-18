@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0056",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, resistances are R1=100 Ω, R2=200 Ω, R3=300 Ω and an unknown resistance R4. The galvanometer connected across the bridge shows zero current. What is the value of R4?",
+      "options": {
+        "A": "600 Ω",
+        "B": "150 Ω",
+        "C": "300 Ω",
+        "D": "400 Ω"
+      },
+      "correct_option": "A",
+      "answer": "600 Ω",
+      "explanation": "For a balanced Wheatstone bridge, the ratio of the two resistances on one side equals the ratio on the other side: R1/R2 = R3/R4. Hence R4 = (R2·R3)/R1 = (200·300)/100 = 600 Ω. The other options do not satisfy the balance condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Three wires meet at a junction. Currents of 2 A and 3 A flow into the junction, while a current of 5 A flows out. Which statement correctly expresses Kirchhoff's junction rule for this situation?",
+      "options": {
+        "A": "The algebraic sum of currents entering the junction equals the algebraic sum of currents leaving the junction.",
+        "B": "The algebraic sum of all currents at the junction is zero only if all currents are entering.",
+        "C": "The sum of the magnitudes of the currents entering must be greater than the sum leaving.",
+        "D": "Kirchhoff's junction rule does not apply to this configuration."
+      },
+      "correct_option": "A",
+      "answer": "The algebraic sum of currents entering the junction equals the algebraic sum of currents leaving the junction.",
+      "explanation": "Kirchhoff's current (junction) rule states that the total current entering a node equals the total current leaving it. Here 2 A + 3 A = 5 A, satisfying the rule. Options B, C, and D misinterpret the rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "A student writes: \"In applying Kirchhoff's loop rule, the algebraic sum of the magnitudes of the emf's in a closed loop must equal the sum of the magnitudes of the potential drops.\" Which of the following best identifies the misconception?",
+      "options": {
+        "A": "The statement is completely correct.",
+        "B": "The rule requires that emf's and potential drops be added with appropriate signs, not merely magnitudes.",
+        "C": "Only resistive potential drops need to be considered, not emf's.",
+        "D": "Kirchhoff's loop rule is only valid for series circuits."
+      },
+      "correct_option": "B",
+      "answer": "The rule requires that emf's and potential drops be added with appropriate signs, not merely magnitudes.",
+      "explanation": "Kirchhoff's loop rule states that the algebraic sum of all potential changes (emf's taken as positive when traversed from - to +, drops taken as negative) around a closed loop is zero. Ignoring signs and using only magnitudes is the misconception. Options A, C, and D are incorrect interpretations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "In the clockwise loop ABCD of a circuit, a current I flows clockwise. When moving from point A to point B, you traverse resistor R1 in the direction of the current. What sign should be assigned to the potential change across R1 in the loop equation?",
+      "options": {
+        "A": "+ I R1",
+        "B": "‑ I R1",
+        "C": "0",
+        "D": "± I R1 depending on the chosen reference"
+      },
+      "correct_option": "B",
+      "answer": "‑ I R1",
+      "explanation": "When the loop traversal direction coincides with the direction of current, the resistor causes a potential drop; therefore the term appears with a negative sign (‑IR). Option A would represent a rise, which is incorrect for this traversal. Option C ignores the drop, and D is ambiguous.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "For a planar circuit containing three independent meshes, which analysis method typically yields the fewest simultaneous equations?",
+      "options": {
+        "A": "Mesh (loop) analysis using Kirchhoff's loop rule",
+        "B": "Applying Kirchhoff's loop rule separately to each branch",
+        "C": "Both methods give the same number of equations",
+        "D": "Nodal analysis"
+      },
+      "correct_option": "A",
+      "answer": "Mesh (loop) analysis using Kirchhoff's loop rule",
+      "explanation": "Mesh analysis writes one equation per independent mesh, so a three‑mesh planar circuit requires three equations. Directly applying Kirchhoff's loop rule to every possible loop can generate redundant equations, while nodal analysis would involve node equations, which may be more than three. Hence mesh analysis is most efficient.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, R1=2 kΩ, R2=3 kΩ, R3=4 kΩ and the unknown resistor R4. The bridge is balanced when a 12 V battery is connected across points A and C and the galvanometer across B and D reads zero. What is the value of R4?",
+      "options": {
+        "A": "6 kΩ",
+        "B": "3 kΩ",
+        "C": "8 kΩ",
+        "D": "9 kΩ"
+      },
+      "correct_option": "A",
+      "answer": "6 kΩ",
+      "explanation": "Balance condition: R1/R2 = R3/R4 ⇒ R4 = (R2·R3)/R1 = (3 kΩ × 4 kΩ)/2 kΩ = 6 kΩ. This is a typical exam‑style problem requiring direct use of the bridge formula. The other options do not satisfy the balance condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Kirchhoff's junction (current) rule states that:",
+      "options": {
+        "A": "The algebraic sum of currents entering a node equals the algebraic sum of currents leaving the node.",
+        "B": "The sum of potential differences around any closed loop is zero.",
+        "C": "Resistances in series add directly.",
+        "D": "Power supplied equals power dissipated in the circuit."
+      },
+      "correct_option": "A",
+      "answer": "The algebraic sum of currents entering a node equals the algebraic sum of currents leaving the node.",
+      "explanation": "The junction rule (also called Kirchhoff's current law) expresses conservation of charge at a node: total incoming current equals total outgoing current. Options B describes the loop rule, C and D are unrelated statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Kirchhoff's loop (voltage) rule states that:",
+      "options": {
+        "A": "The algebraic sum of currents at a node is zero.",
+        "B": "The algebraic sum of potential differences (voltage rises and drops) around any closed loop is zero.",
+        "C": "Resistances in parallel combine as the reciprocal of the sum of reciprocals.",
+        "D": "Energy is created in a circuit when a battery is connected."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of potential differences (voltage rises and drops) around any closed loop is zero.",
+      "explanation": "The loop rule (Kirchhoff's voltage law) follows from energy conservation: moving around a closed path, the total gain in electric potential equals the total loss, giving a net sum of zero. Option A describes the current rule, C is the formula for parallel resistances, and D is false.",
+      "difficulty": "easy"
+    }
+  ]
+}

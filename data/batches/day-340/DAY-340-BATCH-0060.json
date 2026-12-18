@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0060",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Which of the following statements reflects a common misconception about Kirchhoff's loop rule?",
+      "options": {
+        "A": "The algebraic sum of the potential differences (voltage drops and rises) around any closed loop is zero.",
+        "B": "The algebraic sum of the currents at a junction is zero.",
+        "C": "The sum of the resistances in a loop must equal the sum of the emf's.",
+        "D": "The sum of the voltage drops around a loop equals the sum of the emf's in the same direction."
+      },
+      "correct_option": "C",
+      "answer": "The sum of the resistances in a loop must equal the sum of the emf's.",
+      "explanation": "Kirchhoff's loop rule (voltage law) deals with the algebraic sum of potential differences, not with resistances. The statement that \"the sum of the resistances in a loop must equal the sum of the emf's\" is a misconception because resistances and emf have different physical dimensions and the rule is about voltages: \\(\\sum V = 0\\) around a closed path. Options A and D are essentially correct formulations of the loop rule, while B describes the junction rule, not the loop rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "A 12 V battery is connected in series with a 4 Ω resistor (R1) and a 6 Ω resistor (R2). The current is assumed to flow clockwise. Which sign convention for the quantities encountered while traversing the loop clockwise is correct?",
+      "options": {
+        "A": "+12 V (battery), -I·R1 across R1, -I·R2 across R2",
+        "B": "-12 V (battery), +I·R1 across R1, +I·R2 across R2",
+        "C": "+12 V (battery), +I·R1 across R1, -I·R2 across R2",
+        "D": "-12 V (battery), -I·R1 across R1, +I·R2 across R2"
+      },
+      "correct_option": "A",
+      "answer": "+12 V (battery), -I·R1 across R1, -I·R2 across R2",
+      "explanation": "When moving in the direction of the assumed current, a source of emf is encountered as a rise (+) and each resistor causes a voltage drop (−). Therefore the battery contributes +12 V, while the drops across R1 and R2 are taken as negative. Option A follows this convention. The other options either reverse the sign of the emf or treat resistor drops as rises, which is inconsistent with Kirchhoff's loop rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "For a planar circuit that contains two independent loops, which statement correctly compares the mesh‑analysis method with the nodal‑analysis method?",
+      "options": {
+        "A": "Mesh analysis always requires fewer equations than nodal analysis for any circuit.",
+        "B": "Nodal analysis is generally more efficient when the circuit has more nodes than meshes.",
+        "C": "Mesh analysis cannot be applied to circuits containing current sources.",
+        "D": "Both methods give identical results, but mesh analysis is preferred for circuits with many voltage sources and few nodes."
+      },
+      "correct_option": "B",
+      "answer": "Nodal analysis is generally more efficient when the circuit has more nodes than meshes.",
+      "explanation": "Both mesh and nodal analysis are systematic techniques that yield the same physical currents and voltages. The choice of method depends on the circuit topology. When a circuit has many nodes but relatively few independent loops, nodal analysis typically leads to fewer simultaneous equations, making it more efficient. Option A is false because the relative number of equations depends on the circuit. Option C is false; mesh analysis can handle current sources using a super‑mesh. Option D is partially true but does not address the efficiency comparison asked for; B directly answers the question.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, the galvanometer shows zero current (the bridge is balanced). Which condition must be satisfied?",
+      "options": {
+        "A": "R1 / R2 = R3 / R4",
+        "B": "R1 + R2 = R3 + R4",
+        "C": "R1·R4 = R2·R3",
+        "D": "R1 = R2 = R3 = R4"
+      },
+      "correct_option": "A",
+      "answer": "R1 / R2 = R3 / R4",
+      "explanation": "A balanced Wheatstone bridge occurs when the ratio of the two resistances in one branch equals the ratio in the other branch, i.e., \\(R_1/R_2 = R_3/R_4\\). This condition makes the potential difference across the galvanometer zero, so no current flows. Option C is mathematically equivalent to A, but the standard textbook statement used in competitive exams is the ratio form (A). Options B and D are not general conditions for balance.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "Kirchhoff's junction rule states that:",
+      "options": {
+        "A": "The sum of the emf's in a closed loop equals zero.",
+        "B": "The algebraic sum of currents entering a junction equals the algebraic sum of currents leaving the junction.",
+        "C": "The total resistance in a series circuit is the sum of individual resistances.",
+        "D": "The potential difference across a resistor is proportional to the current through it."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of currents entering a junction equals the algebraic sum of currents leaving the junction.",
+      "explanation": "Kirchhoff's junction (or current) rule is a statement of charge conservation at a node: the total current flowing into a junction must equal the total current flowing out. Option A describes the loop rule, C is a property of series resistors, and D is Ohm's law.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Kirchhoff's loop rule (also called the voltage law) asserts that:",
+      "options": {
+        "A": "The total current entering a junction equals the total current leaving it.",
+        "B": "The algebraic sum of all potential differences around any closed loop is zero.",
+        "C": "The resistance of a series circuit equals the product of individual resistances.",
+        "D": "The power supplied equals the power dissipated in the circuit."
+      },
+      "correct_option": "B",
+      "answer": "The algebraic sum of all potential differences around any closed loop is zero.",
+      "explanation": "The loop rule is derived from energy conservation: as a charge moves around a closed path, the total gain in electric potential (from emf sources) must be exactly cancelled by the total loss (voltage drops across resistors, etc.), giving a net sum of zero. Option A is the junction rule, C is incorrect for series circuits, and D is a statement of the conservation of energy but not the specific loop rule.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When assigning signs to quantities in a circuit loop, which statement correctly distinguishes between the sign convention for current direction and voltage polarity?",
+      "options": {
+        "A": "Current direction is assigned arbitrarily, while voltage polarity must follow the direction of current.",
+        "B": "A positive current direction corresponds to a voltage rise across a resistor.",
+        "C": "The sign of a voltage drop is negative when moving in the direction of assigned current, whereas the sign of a current is positive when it flows in the assigned direction.",
+        "D": "Both current and voltage signs are always taken as positive regardless of direction."
+      },
+      "correct_option": "C",
+      "answer": "The sign of a voltage drop is negative when moving in the direction of assigned current, whereas the sign of a current is positive when it flows in the assigned direction.",
+      "explanation": "In Kirchhoff analysis, a current is taken as positive if it flows in the assumed direction; otherwise it appears with a negative sign in the equations. While traversing a loop in the direction of the assigned current, any resistor encountered causes a voltage drop, which is taken as negative. Option C captures this distinction. Options A, B, and D misrepresent the conventions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "Consider two meshes that share a 1 Ω resistor (R3). Mesh 1 contains a 10 V battery and a 2 Ω resistor (R1). Mesh 2 contains a 5 V battery and a 3 Ω resistor (R2). Both mesh currents are assumed clockwise. What is the magnitude of the current through the shared resistor R3?",
+      "options": {
+        "A": "1.43 A",
+        "B": "2.86 A",
+        "C": "0.71 A",
+        "D": "5.00 A"
+      },
+      "correct_option": "B",
+      "answer": "2.86 A",
+      "explanation": "Let I1 and I2 be the clockwise mesh currents. The current through the shared resistor is I3 = I1 − I2. Applying Kirchhoff's loop rule:\nLoop 1: 10 − 2I1 − I3 = 0 → 10 − 2I1 − (I1 − I2) = 0 → 3I1 − I2 = 10.\nLoop 2: 5 − 3I2 − I3 = 0 → 5 − 3I2 − (I1 − I2) = 0 → I1 + 2I2 = 5.\nSolving the two equations gives I2 = 5/7 A ≈ 0.714 A and I1 = 25/7 A ≈ 3.571 A. Hence I3 = I1 − I2 = 20/7 A ≈ 2.86 A. Option B matches this value.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0057",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "When applying Kirchhoff's rules to a circuit, which statement correctly describes how to assign signs to currents at a junction and to potential changes while traversing a loop?",
+      "options": {
+        "A": "Treat all currents as positive regardless of direction; assign every potential drop as positive.",
+        "B": "Assign a positive sign to currents entering a junction and a negative sign to currents leaving; while traversing a loop, a rise in potential is taken as positive in the direction of traversal.",
+        "C": "Assign a negative sign to currents entering a junction and a positive sign to currents leaving; potential drops are taken as negative.",
+        "D": "Only assign signs to resistors, not to sources or currents."
+      },
+      "correct_option": "B",
+      "answer": "Assign a positive sign to currents entering a junction and a negative sign to currents leaving; while traversing a loop, a rise in potential is taken as positive in the direction of traversal.",
+      "explanation": "Kirchhoff's junction rule (conservation of charge) requires that the algebraic sum of currents at a node be zero, so currents entering are taken as positive and those leaving as negative (or vice‑versa, provided the same convention is used consistently). For the loop rule (conservation of energy), when moving around a closed loop, a potential rise (e.g., moving from lower to higher potential in the direction of traversal) is assigned a positive sign, and a potential drop (e.g., across a resistor in the direction of current) a negative sign. Option B states this correctly; the other options misuse the sign conventions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "In the circuit shown, two loops share a 4 Ω resistor. Loop 1 contains a 12 V battery, a 2 Ω resistor, and the shared 4 Ω resistor. Loop 2 contains a 6 V battery, a 3 Ω resistor, and the same shared 4 Ω resistor. Both loops are traversed clockwise. What is the current I₁ in Loop 1?",
+      "options": {
+        "A": "4.15 A",
+        "B": "3.00 A",
+        "C": "2.00 A",
+        "D": "5.50 A"
+      },
+      "correct_option": "A",
+      "answer": "4.15 A",
+      "explanation": "Let I₁ and I₂ be the clockwise currents in loops 1 and 2. The current through the shared resistor is (I₁ − I₂).\nLoop 1: 12 − 2I₁ − 4(I₁ − I₂)=0 → 6I₁ − 4I₂=12 …(1)\nLoop 2: 6 − 3I₂ − 4(I₂ − I₁)=0 → 4I₁ − 7I₂=‑6 …(2)\nSolving (1) and (2) gives I₂≈3.23 A and I₁≈4.15 A. Hence option A is correct. The other values do not satisfy both loop equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "A Wheatstone bridge has three known resistances: R₁=10 Ω, R₂=20 Ω, and R₃=30 Ω. What value must the fourth resistance R₄ have for the bridge to be balanced (no current through the galvanometer)?",
+      "options": {
+        "A": "60 Ω",
+        "B": "40 Ω",
+        "C": "50 Ω",
+        "D": "70 Ω"
+      },
+      "correct_option": "A",
+      "answer": "60 Ω",
+      "explanation": "For a balanced Wheatstone bridge, the ratio of resistances in one branch equals the ratio in the other: R₁/R₂ = R₃/R₄. Substituting the given values: 10/20 = 30/R₄ → 1/2 = 30/R₄ → R₄ = 60 Ω. Only option A satisfies this condition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State junction rule",
+      "question": "At a junction three wires meet. A current I₁ = 5 A enters the junction, while currents I₂ and I₃ leave it. Which equation correctly represents Kirchhoff's junction rule for this situation?",
+      "options": {
+        "A": "I₁ = I₂ + I₃",
+        "B": "I₁ + I₂ = I₃",
+        "C": "I₁ - I₂ = I₃",
+        "D": "I₁ + I₂ + I₃ = 0"
+      },
+      "correct_option": "A",
+      "answer": "I₁ = I₂ + I₃",
+      "explanation": "Kirchhoff's junction (current) rule states that the algebraic sum of currents at a node is zero. Taking currents entering as positive and leaving as negative gives I₁ − I₂ − I₃ = 0, which rearranges to I₁ = I₂ + I₃. Option A expresses this correctly; the other options misuse the sign convention.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "State loop rule",
+      "question": "Which of the following statements correctly states Kirchhoff's loop rule?",
+      "options": {
+        "A": "The algebraic sum of potential differences around any closed loop is zero, taking rises as positive and drops as negative in the direction of traversal.",
+        "B": "The sum of potential drops around a loop is always zero, irrespective of the direction of traversal.",
+        "C": "The sum of emf's equals the sum of resistive drops only if the loop contains a single battery.",
+        "D": "The loop rule applies only to circuits containing resistors, not to those that also contain capacitors or inductors."
+      },
+      "correct_option": "A",
+      "answer": "The algebraic sum of potential differences around any closed loop is zero, taking rises as positive and drops as negative in the direction of traversal.",
+      "explanation": "Kirchhoff's loop (voltage) rule is a statement of energy conservation: moving around a closed path, the sum of voltage rises and drops (with appropriate signs) must be zero. Option A captures this precisely. Option B ignores sign convention, while C and D impose unnecessary restrictions that are not part of the rule.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Assign circuit signs correctly",
+      "question": "A 5 Ω resistor carries a clockwise current of 2 A. If you traverse the loop counter‑clockwise across this resistor, what sign should be assigned to the potential change across the resistor?",
+      "options": {
+        "A": "+10 V",
+        "B": "-10 V",
+        "C": "0 V",
+        "D": "+5 V"
+      },
+      "correct_option": "A",
+      "answer": "+10 V",
+      "explanation": "The voltage drop across the resistor in the direction of current is V = I·R = 2 A × 5 Ω = 10 V (a drop). Traversing opposite to the current direction reverses the sign, so it is treated as a rise of +10 V. Hence option A is correct; option B would be the sign if traversed with the current, and the other options are numerically incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Solve multi-loop circuits",
+      "question": "A circuit contains three meshes that share several resistors. Which analysis method generally requires solving the fewest independent equations for such a circuit?",
+      "options": {
+        "A": "Mesh analysis (using mesh currents) typically reduces the number of equations compared to writing separate loop equations for each independent loop.",
+        "B": "Kirchhoff's loop rule always yields fewer equations than mesh analysis.",
+        "C": "Both mesh analysis and loop‑equation methods always give the same number of equations.",
+        "D": "Nodal analysis is always superior for multi‑mesh circuits."
+      },
+      "correct_option": "A",
+      "answer": "Mesh analysis (using mesh currents) typically reduces the number of equations compared to writing separate loop equations for each independent loop.",
+      "explanation": "Mesh analysis introduces one current variable per independent mesh, leading to a set of equations equal to the number of meshes. Directly applying Kirchhoff's loop rule often requires writing equations for many overlapping loops, which can be redundant. Therefore, mesh analysis usually needs fewer independent equations. Options B, C, and D are inaccurate for the described situation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01464",
+      "learning_point": "Analyse bridge circuits",
+      "question": "In a Wheatstone bridge, R₁ = R, R₂ = 2R, R₃ = 3R and the fourth arm contains a variable resistor Rₓ. The bridge is powered by a 10 V source across opposite corners. For which value of Rₓ will the galvanometer connected between the two bridge nodes carry zero current (balanced condition)?",
+      "options": {
+        "A": "6R",
+        "B": "3R",
+        "C": "2R",
+        "D": "4R"
+      },
+      "correct_option": "A",
+      "answer": "6R",
+      "explanation": "Balance condition: R₁/R₂ = R₃/Rₓ. Substituting the given resistances gives R/(2R) = 3R/Rₓ → 1/2 = 3R/Rₓ → Rₓ = 6R. When Rₓ equals 6R, the potential difference between the bridge nodes is zero, so the galvanometer reads zero current. Only option A satisfies this condition.",
+      "difficulty": "hard"
+    }
+  ]
+}
