@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "In a Wheatstone bridge, which of the following correctly describes the arrangement of the four resistors and the galvanometer?",
+      "options": {
+        "A": "Four resistors are connected in series with a galvanometer across the first resistor.",
+        "B": "Four resistors form a diamond shape with a galvanometer connected between the two opposite junctions.",
+        "C": "Two resistors are in parallel and the galvanometer is connected across one of them.",
+        "D": "The galvanometer is placed in series with all four resistors."
+      },
+      "correct_option": "B",
+      "answer": "Four resistors form a diamond shape with a galvanometer connected between the two opposite junctions.",
+      "explanation": "The Wheatstone bridge consists of four resistors forming a diamond (or rhombus) with a galvanometer (or null detector) connected between the two opposite junctions (the bridge points). This configuration allows detection of zero current when the ratio condition is satisfied. Options A, C, and D describe incorrect configurations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "A Wheatstone bridge has resistors R1=100 Ω, R2=200 Ω, R3=150 Ω, and an unknown resistor Rx. For the bridge to be balanced (galvanometer reads zero), what must be the value of Rx?",
+      "options": {
+        "A": "150 Ω",
+        "B": "200 Ω",
+        "C": "300 Ω",
+        "D": "400 Ω"
+      },
+      "correct_option": "C",
+      "answer": "300 Ω",
+      "explanation": "For balance, the ratio R1/R2 must equal R3/Rx. Substituting the given values: 100/200 = 150/Rx ⇒ Rx = (200 × 150)/100 = 300 Ω. Hence option C is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "Which of the following methods is NOT correct for determining the unknown resistance Rx in a balanced Wheatstone bridge?",
+      "options": {
+        "A": "Using the ratio R1/R2 = R3/Rx to solve for Rx.",
+        "B": "Adding all four resistances and dividing by four.",
+        "C": "Adjusting Rx until the galvanometer shows zero deflection.",
+        "D": "Measuring the voltage across Rx and applying Ohm’s law."
+      },
+      "correct_option": "B",
+      "answer": "Adding all four resistances and dividing by four.",
+      "explanation": "The Wheatstone bridge principle relies on the ratio condition R1/R2 = R3/Rx. Adding the resistances and averaging has no basis in the bridge theory, making option B the incorrect method. Options A, C, and D are consistent with proper bridge analysis.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "To measure a very low resistance (a few milliohms) using a Wheatstone bridge, which modification improves the accuracy of the measurement?",
+      "options": {
+        "A": "Use very high resistance values for R1 and R2 while keeping Rx low.",
+        "B": "Replace the galvanometer with an ammeter.",
+        "C": "Use a bridge with a highly sensitive galvanometer or null detector.",
+        "D": "Connect Rx in series with a large resistor."
+      },
+      "correct_option": "C",
+      "answer": "Use a bridge with a highly sensitive galvanometer or null detector.",
+      "explanation": "Low resistances produce very small voltage differences across the bridge. A highly sensitive galvanometer (or modern null detector) can detect the minute imbalance, giving a more accurate measurement. The other options either increase error or do not address sensitivity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Understand bridge arrangement",
+      "question": "Which statement correctly compares a basic Wheatstone bridge with a Kelvin double bridge?",
+      "options": {
+        "A": "Both Wheatstone and Kelvin bridges have the same configuration; the only difference is the type of detector used.",
+        "B": "A Wheatstone bridge can accurately measure low resistances, whereas a Kelvin double bridge is designed for high resistances.",
+        "C": "The Kelvin double bridge adds a second set of ratio arms to eliminate lead resistance, which the basic Wheatstone bridge does not.",
+        "D": "In a Wheatstone bridge, the balance condition is I=0, while in a Kelvin bridge the balance condition involves voltage equality."
+      },
+      "correct_option": "C",
+      "answer": "The Kelvin double bridge adds a second set of ratio arms to eliminate lead resistance, which the basic Wheatstone bridge does not.",
+      "explanation": "The Kelvin (or Thomson) bridge incorporates additional ratio arms so that the resistance of the connecting leads does not affect the balance condition, making it suitable for precise low‑resistance measurements. Options A, B, and D misstate the differences.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Derive balance condition",
+      "question": "Which of the following statements correctly describes the balance condition of a Wheatstone bridge and the resulting galvanometer reading?",
+      "options": {
+        "A": "Balance condition is R1/R2 = R3/Rx and the galvanometer current becomes maximum.",
+        "B": "Balance condition is R1·R3 = R2·Rx and the galvanometer current becomes zero.",
+        "C": "Balance condition is R1 + R3 = R2 + Rx and the galvanometer reads a small deflection.",
+        "D": "Balance condition is R1/R3 = R2/Rx and the galvanometer current is indeterminate."
+      },
+      "correct_option": "B",
+      "answer": "Balance condition is R1·R3 = R2·Rx and the galvanometer current becomes zero.",
+      "explanation": "Applying Kirchhoff’s laws to the bridge yields the condition R1·R3 = R2·Rx (equivalently R1/R2 = Rx/R3). When this condition is satisfied, no current flows through the galvanometer, so it reads zero. Options A, C, and D are incorrect either in the condition or the galvanometer behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Calculate unknown resistance",
+      "question": "In a balanced Wheatstone bridge, R1=50 Ω, R2=150 Ω, and R3=75 Ω. What is the value of the unknown resistance Rx?",
+      "options": {
+        "A": "100 Ω",
+        "B": "150 Ω",
+        "C": "225 Ω",
+        "D": "300 Ω"
+      },
+      "correct_option": "C",
+      "answer": "225 Ω",
+      "explanation": "Using the balance relation Rx = (R2·R3)/R1 = (150 × 75)/50 = 225 Ω. Hence option C is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01465",
+      "learning_point": "Apply bridge concepts to measurement",
+      "question": "Why is a Wheatstone bridge generally preferred over a simple series circuit for measuring an unknown resistance?",
+      "options": {
+        "A": "Because the bridge null method eliminates the effect of the power source voltage, giving a direct ratio measurement.",
+        "B": "Because it requires fewer resistors than a series circuit.",
+        "C": "Because the galvanometer measures current directly, which is easier than voltage measurement.",
+        "D": "Because the bridge can only measure resistances larger than 1 kΩ."
+      },
+      "correct_option": "A",
+      "answer": "Because the bridge null method eliminates the effect of the power source voltage, giving a direct ratio measurement.",
+      "explanation": "In a Wheatstone bridge the unknown resistance is obtained from the ratio of known resistances when the galvanometer shows zero deflection, making the measurement independent of the exact source voltage and reducing systematic errors. Options B, C, and D are inaccurate statements.",
+      "difficulty": "easy"
+    }
+  ]
+}
