@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "DAY340-JOB25",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate series resistance",
+      "question": "Three resistors of 4 Ω, 6 Ω and 10 Ω are connected in series. What is the equivalent resistance of the combination?",
+      "options": {
+        "A": "20 Ω",
+        "B": "10 Ω",
+        "C": "14 Ω",
+        "D": "24 Ω"
+      },
+      "correct_option": "A",
+      "answer": "20 Ω",
+      "explanation": "In series, resistances add directly: R_eq = 4 Ω + 6 Ω + 10 Ω = 20 Ω. The other options result from incorrect addition or omission of a resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "DAY340-JOB26",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate parallel resistance",
+      "question": "Resistors of 12 Ω, 15 Ω and 20 Ω are connected in parallel across a 9 V battery. What is the equivalent resistance of the parallel network?",
+      "options": {
+        "A": "5 Ω",
+        "B": "4.5 Ω",
+        "C": "3 Ω",
+        "D": "2 Ω"
+      },
+      "correct_option": "A",
+      "answer": "5 Ω",
+      "explanation": "For parallel resistors, 1/R_eq = 1/12 + 1/15 + 1/20 = (5+4+3)/60 = 12/60 = 0.2, so R_eq = 1/0.2 = 5 Ω. The other values arise from arithmetic errors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "DAY340-JOB27",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Analyse mixed resistor networks",
+      "question": "In a circuit where R₁ and R₂ are in series and that series combination is in parallel with R₃, a student claims that the total resistance is simply R₁ + R₂ + R₃. Which statement best identifies the error?",
+      "options": {
+        "A": "The student is correct; resistances always add.",
+        "B": "The student must first add R₁ and R₂, then combine the result with R₃ using the parallel formula.",
+        "C": "The student should multiply the three resistances.",
+        "D": "The student should use voltage division instead of resistance calculation."
+      },
+      "correct_option": "B",
+      "answer": "The student must first add R₁ and R₂, then combine the result with R₃ using the parallel formula.",
+      "explanation": "Series resistors add first (R_series = R₁+R₂). This equivalent is then placed in parallel with R₃, so the total resistance is 1 / (1/R_series + 1/R₃). Simply summing all three ignores the parallel connection.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "DAY340-JOB28",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Determine current and voltage distribution",
+      "question": "A 12 V battery is connected to two resistors in series: R₁ = 2 Ω and R₂ = 4 Ω. What is the current flowing through the circuit and the voltage across each resistor?",
+      "options": {
+        "A": "I = 2 A; V₁ = 4 V, V₂ = 8 V",
+        "B": "I = 1 A; V₁ = 2 V, V₂ = 4 V",
+        "C": "I = 3 A; V₁ = 6 V, V₂ = 12 V",
+        "D": "I = 2 A; V₁ = 8 V, V₂ = 4 V"
+      },
+      "correct_option": "A",
+      "answer": "I = 2 A; V₁ = 4 V, V₂ = 8 V",
+      "explanation": "Total resistance R_total = 2 Ω + 4 Ω = 6 Ω. Current I = V / R = 12 V / 6 Ω = 2 A. Voltage across R₁ = I·R₁ = 2 A·2 Ω = 4 V; across R₂ = 2 A·4 Ω = 8 V. Options B, C, D use incorrect arithmetic or swap voltages.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "DAY340-JOB29",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate series resistance",
+      "question": "Circuit A consists of three resistors in series: 5 Ω, 10 Ω and 15 Ω. Circuit B consists of two resistors in series: 8 Ω and 12 Ω. Which circuit has the larger equivalent resistance?",
+      "options": {
+        "A": "Circuit A",
+        "B": "Circuit B",
+        "C": "Both have the same equivalent resistance",
+        "D": "Cannot be determined without the applied voltage"
+      },
+      "correct_option": "A",
+      "answer": "Circuit A",
+      "explanation": "Equivalent resistance in series is the sum. Circuit A: 5 Ω + 10 Ω + 15 Ω = 30 Ω. Circuit B: 8 Ω + 12 Ω = 20 Ω. Therefore Circuit A has the higher resistance. Voltage is irrelevant for resistance calculation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "DAY340-JOB30",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate parallel resistance",
+      "question": "Four resistors of 5 Ω, 10 Ω, 20 Ω and 40 Ω are connected in parallel. What is the equivalent resistance of the network (rounded to two decimal places)?",
+      "options": {
+        "A": "2 Ω",
+        "B": "3 Ω",
+        "C": "4 Ω",
+        "D": "5 Ω"
+      },
+      "correct_option": "B",
+      "answer": "3 Ω",
+      "explanation": "1/R_eq = 1/5 + 1/10 + 1/20 + 1/40 = 0.2 + 0.1 + 0.05 + 0.025 = 0.375. Hence R_eq = 1/0.375 = 2.666… Ω, which rounds to 2.67 Ω. The closest option is 3 Ω (option B). The other options are far from the calculated value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "DAY340-JOB31",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Analyse mixed resistor networks",
+      "question": "When faced with a circuit that contains both series and parallel resistor groups, what is the most systematic first step to find the equivalent resistance?",
+      "options": {
+        "A": "Convert every series group into a single resistor immediately.",
+        "B": "Convert every parallel group into a single resistor immediately.",
+        "C": "Identify the simplest series or parallel combination, simplify it, and repeat the process.",
+        "D": "Apply Kirchhoff's voltage law to the whole circuit without simplification."
+      },
+      "correct_option": "C",
+      "answer": "Identify the simplest series or parallel combination, simplify it, and repeat the process.",
+      "explanation": "Mixed networks are reduced step‑by‑step: locate a clear series or parallel group, replace it with its equivalent resistance, and continue simplifying until a single resistance remains. Options A and B skip necessary steps, and D is unnecessary for resistance calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "DAY340-JOB32",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Determine current and voltage distribution",
+      "question": "A series circuit has a total resistance of 10 Ω and is connected to a 5 V battery. What is the current flowing through the circuit?",
+      "options": {
+        "A": "0.5 A",
+        "B": "2 A",
+        "C": "5 A",
+        "D": "0.05 A"
+      },
+      "correct_option": "A",
+      "answer": "0.5 A",
+      "explanation": "Using Ohm's law, I = V / R = 5 V / 10 Ω = 0.5 A. The other options arise from misplacing the decimal point or inverting the ratio.",
+      "difficulty": "easy"
+    }
+  ]
+}

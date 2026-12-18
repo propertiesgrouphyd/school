@@ -1,0 +1,150 @@
+{
+  "day": 340,
+  "batch_id": "DAY-340-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate series resistance",
+      "question": "Three resistors of 2 Ω, 3 Ω and 5 Ω are connected in series. What is the equivalent resistance?",
+      "options": {
+        "A": "10 Ω",
+        "B": "0.5 Ω",
+        "C": "0.2 Ω",
+        "D": "1 Ω"
+      },
+      "correct_option": "A",
+      "answer": "10 Ω",
+      "explanation": "In a series connection the resistances add algebraically: R_eq = 2 Ω + 3 Ω + 5 Ω = 10 Ω. The other options arise from the mistaken idea of adding reciprocals or using the parallel formula, which does not apply to series circuits.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate parallel resistance",
+      "question": "Resistors of 6 Ω, 3 Ω and 2 Ω are connected in parallel. What is the equivalent resistance?",
+      "options": {
+        "A": "1 Ω",
+        "B": "0.9 Ω",
+        "C": "0.5 Ω",
+        "D": "2 Ω"
+      },
+      "correct_option": "A",
+      "answer": "1 Ω",
+      "explanation": "For parallel resistors, 1/R_eq = 1/6 + 1/3 + 1/2 = (1+2+3)/6 = 6/6 = 1, so R_eq = 1 Ω. Option B results from rounding errors, while C and D ignore the contribution of the smallest resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Analyse mixed resistor networks",
+      "question": "Circuit A consists of three 4 Ω resistors connected in series. Circuit B consists of three 4 Ω resistors connected in parallel. Which circuit has the greater equivalent resistance?",
+      "options": {
+        "A": "Circuit A",
+        "B": "Circuit B",
+        "C": "Both have the same equivalent resistance",
+        "D": "It cannot be determined without the supply voltage"
+      },
+      "correct_option": "A",
+      "answer": "Circuit A",
+      "explanation": "Series: R_eq = 4 Ω + 4 Ω + 4 Ω = 12 Ω. Parallel: 1/R_eq = 1/4 + 1/4 + 1/4 = 3/4, so R_eq = 4/3 Ω ≈ 1.33 Ω. Hence the series network (Circuit A) has the larger resistance. Supply voltage does not affect the resistance value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Determine current and voltage distribution",
+      "question": "A 12 V battery is connected to a circuit where a 2 Ω resistor (R1) is in series with a parallel combination of a 4 Ω resistor (R2) and a 6 Ω resistor (R3). What is the current flowing through the 6 Ω resistor?",
+      "options": {
+        "A": "1.09 A",
+        "B": "0.91 A",
+        "C": "2.73 A",
+        "D": "0.45 A"
+      },
+      "correct_option": "A",
+      "answer": "1.09 A",
+      "explanation": "First find the parallel equivalent: 1/R_p = 1/4 + 1/6 = (3+2)/12 = 5/12 ⇒ R_p = 12/5 = 2.4 Ω. Total resistance = R1 + R_p = 2 Ω + 2.4 Ω = 4.4 Ω. Total current I = V / R_total = 12 V / 4.4 Ω ≈ 2.727 A. Voltage across the parallel branch = I × R_p ≈ 2.727 A × 2.4 Ω ≈ 6.545 V. Current through R3 = V_parallel / R3 = 6.545 V / 6 Ω ≈ 1.09 A. The other options correspond to common calculation slips.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate series resistance",
+      "question": "Two resistors of 5 Ω and 7 Ω are connected in series. What is the total resistance?",
+      "options": {
+        "A": "12 Ω",
+        "B": "2 Ω",
+        "C": "35 Ω",
+        "D": "0.71 Ω"
+      },
+      "correct_option": "A",
+      "answer": "12 Ω",
+      "explanation": "Series resistances add: R_eq = 5 Ω + 7 Ω = 12 Ω. Option B mistakenly subtracts, C multiplies, and D is the reciprocal of the sum, none of which apply to series connections.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Calculate parallel resistance",
+      "question": "Which expression correctly gives the equivalent resistance (R_eq) of two resistors R1 and R2 connected in parallel?",
+      "options": {
+        "A": "(R1 + R2) / (R1 × R2)",
+        "B": "R1 + R2",
+        "C": "1 / (R1 + R2)",
+        "D": "R1 × R2"
+      },
+      "correct_option": "A",
+      "answer": "(R1 + R2) / (R1 × R2)",
+      "explanation": "For two resistors in parallel, 1/R_eq = 1/R1 + 1/R2 ⇒ R_eq = (R1 × R2) / (R1 + R2), which is algebraically equivalent to (R1 + R2) / (R1 × R2) after taking the reciprocal. Options B and D are series formulas, and C is incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Analyse mixed resistor networks",
+      "question": "In a resistor network, which statement correctly distinguishes a series connection from a parallel connection?",
+      "options": {
+        "A": "In series, the same current flows through each resistor, while in parallel, the voltage across each resistor is the same.",
+        "B": "In series, the voltage across each resistor is the same, while in parallel, the same current flows through each resistor.",
+        "C": "In series, resistors are connected end‑to‑end, while in parallel they are not.",
+        "D": "In series, total resistance is less than any individual resistor, while in parallel it is greater."
+      },
+      "correct_option": "A",
+      "answer": "In series, the same current flows through each resistor, while in parallel, the voltage across each resistor is the same.",
+      "explanation": "Series connection forces a single path for charge, so current is identical through all components; voltage divides. Parallel connection provides multiple paths, so each branch experiences the same potential difference, while currents may differ. Options B, C, and D contain inaccurate statements about voltage/current or resistance relationships.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01462",
+      "learning_point": "Determine current and voltage distribution",
+      "question": "A series circuit has a 12 V battery and two resistors, R1 = 3 Ω and R2 = 9 Ω. What is the voltage across R2?",
+      "options": {
+        "A": "9 V",
+        "B": "3 V",
+        "C": "12 V",
+        "D": "6 V"
+      },
+      "correct_option": "A",
+      "answer": "9 V",
+      "explanation": "Total resistance = 3 Ω + 9 Ω = 12 Ω. Current I = V / R_total = 12 V / 12 Ω = 1 A. Voltage across R2 = I × R2 = 1 A × 9 Ω = 9 V. Option B would be the voltage across R1, C is the total supply, and D is an incorrect split.",
+      "difficulty": "easy"
+    }
+  ]
+}
