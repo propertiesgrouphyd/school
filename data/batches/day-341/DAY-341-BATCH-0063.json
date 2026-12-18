@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0063",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "What does Ampère's circuital law state?",
+      "options": {
+        "A": "The line integral of the magnetic field \\(\\mathbf{B}\\) around a closed path equals \\(\\mu_0\\) times the net current enclosed by the path.",
+        "B": "The magnetic flux through any closed surface is proportional to the electric charge inside the surface.",
+        "C": "The electric field around a closed loop is equal to the rate of change of magnetic flux through the loop.",
+        "D": "The magnetic field at a point is directly proportional to the distance from the source."
+      },
+      "correct_option": "A",
+      "answer": "The line integral of the magnetic field \\(\\mathbf{B}\\) around a closed path equals \\(\\mu_0\\) times the net current enclosed by the path.",
+      "explanation": "Ampère's circuital law relates the circulation of \\(\\mathbf{B}\\) around a closed curve to the total current \\(I_{enc}\\) passing through the surface bounded by that curve: \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\). Options B, C and D describe Gauss's law for magnetism, Faraday's law, and an incorrect proportionality respectively.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "For determining the magnetic field at a distance \\(r\\) from a long straight current‑carrying wire using Ampère's law, which Amperian loop is most suitable?",
+      "options": {
+        "A": "A square loop whose sides are parallel and perpendicular to the wire.",
+        "B": "A circular loop centered on the wire with radius \\(r\\).",
+        "C": "A rectangular loop with one side passing through the wire.",
+        "D": "An irregular closed curve of arbitrary shape."
+      },
+      "correct_option": "B",
+      "answer": "A circular loop centered on the wire with radius \\(r\\).",
+      "explanation": "A circular loop coaxial with the straight wire exploits the cylindrical symmetry of the problem, making \\(\\mathbf{B}\\) constant in magnitude and tangential everywhere on the loop. This simplifies the line integral to \\(B(2\\pi r)\\). The other loops do not maintain constant \\(B\\) along the entire path, complicating the calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "Which of the following expressions correctly gives the magnitude of the magnetic field at a perpendicular distance \\(r\\) from a very long straight conductor carrying a steady current \\(I\\)?",
+      "options": {
+        "A": "\\(B = \\dfrac{\\mu_0 I}{2\\pi r}\\)",
+        "B": "\\(B = \\dfrac{\\mu_0 I r}{2\\pi}\\)",
+        "C": "\\(B = \\dfrac{2\\pi r}{\\mu_0 I}\\)",
+        "D": "\\(B = \\dfrac{\\mu_0 I}{4\\pi r^2}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(B = \\dfrac{\\mu_0 I}{2\\pi r}\\)",
+      "explanation": "Applying Ampère's law to a circular Amperian loop of radius \\(r\\) gives \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=B(2\\pi r)=\\mu_0 I\\), leading to \\(B = \\mu_0 I/(2\\pi r)\\). Options B, C, and D are algebraic mis‑arrangements of the correct formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "A long solenoid has \\(n\\) turns per unit length and carries a current \\(I\\). Using Ampère's law, what is the magnetic field inside the solenoid (away from the ends)?",
+      "options": {
+        "A": "\\(B = \\mu_0 n I\\)",
+        "B": "\\(B = \\dfrac{\\mu_0 I}{n}\\)",
+        "C": "\\(B = \\dfrac{\\mu_0 n}{I}\\)",
+        "D": "\\(B = \\dfrac{\\mu_0 I}{2\\pi n}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(B = \\mu_0 n I\\)",
+      "explanation": "Choosing a rectangular Amperian loop that runs inside the solenoid parallel to its axis, the only segment contributing to the integral is the side inside the coil. The line integral becomes \\(B\\,l = \\mu_0 (n l) I\\), giving \\(B = \\mu_0 n I\\). The other options incorrectly invert or misplace the variables.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid of mean radius \\(r\\) has \\(N\\) tightly wound turns and carries a current \\(I\\). Which expression gives the magnetic field inside the core (assuming a uniform field along the circular path)?",
+      "options": {
+        "A": "\\(B = \\dfrac{\\mu_0 N I}{2\\pi r}\\)",
+        "B": "\\(B = \\dfrac{\\mu_0 I}{N 2\\pi r}\\)",
+        "C": "\\(B = \\dfrac{2\\pi r}{\\mu_0 N I}\\)",
+        "D": "\\(B = \\dfrac{\\mu_0 N}{2\\pi I r}\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(B = \\dfrac{\\mu_0 N I}{2\\pi r}\\)",
+      "explanation": "Applying Ampère's law to a circular path of radius \\(r\\) that follows the toroid’s mean circumference, the enclosed current is \\(N I\\). Hence \\(B(2\\pi r)=\\mu_0 N I\\) leading to \\(B = \\mu_0 N I/(2\\pi r)\\). Options B‑D misplace the variables or invert the relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "In a laboratory experiment, a rectangular Amperian loop encloses a straight wire carrying a current of \\(5\\,\\text{A}\\). According to Ampère's law, what is the value of the line integral \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}\\) around the loop?",
+      "options": {
+        "A": "\\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 \\times 5\\,\\text{A}\\)",
+        "B": "\\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=5\\,\\text{A}\\)",
+        "C": "\\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\dfrac{5}{\\mu_0}\\,\\text{A}\\)",
+        "D": "\\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=0\\)"
+      },
+      "correct_option": "A",
+      "answer": "\\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 \\times 5\\,\\text{A}\\)",
+      "explanation": "Ampère's circuital law states \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\). Here the enclosed current \\(I_{enc}=5\\,\\text{A}\\), so the integral equals \\(\\mu_0\\times5\\,\\text{A}\\). Option B omits \\(\\mu_0\\), C inverts the relationship, and D would be true only if no current were enclosed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "A student tries to find the magnetic field due to an infinite sheet of current using a circular Amperian loop lying in the plane of the sheet. Which statement correctly identifies the flaw in this choice?",
+      "options": {
+        "A": "The circular loop does not intersect the current, so no current is enclosed.",
+        "B": "The magnetic field is not constant in magnitude along a circular path in the plane of the sheet.",
+        "C": "Ampère's law cannot be applied to current sheets.",
+        "D": "A circular loop is suitable; there is no flaw."
+      },
+      "correct_option": "B",
+      "answer": "The magnetic field is not constant in magnitude along a circular path in the plane of the sheet.",
+      "explanation": "For an infinite current sheet, the magnetic field is uniform and parallel to the sheet, but its direction changes across the sheet. A circular loop lying in the plane would have segments where \\(\\mathbf{B}\\) is not tangent to the path, violating the condition of constant \\(B\\) along the loop needed for simple application of Ampère's law. Option A is incorrect because the loop can still enclose current depending on orientation; Option C is false—Ampère's law works for any current distribution; Option D ignores the symmetry requirement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "If the distance from a long straight wire carrying a constant current \\(I\\) is increased from \\(r\\) to \\(2r\\), how does the magnetic field magnitude change?",
+      "options": {
+        "A": "It becomes half of its original value.",
+        "B": "It becomes double its original value.",
+        "C": "It remains unchanged.",
+        "D": "It becomes one‑fourth of its original value."
+      },
+      "correct_option": "A",
+      "answer": "It becomes half of its original value.",
+      "explanation": "From Ampère's law, \\(B = \\mu_0 I/(2\\pi r)\\). When the distance is doubled (\\(r \\to 2r\\)), the denominator doubles, so \\(B\\) is halved. Option B suggests the opposite, C ignores the 1/r dependence, and D would be correct if the dependence were \\(1/r^2\\), which applies to electric fields from point charges, not magnetic fields from a straight wire.",
+      "difficulty": "medium"
+    }
+  ]
+}

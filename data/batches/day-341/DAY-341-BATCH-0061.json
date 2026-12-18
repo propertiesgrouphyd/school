@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0061",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid is made by winding N = 500 turns of wire uniformly around a circular ring of mean radius r = 0.10 m. A current I = 2 A flows through each turn. Using Ampère's circuital law, what is the magnitude of the magnetic field B inside the core at a distance r from the centre of the toroid?",
+      "options": {
+        "A": "B = (μ₀ I) / (2π r)",
+        "B": "B = (μ₀ N I) / (2π r)",
+        "C": "B = (μ₀ N I) / (4π r)",
+        "D": "B = (μ₀ I) / (4π r)"
+      },
+      "correct_option": "B",
+      "answer": "B = (μ₀ N I) / (2π r)",
+      "explanation": "Ampère's law for a toroid gives \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\). The chosen Amperian path is a circle of radius r inside the core, so \\(B(2\\pi r)=\\mu_0 N I\\). Solving for B yields \\(B=\\mu_0 N I/(2\\pi r)\\). Options A and D miss the factor N, and option C has an extra factor 1/2, making B the only correct expression.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "A long straight wire carries a steady current I. Which of the following statements correctly expresses Ampère's circuital law for this situation?",
+      "options": {
+        "A": "∮ B·dl = μ₀ I_enclosed",
+        "B": "∮ E·dl = μ₀ I_enclosed",
+        "C": "∮ B·dl = (1/ε₀) Q_enclosed",
+        "D": "∮ E·dl = (1/ε₀) Q_enclosed"
+      },
+      "correct_option": "A",
+      "answer": "∮ B·dl = μ₀ I_enclosed",
+      "explanation": "Ampère's law relates the line integral of the magnetic field around a closed path to the net current enclosed: \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\). Option A states this correctly. Options B and D involve the electric field, which belongs to Faraday’s law, and option C mixes magnetic field with electric charge, which is Gauss’s law for electricity.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "A student wants to find the magnetic field at a distance r from a very long straight current‑carrying wire using Ampère's law. Which Amperian loop should the student choose?",
+      "options": {
+        "A": "A square loop with one side parallel to the wire",
+        "B": "A circular loop centred on the wire",
+        "C": "A rectangular loop with its longer sides parallel to the wire",
+        "D": "No loop is needed; the field can be read directly from Biot–Savart"
+      },
+      "correct_option": "B",
+      "answer": "A circular loop centred on the wire",
+      "explanation": "Because of cylindrical symmetry, the magnetic field has the same magnitude at every point of a circle centred on the wire and is tangent to the circle. Hence a circular Amperian loop makes the integral \\(∮ B·dl = B(2πr)\\) straightforward. A square or rectangular loop (options A and C) does not exploit the symmetry and leads to a more complicated integral. Option D ignores Ampère's law altogether.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Calculate field of long straight conductor",
+      "question": "A long straight wire carries a current of 5 A. What is the magnitude of the magnetic field at a point 0.10 m from the wire? (Take μ₀ = 4π × 10⁻⁷ T·m/A)",
+      "options": {
+        "A": "1.0 × 10⁻⁵ T",
+        "B": "2.0 × 10⁻⁵ T",
+        "C": "5.0 × 10⁻⁶ T",
+        "D": "1.0 × 10⁻⁶ T"
+      },
+      "correct_option": "A",
+      "answer": "1.0 × 10⁻⁵ T",
+      "explanation": "For a long straight conductor, \\(B = \\frac{\\mu_0 I}{2\\pi r}\\). Substituting the values: \\(B = \\frac{4\\pi\\times10^{-7}\\times5}{2\\pi\\times0.10}=\\frac{20\\pi\\times10^{-7}}{0.2\\pi}=100\\times10^{-7}=1.0\\times10^{-5}\\,\\text{T}\\). Option A matches this result. Options B, C, and D arise from arithmetic errors such as missing the factor 2 or using the wrong power of ten.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse solenoid",
+      "question": "Consider an ideal long solenoid with n turns per unit length carrying a current I. Which of the following statements correctly compares the magnetic field inside and outside the solenoid?",
+      "options": {
+        "A": "The field inside is zero, while outside it is μ₀ n I.",
+        "B": "The field inside is μ₀ n I and is uniform; outside the field is practically zero.",
+        "C": "Both inside and outside fields have the same magnitude μ₀ n I.",
+        "D": "The field inside varies as 1/r, while outside it is uniform."
+      },
+      "correct_option": "B",
+      "answer": "The field inside is μ₀ n I and is uniform; outside the field is practically zero.",
+      "explanation": "Ampère's law applied to a rectangular Amperian loop that encloses the interior of a long solenoid gives \\(B_{inside}=\\mu_0 n I\\), which is essentially uniform because of the symmetry. Outside the solenoid the contributions from opposite sides cancel, making the net field negligible. Option B states this correctly. Option A reverses the situation, option C ignores the cancellation outside, and option D incorrectly describes the radial dependence.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Analyse toroid",
+      "question": "A toroid has a rectangular cross‑section with inner radius a = 5 cm and outer radius b = 7 cm. It contains N = 800 turns carrying a current I = 3 A. Which of the following statements is true about the magnetic field B(r) inside the core?",
+      "options": {
+        "A": "B is maximum at r = b and minimum at r = a.",
+        "B": "B is the same at r = a and r = b.",
+        "C": "B varies as 1/r, so it is larger at r = a than at r = b.",
+        "D": "B varies linearly with r, increasing from a to b."
+      },
+      "correct_option": "C",
+      "answer": "B varies as 1/r, so it is larger at r = a than at r = b.",
+      "explanation": "For a toroid, Ampère's law gives \\(B(2\\pi r)=\\mu_0 N I\\) ⇒ \\(B(r)=\\mu_0 N I/(2\\pi r)\\). Hence B is inversely proportional to the radial distance r. Therefore the field is strongest at the inner radius (r = a) and weaker at the outer radius (r = b). Option C captures this relationship. Option A states the opposite, option B ignores the 1/r dependence, and option D suggests a linear increase, which is incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "State Ampere's law",
+      "question": "Which of the following equations correctly states Ampère's circuital law in integral form?",
+      "options": {
+        "A": "∮ B·dl = μ₀ I_enclosed",
+        "B": "∮ E·dl = μ₀ I_enclosed",
+        "C": "∮ B·dl = (1/ε₀) Q_enclosed",
+        "D": "∮ E·dl = (1/ε₀) Q_enclosed"
+      },
+      "correct_option": "A",
+      "answer": "∮ B·dl = μ₀ I_enclosed",
+      "explanation": "Ampère's law relates the line integral of the magnetic field around a closed path to the net current passing through the surface bounded by that path: \\(\\oint \\mathbf{B}\\cdot d\\mathbf{l}=\\mu_0 I_{enc}\\). Option A expresses this exactly. The other options mix electric field with current or charge, which belong to other Maxwell equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01469",
+      "learning_point": "Choose suitable Amperian loop",
+      "question": "To determine the magnetic field inside a long solenoid using Ampère's law, which Amperian loop is most appropriate?",
+      "options": {
+        "A": "A rectangular loop that lies completely inside the solenoid",
+        "B": "A circular loop whose plane is perpendicular to the axis of the solenoid",
+        "C": "A rectangular loop that has one side inside and the opposite side outside the solenoid",
+        "D": "A square loop placed entirely outside the solenoid"
+      },
+      "correct_option": "C",
+      "answer": "A rectangular loop that has one side inside and the opposite side outside the solenoid",
+      "explanation": "Choosing a rectangular loop that straddles the solenoid (one side inside, the other outside) exploits the fact that the field inside is uniform (B) and the field outside is negligible. The integral reduces to B l (inside side) = μ₀ n I l, giving B = μ₀ n I. Option C captures this choice. Option A gives zero contribution because the field is parallel to the loop sides, option B does not align with the direction of B, and option D encloses no current, yielding zero integral.",
+      "difficulty": "easy"
+    }
+  ]
+}
