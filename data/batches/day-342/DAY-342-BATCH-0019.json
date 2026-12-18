@@ -1,0 +1,150 @@
+{
+  "day": 342,
+  "batch_id": "DAY-342-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Understand galvanometer principle",
+      "question": "What is the basic principle on which a moving‑coil galvanometer operates?",
+      "options": {
+        "A": "Electrostatic attraction between plates",
+        "B": "Magnetic torque on a current‑carrying coil in a magnetic field",
+        "C": "Thermal expansion of a metal strip",
+        "D": "Photoelectric effect"
+      },
+      "correct_option": "B",
+      "answer": "Magnetic torque on a current‑carrying coil in a magnetic field",
+      "explanation": "A moving‑coil galvanometer works because a current‑carrying rectangular coil placed in a uniform magnetic field experiences a torque (τ = NIBA sinθ). This magnetic torque causes the coil to rotate, producing a mechanical deflection proportional to the current. Options A, C, and D describe unrelated phenomena.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Relate current to deflection",
+      "question": "In a moving‑coil galvanometer, the angular deflection of the coil is directly proportional to which quantity?",
+      "options": {
+        "A": "Square of the current",
+        "B": "Current",
+        "C": "Inverse of current",
+        "D": "Voltage across the coil"
+      },
+      "correct_option": "B",
+      "answer": "Current",
+      "explanation": "The restoring torque of the spring is proportional to the angular deflection, while the magnetic torque is proportional to the current (τ = NIBA). At equilibrium, magnetic torque equals restoring torque, giving θ ∝ I. Hence deflection is directly proportional to the current, not its square or voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Convert galvanometer into ammeter",
+      "question": "To convert a moving‑coil galvanometer into an ammeter for measuring larger currents, which component must be connected in parallel with the galvanometer?",
+      "options": {
+        "A": "High resistance",
+        "B": "Low resistance (shunt)",
+        "C": "Capacitor",
+        "D": "Inductor"
+      },
+      "correct_option": "B",
+      "answer": "Low resistance (shunt)",
+      "explanation": "An ammeter must have a very low overall resistance. By connecting a low‑value shunt resistor in parallel, most of the current bypasses the galvanometer, allowing it to measure only a small fraction of the total current while the device as a whole reads the larger current. High resistance would limit current, and reactive components are not used for this purpose.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Convert galvanometer into voltmeter",
+      "question": "A moving‑coil galvanometer of full‑scale deflection 1 mA and internal resistance 50 Ω is to be used as a voltmeter to measure up to 5 V. What series resistance should be connected?",
+      "options": {
+        "A": "4950 Ω",
+        "B": "5000 Ω",
+        "C": "4500 Ω",
+        "D": "5500 Ω"
+      },
+      "correct_option": "A",
+      "answer": "4950 Ω",
+      "explanation": "For a voltmeter, the total resistance R_total must satisfy V_full = I_fs × R_total. Here, I_fs = 1 mA = 0.001 A, V_full = 5 V, so R_total = 5 V / 0.001 A = 5000 Ω. Subtract the galvanometer’s internal resistance (50 Ω) to obtain the series resistance: 5000 Ω – 50 Ω = 4950 Ω. The other options are either too high or too low.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Calculate required resistance",
+      "question": "A galvanometer has a full‑scale deflection of 2 mA and an internal resistance of 100 Ω. To convert it into an ammeter that can measure up to 0.5 A, what shunt resistance is required?",
+      "options": {
+        "A": "0.20 Ω",
+        "B": "0.40 Ω",
+        "C": "2 Ω",
+        "D": "5 Ω"
+      },
+      "correct_option": "B",
+      "answer": "0.40 Ω",
+      "explanation": "Total current I_total = 0.5 A. The galvanometer carries only I_g = 2 mA = 0.002 A, so the shunt carries I_sh = I_total – I_g = 0.498 A. Using the current division rule, R_sh = (I_g / I_sh) × R_g = (0.002 / 0.498) × 100 Ω ≈ 0.4016 Ω, which rounds to 0.40 Ω. Options A, C, and D are incorrect values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Understand galvanometer principle",
+      "question": "A student observes that when the magnetic field around a moving‑coil galvanometer is doubled, the deflection for a given current also doubles. Which statement best explains this observation?",
+      "options": {
+        "A": "The magnetic torque on the coil is directly proportional to the magnetic field strength",
+        "B": "The coil’s resistance increases with magnetic field",
+        "C": "The area of the coil decreases when the field is increased",
+        "D": "The current through the coil decreases as the field is strengthened"
+      },
+      "correct_option": "A",
+      "answer": "The magnetic torque on the coil is directly proportional to the magnetic field strength",
+      "explanation": "The torque τ = N I A B sinθ shows that for a fixed current I, coil area A, number of turns N, and angle θ, the torque (and thus deflection) is directly proportional to the magnetic field B. Changing resistance, area, or current as described in options B‑D does not occur simply by altering the external magnetic field.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Relate current to deflection",
+      "question": "Which of the following statements is a common misconception about a moving‑coil galvanometer?",
+      "options": {
+        "A": "Deflection is directly proportional to the current through the coil",
+        "B": "Deflection depends on the coil’s resistance rather than the current",
+        "C": "Deflection increases with a stronger magnetic field",
+        "D": "Deflection is limited by the restoring torque of the spring"
+      },
+      "correct_option": "B",
+      "answer": "Deflection depends on the coil’s resistance rather than the current",
+      "explanation": "The correct operation of a moving‑coil galvanometer is that the magnetic torque, and therefore the deflection, depends on the current (τ = N I A B). The coil resistance does not directly affect the angular deflection; it only influences the voltage required for a given current. Options A, C, and D are true statements, while B reflects the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01471",
+      "learning_point": "Convert galvanometer into ammeter",
+      "question": "A galvanometer with internal resistance 200 Ω and full‑scale deflection 0.5 mA is to be converted into an ammeter that can measure up to 2 A. Which reasoning leads to the correct value of the shunt resistance?",
+      "options": {
+        "A": "Use R_sh = (I_g / I_sh) × R_g, where I_sh = I_total – I_g",
+        "B": "Use R_sh = (I_total / I_g) × R_g",
+        "C": "Use R_sh = R_g / (I_total – I_g)",
+        "D": "Use R_sh = (I_total – I_g) / R_g"
+      },
+      "correct_option": "A",
+      "answer": "Use R_sh = (I_g / I_sh) × R_g, where I_sh = I_total – I_g",
+      "explanation": "For a shunt resistor in parallel, the voltage across the galvanometer and shunt must be equal: I_g R_g = I_sh R_sh. Rearranging gives R_sh = (I_g / I_sh) R_g, with I_sh = I_total – I_g. This yields the correct shunt value. Options B, C, and D misuse the current‑resistance relationship.",
+      "difficulty": "medium"
+    }
+  ]
+}
