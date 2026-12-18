@@ -1,0 +1,150 @@
+{
+  "day": 341,
+  "batch_id": "DAY-341-BATCH-0048",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Use superposition",
+      "question": "A straight wire carrying current I₁ = 5 A lies along the x‑axis. Another straight wire carrying current I₂ = 3 A lies parallel to the x‑axis at a distance of 0.10 m above it (along the y‑axis). Using the principle of superposition, what is the magnitude of the net magnetic field at point P located 0.05 m above the first wire (i.e., at (0, 0.05 m))? (Take μ₀ = 4π×10⁻⁷ T·m/A.)",
+      "options": {
+        "A": "8×10⁻⁶ T",
+        "B": "1.2×10⁻⁵ T",
+        "C": "2×10⁻⁵ T",
+        "D": "3.2×10⁻⁵ T"
+      },
+      "correct_option": "A",
+      "answer": "8×10⁻⁶ T",
+      "explanation": "For a long straight wire, B = μ₀I/(2πr).\\nWire 1: r₁ = 0.05 m → B₁ = (4π×10⁻⁷×5)/(2π×0.05) = 2×10⁻⁵ T (into the page).\\nWire 2: distance from P is also 0.05 m → B₂ = (4π×10⁻⁷×3)/(2π×0.05) = 1.2×10⁻⁵ T (out of the page).\\nThe fields are opposite, so net magnitude = |B₁−B₂| = 2×10⁻⁵ T − 1.2×10⁻⁵ T = 8×10⁻⁶ T. Option A is correct. The other options correspond to either individual fields or incorrect arithmetic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "State Biot-Savart law",
+      "question": "A tiny current element Idl is located at position **r'**. You are asked to write the expression for the magnetic field **dB** it produces at a point **r** in space. Which of the following correctly states the Biot‑Savart law?",
+      "options": {
+        "A": "dB = (μ₀/4π)·(I dl × r̂)/r²",
+        "B": "dB = μ₀I dl/(2πr)",
+        "C": "dB = (μ₀/4π)·(I dl·r̂)/r³",
+        "D": "dB = μ₀I dl·r̂/r"
+      },
+      "correct_option": "A",
+      "answer": "dB = (μ₀/4π)·(I dl × r̂)/r²",
+      "explanation": "The Biot‑Savart law for an infinitesimal current element states that the contribution to magnetic field is dB = (μ₀/4π)·(I dl × r̂)/r², where r̂ is the unit vector from the element to the field point and r is the distance. Option A matches this expression. Options B, C, and D are either missing the cross‑product or have incorrect dependence on r.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Determine field direction",
+      "question": "Statement: \"The magnetic field produced by a current‑carrying straight wire at a point directly above the wire is always directed out of the page.\" Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "It depends on the direction of the current",
+        "D": "Cannot be determined without knowing the wire’s material"
+      },
+      "correct_option": "C",
+      "answer": "It depends on the direction of the current",
+      "explanation": "The direction of the magnetic field follows the right‑hand rule. If the current flows along +x, the field above the wire points into the page; if the current flows along –x, it points out of the page. Hence the field direction is not fixed—it depends on the current direction. Option C captures this; the other options are absolute statements that ignore the current direction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Calculate field due to straight conductor",
+      "question": "A long straight wire carries a current of 8 A. What is the magnitude of the magnetic field 2 cm away from the wire? (μ₀ = 4π×10⁻⁷ T·m/A)",
+      "options": {
+        "A": "8×10⁻⁵ T",
+        "B": "4×10⁻⁵ T",
+        "C": "2×10⁻⁵ T",
+        "D": "1×10⁻⁴ T"
+      },
+      "correct_option": "A",
+      "answer": "8×10⁻⁵ T",
+      "explanation": "Using B = μ₀I/(2πr):\\nB = (4π×10⁻⁷ × 8)/(2π × 0.02) = (32π×10⁻⁷)/(0.04π) = 8×10⁻⁵ T. Option A is correct. Options B, C, D result from arithmetic errors such as missing the factor of 2 or using the wrong distance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Calculate field due to circular loop",
+      "question": "A circular loop of radius R carries a current I. Which statement correctly compares the magnetic field at the centre of the loop with the field at a point on the axis a distance R from the centre?",
+      "options": {
+        "A": "B_center = μ₀I/(2R) and B_axis = μ₀I/(2R) (they are equal)",
+        "B": "B_center = μ₀I/(2R) and B_axis = μ₀I/(4R) (center field larger)",
+        "C": "B_center = μ₀I/(2R) and B_axis = μ₀I/(2^{5/2}R) (center field larger)",
+        "D": "B_center = μ₀I/(2^{5/2}R) and B_axis = μ₀I/(2R) (axis field larger)"
+      },
+      "correct_option": "C",
+      "answer": "B_center = μ₀I/(2R) and B_axis = μ₀I/(2^{5/2}R) (center field larger)",
+      "explanation": "For a circular loop, B at the centre is B_center = μ₀I/(2R). On the axis at distance x = R, B_axis = (μ₀I R²)/(2(R² + x²)^{3/2}) = (μ₀I)/(2^{5/2}R). Since 2^{5/2} ≈ 5.66, B_axis is smaller than B_center. Option C expresses this correctly. Options A and B give incorrect values for B_axis, and D reverses the comparison.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Use superposition",
+      "question": "Three long straight wires, each carrying 10 A into the page, are placed along the sides of an equilateral triangle of side 0.20 m. What is the magnitude of the net magnetic field at the centre of the triangle?",
+      "options": {
+        "A": "0 T",
+        "B": "3.5×10⁻⁵ T",
+        "C": "7.0×10⁻⁵ T",
+        "D": "1.0×10⁻⁴ T"
+      },
+      "correct_option": "A",
+      "answer": "0 T",
+      "explanation": "The distance from the centre to each side is r = side/(2√3) ≈ 0.0577 m. The field due to each wire is B = μ₀I/(2πr) ≈ 3.5×10⁻⁵ T. By the right‑hand rule, the three fields are tangential to the triangle and are equally spaced by 120°. Their vector sum cancels, giving a net field of zero. Hence option A is correct; the other options represent the magnitude of a single wire’s contribution or arithmetic mistakes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "State Biot-Savart law",
+      "question": "Which of the following equations correctly states the Biot‑Savart law for the magnetic field produced by a current element?",
+      "options": {
+        "A": "dB = (μ₀/4π)·(I dl × r̂)/r²",
+        "B": "dB = μ₀I dl/(2πr)",
+        "C": "dB = (μ₀/4π)·(I dl·r̂)/r³",
+        "D": "dB = μ₀I dl·r̂/r"
+      },
+      "correct_option": "A",
+      "answer": "dB = (μ₀/4π)·(I dl × r̂)/r²",
+      "explanation": "The Biot‑Savart law relates an infinitesimal current element Idl to the magnetic field it creates: dB = (μ₀/4π)·(I dl × r̂)/r². The cross product ensures the field is perpendicular to both the current direction and the line joining the element to the observation point. Options B, C, and D omit the cross product or have incorrect distance dependence.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01468",
+      "learning_point": "Determine field direction",
+      "question": "A straight wire carries a current upward. At a point located to the right of the wire, what is the direction of the magnetic field?",
+      "options": {
+        "A": "Into the page",
+        "B": "Out of the page",
+        "C": "Upward",
+        "D": "Downward"
+      },
+      "correct_option": "A",
+      "answer": "Into the page",
+      "explanation": "Apply the right‑hand rule: point the thumb upward (direction of current); the curled fingers show the magnetic field direction. To the right of the wire the fingers point into the page. Therefore option A is correct; the other options correspond to other positions or opposite current direction.",
+      "difficulty": "easy"
+    }
+  ]
+}
