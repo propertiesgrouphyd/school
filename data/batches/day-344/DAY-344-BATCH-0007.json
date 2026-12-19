@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0007",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Represent sinusoidal voltage",
+      "question": "Which of the following expressions correctly represents a sinusoidal voltage of amplitude V₀ that attains its maximum value at t = 0?",
+      "options": {
+        "A": "V = V₀ sin(ωt)",
+        "B": "V = V₀ cos(ωt)",
+        "C": "V = V₀ sin(ωt + π/2)",
+        "D": "V = V₀ cos(ωt + π)"
+      },
+      "correct_option": "B",
+      "answer": "V = V₀ cos(ωt)",
+      "explanation": "A cosine function starts at its maximum value when the argument is zero, i.e., cos(0)=1. Therefore V = V₀ cos(ωt) gives a voltage of amplitude V₀ that is maximum at t = 0. Option A (sine) is zero at t = 0, option C is equivalent to a sine shifted to start at maximum, and option D adds an extra phase shift of π, making it start at a minimum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define amplitude",
+      "question": "In the context of a sinusoidal AC quantity, the term \"amplitude\" refers to:",
+      "options": {
+        "A": "The maximum value of the quantity measured from its mean (zero) level",
+        "B": "The root‑mean‑square (RMS) value of the quantity",
+        "C": "The average (mean) value of the quantity over a full cycle",
+        "D": "The number of cycles per second (frequency) of the quantity"
+      },
+      "correct_option": "A",
+      "answer": "The maximum value of the quantity measured from its mean (zero) level",
+      "explanation": "Amplitude is defined as the peak value of a sinusoidal waveform measured from its equilibrium (zero) position. It is not the RMS value (option B), nor the average over a cycle (option C, which is zero for a pure sinusoid), nor the frequency (option D).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define angular frequency",
+      "question": "The angular frequency ω of a sinusoidal AC source is:",
+      "options": {
+        "A": "2π times the ordinary frequency (f)",
+        "B": "The ordinary frequency divided by 2π",
+        "C": "The reciprocal of the period (T)",
+        "D": "The amplitude of the voltage"
+      },
+      "correct_option": "A",
+      "answer": "2π times the ordinary frequency (f)",
+      "explanation": "Angular frequency ω is related to the ordinary frequency f by ω = 2πf. While ω is also equal to 2π/T (since f = 1/T), option A directly states the definition. Options B and D are incorrect, and option C describes ω = 2π/T, not simply 1/T.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define phase",
+      "question": "In a sinusoidal expression such as V = V₀ sin(ωt + φ), the term φ is called the:",
+      "options": {
+        "A": "Phase angle, representing the angular displacement at t = 0",
+        "B": "Amplitude of the voltage",
+        "C": "Frequency of the source",
+        "D": "Root‑mean‑square value of the voltage"
+      },
+      "correct_option": "A",
+      "answer": "Phase angle, representing the angular displacement at t = 0",
+      "explanation": "The constant φ in the argument of the sine (or cosine) function is the phase angle. It indicates how much the waveform is shifted horizontally with respect to a reference (t = 0). It is not related to amplitude, frequency, or RMS value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Calculate RMS value",
+      "question": "The root‑mean‑square (RMS) value of a sinusoidal voltage V = V₀ sin(ωt) is:",
+      "options": {
+        "A": "V₀ / √2",
+        "B": "V₀",
+        "C": "V₀ / 2",
+        "D": "√2 V₀"
+      },
+      "correct_option": "A",
+      "answer": "V₀ / √2",
+      "explanation": "For any sinusoid, the RMS value equals the amplitude divided by √2. This distinguishes RMS from the average value (which is zero over a full cycle) and from the peak (amplitude) itself. Options B, C, and D are common misconceptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Calculate average value over appropriate intervals",
+      "question": "What is the average (mean) value of the sinusoidal voltage V = V₀ sin(ωt) over the interval from t = 0 to t = π/ω (i.e., over half a cycle)?",
+      "options": {
+        "A": "2V₀ / π",
+        "B": "V₀ / 2",
+        "C": "0",
+        "D": "V₀ / √2"
+      },
+      "correct_option": "A",
+      "answer": "2V₀ / π",
+      "explanation": "The average over half a cycle is (1/(π/ω)) ∫₀^{π/ω} V₀ sin(ωt) dt = (V₀/π) [ -cos(ωt) ]₀^{π/ω} = (V₀/π)(1 + 1) = 2V₀/π. Over a full cycle the average would be zero, which is option C, but the question explicitly asks for half‑cycle.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Represent sinusoidal voltage",
+      "question": "A sinusoidal voltage has an amplitude of 100 V and a frequency of 50 Hz. Which expression correctly represents this voltage as a function of time t (in seconds)?",
+      "options": {
+        "A": "V = 100 sin(2π·50 t)",
+        "B": "V = 100 cos(2π·50 t)",
+        "C": "V = 100 sin(π·50 t)",
+        "D": "V = 100 cos(π·50 t)"
+      },
+      "correct_option": "A",
+      "answer": "V = 100 sin(2π·50 t)",
+      "explanation": "The angular frequency ω = 2πf = 2π·50 rad s⁻¹ = 100π rad s⁻¹. The general sinusoidal form is V = V₀ sin(ωt + φ). With no phase shift, option A matches the required amplitude and frequency. Options C and D use π·50 instead of 2π·50, giving the wrong angular frequency, and option B uses cosine, which is also valid but represents a different phase (maximum at t = 0). The question asks for a representation, and the sine form without phase shift is the standard answer.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define amplitude",
+      "question": "In a laboratory experiment, a sinusoidal alternating current is observed to reach a maximum instantaneous value of 5 A. What is the amplitude of this current?",
+      "options": {
+        "A": "5 A",
+        "B": "2.5 A",
+        "C": "5 A / √2",
+        "D": "10 A"
+      },
+      "correct_option": "A",
+      "answer": "5 A",
+      "explanation": "Amplitude is the peak (maximum) value of the sinusoidal quantity measured from the zero level. Since the observed maximum is 5 A, the amplitude is 5 A. Option B mistakenly halves the value, option C gives the RMS value, and option D doubles it, all of which are incorrect for amplitude.",
+      "difficulty": "medium"
+    }
+  ]
+}
