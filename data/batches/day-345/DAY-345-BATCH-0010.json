@@ -1,0 +1,150 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0010",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Distinguish step-up and step-down transformers",
+      "question": "Which of the following statements correctly distinguishes a step‑up transformer from a step‑down transformer?",
+      "options": {
+        "A": "A step‑up transformer has fewer turns on the primary than on the secondary and therefore increases the output voltage.",
+        "B": "A step‑up transformer has more turns on the primary than on the secondary and therefore increases the output voltage.",
+        "C": "A step‑down transformer has fewer turns on the primary than on the secondary and therefore decreases the output voltage.",
+        "D": "A step‑down transformer has the same number of turns on primary and secondary, so voltage remains unchanged."
+      },
+      "correct_option": "A",
+      "answer": "A step‑up transformer has fewer turns on the primary than on the secondary and therefore increases the output voltage.",
+      "explanation": "In a step‑up transformer N_s > N_p, so V_s = (N_s/N_p) V_p > V_p. Conversely, a step‑down transformer has N_s < N_p and reduces voltage. Option A states this correctly; the other options reverse the turn relationship or describe a non‑transformer scenario.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand energy losses",
+      "question": "In an ideal transformer, which of the following losses is absent?",
+      "options": {
+        "A": "Core (hysteresis) loss",
+        "B": "Copper (I^2R) loss",
+        "C": "No loss – the transformer is loss‑free",
+        "D": "Stray flux loss"
+      },
+      "correct_option": "C",
+      "answer": "No loss – the transformer is loss‑free",
+      "explanation": "An ideal transformer is defined as having no energy losses: the magnetic core does not incur hysteresis or eddy‑current losses, the windings have zero resistance (no copper loss), and there is no stray flux. Therefore option C correctly describes the situation; the other options list real losses present in practical transformers.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transmission applications",
+      "question": "Why are step‑up transformers used at the generating station before electrical power is transmitted over long distances?",
+      "options": {
+        "A": "To increase the current so that more power can be delivered",
+        "B": "To increase the voltage, thereby reducing the line current and I^2R losses",
+        "C": "To decrease the voltage for safety reasons during transmission",
+        "D": "To convert alternating current into direct current for transmission"
+      },
+      "correct_option": "B",
+      "answer": "To increase the voltage, thereby reducing the line current and I^2R losses",
+      "explanation": "Power transmitted is P = VI. For a given power, raising the voltage reduces the current. Since resistive (I^2R) losses depend on the square of the current, a higher transmission voltage dramatically lowers these losses. Hence option B is correct; the other options either misstate the effect of current or describe unrelated processes.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transformer principle",
+      "question": "A transformer has 500 turns on its primary winding and 2000 turns on its secondary winding. If 120 V (rms) is applied to the primary, what is the rms voltage across the secondary (neglecting losses)?",
+      "options": {
+        "A": "30 V",
+        "B": "480 V",
+        "C": "120 V",
+        "D": "240 V"
+      },
+      "correct_option": "B",
+      "answer": "480 V",
+      "explanation": "The turns ratio N_s/N_p = 2000/500 = 4. According to the transformer equation V_s = (N_s/N_p) V_p, the secondary voltage is 4 × 120 V = 480 V. Option B matches this calculation; the other options arise from incorrect ratios or assuming no transformation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Derive turns-ratio relation",
+      "question": "A common misconception is that a transformer with more turns on the primary than on the secondary will produce a higher voltage on the secondary. Is this statement true or false?",
+      "options": {
+        "A": "True",
+        "B": "False",
+        "C": "True, but only if the core material has high permeability",
+        "D": "True, but only at very high frequencies"
+      },
+      "correct_option": "B",
+      "answer": "False",
+      "explanation": "The voltage ratio follows V_s/V_p = N_s/N_p. If the primary has more turns (N_p > N_s), the secondary voltage will be lower, not higher. Hence the statement is false. Options C and D add irrelevant conditions, and option A directly contradicts the correct relation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Distinguish step-up and step-down transformers",
+      "question": "A transformer reduces an input voltage of 230 V to an output voltage of 23 V. Which type of transformer is it?",
+      "options": {
+        "A": "Step‑up transformer",
+        "B": "Step‑down transformer",
+        "C": "Autotransformer",
+        "D": "Isolation transformer"
+      },
+      "correct_option": "B",
+      "answer": "Step‑down transformer",
+      "explanation": "Since the secondary voltage (23 V) is lower than the primary voltage (230 V), the device reduces voltage, characteristic of a step‑down transformer. Option B correctly identifies this; a step‑up transformer would increase voltage, while autotransformer and isolation transformer describe different configurations not defined solely by voltage change magnitude.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand energy losses",
+      "question": "Which statement correctly compares core loss and copper loss in a transformer operating at a high load current?",
+      "options": {
+        "A": "Core loss increases proportionally with load current",
+        "B": "Copper loss is independent of load current",
+        "C": "Copper loss varies as the square of the load current, while core loss remains nearly constant with load",
+        "D": "Both core loss and copper loss are directly proportional to the applied voltage"
+      },
+      "correct_option": "C",
+      "answer": "Copper loss varies as the square of the load current, while core loss remains nearly constant with load",
+      "explanation": "Core loss (hysteresis + eddy‑current) depends mainly on the applied voltage and frequency and is almost independent of load. Copper loss is I^2R, so it grows with the square of the load current. Therefore option C accurately captures the relationship; the other options misrepresent the dependence of one or both losses.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transmission applications",
+      "question": "In high‑voltage power transmission systems, a step‑up transformer is placed close to the generating station primarily to:",
+      "options": {
+        "A": "Match the impedance of the generator to the transmission line",
+        "B": "Reduce I^2R losses by raising the transmission voltage",
+        "C": "Convert the generated AC into DC for long‑distance transmission",
+        "D": "Provide over‑current protection for the generator"
+      },
+      "correct_option": "B",
+      "answer": "Reduce I^2R losses by raising the transmission voltage",
+      "explanation": "Raising the voltage before transmission reduces the line current for a given power, which in turn reduces resistive (I^2R) losses in the conductors. This is the main reason step‑up transformers are used at generation sites. Option B states this; option A concerns impedance matching (not the primary purpose), option C describes HVDC systems, and option D is a protective function not directly related to voltage transformation.",
+      "difficulty": "hard"
+    }
+  ]
+}
