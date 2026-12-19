@@ -1,0 +1,78 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0013",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Derive turns-ratio relation",
+      "question": "An ideal transformer has 400 turns on the primary winding and 100 turns on the secondary winding. Which of the following correctly gives the relationship between the secondary voltage (V_s) and the primary voltage (V_p)?",
+      "options": {
+        "A": "V_s = (N_p/N_s) V_p",
+        "B": "V_s = (N_s/N_p) V_p",
+        "C": "V_s = (N_s × N_p) V_p",
+        "D": "V_s = V_p (no change)"
+      },
+      "correct_option": "B",
+      "answer": "V_s = (N_s/N_p) V_p",
+      "explanation": "For an ideal transformer the voltage ratio equals the turns ratio: V_s/V_p = N_s/N_p, so V_s = (N_s/N_p) V_p. Many students mistakenly invert the ratio, thinking V_s = (N_p/N_s) V_p, which would give a larger secondary voltage for a step‑down transformer. Option B correctly reflects the derived turns‑ratio relation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Distinguish step-up and step-down transformers",
+      "question": "A transformer has 500 turns on the primary winding and 2000 turns on the secondary winding. If the primary is connected to a 120 V AC source, which of the following statements is true?",
+      "options": {
+        "A": "It is a step‑down transformer and the secondary voltage will be 30 V.",
+        "B": "It is a step‑up transformer and the secondary voltage will be 480 V.",
+        "C": "It is a step‑down transformer and the secondary voltage will be 480 V.",
+        "D": "It is a step‑up transformer and the secondary voltage will be 30 V."
+      },
+      "correct_option": "B",
+      "answer": "It is a step‑up transformer and the secondary voltage will be 480 V.",
+      "explanation": "The turns ratio N_s/N_p = 2000/500 = 4. Therefore V_s = 4 × V_p = 4 × 120 V = 480 V. Because the secondary voltage is higher than the primary, the device is a step‑up transformer. Option B correctly describes this, while the other options either reverse the step‑up/step‑down nature or give incorrect voltage values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand energy losses",
+      "question": "Consider two identical transformers: one operating under no‑load conditions and the other under full‑load conditions. Which statement correctly compares the dominant losses in each case?",
+      "options": {
+        "A": "No‑load transformer has higher copper loss, full‑load has higher core loss.",
+        "B": "No‑load transformer has higher core loss, full‑load has higher copper loss.",
+        "C": "Both have equal core and copper losses.",
+        "D": "No‑load transformer has negligible losses, full‑load has only core loss."
+      },
+      "correct_option": "B",
+      "answer": "No‑load transformer has higher core loss, full‑load has higher copper loss.",
+      "explanation": "Core (iron) losses—hysteresis and eddy‑current losses—depend mainly on the applied voltage and frequency and are essentially independent of load, so they dominate when the transformer carries little or no load. Copper (I²R) losses depend on the load current and become dominant at full load. Hence option B correctly captures the comparison; the other options misattribute the loss types.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transmission applications",
+      "question": "In long‑distance electrical power transmission, which combination of transformer action and voltage level is most efficient for minimizing I²R losses?",
+      "options": {
+        "A": "Step‑up transformer to high voltage, then step‑down near load.",
+        "B": "Step‑down transformer to low voltage, then step‑up near load.",
+        "C": "No transformer, transmit at generation voltage.",
+        "D": "Use only step‑down transformers throughout."
+      },
+      "correct_option": "A",
+      "answer": "Step‑up transformer to high voltage, then step‑down near load.",
+      "explanation": "Transmitting at high voltage reduces the current for a given power (P = VI), thereby reducing resistive I²R losses in the lines. The standard practice is to use a step‑up transformer at the generation station to raise the voltage, transmit the power, and then use a step‑down transformer near the consumer to bring the voltage to usable levels. Option A describes this optimal scheme; the other options either increase losses or are impractical.",
+      "difficulty": "hard"
+    }
+  ]
+}

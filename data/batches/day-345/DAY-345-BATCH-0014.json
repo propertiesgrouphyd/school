@@ -1,0 +1,150 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0014",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-001",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "What is meant by the term “displacement current” in Maxwell’s equations?",
+      "options": {
+        "A": "The rate of change of electric flux density, expressed as ε₀ dΦ_E/dt",
+        "B": "The actual flow of electrons through a conductor",
+        "C": "The magnetic field produced by a moving charge",
+        "D": "The voltage across a capacitor during charging"
+      },
+      "correct_option": "A",
+      "answer": "The rate of change of electric flux density, expressed as ε₀ dΦ_E/dt",
+      "explanation": "Displacement current is not a flow of charges; it is a term introduced by Maxwell to represent the effect of a time‑varying electric field. Mathematically it is ε₀ dΦ_E/dt, where Φ_E is the electric flux. This term allows Ampère’s law to be valid in regions where no conduction current exists, such as between the plates of a charging capacitor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-002",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "In the modified Ampère’s law (Ampère‑Maxwell law), the term ε₀ dΦ_E/dt represents:",
+      "options": {
+        "A": "Conduction current through the surface",
+        "B": "Displacement current due to a changing electric field",
+        "C": "Magnetic flux through the loop",
+        "D": "Electric field intensity at a point"
+      },
+      "correct_option": "B",
+      "answer": "Displacement current due to a changing electric field",
+      "explanation": "The Ampère‑Maxwell law states ∮ B·dl = μ₀(I + ε₀ dΦ_E/dt). The additional term ε₀ dΦ_E/dt is called the displacement current and accounts for the magnetic effect of a time‑varying electric field, ensuring the law holds even where no physical charge carriers move.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-003",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "Which statement correctly describes the relationship between a time‑varying electric field and the magnetic field it produces?",
+      "options": {
+        "A": "A changing electric field produces a magnetic field in the same way a conduction current does.",
+        "B": "A changing electric field does not affect magnetic fields.",
+        "C": "Only static electric fields can generate magnetic fields.",
+        "D": "Magnetic fields can cause electric fields, but not the reverse."
+      },
+      "correct_option": "A",
+      "answer": "A changing electric field produces a magnetic field in the same way a conduction current does.",
+      "explanation": "Maxwell’s addition shows that a time‑varying electric field (through the displacement current term) creates a magnetic field just as a real current does. This symmetry is the basis for electromagnetic wave propagation. Options B, C, and D contradict Maxwell’s equations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "MCQ-004",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "A parallel‑plate capacitor is being charged by a steady current I. What is the magnitude of the displacement current between the plates?",
+      "options": {
+        "A": "I",
+        "B": "I/2",
+        "C": "0",
+        "D": "ε₀ dE/dt (cannot be expressed in terms of I)"
+      },
+      "correct_option": "A",
+      "answer": "I",
+      "explanation": "In a charging capacitor the conduction current I that flows in the wires is exactly equal to the displacement current ε₀ dΦ_E/dt between the plates. This equality ensures continuity of current in the circuit, even though no charges physically cross the dielectric gap.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-005",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "A capacitor filled with a dielectric of constant κ is being charged by a current I. How does the displacement current density J_d between the plates compare with the conduction current density J_c in the connecting wires?",
+      "options": {
+        "A": "J_d = J_c (they are equal irrespective of κ)",
+        "B": "J_d = κ J_c",
+        "C": "J_d = J_c/κ",
+        "D": "J_d = 0 because the dielectric blocks real current"
+      },
+      "correct_option": "A",
+      "answer": "J_d = J_c (they are equal irrespective of κ)",
+      "explanation": "Displacement current density is defined as ε₀ ∂E/∂t. When a capacitor is charged, the rate of change of electric flux (and thus J_d) matches the conduction current density in the external circuit, regardless of the dielectric constant. The dielectric affects the capacitance but not the equality of currents.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-006",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "During the charging of a parallel‑plate capacitor, a magnetic field is detected in the region between the plates even though no conduction current passes through that region. Which explanation best accounts for this observation?",
+      "options": {
+        "A": "A small leakage current flows through the dielectric.",
+        "B": "The time‑varying electric field creates a displacement current that generates the magnetic field.",
+        "C": "Magnetic monopoles appear temporarily inside the capacitor.",
+        "D": "The magnetic field is an experimental artifact and does not really exist."
+      },
+      "correct_option": "B",
+      "answer": "The time‑varying electric field creates a displacement current that generates the magnetic field.",
+      "explanation": "Maxwell introduced the displacement current term to explain exactly this phenomenon: a changing electric field between the plates acts like a current in Ampère’s law, producing a magnetic field consistent with observations. Leakage currents are usually negligible, and magnetic monopoles have never been observed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-007",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "Which of the following statements about displacement current is correct?",
+      "options": {
+        "A": "Displacement current is identical to the conduction current flowing in wires.",
+        "B": "Displacement current is a mathematical term representing the rate of change of electric flux.",
+        "C": "Displacement current exists only in vacuum, not in dielectric materials.",
+        "D": "Displacement current produces electric fields but not magnetic fields."
+      },
+      "correct_option": "B",
+      "answer": "Displacement current is a mathematical term representing the rate of change of electric flux.",
+      "explanation": "Displacement current (ε₀ dΦ_E/dt) is not a flow of charges; it quantifies how a changing electric field contributes to magnetic effects. It exists in any medium, including dielectrics, and it does generate magnetic fields, contrary to options C and D. Option A confuses it with real charge flow.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-008",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "Why is the inclusion of the displacement‑current term essential for the continuity of magnetic‑field lines in Ampère’s law?",
+      "options": {
+        "A": "It ensures the law remains valid only for steady (time‑independent) currents.",
+        "B": "It accounts for magnetic fields in regions where the electric field varies with time, preserving the law’s applicability everywhere.",
+        "C": "It eliminates the need for the concept of magnetic monopoles.",
+        "D": "It modifies Gauss’s law for electric fields."
+      },
+      "correct_option": "B",
+      "answer": "It accounts for magnetic fields in regions where the electric field varies with time, preserving the law’s applicability everywhere.",
+      "explanation": "Without the displacement‑current term, Ampère’s law would predict zero magnetic field in a gap (e.g., between capacitor plates) where a time‑varying electric field exists, contradicting experiments. Adding ε₀ dΦ_E/dt restores the continuity of magnetic‑field lines and makes the law universally valid. Options A, C, and D misstate the purpose of the term.",
+      "difficulty": "medium"
+    }
+  ]
+}
