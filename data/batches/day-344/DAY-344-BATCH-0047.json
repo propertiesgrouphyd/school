@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "In a sinusoidal AC circuit, voltage is V = V₀ sin ωt and current is I = I₀ sin(ωt + φ). A student computes the average power as (V₀I₀)/2, ignoring the phase angle. Which statement correctly identifies the error?",
+      "options": {
+        "A": "The average power is (V₀I₀)/2 × cos φ.",
+        "B": "The average power is (V₀I₀)/2; the phase angle does not affect average power.",
+        "C": "The average power is V₀I₀ × sin φ.",
+        "D": "The average power is zero for any value of φ."
+      },
+      "correct_option": "A",
+      "answer": "The average power is (V₀I₀)/2 × cos φ.",
+      "explanation": "For sinusoidal voltage and current, the average (real) power is P = V_rms I_rms cos φ = (V₀/√2)(I₀/√2)cos φ = (V₀I₀)/2 cos φ. Ignoring the power‑factor term cos φ leads to an over‑estimate. Options B, C, and D are incorrect because they either omit the cos φ factor, use the wrong trigonometric function, or claim zero power irrespective of φ.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "If an AC load has a power factor of 0.8 lagging, which of the following statements is true?",
+      "options": {
+        "A": "The load consumes only reactive power.",
+        "B": "The load current leads the voltage.",
+        "C": "The load current lags the voltage by about 36.9°.",
+        "D": "A power factor less than 1 means the average power is zero."
+      },
+      "correct_option": "C",
+      "answer": "The load current lags the voltage by about 36.9°.",
+      "explanation": "Power factor = cos φ. For pf = 0.8, φ = cos⁻¹(0.8) ≈ 36.9°. Since the pf is lagging, the current lags the voltage by this angle. Option A is wrong because reactive power is present but not the only power. Option B is opposite (leading). Option D misinterprets the meaning of pf < 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Which of the following best describes wattless (reactive) current in an AC circuit?",
+      "options": {
+        "A": "Current that contributes to real power consumption.",
+        "B": "Current that is 90° out of phase with voltage and does not transfer net energy over a full cycle.",
+        "C": "Current that flows only in DC circuits.",
+        "D": "Current that is always larger than the supply current."
+      },
+      "correct_option": "B",
+      "answer": "Current that is 90° out of phase with voltage and does not transfer net energy over a full cycle.",
+      "explanation": "Wattless or reactive current is the component of the total current that is orthogonal (90°) to the voltage. Because the instantaneous power oscillates symmetrically, the net energy transferred over one period is zero. Option A describes the in‑phase component, option C is unrelated, and option D is not a defining property.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "An AC supply provides V_rms = 230 V and I_rms = 5 A with a lagging power factor of 0.6. What is the reactive power (Q) supplied by the source?",
+      "options": {
+        "A": "690 VAR",
+        "B": "920 VAR",
+        "C": "1150 VAR",
+        "D": "0 VAR"
+      },
+      "correct_option": "B",
+      "answer": "920 VAR",
+      "explanation": "Apparent power S = V_rms I_rms = 230 × 5 = 1150 VA. Real power P = S × pf = 1150 × 0.6 = 690 W. Reactive power Q = √(S² − P²) = √(1150² − 690²) = √846 400 = 920 VAR. Hence option B is correct. Options A and C are the real and apparent powers respectively, while D would correspond to a purely resistive load (pf = 1).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "The average (real) power delivered to an AC load is given by:",
+      "options": {
+        "A": "P = V_rms I_rms cos φ",
+        "B": "P = V_rms I_rms sin φ",
+        "C": "P = V_rms I_rms",
+        "D": "P = V_rms I_rms / cos φ"
+      },
+      "correct_option": "A",
+      "answer": "P = V_rms I_rms cos φ",
+      "explanation": "The real power depends on the rms values of voltage and current and the cosine of the phase angle (power factor). Option B uses sin φ (reactive power), option C ignores the phase relationship, and option D incorrectly divides by cos φ.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "Power factor in an AC circuit is defined as:",
+      "options": {
+        "A": "The ratio of apparent power to real power.",
+        "B": "The ratio of real power to apparent power.",
+        "C": "The ratio of voltage to current.",
+        "D": "The ratio of reactive power to apparent power."
+      },
+      "correct_option": "B",
+      "answer": "The ratio of real power to apparent power.",
+      "explanation": "Power factor (pf) = P / S = cos φ, where P is real power and S is apparent power. Option A reverses the ratio, while C and D describe unrelated quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Wattless current in an AC circuit is:",
+      "options": {
+        "A": "The component of current that is in phase with voltage and contributes to real power.",
+        "B": "The component of current that is 90° out of phase with voltage and does not contribute to real power.",
+        "C": "The total current drawn by the circuit.",
+        "D": "The current that flows only during half of each cycle."
+      },
+      "correct_option": "B",
+      "answer": "The component of current that is 90° out of phase with voltage and does not contribute to real power.",
+      "explanation": "Wattless (or reactive) current is orthogonal to the voltage, so its instantaneous power averages to zero over a full cycle. Option A describes the in‑phase (real) component, C is the sum of both components, and D is not a correct description.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "A purely resistive load is connected to an AC source of 120 V rms and draws 2 A rms. What is the power factor of the load?",
+      "options": {
+        "A": "0.5",
+        "B": "0.7",
+        "C": "1.0",
+        "D": "0.0"
+      },
+      "correct_option": "C",
+      "answer": "1.0",
+      "explanation": "For a purely resistive load, voltage and current are in phase, so the power factor = cos 0° = 1. Options A and B are less than unity (indicating phase shift), and D would correspond to a purely reactive load.",
+      "difficulty": "easy"
+    }
+  ]
+}

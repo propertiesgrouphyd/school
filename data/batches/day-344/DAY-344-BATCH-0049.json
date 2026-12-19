@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0049",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "Which of the following expressions correctly gives the average (real) power consumed in a sinusoidal AC circuit where the voltage and current have a phase difference φ?",
+      "options": {
+        "A": "P̅ = V_{rms} I_{rms} \\sin φ",
+        "B": "P̅ = V_{rms} I_{rms} \\cos φ",
+        "C": "P̅ = \\frac{V_{m} I_{m}}{2} \\cos φ",
+        "D": "P̅ = \\frac{V_{m} I_{m}}{2} \\sin φ"
+      },
+      "correct_option": "B",
+      "answer": "P̅ = V_{rms} I_{rms} \\cos φ",
+      "explanation": "The average (real) power in an AC circuit is given by P̅ = V_{rms} I_{rms} cos φ, where φ is the phase angle between voltage and current. Option B matches this formula. Option A uses sin φ, which gives reactive power, while C and D use peak values and miss the rms conversion.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "Power factor of an AC load is defined as:",
+      "options": {
+        "A": "The ratio of peak voltage to peak current",
+        "B": "The ratio of real power to apparent power",
+        "C": "The ratio of apparent power to reactive power",
+        "D": "The ratio of RMS voltage to RMS current"
+      },
+      "correct_option": "B",
+      "answer": "The ratio of real power to apparent power",
+      "explanation": "Power factor (PF) = Real Power (P) / Apparent Power (S) = cos φ. It indicates how effectively the current is being converted into useful work. Option B states this definition. Options A and D describe voltage‑current ratios, not power factor, and C mixes apparent and reactive power.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "In a purely inductive AC circuit, the current leads the voltage by 90°. Which statement best describes the power associated with this current?",
+      "options": {
+        "A": "It dissipates real power equal to V_{rms} I_{rms}",
+        "B": "It dissipates zero average (wattless) power",
+        "C": "It dissipates maximum real power",
+        "D": "It dissipates power equal to the reactive power only"
+      },
+      "correct_option": "B",
+      "answer": "It dissipates zero average (wattless) power",
+      "explanation": "When current is 90° out of phase with voltage, the instantaneous power oscillates symmetrically about zero, giving zero net (average) power. This is called wattless or reactive current. Option B captures this. Option D mentions reactive power, which is non‑zero, but the question asks about average (real) power.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "A resistor of 10 Ω and an inductor of 0.2 H are connected in series to a 230 V (rms) 50 Hz supply. What is the average power consumed by the circuit?",
+      "options": {
+        "A": "130 W",
+        "B": "200 W",
+        "C": "90 W",
+        "D": "160 W"
+      },
+      "correct_option": "A",
+      "answer": "130 W",
+      "explanation": "First find the inductive reactance: X_L = 2πfL = 2π·50·0.2 ≈ 63 Ω. Impedance Z = √(R²+X_L²) ≈ √(10²+63²) ≈ 63.8 Ω. I_{rms}=V_{rms}/Z ≈ 230/63.8 ≈ 3.6 A. Phase angle φ = tan⁻¹(X_L/R) ≈ 81°, so cos φ ≈ 0.156. Average power P̅ = V_{rms} I_{rms} cos φ ≈ 230·3.6·0.156 ≈ 130 W. Option A matches this calculation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "A student claims that the average power in an AC circuit is given by (V_m I_m)/2 regardless of the phase difference between voltage and current. Which statement correctly identifies the flaw in this claim?",
+      "options": {
+        "A": "The formula is correct only when voltage and current are in phase (φ = 0°).",
+        "B": "The formula should use RMS values instead of peak values.",
+        "C": "Average power does not depend on the phase angle at all.",
+        "D": "The formula is valid only for DC circuits."
+      },
+      "correct_option": "A",
+      "answer": "The formula is correct only when voltage and current are in phase (φ = 0°).",
+      "explanation": "For sinusoidal waveforms, P̅ = (V_m I_m /2) cos φ. If φ = 0°, cos φ = 1 and the expression reduces to (V_m I_m)/2. Ignoring the cos φ factor leads to an over‑estimate when there is a phase shift. Option A pinpoints this error. Options B and D are unrelated, and C contradicts the correct dependence on φ.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "If an AC load draws 5 A rms current from a 120 V rms source and the measured real power consumption is 480 W, what is the power factor of the load?",
+      "options": {
+        "A": "0.4",
+        "B": "0.6",
+        "C": "0.8",
+        "D": "1.0"
+      },
+      "correct_option": "C",
+      "answer": "0.8",
+      "explanation": "Apparent power S = V·I = 120 V × 5 A = 600 VA. Power factor PF = Real Power / Apparent Power = 480 W / 600 VA = 0.8. Hence option C is correct. The other options correspond to different PF values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Which statement correctly compares the nature of wattless (reactive) current in a purely inductive circuit and a purely capacitive circuit?",
+      "options": {
+        "A": "In both, current lags voltage by 90°, but power factor is positive in inductive and negative in capacitive.",
+        "B": "In inductive circuit current leads voltage by 90°, while in capacitive circuit it lags by 90°.",
+        "C": "Both have current either leading or lagging voltage by 90°, but the direction of reactive power (positive or negative) differs.",
+        "D": "Both have zero reactive power; only real power is present."
+      },
+      "correct_option": "C",
+      "answer": "Both have current either leading or lagging voltage by 90°, but the direction of reactive power (positive or negative) differs.",
+      "explanation": "In a purely inductive load, current lags voltage by 90°, producing positive reactive power (absorbed). In a purely capacitive load, current leads voltage by 90°, producing negative reactive power (supplied). Both currents are wattless because the average real power is zero. Option C captures this nuance. Options A and B mix up the lead/lag relationship, and D is false because reactive power is non‑zero.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "An industrial load draws 400 kVA at a lagging power factor of 0.75. To improve the power factor to 0.95 lagging, a capacitor bank is added. What reactive power rating (in kVAR) should the capacitor bank have?",
+      "options": {
+        "A": "120 kVAR",
+        "B": "166 kVAR",
+        "C": "200 kVAR",
+        "D": "250 kVAR"
+      },
+      "correct_option": "B",
+      "answer": "166 kVAR",
+      "explanation": "Initial real power P = S·PF = 400 kVA × 0.75 = 300 kW. Initial reactive power Q_i = √(S²−P²) = √(400²−300²) ≈ 264.6 kVAR (lagging). Desired apparent power S_f = P / PF_new = 300 kW / 0.95 ≈ 315.8 kVA. Desired reactive power Q_f = √(S_f²−P²) ≈ √(315.8²−300²) ≈ 98.6 kVAR (lagging). Capacitor must supply Q_c = Q_i − Q_f ≈ 264.6 − 98.6 ≈ 166 kVAR. Hence option B is correct.",
+      "difficulty": "hard"
+    }
+  ]
+}
