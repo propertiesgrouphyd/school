@@ -1,0 +1,78 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "In a sinusoidal AC circuit the voltage is v(t)=V₀ sin(ωt) and the current is i(t)=I₀ sin(ωt+φ). Which expression gives the average (real) power delivered to the load?",
+      "options": {
+        "A": "(V₀ I₀)/2",
+        "B": "(V₀ I₀)/2 × cos φ",
+        "C": "V₀ I₀ × cos φ",
+        "D": "(V₀ I₀)/2 × sin φ"
+      },
+      "correct_option": "B",
+      "answer": "(V₀ I₀)/2 × cos φ",
+      "explanation": "The instantaneous power is p(t)=v(t)i(t)=V₀I₀ sin(ωt) sin(ωt+φ). Using the identity sinA·sinB = ½[cos(A‑B)‑cos(A+B)], the average over a full cycle eliminates the cos(2ωt+φ) term, leaving P_avg = (V₀I₀/2) cos φ. Option B matches this result. Option A omits the phase factor, Option C uses peak values instead of rms, and Option D uses sin φ which would give reactive power, not average power.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "Which of the following statements correctly defines the power factor of an AC circuit?",
+      "options": {
+        "A": "The ratio of peak voltage to peak current.",
+        "B": "The cosine of the phase angle between the voltage and current waveforms.",
+        "C": "The ratio of apparent power to real power.",
+        "D": "The sine of the phase angle between the voltage and current waveforms."
+      },
+      "correct_option": "B",
+      "answer": "The cosine of the phase angle between the voltage and current waveforms.",
+      "explanation": "Power factor (PF) is defined as PF = cos φ, where φ is the phase difference between the voltage and current. It indicates the fraction of apparent power that is converted into useful (real) power. Option B states this definition. Option A confuses peak values, Option C reverses the ratio (real/apparent = cos φ), and Option D describes the reactive power factor, not the power factor itself.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Which pair of statements correctly compares wattless (reactive) current with real (working) current in an AC circuit?",
+      "options": {
+        "A": "Wattless current contributes to average power, while real current does not.",
+        "B": "Wattless current is in phase with the voltage, whereas real current lags the voltage.",
+        "C": "Wattless current is 90° out of phase with the voltage, while real current is in phase with the voltage.",
+        "D": "Both currents have the same magnitude in a purely resistive circuit."
+      },
+      "correct_option": "C",
+      "answer": "Wattless current is 90° out of phase with the voltage, while real current is in phase with the voltage.",
+      "explanation": "In a purely inductive or capacitive element, the current is 90° out of phase with the voltage, producing no average (real) power—this is called wattless or reactive current. In a resistive element, current is in phase with voltage and delivers real power. Hence option C correctly describes the phase relationship. Option A reverses the roles, Option B gives the opposite phase relationship, and Option D is true only for a resistive circuit where reactive current is zero, not a comparison of the two types.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "A single‑phase AC supply provides 230 V (rms) to a load having a resistance of 115 Ω and negligible reactance. What is the average power consumed by the load?",
+      "options": {
+        "A": "460 W",
+        "B": "500 W",
+        "C": "400 W",
+        "D": "600 W"
+      },
+      "correct_option": "A",
+      "answer": "460 W",
+      "explanation": "With negligible reactance the circuit is purely resistive, so power factor = 1. Average (real) power is P = V_rms² / R. Substituting the values: P = (230 V)² / 115 Ω = 52900 / 115 = 460 W. Option A matches this calculation. Options B, C, and D result from incorrect arithmetic or assuming a different power factor.",
+      "difficulty": "hard"
+    }
+  ]
+}
