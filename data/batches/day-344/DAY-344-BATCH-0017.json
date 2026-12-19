@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "An AC source provides a voltage v(t)=100 sin(ωt) V across a pure resistor of 50 Ω. What is the phase difference between the voltage across the resistor and the current through it?",
+      "options": {
+        "A": "0° (they are in phase)",
+        "B": "90° voltage leads current",
+        "C": "90° current leads voltage",
+        "D": "180° (they are opposite in phase)"
+      },
+      "correct_option": "A",
+      "answer": "0° (they are in phase)",
+      "explanation": "In a pure resistive AC circuit the voltage and current are directly proportional (V = IR) with no reactance. Hence the voltage and current reach their maximum and zero values simultaneously, giving a phase difference of 0°. Options B and C describe inductive or capacitive behavior, and D would correspond to a sign reversal, which does not occur in a resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "A coil of inductance L = 0.2 H is connected to an AC source that supplies v(t)=V₀ sin(ωt) with angular frequency ω = 500 rad s⁻¹. Which statement correctly describes the phase relationship between the voltage across the coil and the current through it?",
+      "options": {
+        "A": "The voltage leads the current by 90°",
+        "B": "The current leads the voltage by 90°",
+        "C": "Voltage and current are in phase",
+        "D": "The voltage lags the current by 180°"
+      },
+      "correct_option": "A",
+      "answer": "The voltage leads the current by 90°",
+      "explanation": "For a pure inductance, the induced emf (voltage) is V = L di/dt. Differentiating a sinusoidal current shifts its phase forward by 90°, so the voltage across an inductor leads the current by a quarter cycle. Option B is the opposite (capacitive case), C is for a resistor, and D is not applicable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "A common misconception is that in a pure capacitive AC circuit the current is in phase with the voltage. Which of the following statements is correct?",
+      "options": {
+        "A": "The current leads the voltage by 90°",
+        "B": "The current lags the voltage by 90°",
+        "C": "Current and voltage are in phase",
+        "D": "The voltage leads the current by 180°"
+      },
+      "correct_option": "A",
+      "answer": "The current leads the voltage by 90°",
+      "explanation": "In a capacitor, i = C dv/dt. Differentiating the voltage waveform advances the current by 90°, so the current leads the voltage. Option B describes an inductive circuit, C is true only for a resistor, and D is not a standard phase relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "Consider three pure AC circuits, each containing only one of the following components: a resistor, an inductor, or a capacitor. Rank the magnitude of the phase difference (voltage minus current) from smallest to largest.",
+      "options": {
+        "A": "Resistor < Inductor < Capacitor",
+        "B": "Capacitor < Resistor < Inductor",
+        "C": "Inductor < Resistor < Capacitor",
+        "D": "All three have the same phase difference"
+      },
+      "correct_option": "A",
+      "answer": "Resistor < Inductor < Capacitor",
+      "explanation": "In a pure resistor the phase difference is 0°. In a pure inductor the voltage leads the current by 90°, giving a 90° difference. In a pure capacitor the current leads the voltage by 90°, also a 90° magnitude. Since 0° < 90°, the correct order is Resistor < Inductor = Capacitor. Option A reflects the smallest‑to‑largest magnitude ordering; options B, C and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "Two pure resistive AC circuits are powered by sinusoidal sources of the same rms voltage V but different angular frequencies ω₁ and ω₂. Which statement is true about the rms currents I₁ and I₂ in the two circuits?",
+      "options": {
+        "A": "I₁ = I₂ because the current in a resistor depends only on resistance, not on frequency.",
+        "B": "I₁ > I₂ if ω₁ > ω₂ because higher frequency increases current.",
+        "C": "I₁ < I₂ if ω₁ > ω₂ because higher frequency decreases current.",
+        "D": "The rms currents differ because the phase angle changes with frequency."
+      },
+      "correct_option": "A",
+      "answer": "I₁ = I₂ because the current in a resistor depends only on resistance, not on frequency.",
+      "explanation": "For a pure resistor, Ohm’s law I = V/R holds at any instant, irrespective of how fast the voltage changes. Hence the rms current is V_rms / R, independent of ω. Options B and C incorrectly introduce a frequency dependence that exists only for reactive components. Option D confuses phase angle, which is zero for a resistor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "An AC source of rms voltage V = 200 V and frequency f = 50 Hz is connected to a pure inductance L = 0.5 H. What is the rms current flowing through the inductor?",
+      "options": {
+        "A": "0.64 A",
+        "B": "1.27 A",
+        "C": "2.00 A",
+        "D": "4.00 A"
+      },
+      "correct_option": "B",
+      "answer": "1.27 A",
+      "explanation": "First compute angular frequency ω = 2πf = 2π×50 = 314 rad s⁻¹. The inductive reactance X_L = ωL = 314 × 0.5 = 157 Ω. The rms current I = V / X_L = 200 V / 157 Ω ≈ 1.27 A. Option A corresponds to a larger reactance, C and D are far too large.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "In a pure capacitive AC circuit, the current leads the voltage by:",
+      "options": {
+        "A": "0°",
+        "B": "90°",
+        "C": "180°",
+        "D": "270°"
+      },
+      "correct_option": "B",
+      "answer": "90°",
+      "explanation": "For a capacitor i = C dv/dt, which differentiates the voltage waveform and advances it by a quarter cycle. Therefore the current leads the voltage by 90°. 0° would be a resistor, 180° a sign reversal, and 270° is not a standard relationship.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "Which circuit element causes the current to lead the applied voltage in an AC circuit?",
+      "options": {
+        "A": "Resistor",
+        "B": "Inductor",
+        "C": "Capacitor",
+        "D": "All of the above"
+      },
+      "correct_option": "C",
+      "answer": "Capacitor",
+      "explanation": "In a capacitor, the current is the time derivative of voltage, so it leads the voltage by 90°. In a resistor voltage and current are in phase, and in an inductor the voltage leads the current. Hence only the capacitor produces a leading current.",
+      "difficulty": "easy"
+    }
+  ]
+}

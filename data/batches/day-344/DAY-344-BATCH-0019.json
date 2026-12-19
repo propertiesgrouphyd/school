@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0019",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "In a pure resistive AC circuit, what is the phase relationship between the applied voltage and the resulting current?",
+      "options": {
+        "A": "Voltage and current are in phase",
+        "B": "Voltage leads current by 90°",
+        "C": "Current leads voltage by 90°",
+        "D": "Voltage lags current by 180°"
+      },
+      "correct_option": "A",
+      "answer": "Voltage and current are in phase",
+      "explanation": "For a pure resistor, the voltage across it and the current through it are directly proportional (V = IR) with no reactance. Hence they reach their maximum and zero values simultaneously, meaning they are in phase (phase difference = 0°). Options B, C, and D describe phase shifts that occur only when inductance or capacitance is present.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "In a pure inductive AC circuit, how does the current waveform relate to the voltage waveform?",
+      "options": {
+        "A": "Current leads voltage by 90°",
+        "B": "Current lags voltage by 90°",
+        "C": "Current and voltage are in phase",
+        "D": "Current lags voltage by 180°"
+      },
+      "correct_option": "B",
+      "answer": "Current lags voltage by 90°",
+      "explanation": "For an ideal inductor, the induced emf opposes the change in current, causing the current to reach its maximum a quarter cycle after the voltage. Therefore, the current lags the voltage by 90°. Option A is the opposite relationship, while C and D do not describe pure inductive behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "Which statement correctly describes the phase relationship in a pure capacitive AC circuit?",
+      "options": {
+        "A": "Voltage leads current by 90°",
+        "B": "Current leads voltage by 90°",
+        "C": "Voltage and current are in phase",
+        "D": "Voltage lags current by 180°"
+      },
+      "correct_option": "B",
+      "answer": "Current leads voltage by 90°",
+      "explanation": "In a pure capacitor, the current is proportional to the rate of change of voltage, causing the current to reach its peak a quarter cycle before the voltage. Hence, current leads voltage by 90°. Option A reverses the relationship, while C and D are characteristic of resistive or inductive circuits, not capacitive ones.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "If the applied AC voltage across a pure resistor is v(t) = V₀ sin(ωt), what is the expression for the current i(t) through the resistor?",
+      "options": {
+        "A": "i(t) = (V₀/R) sin(ωt)",
+        "B": "i(t) = (V₀/R) sin(ωt + 90°)",
+        "C": "i(t) = (V₀/R) sin(ωt - 90°)",
+        "D": "i(t) = (V₀/R) sin(ωt + 180°)"
+      },
+      "correct_option": "A",
+      "answer": "i(t) = (V₀/R) sin(ωt)",
+      "explanation": "For a resistor, voltage and current are in phase, so the current follows the same sinusoidal form as the voltage, scaled by the resistance (Ohm's law). Therefore i(t) = v(t)/R = (V₀/R) sin(ωt). Options B, C, and D introduce phase shifts that do not occur in a purely resistive circuit.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "A 10 Ω resistor is connected to an AC source whose peak voltage is 20√2 V. What is the peak current through the resistor?",
+      "options": {
+        "A": "2 A",
+        "B": "2√2 A",
+        "C": "4 A",
+        "D": "√2 A"
+      },
+      "correct_option": "B",
+      "answer": "2√2 A",
+      "explanation": "Peak current Iₘₐₓ = Vₘₐₓ / R = (20√2 V) / 10 Ω = 2√2 A ≈ 2.83 A. Option B matches this calculation. Options A, C, and D correspond to incorrect divisions of the peak voltage by the resistance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "An AC source provides an emf ε(t) = ε₀ sin(ωt) across a pure inductor of inductance L. Which expression correctly gives the resulting current i(t)?",
+      "options": {
+        "A": "i(t) = (ε₀/ωL) sin(ωt)",
+        "B": "i(t) = (ε₀/ωL) cos(ωt)",
+        "C": "i(t) = (ε₀/ωL) sin(ωt - 90°)",
+        "D": "i(t) = (ε₀/ωL) sin(ωt + 90°)"
+      },
+      "correct_option": "C",
+      "answer": "i(t) = (ε₀/ωL) sin(ωt - 90°)",
+      "explanation": "For a pure inductor, V = L di/dt. Integrating ε₀ sin(ωt) gives i(t) = -(ε₀/ωL) cos(ωt) = (ε₀/ωL) sin(ωt - 90°). This shows the current lags the voltage by 90°. Option B is mathematically equivalent to the same expression but without the explicit phase notation; however, the question asks for the phase‑shift form, making option C the best answer. Options A and D represent incorrect phase relationships.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "Which of the following statements about a pure capacitive AC circuit is **incorrect**?",
+      "options": {
+        "A": "Current leads voltage by 90°",
+        "B": "Voltage lags current by 90°",
+        "C": "Current is in phase with voltage",
+        "D": "The circuit impedance is purely capacitive"
+      },
+      "correct_option": "C",
+      "answer": "Current is in phase with voltage",
+      "explanation": "In a pure capacitor, the current indeed leads the voltage by 90°, so they are **not** in phase. Therefore statement C is false. Statements A, B, and D correctly describe the phase relationship and the nature of the impedance in a capacitive circuit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "In a series R‑L circuit the current lags the applied voltage by 45°. What is the ratio of the inductive reactance X_L to the resistance R?",
+      "options": {
+        "A": "1",
+        "B": "√2",
+        "C": "0.5",
+        "D": "2"
+      },
+      "correct_option": "A",
+      "answer": "1",
+      "explanation": "The phase angle φ between voltage and current in an R‑L series circuit is given by tan φ = X_L / R. With φ = 45°, tan 45° = 1, so X_L / R = 1. Hence the ratio is 1. Options B, C, and D correspond to other phase angles.",
+      "difficulty": "medium"
+    }
+  ]
+}

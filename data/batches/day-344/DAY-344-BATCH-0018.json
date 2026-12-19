@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "In a pure resistive AC circuit, what is the phase relationship between the applied sinusoidal voltage and the resulting current?",
+      "options": {
+        "A": "Current leads voltage by 90°",
+        "B": "Voltage leads current by 90°",
+        "C": "Current and voltage are in phase",
+        "D": "Current lags voltage by 180°"
+      },
+      "correct_option": "C",
+      "answer": "Current and voltage are in phase",
+      "explanation": "For a pure resistor, Ohm's law (V = IR) holds instantaneously, so the voltage and current reach their maximum and zero values at the same instants. Hence they are in phase (phase difference = 0°). Options A and B describe inductive or capacitive behavior, and D is not physically possible for a resistor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "A sinusoidal voltage V(t)=V₀ sin(ωt) is applied across a pure inductor L. Which expression correctly gives the resulting current i(t)?",
+      "options": {
+        "A": "i(t)= (V₀/ωL) sin(ωt)",
+        "B": "i(t)= (V₀/ωL) cos(ωt)",
+        "C": "i(t)= (V₀/ωL) sin(ωt - 90°)",
+        "D": "i(t)= (V₀/ωL) sin(ωt + 90°)"
+      },
+      "correct_option": "C",
+      "answer": "i(t)= (V₀/ωL) sin(ωt - 90°)",
+      "explanation": "For a pure inductor, V = L di/dt. Integrating V₀ sin(ωt) gives i = -(V₀/ωL) cos(ωt) = (V₀/ωL) sin(ωt - 90°). Thus the current lags the voltage by 90°. Option B is equivalent to a 90° lead, not lag, and A ignores the phase shift.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "A sinusoidal voltage V(t)=200 sin(1000 t) V is applied across a pure capacitor of 50 µF. What is the amplitude of the resulting current?",
+      "options": {
+        "A": "5 A",
+        "B": "10 A",
+        "C": "20 A",
+        "D": "40 A"
+      },
+      "correct_option": "B",
+      "answer": "10 A",
+      "explanation": "For a capacitor, I₀ = ω C V₀. Here ω = 1000 rad s⁻¹, C = 50 µF = 5×10⁻⁵ F, V₀ = 200 V. I₀ = 1000 × 5×10⁻⁵ × 200 = 10 A. Options A, C, D result from incorrect multiplication or omission of ω or C.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "In a series circuit containing a resistor R and a pure inductor L, the voltage across the resistor is in phase with the current, while the voltage across the inductor leads the current by 90°. What is the overall phase relationship between the source voltage and the current?",
+      "options": {
+        "A": "Source voltage leads the current (current lags) by an angle between 0° and 90°",
+        "B": "Current leads the source voltage by an angle between 0° and 90°",
+        "C": "Source voltage and current are in phase",
+        "D": "Source voltage lags the current by 90°"
+      },
+      "correct_option": "A",
+      "answer": "Source voltage leads the current (current lags) by an angle between 0° and 90°",
+      "explanation": "The resistor voltage is in phase with current, while the inductor voltage is 90° ahead. The vector sum (source voltage) therefore lies ahead of the current direction, giving a leading source voltage. The exact angle is tan⁻¹(X_L/R), which lies between 0° and 90°. Options B, C, D describe opposite or zero phase differences, which are incorrect for an RL series circuit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "Which of the following statements about a pure resistive AC circuit is **incorrect**?",
+      "options": {
+        "A": "The voltage and current are in phase.",
+        "B": "The power factor is unity.",
+        "C": "The current leads the voltage by 90°.",
+        "D": "The instantaneous power is always positive."
+      },
+      "correct_option": "C",
+      "answer": "The current leads the voltage by 90°.",
+      "explanation": "In a pure resistor, voltage and current are exactly in phase, so the current does **not** lead or lag. Therefore statement C is false. Statements A and B are true, and D is true because power = VI = V₀I₀ sin²(ωt) ≥ 0.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "If the current through a pure inductor is given by i(t)=I₀ sin(ωt − 90°), what can be inferred about the phase relationship between the applied voltage and this current?",
+      "options": {
+        "A": "Voltage leads current by 90°",
+        "B": "Current leads voltage by 90°",
+        "C": "Voltage and current are in phase",
+        "D": "Voltage lags current by 180°"
+      },
+      "correct_option": "A",
+      "answer": "Voltage leads current by 90°",
+      "explanation": "For a pure inductor, V = L di/dt, which introduces a +90° phase shift from current to voltage. Since i(t) already lags by 90°, the voltage must be ahead of the current by another 90°, i.e., voltage leads current by 90°. Options B and C contradict the inductive behavior, and D is not applicable.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "A sinusoidal voltage of the same amplitude and frequency is applied separately to a pure capacitor and to a pure inductor. Which statement correctly compares the phase of the current with the voltage in the two circuits?",
+      "options": {
+        "A": "In both circuits the current leads the voltage by 90°.",
+        "B": "In both circuits the current lags the voltage by 90°.",
+        "C": "In the capacitor the current leads the voltage by 90°, while in the inductor the current lags the voltage by 90°.",
+        "D": "In the capacitor the current lags the voltage by 90°, while in the inductor the current leads the voltage by 90°."
+      },
+      "correct_option": "C",
+      "answer": "In the capacitor the current leads the voltage by 90°, while in the inductor the current lags the voltage by 90°.",
+      "explanation": "For a pure capacitor, i = C dV/dt, giving a +90° phase shift (current leads). For a pure inductor, V = L di/dt, giving a -90° shift (current lags). Hence option C captures the correct opposite phase relationships. Options A and B incorrectly state the same relationship for both, and D reverses them.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "In a series R‑L‑C circuit driven by a sinusoidal source, the inductive reactance X_L equals the capacitive reactance X_C, making the net reactance zero. What is the phase difference between the source voltage and the circuit current?",
+      "options": {
+        "A": "0° (they are in phase)",
+        "B": "+90° (voltage leads current)",
+        "C": "-90° (current leads voltage)",
+        "D": "180° (they are opposite in phase)"
+      },
+      "correct_option": "A",
+      "answer": "0° (they are in phase)",
+      "explanation": "When X_L = X_C, the circuit is at resonance; the inductive and capacitive reactances cancel, leaving only the resistive component. The current therefore aligns with the voltage, giving a power factor of unity and a phase angle of 0°. Options B and C describe reactive circuits, and D would imply a purely reactive situation with opposite polarity, which does not occur at resonance.",
+      "difficulty": "hard"
+    }
+  ]
+}
