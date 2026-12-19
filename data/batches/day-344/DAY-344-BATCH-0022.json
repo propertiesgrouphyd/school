@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "A sinusoidal voltage v(t)=V₀ sin(ωt) is applied across a pure resistor R. What is the phase relationship between the current i(t) and the voltage?",
+      "options": {
+        "A": "Current and voltage are in phase",
+        "B": "Current leads voltage by 90°",
+        "C": "Current lags voltage by 90°",
+        "D": "Current leads voltage by 180°"
+      },
+      "correct_option": "A",
+      "answer": "Current and voltage are in phase",
+      "explanation": "In a pure resistor the voltage across it is directly proportional to the current (V=IR). Since resistance does not store energy, the current reaches its maximum and zero values at the same instants as the voltage, giving a phase angle of 0°. Hence the current and voltage are in phase. Options B, C and D describe the phase relations for inductors or capacitors, not for a resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "An AC source supplies v(t)=V₀ sin(ωt) across a pure inductance L. Which statement correctly describes the current in the circuit?",
+      "options": {
+        "A": "Current lags the voltage by 90°",
+        "B": "Current leads the voltage by 90°",
+        "C": "Current is in phase with the voltage",
+        "D": "Current lags the voltage by 180°"
+      },
+      "correct_option": "A",
+      "answer": "Current lags the voltage by 90°",
+      "explanation": "For a pure inductor, v = L di/dt. The voltage is proportional to the rate of change of current, so the current reaches its maximum a quarter cycle after the voltage maximum. This corresponds to a lag of 90° (π/2 rad). Options B, C and D are characteristic of capacitors, resistors, or an incorrect 180° lag respectively.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "A student claims that in a pure capacitor the current lags the voltage by 90°. Which of the following is correct?",
+      "options": {
+        "A": "The student is correct; current always lags voltage in a capacitor",
+        "B": "The student is wrong; current leads voltage by 90° in a pure capacitor",
+        "C": "The student is wrong; current is in phase with voltage in a pure capacitor",
+        "D": "The student is wrong; voltage leads current by 180° in a pure capacitor"
+      },
+      "correct_option": "B",
+      "answer": "The student is wrong; current leads voltage by 90° in a pure capacitor",
+      "explanation": "In a capacitor, v = (1/C) ∫ i dt, meaning the voltage is proportional to the integral of current. Consequently, the voltage reaches its maximum a quarter cycle after the current maximum, so the current leads the voltage by 90°. The student's statement is a common reversal of the correct relationship. Options A, C and D misrepresent the phase behavior of a capacitor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "Why does the current in a pure inductive circuit lag the applied sinusoidal voltage by 90°?",
+      "options": {
+        "A": "Because an inductor opposes changes in current, making the voltage proportional to the rate of change of current",
+        "B": "Because a resistor dissipates energy as heat, causing a delay",
+        "C": "Because a capacitor stores energy in an electric field, leading to a phase lead",
+        "D": "Because inductance creates a 180° phase reversal between voltage and current"
+      },
+      "correct_option": "A",
+      "answer": "Because an inductor opposes changes in current, making the voltage proportional to the rate of change of current",
+      "explanation": "The voltage across an inductor is v = L di/dt. This means the voltage is maximum when the rate of change of current is maximum, i.e., when the current crosses zero. Hence the current reaches its peak a quarter cycle after the voltage peak, giving a 90° lag. Options B and C describe resistors and capacitors, while D incorrectly states a 180° reversal.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "Consider two separate AC circuits driven by the same sinusoidal source v(t)=V₀ sin(ωt): (i) a pure resistor R, (ii) a pure inductor L. Which statement correctly compares their phase relationship and average power consumption?",
+      "options": {
+        "A": "In both circuits the current is in phase with the voltage and the same real power is dissipated",
+        "B": "In the resistor the current is in phase and real power is dissipated; in the inductor the current lags by 90° and the average real power is zero",
+        "C": "In the resistor the current leads voltage by 90° and stores energy; in the inductor the current is in phase and dissipates power",
+        "D": "Both circuits have current lagging voltage by 90° and both consume only reactive power"
+      },
+      "correct_option": "B",
+      "answer": "In the resistor the current is in phase and real power is dissipated; in the inductor the current lags by 90° and the average real power is zero",
+      "explanation": "A resistor obeys V=IR, so voltage and current are in phase and real power P=VI is continuously dissipated as heat. For a pure inductor, V leads I by 90°, making the instantaneous power oscillate between positive and negative values; over a full cycle the average (real) power is zero, indicating only reactive power is exchanged. Options A, C and D incorrectly assign phase or power characteristics.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "A pure inductance L = 0.20 H is connected to an AC source of frequency f = 50 Hz. The source voltage is v(t)=100 sin(2πft) V. What is the amplitude of the current and its phase relative to the voltage?",
+      "options": {
+        "A": "I₀ = 100/(2πfL) A, current lags voltage by 90°",
+        "B": "I₀ = 100/(2πfL) A, current leads voltage by 90°",
+        "C": "I₀ = 100/(2πfL) A, current is in phase with voltage",
+        "D": "I₀ = 100/(2πfL) A, current lags voltage by 180°"
+      },
+      "correct_option": "A",
+      "answer": "I₀ = 100/(2πfL) A, current lags voltage by 90°",
+      "explanation": "The inductive reactance is X_L = 2πfL = 2π·50·0.20 = 20π ≈ 62.8 Ω. The current amplitude is I₀ = V₀ / X_L = 100 / 62.8 ≈ 1.59 A. In a pure inductor the current lags the applied voltage by 90°. Options B, C and D give incorrect phase relationships.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "In a pure capacitive AC circuit, how does the current waveform compare to the voltage waveform?",
+      "options": {
+        "A": "Current leads voltage by 90°",
+        "B": "Current lags voltage by 90°",
+        "C": "Current and voltage are in phase",
+        "D": "Current leads voltage by 180°"
+      },
+      "correct_option": "A",
+      "answer": "Current leads voltage by 90°",
+      "explanation": "For a capacitor, i = C dv/dt, meaning the current is proportional to the rate of change of voltage. Therefore the current reaches its maximum a quarter cycle before the voltage does, i.e., it leads the voltage by 90°. Options B, C and D describe the opposite or unrelated phase relations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "What does a phase difference of 90° between voltage and current in an AC circuit indicate?",
+      "options": {
+        "A": "The circuit stores and returns energy each cycle (reactive power)",
+        "B": "All supplied energy is dissipated as heat (real power)",
+        "C": "Voltage and current are identical in magnitude and timing",
+        "D": "The circuit contains a non‑linear element"
+      },
+      "correct_option": "A",
+      "answer": "The circuit stores and returns energy each cycle (reactive power)",
+      "explanation": "A 90° phase shift means that the instantaneous power oscillates between positive and negative values, resulting in zero average real power. Energy is alternately stored in magnetic (inductor) or electric (capacitor) fields and returned to the source each cycle, which is characteristic of reactive power. Options B, C and D misinterpret the meaning of a 90° phase shift.",
+      "difficulty": "easy"
+    }
+  ]
+}

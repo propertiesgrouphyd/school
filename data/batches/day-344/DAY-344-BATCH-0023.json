@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0023",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "In a pure resistive AC circuit, how are the instantaneous voltage and current related in terms of phase?",
+      "options": {
+        "A": "They are in phase (reach maxima and minima together).",
+        "B": "Current leads voltage by 90°.",
+        "C": "Voltage leads current by 90°.",
+        "D": "They are 180° out of phase."
+      },
+      "correct_option": "A",
+      "answer": "They are in phase (reach maxima and minima together).",
+      "explanation": "For a pure resistor, V = I·R at every instant, so voltage and current vary together with no phase shift. Hence they are in phase, giving a power factor of unity. Options B, C and D describe inductive or capacitive behaviour, not resistive.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "A sinusoidal emf of peak value 100 V and frequency 50 Hz is applied across a pure inductor of inductance 0.2 H. What is the peak current in the circuit?",
+      "options": {
+        "A": "0.80 A",
+        "B": "1.59 A",
+        "C": "3.18 A",
+        "D": "6.28 A"
+      },
+      "correct_option": "B",
+      "answer": "1.59 A",
+      "explanation": "Inductive reactance X_L = 2πfL = 2π×50×0.2 = 62.83 Ω. Peak current I_peak = V_peak / X_L = 100 / 62.83 ≈ 1.59 A. The other options result from incorrect division or forgetting the 2π factor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "A 10 µF capacitor is connected to a 120 V (rms) AC source of frequency 60 Hz. What is the rms current through the capacitor?",
+      "options": {
+        "A": "0.20 A",
+        "B": "0.45 A",
+        "C": "0.90 A",
+        "D": "1.80 A"
+      },
+      "correct_option": "B",
+      "answer": "0.45 A",
+      "explanation": "Capacitive reactance X_C = 1/(2πfC) = 1/(2π×60×10×10⁻⁶) ≈ 265 Ω. I_rms = V_rms / X_C = 120 / 265 ≈ 0.452 A, which rounds to 0.45 A. Options A, C, D use incorrect reactance values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "A series RL circuit has R = 10 Ω, L = 0.1 H and is driven by a 50 Hz AC source. What is the phase angle φ between the source voltage and the circuit current?",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "72°",
+        "D": "90°"
+      },
+      "correct_option": "C",
+      "answer": "72°",
+      "explanation": "Inductive reactance X_L = 2πfL = 2π×50×0.1 = 31.42 Ω. tan φ = X_L / R = 31.42 / 10 = 3.142. φ = arctan(3.142) ≈ 72°. The other angles correspond to different reactance‑to‑resistance ratios.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "Which of the following statements is FALSE for a pure resistive AC circuit?",
+      "options": {
+        "A": "Voltage and current are in phase.",
+        "B": "The power factor is unity.",
+        "C": "Current leads voltage by 90°.",
+        "D": "The impedance is purely resistive."
+      },
+      "correct_option": "C",
+      "answer": "Current leads voltage by 90°.",
+      "explanation": "In a pure resistor, voltage and current are exactly in phase; there is no lead or lag. Therefore statement C is false. Statements A, B, and D correctly describe a resistive circuit.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "For a pure inductor driven by a sinusoidal emf v(t) = V_m sin ωt, which expression correctly gives the instantaneous current i(t)?",
+      "options": {
+        "A": "i(t) = (V_m / X_L) sin ωt",
+        "B": "i(t) = (V_m / X_L) sin(ωt − 90°)",
+        "C": "i(t) = (V_m / X_L) sin(ωt + 90°)",
+        "D": "i(t) = (V_m / X_L) cos ωt"
+      },
+      "correct_option": "B",
+      "answer": "i(t) = (V_m / X_L) sin(ωt − 90°)",
+      "explanation": "In an inductor, voltage leads current by 90°. Hence current lags voltage: i(t) = (V_m / X_L) sin(ωt − 90°), which is equivalent to (V_m / X_L) cos ωt (option D). Option A would be true for a resistor, and option C gives the opposite lead‑lag relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "Match each pure circuit element with the correct phase relationship between the voltage across it and the current through it.",
+      "options": {
+        "A": "Resistor – voltage leads current by 90°, Inductor – voltage and current in phase, Capacitor – voltage lags current by 90°.",
+        "B": "Resistor – voltage and current in phase, Inductor – voltage leads current by 90°, Capacitor – voltage lags current by 90°.",
+        "C": "Resistor – voltage lags current by 90°, Inductor – voltage lags current by 90°, Capacitor – voltage and current in phase.",
+        "D": "All three elements have voltage and current in phase."
+      },
+      "correct_option": "B",
+      "answer": "Resistor – voltage and current in phase, Inductor – voltage leads current by 90°, Capacitor – voltage lags current by 90°.",
+      "explanation": "A pure resistor obeys V = IR, so voltage and current are in phase. In a pure inductor, V = L di/dt, giving a 90° lead of voltage over current. In a pure capacitor, I = C dv/dt, so voltage lags current by 90°. Options A, C, and D misrepresent these relationships.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "In a series R‑L‑C circuit driven by an AC source, resonance (i.e., source voltage and circuit current are in phase) occurs when:",
+      "options": {
+        "A": "The inductive reactance equals the capacitive reactance (X_L = X_C).",
+        "B": "The inductive reactance is greater than the capacitive reactance (X_L > X_C).",
+        "C": "The inductive reactance is less than the capacitive reactance (X_L < X_C).",
+        "D": "The resistance R is zero."
+      },
+      "correct_option": "A",
+      "answer": "The inductive reactance equals the capacitive reactance (X_L = X_C).",
+      "explanation": "At resonance, the net reactance X_L – X_C becomes zero, leaving only the resistive part. Consequently the total impedance is purely resistive and the current is in phase with the applied voltage. Options B and C describe off‑resonance conditions, while D is not required for resonance.",
+      "difficulty": "hard"
+    }
+  ]
+}
