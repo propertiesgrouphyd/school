@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Represent sinusoidal voltage",
+      "question": "Which of the following expressions correctly represents a sinusoidal voltage having a peak (maximum) value of 200 V, an angular frequency of 314 rad·s⁻¹, and zero phase angle?",
+      "options": {
+        "A": "v = 200 sin(314 t) V",
+        "B": "v = 200 cos(314 t) V",
+        "C": "v = 200 sin(314 t + π/2) V",
+        "D": "v = 200 sin(2π t) V"
+      },
+      "correct_option": "A",
+      "answer": "v = 200 sin(314 t) V",
+      "explanation": "A sinusoidal voltage is written as v(t)=V_m sin(ωt+φ). Here V_m = 200 V, ω = 314 rad·s⁻¹ and φ = 0, giving option A. Option B uses cosine, which is a phase‑shifted form; option C adds an extra π/2 phase; option D uses 2π rad·s⁻¹, which is a different angular frequency.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define amplitude",
+      "question": "A sinusoidal alternating current is described by i(t)=I_m sin(ωt). If the maximum (peak) current observed is 5 A, what is the amplitude I_m of the current?",
+      "options": {
+        "A": "5 A",
+        "B": "10 A",
+        "C": "2.5 A",
+        "D": "0 A"
+      },
+      "correct_option": "A",
+      "answer": "5 A",
+      "explanation": "In the expression i(t)=I_m sin(ωt), I_m is the amplitude, i.e., the maximum value the current reaches. Since the peak current is given as 5 A, the amplitude is 5 A. The other options correspond to incorrect multiples or fractions of the peak value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define angular frequency",
+      "question": "An AC source operates at a frequency of 60 Hz. What is its angular frequency ω?",
+      "options": {
+        "A": "60 rad·s⁻¹",
+        "B": "120π rad·s⁻¹",
+        "C": "2π/60 rad·s⁻¹",
+        "D": "360 rad·s⁻¹"
+      },
+      "correct_option": "B",
+      "answer": "120π rad·s⁻¹",
+      "explanation": "Angular frequency is defined as ω = 2πf, where f is the ordinary frequency in hertz. For f = 60 Hz, ω = 2π × 60 = 120π rad·s⁻¹. Option A confuses frequency with angular frequency, option C inverts the relation, and option D is the numerical value of 2π × 57.3, not 60 Hz.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define phase",
+      "question": "Two sinusoidal voltages are given by v₁(t)=V_m sin(ωt) and v₂(t)=V_m sin(ωt+φ). If v₂ reaches its maximum 30° after v₁, what is the phase φ of v₂ relative to v₁?",
+      "options": {
+        "A": "+30°",
+        "B": "-30°",
+        "C": "0°",
+        "D": "180°"
+      },
+      "correct_option": "A",
+      "answer": "+30°",
+      "explanation": "A positive phase angle φ means that v₂ lags behind v₁ by φ. Since v₂ attains its peak 30° later, φ = +30°. A negative angle would indicate v₂ leads v₁, which contradicts the statement. Zero and 180° represent no lag or complete inversion, respectively.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Calculate RMS value",
+      "question": "For two periodic waveforms having the same peak voltage V_p, which statement about their RMS (root‑mean‑square) values is correct?",
+      "options": {
+        "A": "RMS of a sinusoidal wave = V_p/√2, while RMS of a square wave = V_p.",
+        "B": "RMS of a sinusoidal wave = V_p, while RMS of a square wave = V_p/√2.",
+        "C": "Both waveforms have RMS = V_p/2.",
+        "D": "Both waveforms have RMS = V_p."
+      },
+      "correct_option": "A",
+      "answer": "RMS of a sinusoidal wave = V_p/√2, while RMS of a square wave = V_p.",
+      "explanation": "The RMS value of a sinusoid is V_p/√2 because the mean of sin² over a cycle is ½. A square wave maintains the peak value for the entire period, so its RMS equals the peak, V_p. Options B, C, and D misuse the formulas.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Calculate average value over appropriate intervals",
+      "question": "What is the average (mean) value of a sinusoidal voltage v(t)=V_m sin(ωt) taken over one complete cycle?",
+      "options": {
+        "A": "0",
+        "B": "V_m/2",
+        "C": "V_m/π",
+        "D": "2V_m/π"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "Over a full period, the positive and negative halves of a sinusoid cancel each other, giving a net average of zero. The other expressions correspond to averages over a half‑cycle or to the average of the absolute value, not the ordinary mean over a full cycle.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Represent sinusoidal voltage",
+      "question": "A sinusoidal voltage can be written as v(t)=V_m sin(ωt+φ). In this expression, which symbol denotes the peak (maximum) voltage?",
+      "options": {
+        "A": "V_m",
+        "B": "ω",
+        "C": "φ",
+        "D": "t"
+      },
+      "correct_option": "A",
+      "answer": "V_m",
+      "explanation": "V_m is defined as the amplitude or peak value of the sinusoid. ω is the angular frequency, φ is the phase angle, and t is time. Hence only V_m represents the maximum voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32-LU-01481",
+      "learning_unit_id": "LU-01481",
+      "learning_point": "Define amplitude",
+      "question": "In the sinusoidal expression v(t)=V_m sin(ωt+φ), what does the term V_m represent?",
+      "options": {
+        "A": "Amplitude",
+        "B": "Frequency",
+        "C": "Phase angle",
+        "D": "Period"
+      },
+      "correct_option": "A",
+      "answer": "Amplitude",
+      "explanation": "V_m is the amplitude, i.e., the maximum magnitude the voltage attains. Frequency is related to ω (ω = 2πf), phase angle is φ, and period is 2π/ω. Therefore, option A correctly identifies V_m as the amplitude.",
+      "difficulty": "easy"
+    }
+  ]
+}
