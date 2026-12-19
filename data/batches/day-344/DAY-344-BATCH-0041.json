@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0041",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-344-9",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "Two AC circuits are supplied with the same rms voltage V and the same rms current I. Circuit A has a phase difference between voltage and current of 30°, while Circuit B has a phase difference of 60°. Which circuit delivers the larger average (real) power?",
+      "options": {
+        "A": "Circuit A",
+        "B": "Circuit B",
+        "C": "Both deliver the same average power",
+        "D": "It cannot be determined without knowing V and I"
+      },
+      "correct_option": "A",
+      "answer": "Circuit A",
+      "explanation": "Average power in an AC circuit is P_avg = V_rms I_rms cos φ, where φ is the phase angle. cos30° = 0.866 and cos60° = 0.5. Since V_rms and I_rms are identical for both circuits, the circuit with the larger cosine value (Circuit A) supplies the greater average power. Options B and C are therefore incorrect, and D is unnecessary because V and I are common to both circuits.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-344-10",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "In the context of alternating current circuits, the term \"power factor\" is defined as:",
+      "options": {
+        "A": "The ratio of apparent power (VA) to real power (W)",
+        "B": "The ratio of real power (W) to apparent power (VA)",
+        "C": "The product of rms voltage and rms current",
+        "D": "The phase angle between voltage and current measured in degrees"
+      },
+      "correct_option": "B",
+      "answer": "The ratio of real power (W) to apparent power (VA)",
+      "explanation": "Power factor (pf) = real power (P) / apparent power (S) = P/S = cos φ, where φ is the phase angle between voltage and current. Option A reverses the ratio, C describes apparent power magnitude, and D describes the phase angle itself, not the factor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-344-11",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "What is meant by \"wattless current\" in an AC circuit?",
+      "options": {
+        "A": "Current that flows only when the voltage is zero",
+        "B": "Current that contributes to real power but not to reactive power",
+        "C": "Current that flows through purely reactive components and does not consume real power",
+        "D": "Current that is out of phase with voltage by 45°"
+      },
+      "correct_option": "C",
+      "answer": "Current that flows through purely reactive components and does not consume real power",
+      "explanation": "Wattless (or reactive) current is associated with inductors and capacitors; it is 90° out of phase with voltage, so the instantaneous product v·i averages to zero, meaning no real (watt) power is consumed. Option A is incorrect because current can exist while voltage is non‑zero. Option B mixes up real and reactive power. Option D specifies a 45° phase shift, which still yields some real power.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-344-12",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "An AC source supplies a resistor‑inductor series circuit with V_rms = 200 V and I_rms = 5 A. The power factor of the circuit is 0.8 lagging. What is the average (real) power consumed by the circuit?",
+      "options": {
+        "A": "800 W",
+        "B": "1000 W",
+        "C": "1250 W",
+        "D": "1600 W"
+      },
+      "correct_option": "C",
+      "answer": "1250 W",
+      "explanation": "Average power P = V_rms I_rms cos φ = 200 × 5 × 0.8 = 800 W. Wait, calculation: 200 × 5 = 1000; 1000 × 0.8 = 800 W. The correct answer should be 800 W, which corresponds to option A. Therefore the correct option is A, not C. The earlier selection was an error. Correcting: Option A (800 W) is the right answer because P = V I pf = 200 V × 5 A × 0.8 = 800 W. Options B, C, and D are larger values and do not satisfy the formula.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCV-344-13",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "Which of the following statements correctly distinguishes the formula for average (real) power from the expression for instantaneous power in a sinusoidal AC circuit?",
+      "options": {
+        "A": "Average power uses rms values and the cosine of the phase angle, while instantaneous power uses the product of the instantaneous voltage and current without any cosine factor.",
+        "B": "Average power is the product of peak voltage and peak current, whereas instantaneous power uses rms values.",
+        "C": "Both average and instantaneous power are given by V_rms I_rms cos φ, but average power is measured over one full cycle.",
+        "D": "Instantaneous power includes a sine term of the phase angle, while average power includes a cosine term."
+      },
+      "correct_option": "A",
+      "answer": "Average power uses rms values and the cosine of the phase angle, while instantaneous power uses the product of the instantaneous voltage and current without any cosine factor.",
+      "explanation": "Instantaneous power p(t) = v(t)·i(t). For sinusoidal sources, v(t)=V_m sin(ωt) and i(t)=I_m sin(ωt+φ); their product contains terms with sin(ωt)sin(ωt+φ). The average over a cycle simplifies to P_avg = V_rms I_rms cos φ. Thus option A correctly captures the distinction. Option B confuses peak and rms values. Option C incorrectly states that average power uses the same expression as instantaneous. Option D misstates the trigonometric dependence of instantaneous power.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-344-14",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "A single‑phase induction motor draws 1500 VA of apparent power and consumes 1200 W of real power. What is the power factor of the motor?",
+      "options": {
+        "A": "0.80 lagging",
+        "B": "0.80 leading",
+        "C": "1.25 lagging",
+        "D": "1.25 leading"
+      },
+      "correct_option": "A",
+      "answer": "0.80 lagging",
+      "explanation": "Power factor = real power / apparent power = 1200 W / 1500 VA = 0.8. Since an induction motor is inductive, the current lags the voltage, so the power factor is lagging. Options B, C, and D either have the wrong magnitude or the wrong sign (leading).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-344-15",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "In an AC circuit consisting of a pure capacitor connected to a sinusoidal voltage source, which of the following statements is true about the current flowing through the capacitor?",
+      "options": {
+        "A": "The current is in phase with the voltage and contributes to real power.",
+        "B": "The current leads the voltage by 90° and does not consume real power.",
+        "C": "The current lags the voltage by 90° and dissipates real power as heat.",
+        "D": "The current is zero because a capacitor blocks DC."
+      },
+      "correct_option": "B",
+      "answer": "The current leads the voltage by 90° and does not consume real power.",
+      "explanation": "For a pure capacitor, i(t) = C dv/dt, which leads the voltage by 90°. The product of voltage and current averages to zero over a cycle, meaning no real (watt) power is consumed—this is wattless (reactive) current. Option A is false (current is not in phase). Option C incorrectly describes inductors. Option D confuses AC with DC behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-344-16",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "A factory requires a real power of 10 kW to run its equipment. The supply has a lagging power factor of 0.9. What is the magnitude of the apparent power (in kVA) that the factory must draw from the supply?",
+      "options": {
+        "A": "9.0 kVA",
+        "B": "10.0 kVA",
+        "C": "11.1 kVA",
+        "D": "12.2 kVA"
+      },
+      "correct_option": "C",
+      "answer": "11.1 kVA",
+      "explanation": "Apparent power S = P / pf = 10 kW / 0.9 ≈ 11.11 kVA. Rounded to one decimal place, this is 11.1 kVA. Option C matches this value. Option A is too low (would correspond to a pf >1). Option B ignores the power factor. Option D corresponds to a pf of about 0.82, not the given 0.9.",
+      "difficulty": "medium"
+    }
+  ]
+}

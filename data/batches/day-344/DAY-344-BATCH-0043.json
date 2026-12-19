@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0043",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "LU-01484-25",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "An AC circuit has a rms voltage of 230 V, a rms current of 5 A and a power factor of 0.8 lagging. What is the average (real) power consumed by the circuit?",
+      "options": {
+        "A": "920 W",
+        "B": "1150 W",
+        "C": "9200 W",
+        "D": "460 W"
+      },
+      "correct_option": "A",
+      "answer": "920 W",
+      "explanation": "Average power in an AC circuit is given by P = V_rms × I_rms × power factor. Substituting the values: P = 230 V × 5 A × 0.8 = 920 W. The other options result from incorrect multiplication or omission of the power factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01484-26",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "A single‑phase induction motor draws a current that lags the applied voltage by 30°. What is the power factor of this motor?",
+      "options": {
+        "A": "0.5",
+        "B": "0.866",
+        "C": "1",
+        "D": "0.707"
+      },
+      "correct_option": "B",
+      "answer": "0.866",
+      "explanation": "Power factor is the cosine of the phase angle between voltage and current. cos 30° = √3/2 ≈ 0.866. Option A corresponds to 60°, C to 0°, and D to 45°, which are not the given angle.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01484-27",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Which of the following statements about wattless (reactive) current is correct?",
+      "options": {
+        "A": "It does not consume real (average) power.",
+        "B": "It consumes half of the real power supplied.",
+        "C": "It consumes the same amount of real power as resistive current.",
+        "D": "It doubles the real power drawn from the source."
+      },
+      "correct_option": "A",
+      "answer": "It does not consume real (average) power.",
+      "explanation": "Wattless or reactive current is 90° out of phase with voltage, so the instantaneous power averages to zero over a cycle. Hence it does not contribute to real power consumption. Options B, C, and D incorrectly attribute real power to reactive current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01484-28",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "A series R‑L circuit is connected to a 120 V (rms) source at 50 Hz. The resistance is 10 Ω and the inductance is 0.2 H. What is the average power dissipated in the resistor?",
+      "options": {
+        "A": "35.6 W",
+        "B": "120 W",
+        "C": "250 W",
+        "D": "500 W"
+      },
+      "correct_option": "A",
+      "answer": "35.6 W",
+      "explanation": "First find the inductive reactance: X_L = 2πfL = 2π × 50 × 0.2 = 62.8 Ω. Impedance Z = √(R² + X_L²) = √(10² + 62.8²) ≈ 63.6 Ω. The rms current I = V/Z = 120/63.6 ≈ 1.887 A. Power factor = R/Z = 10/63.6 ≈ 0.157. Average power P = V × I × pf ≈ 120 × 1.887 × 0.157 ≈ 35.6 W. The other options ignore the phase angle or use incorrect formulas.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "LU-01484-29",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Calculate average power",
+      "question": "Two identical AC loads are supplied with the same rms voltage of 200 V and draw the same rms current of 4 A. Load 1 has a power factor of 0.5 lagging, while Load 2 has a power factor of 0.9 lagging. Which load consumes more average (real) power?",
+      "options": {
+        "A": "Load 1",
+        "B": "Load 2",
+        "C": "Both consume the same average power",
+        "D": "It cannot be determined without the phase angle"
+      },
+      "correct_option": "B",
+      "answer": "Load 2",
+      "explanation": "Average power P = V_rms × I_rms × power factor. For Load 1: P₁ = 200 × 4 × 0.5 = 400 W. For Load 2: P₂ = 200 × 4 × 0.9 = 720 W. Since the power factor of Load 2 is higher, it delivers more real power. Option C is wrong because the power factors differ, and D is unnecessary because the power factor already encodes the phase angle.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01484-30",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Define power factor",
+      "question": "In the context of AC circuits, the term \"power factor\" is defined as:",
+      "options": {
+        "A": "The ratio of real power to apparent power, whose value lies between 0 and 1.",
+        "B": "The ratio of apparent power to real power, which is always greater than 1.",
+        "C": "The phase angle between voltage and current expressed in degrees.",
+        "D": "The product of rms voltage and rms current, irrespective of phase."
+      },
+      "correct_option": "A",
+      "answer": "The ratio of real power to apparent power, whose value lies between 0 and 1.",
+      "explanation": "Power factor = P_real / S_apparent = cos φ, where φ is the phase angle. Its numerical value ranges from 0 (purely reactive) to 1 (purely resistive). Option B reverses the ratio, C describes the angle but not the ratio, and D describes apparent power, not power factor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01484-31",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Understand wattless current",
+      "question": "Wattless (reactive) current in an AC circuit is also known as:",
+      "options": {
+        "A": "Reactive current",
+        "B": "Real current",
+        "C": "Resistive current",
+        "D": "Conductive current"
+      },
+      "correct_option": "A",
+      "answer": "Reactive current",
+      "explanation": "The current that is 90° out of phase with the voltage, contributing no average power, is called reactive (or wattless) current. The other terms refer to currents that do contribute to real power.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01484-32",
+      "learning_unit_id": "LU-01484",
+      "learning_point": "Solve AC power problems",
+      "question": "What is the average power consumed by a purely inductive AC load (ideal inductor) connected to an AC source?",
+      "options": {
+        "A": "Zero",
+        "B": "V_rms × I_rms",
+        "C": "0.5 × V_rms × I_rms",
+        "D": "0.707 × V_rms × I_rms"
+      },
+      "correct_option": "A",
+      "answer": "Zero",
+      "explanation": "In a pure inductor, voltage and current are 90° out of phase, so the power factor cos 90° = 0. Hence average (real) power P = V_rms × I_rms × cos φ = 0. The other options assume a non‑zero power factor.",
+      "difficulty": "easy"
+    }
+  ]
+}
