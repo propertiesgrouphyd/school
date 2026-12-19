@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, the resistance R = 10 Ω, inductance L = 0.2 H, capacitance C = 50 µF and the source frequency is 50 Hz. What is the phase angle (φ) between the source voltage and the current (in degrees)?",
+      "options": {
+        "A": "0°",
+        "B": "-5°",
+        "C": "5°",
+        "D": "45°"
+      },
+      "correct_option": "B",
+      "answer": "-5°",
+      "explanation": "First compute angular frequency ω = 2πf = 2π × 50 = 314.16 rad/s. Inductive reactance X_L = ωL = 314.16 × 0.2 = 62.83 Ω. Capacitive reactance X_C = 1/(ωC) = 1/(314.16 × 50×10⁻⁶) ≈ 63.66 Ω. Net reactance X = X_L – X_C = -0.83 Ω. Phase angle φ = tan⁻¹(X/R) = tan⁻¹(-0.83/10) ≈ -4.7°, which is about -5°. Hence option B is correct. The other options either ignore the sign or assume zero reactance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "A series LCR circuit has R = 5 Ω, L = 0.1 H and C = 25 µF. The circuit is driven by an AC source whose frequency is gradually increased. At a certain frequency the current in the circuit reaches its maximum value. Which of the following statements is true at this resonant condition?",
+      "options": {
+        "A": "The circuit behaves like a pure resistor and the source voltage and current are in phase.",
+        "B": "The inductive reactance is much larger than the capacitive reactance.",
+        "C": "The total impedance of the circuit becomes zero.",
+        "D": "The voltage across the resistor is zero."
+      },
+      "correct_option": "A",
+      "answer": "The circuit behaves like a pure resistor and the source voltage and current are in phase.",
+      "explanation": "At resonance in a series LCR circuit, X_L = X_C, so the net reactance is zero and the impedance reduces to Z = R. The circuit therefore behaves as a pure resistor, and the current is in phase with the applied voltage. Option A correctly describes this. Option B is false because X_L = X_C at resonance. Option C is wrong; impedance equals R, not zero. Option D is incorrect because the resistor still has voltage equal to I·R.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A student claims that for a series LCR circuit the resonant frequency is given by f₀ = 1/(2πLC). Which statement correctly addresses this claim?",
+      "options": {
+        "A": "The formula is correct; the student’s claim is valid.",
+        "B": "The correct formula is f₀ = 1/(2π√(LC)); the student's expression misses the square root.",
+        "C": "Resonant frequency does not depend on L and C, so any formula is wrong.",
+        "D": "The resonant frequency is given by f₀ = R/(2πL), not involving C."
+      },
+      "correct_option": "B",
+      "answer": "The correct formula is f₀ = 1/(2π√(LC)); the student's expression misses the square root.",
+      "explanation": "For a series LCR circuit, resonance occurs when ω₀ = 1/√(LC). Converting to frequency gives f₀ = ω₀/(2π) = 1/(2π√(LC)). The student's formula lacks the square‑root, leading to a much larger value. Option B correctly points out the mistake. Options A, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "Which of the following modifications will increase the quality factor (Q) of a series LCR circuit, assuming all other components remain unchanged?",
+      "options": {
+        "A": "Increasing the resistance R",
+        "B": "Decreasing the inductance L",
+        "C": "Decreasing the resistance R",
+        "D": "Increasing the capacitance C"
+      },
+      "correct_option": "C",
+      "answer": "Decreasing the resistance R",
+      "explanation": "For a series LCR circuit, Q = ω₀L / R = 1/(R)·√(L/C). A lower resistance reduces energy loss per cycle, raising Q. Therefore decreasing R (option C) increases the quality factor. Increasing R (A) lowers Q, decreasing L (B) lowers Q, and increasing C (D) also lowers Q because Q is inversely proportional to √C.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "Which of the following expressions correctly defines the capacitive reactance (X_C) of an AC circuit?",
+      "options": {
+        "A": "X_C = ωC",
+        "B": "X_C = 1/(ωC)",
+        "C": "X_C = ωL",
+        "D": "X_C = R"
+      },
+      "correct_option": "B",
+      "answer": "X_C = 1/(ωC)",
+      "explanation": "Capacitive reactance opposes the change of voltage across a capacitor and is given by X_C = 1/(ωC), where ω is the angular frequency. Option B states this correctly. Option A mistakenly gives the formula for susceptance, option C is the inductive reactance, and option D is resistance, not reactance.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "In the context of alternating current circuits, impedance (Z) is best described as:",
+      "options": {
+        "A": "The opposition offered only to direct current.",
+        "B": "The vector sum of resistance and reactance.",
+        "C": "The product of resistance and reactance.",
+        "D": "Identical to resistance for all AC circuits."
+      },
+      "correct_option": "B",
+      "answer": "The vector sum of resistance and reactance.",
+      "explanation": "Impedance is a complex quantity representing both magnitude and phase, defined as Z = R + jX, where R is resistance and X is net reactance. Hence it is the vector (or phasor) sum of resistance and reactance. Option B captures this definition. Options A, C, and D are incorrect statements about impedance.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 8 Ω, L = 0.1 H, C = 20 µF and is driven at f = 60 Hz. What is the magnitude of the total impedance Z (in Ω) of the circuit?",
+      "options": {
+        "A": "95 Ω",
+        "B": "100 Ω",
+        "C": "85 Ω",
+        "D": "110 Ω"
+      },
+      "correct_option": "A",
+      "answer": "95 Ω",
+      "explanation": "First find ω = 2πf = 2π × 60 = 376.99 rad/s. X_L = ωL = 376.99 × 0.1 = 37.70 Ω. X_C = 1/(ωC) = 1/(376.99 × 20×10⁻⁶) ≈ 132.7 Ω. Net reactance X = X_L – X_C = -95.0 Ω. Impedance magnitude Z = √(R² + X²) = √(8² + 95.0²) ≈ √(64 + 9025) = √(9089) ≈ 95.3 Ω, which rounds to 95 Ω. Hence option A is correct. The other options are off by a noticeable amount.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, the resistance is 20 Ω, the inductive reactance is 30 Ω and the capacitive reactance is 10 Ω. What is the phase angle φ (in degrees) between the source voltage and the current?",
+      "options": {
+        "A": "0°",
+        "B": "45°",
+        "C": "90°",
+        "D": "-45°"
+      },
+      "correct_option": "B",
+      "answer": "45°",
+      "explanation": "Net reactance X = X_L – X_C = 30 Ω – 10 Ω = 20 Ω. Phase angle φ = tan⁻¹(X/R) = tan⁻¹(20/20) = tan⁻¹(1) = 45°. Since X is positive, the current lags the voltage, giving a positive angle of 45°. Option B is correct; the other angles do not correspond to the given values.",
+      "difficulty": "easy"
+    }
+  ]
+}

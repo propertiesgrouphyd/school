@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01483-MCQ-001",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "What is the definition of reactance in an AC circuit?",
+      "options": {
+        "A": "The opposition offered by a capacitor or inductor to a change in current",
+        "B": "The total opposition to alternating current, including resistance",
+        "C": "The ratio of voltage to current in a purely resistive circuit",
+        "D": "The power dissipated as heat in the circuit"
+      },
+      "correct_option": "A",
+      "answer": "The opposition offered by a capacitor or inductor to a change in current",
+      "explanation": "Reactance is the part of impedance that arises from capacitors (X_C) and inductors (X_L) and opposes the change of current. It does not include resistance or power loss, which are separate concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01483-MCQ-002",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Impedance in a series LCR circuit is best described as:",
+      "options": {
+        "A": "The vector sum of resistance and reactance",
+        "B": "Only the resistance of the circuit",
+        "C": "Only the reactance of the circuit",
+        "D": "The product of resistance and reactance"
+      },
+      "correct_option": "A",
+      "answer": "The vector sum of resistance and reactance",
+      "explanation": "Impedance (Z) combines resistance (R) and net reactance (X_L‑X_C) as a complex quantity: Z = R + j(X_L‑X_C). Its magnitude is the vector (or phasor) sum, not a simple arithmetic product.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01483-MCQ-003",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "The expression for the magnitude of impedance Z of a series LCR circuit is:",
+      "options": {
+        "A": "Z = √[R² + (X_L – X_C)²]",
+        "B": "Z = R + X_L + X_C",
+        "C": "Z = R – (X_L – X_C)",
+        "D": "Z = √[R² + (X_L + X_C)²]"
+      },
+      "correct_option": "A",
+      "answer": "Z = √[R² + (X_L – X_C)²]",
+      "explanation": "In a series LCR circuit the net reactance is X_L – X_C. The magnitude of impedance is the square‑root of the sum of squares of resistance and net reactance, giving Z = √[R² + (X_L – X_C)²]. Options B, C, D are algebraically incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01483-MCQ-004",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, the phase angle φ between the applied voltage and the current is given by:",
+      "options": {
+        "A": "φ = tan⁻¹[(X_L – X_C)/R]",
+        "B": "φ = tan⁻¹[R/(X_L – X_C)]",
+        "C": "φ = tan⁻¹[R/(X_L + X_C)]",
+        "D": "φ = tan⁻¹[(X_L + X_C)/R]"
+      },
+      "correct_option": "A",
+      "answer": "φ = tan⁻¹[(X_L – X_C)/R]",
+      "explanation": "The phase angle is the arctangent of the ratio of net reactance to resistance. Positive φ means current lags voltage (inductive dominance); negative φ means it leads (capacitive dominance). The other options invert or add terms incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01483-MCQ-005",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "When the source frequency equals the resonant frequency of a series LCR circuit, which statement is true?",
+      "options": {
+        "A": "The impedance is minimum and equals the resistance R",
+        "B": "The impedance is maximum and equals X_L + X_C",
+        "C": "The current lags the voltage by 90°",
+        "D": "The voltage across the capacitor becomes zero"
+      },
+      "correct_option": "A",
+      "answer": "The impedance is minimum and equals the resistance R",
+      "explanation": "At resonance X_L = X_C, so net reactance is zero. Impedance reduces to Z = R, the smallest possible value, giving maximum current. Hence the circuit does not lag or lead, and the capacitor voltage is not zero.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01483-MCQ-006",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.20 H and C = 50 µF. What is its resonant frequency (in Hz) to the nearest whole number?",
+      "options": {
+        "A": "50 Hz",
+        "B": "100 Hz",
+        "C": "25 Hz",
+        "D": "200 Hz"
+      },
+      "correct_option": "A",
+      "answer": "50 Hz",
+      "explanation": "Resonant frequency f₀ = 1/(2π√LC). LC = 0.20 × 50×10⁻⁶ = 1×10⁻⁵. √LC = 0.003162. 2π√LC ≈ 0.0199, so f₀ ≈ 1/0.0199 ≈ 50.3 Hz, which rounds to 50 Hz. The other options are far from this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01483-MCQ-007",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "A high quality factor (Q) for a series LCR circuit indicates:",
+      "options": {
+        "A": "A sharp, narrow resonance peak with low bandwidth",
+        "B": "A broad resonance peak with high bandwidth",
+        "C": "That resonance does not occur",
+        "D": "Equal inductive and capacitive reactance at all frequencies"
+      },
+      "correct_option": "A",
+      "answer": "A sharp, narrow resonance peak with low bandwidth",
+      "explanation": "Q = (resonant frequency)/(bandwidth). A high Q means the circuit stores energy efficiently, producing a narrow, sharp resonance curve and a small bandwidth. Options B, C, D describe opposite or unrelated situations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01483-MCQ-008",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "Which statement correctly distinguishes inductive reactance (X_L) from capacitive reactance (X_C)?",
+      "options": {
+        "A": "X_L increases with frequency while X_C decreases with frequency",
+        "B": "Both X_L and X_C increase with frequency",
+        "C": "Both X_L and X_C decrease with frequency",
+        "D": "X_L is independent of frequency"
+      },
+      "correct_option": "A",
+      "answer": "X_L increases with frequency while X_C decreases with frequency",
+      "explanation": "Inductive reactance X_L = 2πfL, directly proportional to frequency. Capacitive reactance X_C = 1/(2πfC), inversely proportional. Hence X_L rises and X_C falls as frequency rises. The other options misstate these relationships.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097-LU-01482",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure resistor circuit",
+      "question": "In a purely resistive AC circuit supplied by emf ε = ε₀ sin ωt, which of the following statements is correct?",
+      "options": {
+        "A": "The current leads the voltage by 90°.",
+        "B": "The voltage leads the current by 90°.",
+        "C": "The voltage and current are in phase.",
+        "D": "The current lags the voltage by 180°."
+      },
+      "correct_option": "C",
+      "answer": "The voltage and current are in phase.",
+      "explanation": "For a pure resistor, Ohm's law (v = iR) holds instantaneously, so the voltage across the resistor and the current through it reach their maximum and zero values at the same instants. Hence they are in phase. Options A and B describe the 90° lead/lag that occurs in inductive or capacitive circuits, not resistive ones. Option D is incorrect because a 180° lag would imply opposite polarity, which does not happen in a simple resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098-LU-01482",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure inductor circuit",
+      "question": "A sinusoidal current i = I₀ sin ωt flows through a pure inductance L. What is the instantaneous voltage across the inductor?",
+      "options": {
+        "A": "v = L I₀ ω cos ωt (voltage leads current by 90°)",
+        "B": "v = L I₀ ω sin ωt (voltage in phase with current)",
+        "C": "v = –L I₀ ω cos ωt (voltage lags current by 90°)",
+        "D": "v = L I₀ ω sin(ωt + 90°) (same as option A)"
+      },
+      "correct_option": "A",
+      "answer": "v = L I₀ ω cos ωt (voltage leads current by 90°)",
+      "explanation": "For a pure inductor, v = L di/dt. Differentiating i = I₀ sin ωt gives di/dt = I₀ ω cos ωt, so v = L I₀ ω cos ωt. Cosine leads sine by 90°, meaning the voltage leads the current. Option B would be true for a resistor, not an inductor. Option C has the wrong sign, implying the voltage lags. Option D repeats the correct expression but is worded redundantly; the standard form is option A.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099-LU-01482",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Analyse pure capacitor circuit",
+      "question": "Consider three separate AC circuits each containing only one element: a resistor R, an inductor L, and a capacitor C, all driven by the same emf ε = ε₀ sin ωt. Which option correctly matches each element with the phase relationship between the voltage across it and the current through it?",
+      "options": {
+        "A": "R – voltage leads current by 90°, L – voltage in phase with current, C – voltage lags current by 90°.",
+        "B": "R – voltage in phase with current, L – voltage leads current by 90°, C – voltage lags current by 90°.",
+        "C": "R – voltage lags current by 90°, L – voltage in phase with current, C – voltage leads current by 90°.",
+        "D": "R – voltage in phase with current, L – voltage lags current by 90°, C – voltage leads current by 90°."
+      },
+      "correct_option": "B",
+      "answer": "R – voltage in phase with current, L – voltage leads current by 90°, C – voltage lags current by 90°.",
+      "explanation": "In a pure resistor, V and I are in phase (option B). In a pure inductor, V leads I by 90° (v = L di/dt). In a pure capacitor, V lags I by 90° (i = C dv/dt). Options A, C, and D mix up these relationships: A incorrectly assigns a lead to the resistor and in‑phase to the inductor; C puts a lag on the resistor and a lead on the capacitor; D states the capacitor voltage leads the current, which is opposite to the true behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100-LU-01482",
+      "learning_unit_id": "LU-01482",
+      "learning_point": "Understand phase differences",
+      "question": "In a series R‑L‑C circuit with R = 10 Ω, L = 0.2 H, C = 50 µF driven by ε = ε₀ sin ωt, the angular frequency is ω = 500 rad s⁻¹. What is the phase angle φ (in degrees) by which the total voltage leads the current?",
+      "options": {
+        "A": "30°",
+        "B": "45°",
+        "C": "≈ 80.5° (voltage leads current)",
+        "D": "90°"
+      },
+      "correct_option": "C",
+      "answer": "≈ 80.5° (voltage leads current)",
+      "explanation": "First compute reactances: X_L = ωL = 500 × 0.2 = 100 Ω, X_C = 1/(ωC) = 1/(500 × 50 × 10⁻⁶) = 40 Ω. Net reactance X = X_L – X_C = 60 Ω (inductive). Phase angle φ = tan⁻¹(X/R) = tan⁻¹(60/10) = tan⁻¹ 6 ≈ 80.5°. Because X is positive (inductive), the total voltage leads the current. Options A and B are too small, D would correspond to a purely inductive circuit with no resistance, which is not the case here.",
+      "difficulty": "hard"
+    }
+  ]
+}

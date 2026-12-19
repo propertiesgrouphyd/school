@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "In a series LCR circuit, the resistance R = 10 Ω, inductance L = 0.2 H, capacitance C = 50 µF, and the angular frequency ω = 500 rad s⁻¹. What is the magnitude of the total impedance Z of the circuit?",
+      "options": {
+        "A": "60.8 Ω",
+        "B": "100 Ω",
+        "C": "50 Ω",
+        "D": "10 Ω"
+      },
+      "correct_option": "A",
+      "answer": "60.8 Ω",
+      "explanation": "First find the inductive reactance X_L = ωL = 500×0.2 = 100 Ω and the capacitive reactance X_C = 1/(ωC) = 1/(500×50×10⁻⁶) = 40 Ω. The net reactance is X = X_L‑X_C = 60 Ω. Impedance magnitude Z = √(R²+X²) = √(10²+60²)=√(100+3600)=√3700≈60.8 Ω. Options B, C and D arise from common mistakes: adding reactances, ignoring R, or taking only R. Hence A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "For the same circuit as in the previous problem (R = 10 Ω, L = 0.2 H, C = 50 µF, ω = 500 rad s⁻¹), what is the phase angle φ between the applied voltage and the current?",
+      "options": {
+        "A": "80.5° lag",
+        "B": "9.5° lag",
+        "C": "80.5° lead",
+        "D": "0°"
+      },
+      "correct_option": "A",
+      "answer": "80.5° lag",
+      "explanation": "The phase angle φ is given by tan φ = (X_L‑X_C)/R = 60/10 = 6. Hence φ = arctan 6 ≈ 80.5°. Because X_L > X_C, the circuit is inductive, so the current lags the voltage, giving a lagging angle. Option B uses a wrong arctan value, C reverses lag/lead, and D would correspond to resonance where X_L = X_C. Therefore A is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "Which of the following statements correctly compares the behavior of a series LCR circuit at resonance with that of a parallel LCR circuit at resonance?",
+      "options": {
+        "A": "In a series circuit the current is maximum and the voltage across each element equals the source voltage, whereas in a parallel circuit the voltage is maximum and the source current is minimum.",
+        "B": "In a series circuit the voltage across each element is maximum while the source current is minimum, whereas in a parallel circuit the source current is maximum and the voltage across each element equals the source voltage.",
+        "C": "Both series and parallel circuits have maximum source current at resonance.",
+        "D": "Neither series nor parallel circuits exhibit a sharp change in impedance at resonance."
+      },
+      "correct_option": "A",
+      "answer": "In a series circuit the current is maximum and the voltage across each element equals the source voltage, whereas in a parallel circuit the voltage is maximum and the source current is minimum.",
+      "explanation": "At series resonance the net reactance is zero, so the circuit behaves like a pure resistor and the current I = V/R is at its largest; each element sees the full source voltage. In a parallel resonant circuit the admittances cancel, the total impedance is very high, so the source voltage appears across the whole network while the total current drawn from the source is minimal. Options B, C and D describe incorrect behaviours, making A the correct comparison.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.5 H and C = 20 µF. What is the resonant frequency f₀ (in Hz) of the circuit?",
+      "options": {
+        "A": "50.3 Hz",
+        "B": "22.5 Hz",
+        "C": "100.0 Hz",
+        "D": "5.0 Hz"
+      },
+      "correct_option": "A",
+      "answer": "50.3 Hz",
+      "explanation": "Resonant angular frequency ω₀ = 1/√(LC) = 1/√(0.5×20×10⁻⁶) = 1/√(10×10⁻⁶)=1/0.0031623≈316.2 rad s⁻¹. Converting to hertz: f₀ = ω₀/(2π) ≈ 316.2/(2π) ≈ 50.3 Hz. Option B results from using a wrong factor of 2π, C and D are far off. Hence A is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "The quality factor Q of a series LCR circuit at resonance is defined as:",
+      "options": {
+        "A": "Q = ω₀ L / R",
+        "B": "Q = R / (ω₀ L)",
+        "C": "Q = 1 / (ω₀ C R)",
+        "D": "Q = ω₀ C / R"
+      },
+      "correct_option": "A",
+      "answer": "Q = ω₀ L / R",
+      "explanation": "For a series resonant circuit, Q = (reactive impedance at resonance)/(resistance) = ω₀ L / R. This expresses how sharp the resonance is. Option B is the reciprocal, C and D are unrelated expressions. Therefore A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "In an AC circuit, the term 'reactance' refers to:",
+      "options": {
+        "A": "The opposition offered by inductors and capacitors to the change of current, measured in ohms",
+        "B": "The total opposition to current flow including resistance",
+        "C": "The resistance of a conductor at high frequencies",
+        "D": "The power dissipated in a resistor"
+      },
+      "correct_option": "A",
+      "answer": "The opposition offered by inductors and capacitors to the change of current, measured in ohms",
+      "explanation": "Reactance X_L = ωL for inductors and X_C = 1/(ωC) for capacitors; both are frequency‑dependent oppositions measured in ohms. It does not include resistive loss (that's resistance). Options B, C, D describe other concepts, so A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Impedance differs from resistance in that impedance:",
+      "options": {
+        "A": "Is a complex quantity having both magnitude and phase, while resistance is purely real",
+        "B": "Is measured only for capacitors, while resistance is measured only for resistors",
+        "C": "Is independent of frequency, while resistance varies with frequency",
+        "D": "Is always larger than resistance in any circuit"
+      },
+      "correct_option": "A",
+      "answer": "Is a complex quantity having both magnitude and phase, while resistance is purely real",
+      "explanation": "Impedance Z = R + jX combines resistance (real part) and reactance (imaginary part), giving both magnitude and phase angle. Resistance is the real part only. Options B, C, D are incorrect statements. Hence A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 5 Ω, L = 0.1 H, C = 100 µF, and is driven at angular frequency ω = 100 rad s⁻¹. What is the magnitude of its impedance?",
+      "options": {
+        "A": "90.1 Ω",
+        "B": "5 Ω",
+        "C": "10 Ω",
+        "D": "100 Ω"
+      },
+      "correct_option": "A",
+      "answer": "90.1 Ω",
+      "explanation": "Compute X_L = ωL = 100×0.1 = 10 Ω. Compute X_C = 1/(ωC) = 1/(100×100×10⁻⁶) = 1/0.01 = 100 Ω. Net reactance X = X_L‑X_C = -90 Ω (capacitive). Impedance magnitude Z = √(R²+X²) = √(5²+(-90)²)=√(25+8100)=√8125≈90.1 Ω. Options B, C, D arise from ignoring reactance or taking absolute values incorrectly. Therefore A is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0028",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-344-9",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Which of the following statements correctly compares the impedance (Z) of a series LCR circuit with its resistance (R) and reactance (X)?",
+      "options": {
+        "A": "Impedance is the vector sum of resistance and reactance, given by Z = √(R² + X²).",
+        "B": "Impedance equals the algebraic sum of resistance and reactance, Z = R + X.",
+        "C": "Impedance is only due to inductive reactance, Z = X_L.",
+        "D": "Impedance is independent of the frequency of the applied AC source."
+      },
+      "correct_option": "A",
+      "answer": "Impedance is the vector sum of resistance and reactance, given by Z = √(R² + X²).",
+      "explanation": "In a series LCR circuit the total opposition to alternating current, called impedance, combines resistance (R) and net reactance (X = X_L - X_C) as a right‑angled vector. Hence Z = √(R² + X²). Option B is wrong because resistance and reactance are perpendicular, not additive. Option C ignores capacitive reactance and resistance. Option D is false because reactance depends on frequency, making Z frequency‑dependent.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-344-10",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 10 Ω, L = 0.2 H, C = 50 µF and is connected to a 50 Hz AC source. What is the magnitude of its impedance?",
+      "options": {
+        "A": "10.0 Ω",
+        "B": "20.0 Ω",
+        "C": "30.0 Ω",
+        "D": "40.0 Ω"
+      },
+      "correct_option": "A",
+      "answer": "10.0 Ω",
+      "explanation": "First compute reactances: X_L = 2πfL = 2π·50·0.2 = 20π ≈ 62.83 Ω; X_C = 1/(2πfC) = 1/(2π·50·50×10⁻⁶) ≈ 63.66 Ω. Net reactance X = X_L – X_C ≈ -0.83 Ω. Impedance Z = √[R² + X²] = √[10² + (‑0.83)²] ≈ √100.69 ≈ 10.0 Ω. Hence option A is correct. The other options are far from the calculated value.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-344-11",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, R = 5 Ω, X_L = 15 Ω and X_C = 5 Ω. What is the phase angle (φ) between the source voltage and the current?",
+      "options": {
+        "A": "63.4°",
+        "B": "45°",
+        "C": "30°",
+        "D": "0°"
+      },
+      "correct_option": "A",
+      "answer": "63.4°",
+      "explanation": "Net reactance X = X_L – X_C = 15 – 5 = 10 Ω. The phase angle is given by tan φ = X / R = 10 / 5 = 2, so φ = arctan 2 ≈ 63.4°. Therefore option A is correct. Options B, C, and D correspond to different tan φ values and do not match the given circuit parameters.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-344-12",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "Which statement best describes resonance in a series LCR circuit?",
+      "options": {
+        "A": "At resonance, inductive reactance equals capacitive reactance, making the net reactance zero and the current maximum.",
+        "B": "At resonance, the resistance of the circuit becomes zero.",
+        "C": "At resonance, the impedance of the circuit is maximum.",
+        "D": "At resonance, the voltage across each circuit element is zero."
+      },
+      "correct_option": "A",
+      "answer": "At resonance, inductive reactance equals capacitive reactance, making the net reactance zero and the current maximum.",
+      "explanation": "Resonance occurs when X_L = X_C, so the total reactance X = X_L – X_C = 0. The impedance reduces to Z = R, the smallest possible value, giving maximum current for a given voltage. Option B is false because resistance remains unchanged. Option C is opposite; impedance is minimum at resonance. Option D is incorrect; voltages across L and C can be large even though they cancel each other.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-344-13",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.5 H and C = 2 µF. What is its resonant frequency (in Hz)?",
+      "options": {
+        "A": "159 Hz",
+        "B": "80 Hz",
+        "C": "200 Hz",
+        "D": "400 Hz"
+      },
+      "correct_option": "A",
+      "answer": "159 Hz",
+      "explanation": "Resonant frequency f₀ = 1 / (2π√(LC)). Here LC = 0.5 × 2×10⁻⁶ = 1×10⁻⁶. √(LC) = 0.001. Hence f₀ = 1 / (2π·0.001) ≈ 1 / 0.006283 = 159.2 Hz, which rounds to 159 Hz. The other options correspond to different L‑C combinations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-344-14",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "Which of the following statements correctly describes a circuit that has a high quality factor (Q) at resonance?",
+      "options": {
+        "A": "It exhibits a narrow bandwidth and a large voltage across L and C compared to the source voltage.",
+        "B": "It exhibits a wide bandwidth and a low voltage across L and C.",
+        "C": "It dissipates maximum power at resonance.",
+        "D": "Its impedance remains purely resistive at all frequencies."
+      },
+      "correct_option": "A",
+      "answer": "It exhibits a narrow bandwidth and a large voltage across L and C compared to the source voltage.",
+      "explanation": "A high Q indicates low energy loss per cycle, giving a sharp (narrow) resonance peak and allowing the reactive components to develop voltages much larger than the applied voltage. Option B describes a low‑Q circuit. Option C is unrelated to Q; power dissipation depends on resistance. Option D is false because impedance varies with frequency, being purely resistive only at the resonant frequency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-344-15",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "The inductive reactance (X_L) of a coil in an AC circuit is given by:",
+      "options": {
+        "A": "X_L = 2πfL",
+        "B": "X_L = 1 / (2πfL)",
+        "C": "X_L = R",
+        "D": "X_L = √(R² + X²)"
+      },
+      "correct_option": "A",
+      "answer": "X_L = 2πfL",
+      "explanation": "Inductive reactance quantifies the opposition offered by an inductor to a changing current and is directly proportional to frequency (f) and inductance (L): X_L = 2πfL. Option B is the formula for capacitive reactance. Option C is resistance, not reactance. Option D is the expression for impedance, not reactance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-344-16",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "A series circuit consists of a resistor of 10 Ω, an inductor of 0.1 H, and a capacitor of 100 µF connected to a 60 Hz AC source. What is the magnitude of the total impedance of the circuit?",
+      "options": {
+        "A": "15 Ω",
+        "B": "20 Ω",
+        "C": "25 Ω",
+        "D": "30 Ω"
+      },
+      "correct_option": "A",
+      "answer": "15 Ω",
+      "explanation": "First compute reactances: X_L = 2π·60·0.1 = 12π ≈ 37.70 Ω; X_C = 1/(2π·60·100×10⁻⁶) ≈ 26.53 Ω. Net reactance X = X_L – X_C ≈ 11.17 Ω. Impedance Z = √(R² + X²) = √(10² + 11.17²) ≈ √224.9 ≈ 15.0 Ω. Hence option A is correct. The other options are higher than the calculated magnitude.",
+      "difficulty": "medium"
+    }
+  ]
+}
