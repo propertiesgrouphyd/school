@@ -1,0 +1,78 @@
+{
+  "day": 343,
+  "batch_id": "DAY-343-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01477",
+      "learning_point": "State Faraday's laws",
+      "question": "Which of the following statements about Faraday's law of electromagnetic induction is NOT correct?",
+      "options": {
+        "A": "The induced emf is directly proportional to the rate of change of magnetic flux linking the circuit.",
+        "B": "The direction of the induced current is such that its magnetic field opposes the change in flux (Lenz's law).",
+        "C": "A stationary (time‑invariant) magnetic field can induce an emf in a closed conducting loop.",
+        "D": "The magnitude of the induced emf equals the negative time derivative of the magnetic flux through the loop."
+      },
+      "correct_option": "C",
+      "answer": "A stationary (time‑invariant) magnetic field can induce an emf in a closed conducting loop.",
+      "explanation": "Faraday's law states that only a *changing* magnetic flux produces an emf. A magnetic field that is constant in time cannot induce an emf, so option C is the misconception. Options A, B, and D correctly describe the proportionality, Lenz's law, and the mathematical form of Faraday's law.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01477",
+      "learning_point": "Calculate induced emf",
+      "question": "A coil of 200 turns rotates with a uniform angular speed of 300 rad s⁻¹ in a uniform magnetic field of 0.5 T. Each turn has an area of 0.01 m². What is the maximum magnitude of the induced emf in the coil?",
+      "options": {
+        "A": "150 V",
+        "B": "300 V",
+        "C": "600 V",
+        "D": "75 V"
+      },
+      "correct_option": "B",
+      "answer": "300 V",
+      "explanation": "For a rotating coil, the maximum emf is given by ε_max = N B A ω. Substituting the values: N = 200, B = 0.5 T, A = 0.01 m², ω = 300 rad s⁻¹, we get ε_max = 200 × 0.5 × 0.01 × 300 = 300 V. Hence option B is correct; the other options are results of incorrect arithmetic or missing factors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01477",
+      "learning_point": "Understand rate of change of flux",
+      "question": "Consider two situations at time t = 2 s:\n\n(i) A uniform magnetic field increases linearly as B = 0.2 t T while the loop area remains constant at 0.05 m².\n(ii) The magnetic field is constant at 0.1 T, but the loop area decreases exponentially as A = 0.05 e⁻ᵗ m².\n\nWhich situation produces the larger magnitude of induced emf?",
+      "options": {
+        "A": "Situation (i) produces the larger emf.",
+        "B": "Situation (ii) produces the larger emf.",
+        "C": "Both situations produce the same emf magnitude.",
+        "D": "Neither situation produces any emf."
+      },
+      "correct_option": "A",
+      "answer": "Situation (i) produces the larger emf.",
+      "explanation": "Induced emf magnitude is |dΦ/dt| where Φ = B·A.\n\nFor (i): Φ = (0.2 t)(0.05) = 0.01 t Wb, so dΦ/dt = 0.01 Wb s⁻¹ (constant).\nFor (ii): Φ = 0.1·0.05 e⁻ᵗ = 0.005 e⁻ᵗ Wb, so dΦ/dt = -0.005 e⁻ᵗ Wb s⁻¹. At t = 2 s, |dΦ/dt| = 0.005 e⁻² ≈ 6.8 × 10⁻⁴ Wb s⁻¹, which is far smaller than 0.01 Wb s⁻¹ from (i). Therefore situation (i) yields the larger emf. Options B, C, and D are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01477",
+      "learning_point": "Solve induction problems",
+      "question": "A rectangular conducting loop of width 0.1 m and length 0.2 m moves with a constant speed of 5 m s⁻¹ out of a region where a uniform magnetic field of 0.3 T (directed into the page) exists. The plane of the loop remains parallel to the boundary of the field region. What is the magnitude of the induced emf at the instant when exactly half of the loop is still inside the magnetic field?",
+      "options": {
+        "A": "0.015 V",
+        "B": "0.15 V",
+        "C": "1.5 V",
+        "D": "15 V"
+      },
+      "correct_option": "B",
+      "answer": "0.15 V",
+      "explanation": "When the loop is partially exiting, only the side of length equal to the width (0.1 m) cuts the magnetic field lines. The induced emf is given by ε = B l v, where l is the length of the moving side perpendicular to the motion. Substituting B = 0.3 T, l = 0.1 m, v = 5 m s⁻¹ gives ε = 0.3 × 0.1 × 5 = 0.15 V. Option B matches this result; the other options arise from misplaced decimal placement or incorrect use of the loop dimensions.",
+      "difficulty": "hard"
+    }
+  ]
+}
