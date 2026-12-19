@@ -1,0 +1,78 @@
+{
+  "day": 343,
+  "batch_id": "DAY-343-BATCH-0078",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01480",
+      "learning_point": "Define self-inductance",
+      "question": "Which of the following statements correctly defines self‑inductance of a coil?",
+      "options": {
+        "A": "It is the ratio of the induced emf to the rate of change of magnetic flux linking the coil.",
+        "B": "It is the ratio of the induced emf to the rate of change of current in the same circuit.",
+        "C": "It is the same as the electrical resistance of the coil.",
+        "D": "It depends only on the material of the wire and not on the coil’s shape."
+      },
+      "correct_option": "B",
+      "answer": "It is the ratio of the induced emf to the rate of change of current in the same circuit.",
+      "explanation": "Self‑inductance L is defined by the relation \\(\\varepsilon = -L\\,\\frac{dI}{dt}\\). Rearranging gives \\(L = \\frac{\\varepsilon}{dI/dt}\\), i.e., the ratio of the induced emf to the rate of change of current in that same coil. Option B states this correctly. Option A confuses flux linkage with current, Option C confuses inductance with resistance, and Option D ignores the dependence on geometry (turns, area, length).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01480",
+      "learning_point": "Define mutual inductance",
+      "question": "If a current \\(I_1\\) in coil 1 produces a magnetic flux \\(\\Phi_{12}\\) that links coil 2, how is the mutual inductance \\(M\\) between the two coils defined?",
+      "options": {
+        "A": "\\(M = \\frac{\\Phi_{12}}{I_2}\\)",
+        "B": "\\(M = \\frac{\\Phi_{12}}{I_1}\\)",
+        "C": "\\(M = \\Phi_{12}\\times I_1\\)",
+        "D": "\\(M = \\frac{\\Phi_{12}}{dI_1/dt}\\)"
+      },
+      "correct_option": "B",
+      "answer": "\\(M = \\frac{\\Phi_{12}}{I_1}\\)",
+      "explanation": "Mutual inductance relates the flux linking the second coil to the current producing it in the first coil: \\(\\Phi_{12}=M I_1\\). Hence \\(M = \\Phi_{12}/I_1\\). Option B expresses this definition. Option A uses the wrong current, Option C multiplies instead of dividing, and Option D introduces a time derivative that is not part of the definition.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01480",
+      "learning_point": "Calculate induced emf",
+      "question": "A solenoid A has inductance \\(L_A=4\\,\\text{H}\\) and its current is increased uniformly from 0 to 5 A in 2 s. Solenoid B has inductance \\(L_B=2\\,\\text{H}\\) and its current is increased uniformly from 0 to 5 A in 1 s. Which solenoid experiences the larger magnitude of induced emf?",
+      "options": {
+        "A": "Solenoid A",
+        "B": "Solenoid B",
+        "C": "Both experience the same magnitude",
+        "D": "It cannot be determined without knowing the coil geometry"
+      },
+      "correct_option": "C",
+      "answer": "Both experience the same magnitude",
+      "explanation": "Induced emf magnitude is \\(|\\varepsilon| = L\\,|dI/dt|\\). For A: \\(dI/dt = 5/2 = 2.5\\,\\text{A/s}\\), so \\(|\\varepsilon_A| = 4\\times2.5 = 10\\,\\text{V}\\). For B: \\(dI/dt = 5/1 = 5\\,\\text{A/s}\\), so \\(|\\varepsilon_B| = 2\\times5 = 10\\,\\text{V}\\). Both give 10 V, so the magnitudes are equal. Options A and B are therefore incorrect, and D is unnecessary because the calculation uses only L and dI/dt.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01480",
+      "learning_point": "Understand energy stored in inductor",
+      "question": "An inductor of inductance \\(L=0.5\\,\\text{H}\\) stores \\(2\\,\\text{J}\\) of magnetic energy. What is the current flowing through the inductor?",
+      "options": {
+        "A": "2 A",
+        "B": "(2\\sqrt{2}\\) A",
+        "C": "4 A",
+        "D": "\\(\\sqrt{2}\\) A"
+      },
+      "correct_option": "B",
+      "answer": "(2\\sqrt{2}\\) A",
+      "explanation": "Energy stored in an inductor is \\(U = \\frac{1}{2} L I^2\\). Solving for \\(I\\): \\(I = \\sqrt{\\frac{2U}{L}} = \\sqrt{\\frac{2\\times2}{0.5}} = \\sqrt{8} = 2\\sqrt{2}\\,\\text{A}\\). Option B matches this value. Options A, C, and D give incorrect magnitudes because they do not satisfy the energy formula.",
+      "difficulty": "hard"
+    }
+  ]
+}
