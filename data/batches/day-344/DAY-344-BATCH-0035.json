@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Which of the following statements correctly defines the impedance (Z) of a series LCR circuit?",
+      "options": {
+        "A": "The product of resistance, inductive reactance, and capacitive reactance.",
+        "B": "The vector sum of resistance and net reactance, representing total opposition to alternating current.",
+        "C": "Only the resistance offered by the circuit.",
+        "D": "The difference between inductive and capacitive reactances."
+      },
+      "correct_option": "B",
+      "answer": "The vector sum of resistance and net reactance, representing total opposition to alternating current.",
+      "explanation": "Impedance Z is a complex quantity given by Z = R + j(XL - XC), i.e., the vector (or phasor) sum of the resistance R and the net reactance (inductive minus capacitive). It quantifies the total opposition to AC flow. Option B states this correctly; the other options describe unrelated or incorrect concepts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 10 Ω, L = 0.20 H, C = 50 µF and is driven by a source of frequency 50 Hz. What is the magnitude of the impedance Z of the circuit?",
+      "options": {
+        "A": "10.03 Ω",
+        "B": "62.8 Ω",
+        "C": "63.7 Ω",
+        "D": "10.8 Ω"
+      },
+      "correct_option": "A",
+      "answer": "10.03 Ω",
+      "explanation": "First compute reactances: XL = 2πfL = 2π×50×0.20 ≈ 62.83 Ω, XC = 1/(2πfC) = 1/(2π×50×50×10⁻⁶) ≈ 63.66 Ω. Net reactance X = XL – XC ≈ –0.83 Ω (capacitive). Impedance magnitude Z = √[R² + X²] = √[10² + (‑0.83)²] ≈ √100.69 ≈ 10.03 Ω. Option A matches this value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit the phase angle φ between the applied voltage and the current is given by which of the following expressions?",
+      "options": {
+        "A": "φ = arctan\\( R / (X_L - X_C) \\)",
+        "B": "φ = arctan\\( (X_L - X_C) / R \\)",
+        "C": "φ = arctan\\( R \\times (X_L - X_C) \\)",
+        "D": "φ = arctan\\( 1 / [R (X_L - X_C)] \\)"
+      },
+      "correct_option": "B",
+      "answer": "φ = arctan\\( (X_L - X_C) / R \\)",
+      "explanation": "The phase angle is determined by the ratio of net reactance to resistance: φ = tan⁻¹[(X_L – X_C)/R]. Option B states this correctly. Option A reverses the ratio, leading to an incorrect angle; options C and D are mathematically unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "A series LCR circuit exhibits resonance when:",
+      "options": {
+        "A": "The inductive reactance equals the capacitive reactance (X_L = X_C).",
+        "B": "The resistance of the circuit becomes zero.",
+        "C": "The sum of inductive and capacitive reactances is zero (X_L + X_C = 0).",
+        "D": "The driving frequency is zero."
+      },
+      "correct_option": "A",
+      "answer": "The inductive reactance equals the capacitive reactance (X_L = X_C).",
+      "explanation": "Resonance in a series LCR circuit occurs when the inductive reactance cancels the capacitive reactance, i.e., X_L = X_C, making the net reactance zero and the current maximum. Option A captures this condition. Options B, C, and D describe unrelated or impossible scenarios.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "Circuit A has L = 0.5 H and C = 20 µF. Circuit B has L = 0.2 H and C = 40 µF. Both circuits have the same resistance. Which circuit has the higher resonant frequency?",
+      "options": {
+        "A": "Circuit A",
+        "B": "Circuit B",
+        "C": "Both have the same resonant frequency",
+        "D": "Neither circuit resonates"
+      },
+      "correct_option": "B",
+      "answer": "Circuit B",
+      "explanation": "Resonant frequency f₀ = 1/(2π√(LC)). For Circuit A, LC = 0.5×20×10⁻⁶ = 10×10⁻⁶, √(LC)=3.162×10⁻³, f₀≈50.3 Hz. For Circuit B, LC = 0.2×40×10⁻⁶ = 8×10⁻⁶, √(LC)=2.828×10⁻³, f₀≈56.3 Hz. Since f₀ is inversely proportional to √(LC), the smaller LC product (Circuit B) gives a higher resonant frequency. Hence option B is correct.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "The quality factor (Q) of a series LCR circuit is a measure of the sharpness of resonance. Which of the following statements about a circuit with a high Q is correct?",
+      "options": {
+        "A": "It shows a sharp resonance peak with a narrow bandwidth.",
+        "B": "It shows a broad resonance peak with a wide bandwidth.",
+        "C": "The current at resonance is very low.",
+        "D": "The resonant frequency does not depend on L and C."
+      },
+      "correct_option": "A",
+      "answer": "It shows a sharp resonance peak with a narrow bandwidth.",
+      "explanation": "A high quality factor Q = (1/R)√(L/C) indicates low energy loss per cycle, resulting in a pronounced, narrow resonance peak and a small bandwidth. Option A correctly describes this. Options B, C, and D contradict the definition of Q.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "What is reactance in the context of an AC circuit?",
+      "options": {
+        "A": "The opposition to direct current flow.",
+        "B": "The opposition to alternating current due to inductors and capacitors.",
+        "C": "The same as resistance.",
+        "D": "The product of voltage and current."
+      },
+      "correct_option": "B",
+      "answer": "The opposition to alternating current due to inductors and capacitors.",
+      "explanation": "Reactance (X) quantifies the opposition offered by inductors (XL = 2πfL) and capacitors (XC = 1/(2πfC)) to the flow of alternating current. It is frequency‑dependent and distinct from resistance. Option B states this definition; the other options are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Impedance in a series LCR circuit is best described as:",
+      "options": {
+        "A": "A scalar quantity equal to the resistance only.",
+        "B": "A vector quantity that combines resistance and reactance.",
+        "C": "The simple sum of inductance and capacitance values.",
+        "D": "A frequency‑independent quantity."
+      },
+      "correct_option": "B",
+      "answer": "A vector quantity that combines resistance and reactance.",
+      "explanation": "Impedance Z = R + j(XL – XC) is a complex (vector) quantity representing both the resistive (real) and reactive (imaginary) parts of opposition to AC. Hence option B is correct. Options A, C, and D misrepresent the nature of impedance.",
+      "difficulty": "easy"
+    }
+  ]
+}

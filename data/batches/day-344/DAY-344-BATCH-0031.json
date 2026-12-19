@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "In a series LCR circuit, resonance is best described as:",
+      "options": {
+        "A": "The frequency at which the inductive reactance equals the capacitive reactance, making the total impedance minimum.",
+        "B": "The condition where the resistance becomes zero.",
+        "C": "The point where the circuit draws no current.",
+        "D": "The frequency at which the voltage across the inductor is maximum."
+      },
+      "correct_option": "A",
+      "answer": "The frequency at which the inductive reactance equals the capacitive reactance, making the total impedance minimum.",
+      "explanation": "Resonance in a series LCR circuit occurs when XL = XC. At this condition the reactive parts cancel, the impedance reduces to R (its minimum) and the current is maximum. The other options describe unrelated or incorrect situations.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.2 H and C = 50 µF. What is its resonant frequency (in Hz)?",
+      "options": {
+        "A": "50 Hz",
+        "B": "100 Hz",
+        "C": "200 Hz",
+        "D": "500 Hz"
+      },
+      "correct_option": "A",
+      "answer": "50 Hz",
+      "explanation": "Resonant frequency f₀ = 1/(2π√LC). Substituting L = 0.2 H and C = 50×10⁻⁶ F gives f₀ ≈ 1/(2π√(0.2×50×10⁻⁶)) ≈ 50 Hz. The other options are off by factors of 2, 4, or 10.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "Which of the following statements correctly describes the quality factor (Q) of resonance in a series LCR circuit?",
+      "options": {
+        "A": "Q = (1/R)·√(L/C) and a higher Q indicates a sharper resonance peak.",
+        "B": "Q = R·√(L/C) and a higher Q indicates a broader resonance peak.",
+        "C": "Q = L/C and does not depend on resistance.",
+        "D": "Q is the frequency at which the circuit resonates."
+      },
+      "correct_option": "A",
+      "answer": "Q = (1/R)·√(L/C) and a higher Q indicates a sharper resonance peak.",
+      "explanation": "For a series LCR circuit, Q = (1/R)·√(L/C). A larger Q means the circuit stores more energy relative to the energy dissipated per cycle, giving a narrow (sharp) resonance curve. Options B, C, and D misuse the formula or confuse Q with frequency.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "An inductor of 0.5 H is connected to an AC source of frequency 60 Hz. What is the inductive reactance (X_L) of the inductor?",
+      "options": {
+        "A": "188 Ω",
+        "B": "30 Ω",
+        "C": "60 Ω",
+        "D": "376 Ω"
+      },
+      "correct_option": "A",
+      "answer": "188 Ω",
+      "explanation": "Inductive reactance X_L = 2πfL. Substituting f = 60 Hz and L = 0.5 H gives X_L = 2π×60×0.5 ≈ 188 Ω. The other values correspond to incorrect arithmetic or missing the 2π factor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Which statement about impedance in a series LCR circuit is correct?",
+      "options": {
+        "A": "Impedance is a scalar quantity equal to the resistance only.",
+        "B": "Impedance combines resistance and reactance as a complex quantity, Z = R + j(X_L - X_C).",
+        "C": "Impedance is the same as reactance.",
+        "D": "Impedance has units of farads."
+      },
+      "correct_option": "B",
+      "answer": "Impedance combines resistance and reactance as a complex quantity, Z = R + j(X_L - X_C).",
+      "explanation": "Impedance Z is a complex quantity representing both resistance (real part) and net reactance (imaginary part). It is measured in ohms, not farads. Options A, C, and D reflect common misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "For a series LCR circuit with R = 10 Ω, L = 0.1 H, C = 100 µF, driven at 50 Hz, what is the magnitude of the total impedance?",
+      "options": {
+        "A": "10 Ω",
+        "B": "10.01 Ω",
+        "C": "20 Ω",
+        "D": "30 Ω"
+      },
+      "correct_option": "B",
+      "answer": "10.01 Ω",
+      "explanation": "First compute ω = 2π·50 = 314.16 rad/s. X_L = ωL = 31.42 Ω, X_C = 1/(ωC) = 31.83 Ω, net reactance X = X_L - X_C ≈ -0.41 Ω. Impedance magnitude Z = √(R² + X²) ≈ √(10² + 0.41²) ≈ 10.01 Ω. Option A ignores the small reactance, while C and D are far off.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "A series LCR circuit has R = 20 Ω, L = 0.5 H, C = 20 µF. At its resonant frequency f₀ the phase angle φ between source voltage and current is 0°. At a frequency 2f₀, which statement about φ is correct?",
+      "options": {
+        "A": "φ at 2f₀ is greater than 0°, indicating the circuit is inductive.",
+        "B": "φ at 2f₀ is less than 0°, indicating the circuit is capacitive.",
+        "C": "φ at 2f₀ remains 0°, unchanged from resonance.",
+        "D": "φ at 2f₀ equals 90°, indicating pure inductance."
+      },
+      "correct_option": "A",
+      "answer": "φ at 2f₀ is greater than 0°, indicating the circuit is inductive.",
+      "explanation": "At resonance XL = XC, so φ = 0°. Doubling the frequency doubles XL (∝ f) and halves XC (∝ 1/f), making XL > XC. Net reactance becomes positive, giving a positive phase angle (current lags voltage). Hence φ > 0°, i.e., inductive. Options B, C, D describe incorrect behavior.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "In a series LCR circuit, decreasing the resistance R while keeping L and C constant results in which of the following effects on resonance?",
+      "options": {
+        "A": "The resonant frequency increases.",
+        "B": "The bandwidth of the resonance curve decreases, making the resonance sharper.",
+        "C": "The circuit no longer exhibits resonance.",
+        "D": "The maximum current at resonance decreases."
+      },
+      "correct_option": "B",
+      "answer": "The bandwidth of the resonance curve decreases, making the resonance sharper.",
+      "explanation": "Resonant frequency f₀ = 1/(2π√LC) is independent of R. Reducing R lowers the damping, which narrows the bandwidth (Δf = R/(2πL)) and raises the quality factor Q = (1/R)·√(L/C). Hence resonance becomes sharper. Options A and D are false because f₀ is unchanged and current at resonance actually increases. Option C is incorrect; resonance persists.",
+      "difficulty": "hard"
+    }
+  ]
+}

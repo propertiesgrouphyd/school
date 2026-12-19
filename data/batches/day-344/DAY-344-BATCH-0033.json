@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0033",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "Two series LCR circuits have the same inductance L and capacitance C but different resistances R1 and R2, where R1 < R2. Which statement correctly compares their quality factors (Q) at resonance?",
+      "options": {
+        "A": "The circuit with resistance R1 has a higher quality factor than the circuit with resistance R2.",
+        "B": "Both circuits have the same quality factor because Q depends only on L and C.",
+        "C": "The circuit with resistance R2 has a higher quality factor than the circuit with resistance R1.",
+        "D": "The quality factor is independent of resistance in a series LCR circuit."
+      },
+      "correct_option": "A",
+      "answer": "The circuit with resistance R1 has a higher quality factor than the circuit with resistance R2.",
+      "explanation": "For a series LCR circuit at resonance, Q = (1/R)√(L/C). Since √(L/C) is the same for both circuits, Q is inversely proportional to R. Therefore the smaller resistance (R1) gives a larger Q. Options B, C, and D are incorrect because they ignore the R dependence.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "In a series LCR circuit driven by an angular frequency ω, the inductive reactance X_L is given by:",
+      "options": {
+        "A": "X_L = ωL",
+        "B": "X_L = 1/(ωL)",
+        "C": "X_L = ωC",
+        "D": "X_L = 1/(ωC)"
+      },
+      "correct_option": "A",
+      "answer": "X_L = ωL",
+      "explanation": "Inductive reactance quantifies the opposition of an inductor to AC and is directly proportional to both the angular frequency ω and the inductance L: X_L = ωL. Option B is the formula for capacitive reactance's denominator, C is the expression for capacitive reactance, and D is the correct formula for capacitive reactance (X_C = 1/ωC).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "The impedance Z of a series LCR circuit is best described as:",
+      "options": {
+        "A": "A scalar quantity equal to the resistance only.",
+        "B": "A complex quantity that combines resistance and reactance.",
+        "C": "The product of the instantaneous voltage and current.",
+        "D": "The simple sum of the inductance and capacitance values."
+      },
+      "correct_option": "B",
+      "answer": "A complex quantity that combines resistance and reactance.",
+      "explanation": "Impedance Z = R + jX, where R is resistance and X = X_L – X_C is the net reactance. It is a complex number representing both magnitude and phase relationship between voltage and current. Options A, C, and D misrepresent the nature of impedance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 10 Ω, L = 0.20 H, C = 50 µF and is driven at f = 50 Hz. What is the magnitude of its impedance Z?",
+      "options": {
+        "A": "10.0 Ω",
+        "B": "10.04 Ω",
+        "C": "11.0 Ω",
+        "D": "12.0 Ω"
+      },
+      "correct_option": "B",
+      "answer": "10.04 Ω",
+      "explanation": "First compute ω = 2πf = 314.16 rad·s⁻¹. Inductive reactance X_L = ωL = 62.8 Ω. Capacitive reactance X_C = 1/(ωC) = 1/(314.16 × 50×10⁻⁶) ≈ 63.66 Ω. Net reactance X = X_L – X_C ≈ –0.86 Ω. Impedance magnitude Z = √(R² + X²) = √(10² + (‑0.86)²) ≈ √(100.74) ≈ 10.04 Ω. Option B is correct; the others are off by a larger margin.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "Using the same circuit data as in the previous question (R = 10 Ω, X ≈ –0.86 Ω), what is the phase angle φ between the source voltage and the current?",
+      "options": {
+        "A": "-4.9°",
+        "B": "0°",
+        "C": "4.9°",
+        "D": "90°"
+      },
+      "correct_option": "A",
+      "answer": "-4.9°",
+      "explanation": "Phase angle φ = tan⁻¹(X/R). Substituting X = –0.86 Ω and R = 10 Ω gives φ = tan⁻¹(‑0.086) ≈ –4.9°. The negative sign indicates the current leads the voltage (capacitive circuit). Options B, C, and D do not match the calculated value.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "When a series LCR circuit is driven at its resonant frequency, which statement is true?",
+      "options": {
+        "A": "The total impedance is minimum and equals the resistance R.",
+        "B": "The total impedance is maximum and equals the resistance R.",
+        "C": "The current in the circuit becomes zero.",
+        "D": "The phase angle between voltage and current is 90°."
+      },
+      "correct_option": "A",
+      "answer": "The total impedance is minimum and equals the resistance R.",
+      "explanation": "At resonance, X_L = X_C, so the net reactance is zero. The impedance reduces to Z = R, which is the smallest possible value, giving maximum current. Therefore option A is correct. Option B is opposite, C is false because current is maximum, and D is false because the phase angle is zero at resonance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.5 H and C = 20 µF. What is its resonant frequency f₀ (in Hz)?",
+      "options": {
+        "A": "35 Hz",
+        "B": "50 Hz",
+        "C": "70 Hz",
+        "D": "100 Hz"
+      },
+      "correct_option": "B",
+      "answer": "50 Hz",
+      "explanation": "Resonant angular frequency ω₀ = 1/√(LC) = 1/√(0.5 × 20×10⁻⁶) = 1/√(1×10⁻⁵) = 316.23 rad·s⁻¹. Converting to hertz: f₀ = ω₀/(2π) = 316.23/6.283 ≈ 50.3 Hz, which rounds to 50 Hz. Hence option B is correct; the other options are far from the calculated value.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "A series LCR circuit at resonance has R = 5 Ω, L = 0.10 H and C = 100 µF. What is its quality factor Q?",
+      "options": {
+        "A": "0.2",
+        "B": "3.16",
+        "C": "6.3",
+        "D": "10.0"
+      },
+      "correct_option": "C",
+      "answer": "6.3",
+      "explanation": "At resonance, Q = (1/R)√(L/C). Compute √(L/C) = √(0.10 / 100×10⁻⁶) = √(1000) = 31.62. Then Q = (1/5) × 31.62 = 0.2 × 31.62 ≈ 6.32, which matches option C (6.3). Options A, B, and D are incorrect based on the calculation.",
+      "difficulty": "medium"
+    }
+  ]
+}
