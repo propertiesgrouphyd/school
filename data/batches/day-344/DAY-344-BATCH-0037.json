@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0037",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, R = 10 Ω, L = 0.2 H, C = 50 µF and the source frequency is 50 Hz. What is the phase angle (φ) between the applied voltage and the current?",
+      "options": {
+        "A": "-5° (approximately)",
+        "B": "0°",
+        "C": "5° (approximately)",
+        "D": "90°"
+      },
+      "correct_option": "A",
+      "answer": "-5° (approximately)",
+      "explanation": "First compute ω = 2πf = 2π×50 = 314 rad/s. Inductive reactance XL = ωL = 314×0.2 = 62.8 Ω. Capacitive reactance XC = 1/(ωC) = 1/(314×50×10⁻⁶) ≈ 63.7 Ω. Net reactance X = XL – XC ≈ -0.9 Ω (capacitive). Phase angle φ = tan⁻¹(X/R) = tan⁻¹(-0.9/10) ≈ -5°. The negative sign indicates the current leads the voltage, so the magnitude is about 5°.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "Which statement correctly describes a series LCR circuit at its resonance frequency?",
+      "options": {
+        "A": "The impedance is minimum and equals the resistance R.",
+        "B": "The impedance is maximum and equals the inductive reactance XL.",
+        "C": "The current is zero because the voltage and current are 90° out of phase.",
+        "D": "The circuit behaves like a pure capacitor."
+      },
+      "correct_option": "A",
+      "answer": "The impedance is minimum and equals the resistance R.",
+      "explanation": "At resonance, XL = XC, so the net reactance is zero. The total impedance Z = √(R² + (XL‑XC)²) reduces to Z = R, the smallest possible value, giving maximum current. Hence option A is correct; the other options describe non‑resonant or incorrect behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "Which expression gives the resonant frequency f₀ (in hertz) of a series LCR circuit?",
+      "options": {
+        "A": "f₀ = 1 / (2π√(LC))",
+        "B": "f₀ = 1 / √(LC)",
+        "C": "f₀ = 2π√(LC)",
+        "D": "f₀ = √(LC)"
+      },
+      "correct_option": "A",
+      "answer": "f₀ = 1 / (2π√(LC))",
+      "explanation": "The resonant angular frequency is ω₀ = 1/√(LC). Converting to ordinary frequency gives f₀ = ω₀ / (2π) = 1 / (2π√(LC)). Option A reflects this relationship; the other options are dimensionally incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "A series LCR circuit has L = 0.5 H, C = 20 µF and R = 5 Ω. What is its quality factor Q at resonance and what does this indicate about the sharpness of resonance?",
+      "options": {
+        "A": "Q ≈ 31.6, indicating a sharp (high‑Q) resonance",
+        "B": "Q ≈ 0.16, indicating a very broad resonance",
+        "C": "Q ≈ 5, indicating a moderate resonance",
+        "D": "Q ≈ 100, indicating an extremely sharp resonance"
+      },
+      "correct_option": "A",
+      "answer": "Q ≈ 31.6, indicating a sharp (high‑Q) resonance",
+      "explanation": "First find ω₀ = 1/√(LC) = 1/√(0.5×20×10⁻⁶) ≈ 316 rad/s. Q = ω₀L / R = (316×0.5)/5 ≈ 31.6. A Q value much greater than 1 means the circuit has a narrow bandwidth and a sharp resonance peak, so option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "What is the inductive reactance (XL) of a coil having inductance L = 0.1 H when the alternating current source operates at a frequency of 60 Hz?",
+      "options": {
+        "A": "37.7 Ω",
+        "B": "6.28 Ω",
+        "C": "0.1 Ω",
+        "D": "600 Ω"
+      },
+      "correct_option": "A",
+      "answer": "37.7 Ω",
+      "explanation": "Inductive reactance is given by XL = ωL = 2πfL. Substituting f = 60 Hz and L = 0.1 H gives XL = 2π×60×0.1 ≈ 37.7 Ω. The other options correspond to incorrect calculations or unrelated quantities.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "In a series LCR circuit, the resistor is 20 Ω, the inductive reactance is 30 Ω and the capacitive reactance is 10 Ω. What is the magnitude of the total impedance Z of the circuit?",
+      "options": {
+        "A": "28.3 Ω (approximately)",
+        "B": "40 Ω",
+        "C": "20 Ω",
+        "D": "30 Ω"
+      },
+      "correct_option": "A",
+      "answer": "28.3 Ω (approximately)",
+      "explanation": "Net reactance X = XL – XC = 30 Ω – 10 Ω = 20 Ω. Impedance magnitude Z = √(R² + X²) = √(20² + 20²) = √800 ≈ 28.3 Ω. Options B, C, and D ignore the vector nature of impedance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 15 Ω, XL = 25 Ω and XC = 5 Ω. What is the correct magnitude of the total impedance Z?",
+      "options": {
+        "A": "45 Ω (obtained by simple addition)",
+        "B": "25 Ω",
+        "C": "15 Ω",
+        "D": "20 Ω"
+      },
+      "correct_option": "B",
+      "answer": "25 Ω",
+      "explanation": "First find net reactance X = XL – XC = 25 Ω – 5 Ω = 20 Ω. Then Z = √(R² + X²) = √(15² + 20²) = √(225 + 400) = √625 = 25 Ω. Option A reflects the common mistake of adding resistive and reactive parts algebraically, which is incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, R = 8 Ω, XL = 12 Ω and XC = 4 Ω. Determine the phase angle φ between the source voltage and the current.",
+      "options": {
+        "A": "45°",
+        "B": "30°",
+        "C": "60°",
+        "D": "0°"
+      },
+      "correct_option": "A",
+      "answer": "45°",
+      "explanation": "Net reactance X = XL – XC = 12 Ω – 4 Ω = 8 Ω. Phase angle φ = tan⁻¹(X/R) = tan⁻¹(8/8) = tan⁻¹(1) = 45°. Hence option A is correct; the other angles correspond to different X/R ratios.",
+      "difficulty": "medium"
+    }
+  ]
+}

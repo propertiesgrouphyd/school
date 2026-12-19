@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "In a series LCR circuit, which of the following expressions correctly gives the total impedance Z?",
+      "options": {
+        "A": "Z = R + j(X_L - X_C)",
+        "B": "Z = \\sqrt{R^{2} + (X_L + X_C)^{2}}",
+        "C": "Z = \\sqrt{R^{2} + (X_L - X_C)^{2}}",
+        "D": "Z = R - j(X_L + X_C)"
+      },
+      "correct_option": "C",
+      "answer": "Z = \\sqrt{R^{2} + (X_L - X_C)^{2}}",
+      "explanation": "The magnitude of impedance in a series LCR circuit is Z = \\sqrt{R^{2} + (X_L - X_C)^{2}} where X_L = \\omega L and X_C = 1/(\\omega C). Option C matches this formula. Option A gives the complex form, not the magnitude. Option B incorrectly adds the reactances. Option D mixes signs incorrectly.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "A series LCR circuit has R = 10 \\Omega, L = 0.2 H, C = 50 \\muF and is driven by a sinusoidal source of frequency 50 Hz. What is the phase angle \\phi between the source voltage and the circuit current? (Use \\tan\\phi = (X_L - X_C)/R)",
+      "options": {
+        "A": "\\approx 0^{\\circ}",
+        "B": "\\approx +5^{\\circ}",
+        "C": "\\approx -5^{\\circ}",
+        "D": "\\approx +45^{\\circ}"
+      },
+      "correct_option": "C",
+      "answer": "\\approx -5^{\\circ}",
+      "explanation": "\\omega = 2\\pi f = 314 rad/s. X_L = \\omega L = 62.8 \\Omega, X_C = 1/(\\omega C) = 63.7 \\Omega. X_L - X_C = -0.9 \\Omega. \\tan\\phi = -0.9/10 = -0.09, giving \\phi \\approx -5^{\\circ}. The negative sign indicates the current leads the voltage (capacitive). Options A, B, and D are inconsistent with the calculation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "Which of the following statements correctly describes the condition of resonance in a series LCR circuit?",
+      "options": {
+        "A": "At resonance, the inductive reactance equals the capacitive reactance, and the circuit current is minimum.",
+        "B": "At resonance, the inductive reactance equals the capacitive reactance, and the circuit impedance is purely resistive, giving maximum current.",
+        "C": "At resonance, the inductive reactance is zero.",
+        "D": "At resonance, the capacitive reactance dominates the circuit behavior."
+      },
+      "correct_option": "B",
+      "answer": "At resonance, the inductive reactance equals the capacitive reactance, and the circuit impedance is purely resistive, giving maximum current.",
+      "explanation": "Resonance occurs when X_L = X_C, making (X_L - X_C)=0. The impedance reduces to Z = R, which is minimum, so the current is maximum. Option B states this correctly. Option A incorrectly says current is minimum. Options C and D are false statements about resonance.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit contains L = 0.5 H and C = 20 \\muF. What is its resonant frequency f_0 (in Hz)?",
+      "options": {
+        "A": "\\approx 5 \\text{ Hz}",
+        "B": "\\approx 15 \\text{ Hz}",
+        "C": "\\approx 50 \\text{ Hz}",
+        "D": "\\approx 150 \\text{ Hz}"
+      },
+      "correct_option": "C",
+      "answer": "\\approx 50 \\text{ Hz}",
+      "explanation": "Resonant frequency f_0 = 1/(2\\pi\\sqrt{LC}). LC = 0.5 \\times 20\\times10^{-6}=1.0\\times10^{-5}. \\sqrt{LC}=0.003162. f_0 = 1/(2\\pi\\times0.003162) \\approx 50.3 \\text{ Hz}. Option C is the closest value. The other options are far off.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "In a series LCR circuit, the quality factor Q is defined as Q = (1/R)\\sqrt{L/C}. Which of the following statements is a common misconception about Q?",
+      "options": {
+        "A": "A higher Q always means a sharper resonance peak.",
+        "B": "Q is independent of resistance.",
+        "C": "Q determines the bandwidth of the circuit.",
+        "D": "Q is proportional to the ratio of stored to dissipated energy per cycle."
+      },
+      "correct_option": "B",
+      "answer": "Q is independent of resistance.",
+      "explanation": "Q explicitly contains 1/R, so it depends on resistance. Believing that Q is independent of R is a misconception. Option A is true (higher Q gives sharper peak). Option C is true (bandwidth = f_0/Q). Option D correctly describes the physical meaning of Q. Hence B is the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "Which of the following correctly defines the inductive reactance X_L in an AC circuit?",
+      "options": {
+        "A": "X_L = 1/(\\omega C)",
+        "B": "X_L = \\omega L",
+        "C": "X_L = R\\sin\\phi",
+        "D": "X_L = \\omega / C"
+      },
+      "correct_option": "B",
+      "answer": "X_L = \\omega L",
+      "explanation": "Inductive reactance arises from an inductor and is given by X_L = \\omega L, where \\omega = 2\\pi f. Option A is the formula for capacitive reactance. Option C mixes resistance and phase angle, not a reactance definition. Option D is dimensionally incorrect. Hence B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Consider a series LCR circuit and a parallel LCR circuit, each having the same R, L, and C values. Which statement correctly compares their impedances at a frequency far above resonance?",
+      "options": {
+        "A": "The series circuit impedance is dominated by inductive reactance, while the parallel circuit impedance is dominated by capacitive reactance.",
+        "B": "Both circuits have the same impedance, equal to R.",
+        "C": "The series circuit impedance is much larger than the parallel circuit impedance.",
+        "D": "The parallel circuit impedance approaches zero, whereas the series circuit impedance approaches infinity."
+      },
+      "correct_option": "D",
+      "answer": "The parallel circuit impedance approaches zero, whereas the series circuit impedance approaches infinity.",
+      "explanation": "At very high frequencies, X_L \\to \\infty and X_C \\to 0. The series circuit impedance Z_{series} \\approx jX_L \\to \\infty. In the parallel circuit, the capacitive branch provides a short circuit (X_C \\to 0), so the overall impedance tends to zero. Option D captures this behavior. Option A is partially true but does not state the limiting values. Option B is false. Option C is true qualitatively but D is more precise for the limit, making D the best answer.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "In a series LCR circuit, R = 8 \\Omega, L = 0.1 H, C = 40 \\muF, and the source frequency is 250 Hz. What is the magnitude of the total impedance Z?",
+      "options": {
+        "A": "\\approx 100 \\Omega",
+        "B": "\\approx 141 \\Omega",
+        "C": "\\approx 200 \\Omega",
+        "D": "\\approx 250 \\Omega"
+      },
+      "correct_option": "B",
+      "answer": "\\approx 141 \\Omega",
+      "explanation": "\\omega = 2\\pi f = 2\\pi \\times 250 = 1570 \\text{ rad/s}. X_L = \\omega L = 1570 \\times 0.1 = 157 \\Omega. X_C = 1/(\\omega C) = 1/(1570 \\times 40\\times10^{-6}) \\approx 15.9 \\Omega. The net reactance = X_L - X_C \\approx 141.1 \\Omega. Impedance magnitude Z = \\sqrt{R^{2} + (X_L - X_C)^{2}} = \\sqrt{8^{2} + 141.1^{2}} \\approx 141.3 \\Omega, which matches option B. The other options are inconsistent with the calculation.",
+      "difficulty": "hard"
+    }
+  ]
+}

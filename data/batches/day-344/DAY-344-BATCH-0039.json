@@ -1,0 +1,78 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "Which of the following expressions gives the correct resonant frequency (f₀) of a series LCR circuit?",
+      "options": {
+        "A": "f₀ = 1 / (2π√(LC))",
+        "B": "f₀ = 1 / (2πLC)",
+        "C": "f₀ = √(LC) / (2π)",
+        "D": "f₀ = 2π√(LC)"
+      },
+      "correct_option": "A",
+      "answer": "f₀ = 1 / (2π√(LC))",
+      "explanation": "For a series LCR circuit the angular resonant frequency is ω₀ = 1/√(LC). Converting to ordinary frequency gives f₀ = ω₀ / (2π) = 1 / (2π√(LC)). Options B, C and D misuse the relationship between L, C and π, leading to incorrect dimensions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "In a series LCR circuit, if the resistance R is reduced while L and C remain unchanged, what happens to the quality factor (Q) and the sharpness of the resonance peak?",
+      "options": {
+        "A": "Q increases, making the resonance peak sharper",
+        "B": "Q decreases, making the resonance peak broader",
+        "C": "Q remains unchanged, so the resonance peak is unaffected",
+        "D": "The circuit no longer resonates"
+      },
+      "correct_option": "A",
+      "answer": "Q increases, making the resonance peak sharper",
+      "explanation": "The quality factor for a series LCR circuit is Q = (1/R)√(L/C) or Q = ω₀L/R. Reducing R increases Q, which means the circuit stores energy for more cycles relative to the energy dissipated, producing a narrower (sharper) resonance curve. Options B and C contradict the inverse relationship with R, and D is false because resonance still occurs.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "Which statement correctly defines the inductive reactance (X_L) of a coil in an AC circuit?",
+      "options": {
+        "A": "X_L = ωL, where ω is the angular frequency",
+        "B": "X_L = 1/(ωL)",
+        "C": "X_L = ωC, where C is capacitance",
+        "D": "X_L = 1/(ωC)"
+      },
+      "correct_option": "A",
+      "answer": "X_L = ωL, where ω is the angular frequency",
+      "explanation": "Inductive reactance opposes the change in current and is directly proportional to both the angular frequency ω and the inductance L, giving X_L = ωL. Option B is the formula for capacitive reactance's reciprocal, C is unrelated, and D is the expression for capacitive reactance (X_C = 1/ωC).",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "What is the impedance (Z) of a series LCR circuit when it is driven at its resonant frequency?",
+      "options": {
+        "A": "Z = R",
+        "B": "Z = √[R² + (X_L – X_C)²]",
+        "C": "Z = X_L + X_C",
+        "D": "Z = 0"
+      },
+      "correct_option": "A",
+      "answer": "Z = R",
+      "explanation": "At resonance, the inductive reactance X_L equals the capacitive reactance X_C, so their difference is zero. The impedance reduces to the purely resistive part: Z = √[R² + 0] = R. Option B is the general expression away from resonance, C incorrectly adds reactances, and D would imply a short circuit, which is not the case.",
+      "difficulty": "hard"
+    }
+  ]
+}

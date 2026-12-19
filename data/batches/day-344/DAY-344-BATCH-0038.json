@@ -1,0 +1,150 @@
+{
+  "day": 344,
+  "batch_id": "DAY-344-BATCH-0038",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "Which statement correctly compares the resonance condition in a series LCR circuit with that in a parallel LCR circuit?",
+      "options": {
+        "A": "In a series LCR circuit resonance occurs when X_L = X_C, while in a parallel LCR circuit the total admittance becomes minimum.",
+        "B": "In a series LCR circuit resonance gives maximum impedance, whereas in a parallel LCR circuit resonance gives minimum impedance.",
+        "C": "In a series LCR circuit the current is minimum at resonance, while in a parallel LCR circuit the voltage across each element becomes zero.",
+        "D": "In a series LCR circuit the circuit behaves like a pure resistor at resonance, whereas in a parallel LCR circuit it behaves like a pure inductor."
+      },
+      "correct_option": "A",
+      "answer": "In a series LCR circuit resonance occurs when X_L = X_C, while in a parallel LCR circuit the total admittance becomes minimum.",
+      "explanation": "At series resonance the inductive reactance equals the capacitive reactance (X_L = X_C), causing the net reactance to be zero and the impedance to be minimum. In a parallel resonant circuit the susceptances cancel, making the total admittance minimum (impedance maximum). The other options describe incorrect relationships.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate resonant frequency",
+      "question": "A series LCR circuit has L = 0.20 H and C = 50 µF. What is its resonant frequency (in Hz)?",
+      "options": {
+        "A": "50 Hz",
+        "B": "100 Hz",
+        "C": "200 Hz",
+        "D": "500 Hz"
+      },
+      "correct_option": "A",
+      "answer": "50 Hz",
+      "explanation": "Resonant frequency f₀ = 1/(2π√(LC)). Here LC = 0.20 × 50×10⁻⁶ = 1.0×10⁻⁵. √(LC) = 0.003162 s. f₀ = 1/(2π×0.003162) ≈ 50.3 Hz, which rounds to 50 Hz. The other options correspond to different L‑C products.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand quality of resonance",
+      "question": "For a series LCR circuit at resonance, the quality factor Q is given by:",
+      "options": {
+        "A": "Q = ω₀ L / R",
+        "B": "Q = R / (ω₀ L)",
+        "C": "Q = 1 / (ω₀ R C)",
+        "D": "Q = ω₀ C R"
+      },
+      "correct_option": "A",
+      "answer": "Q = ω₀ L / R",
+      "explanation": "At resonance, the quality factor Q = (reactive impedance)/(resistance) = ω₀ L / R for a series circuit. Option B is the inverse, C and D are unrelated expressions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define reactance",
+      "question": "Which of the following best defines reactance in an AC circuit?",
+      "options": {
+        "A": "The opposition offered by inductors and capacitors to alternating current, dependent on frequency and measured in ohms.",
+        "B": "The same as resistance, representing the opposition to direct current.",
+        "C": "The total impedance of a circuit, including both resistance and reactance.",
+        "D": "The power dissipated as heat in the circuit."
+      },
+      "correct_option": "A",
+      "answer": "The opposition offered by inductors and capacitors to alternating current, dependent on frequency and measured in ohms.",
+      "explanation": "Reactance (X_L for inductors, X_C for capacitors) quantifies how inductors and capacitors oppose AC flow; it varies with frequency. It is not the same as resistance (which is frequency‑independent) nor the total impedance (which combines resistance and reactance). Power dissipation is described by resistance, not reactance.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Define impedance",
+      "question": "Impedance in an AC circuit is:",
+      "options": {
+        "A": "The vector sum of resistance and reactance, representing total opposition to alternating current, whereas resistance is only the real part and is independent of frequency.",
+        "B": "Identical to resistance, because both oppose current flow.",
+        "C": "A measure of the power factor of the circuit.",
+        "D": "The voltage across the circuit divided by the current in a DC circuit."
+      },
+      "correct_option": "A",
+      "answer": "The vector sum of resistance and reactance, representing total opposition to alternating current, whereas resistance is only the real part and is independent of frequency.",
+      "explanation": "Impedance Z = R + jX combines resistance (real) and reactance (imaginary) and varies with frequency. Resistance alone does not account for phase shift. Options B, C, and D confuse impedance with other concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate impedance",
+      "question": "A series LCR circuit has R = 10 Ω, L = 0.10 H, C = 100 µF and is driven at f = 50 Hz. What is the magnitude of its impedance?",
+      "options": {
+        "A": "10 Ω",
+        "B": "31.4 Ω",
+        "C": "31.8 Ω",
+        "D": "50 Ω"
+      },
+      "correct_option": "A",
+      "answer": "10 Ω",
+      "explanation": "First compute reactances: X_L = 2πfL = 2π×50×0.10 ≈ 31.4 Ω, X_C = 1/(2πfC) = 1/(2π×50×100×10⁻⁶) ≈ 31.8 Ω. Net reactance X = X_L – X_C ≈ -0.4 Ω (capacitive). Impedance magnitude Z = √(R² + X²) ≈ √(10² + 0.4²) ≈ 10.0 Ω. Hence option A is correct.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Calculate phase angle",
+      "question": "In a series LCR circuit, R = 20 Ω, L = 0.5 H, C = 20 µF and the source frequency is 60 Hz. What is the phase angle (φ) between the source voltage and the circuit current?",
+      "options": {
+        "A": "70.5°",
+        "B": "45°",
+        "C": "30°",
+        "D": "15°"
+      },
+      "correct_option": "A",
+      "answer": "70.5°",
+      "explanation": "X_L = 2πfL = 2π×60×0.5 ≈ 188.5 Ω. X_C = 1/(2πfC) = 1/(2π×60×20×10⁻⁶) ≈ 132.6 Ω. Net reactance X = X_L – X_C ≈ 55.9 Ω. tan φ = X / R = 55.9 / 20 = 2.795, so φ = arctan(2.795) ≈ 70.5°. The other angles correspond to different reactance‑to‑resistance ratios.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01483",
+      "learning_point": "Understand resonance",
+      "question": "A series LCR circuit contains L = 0.20 H and C = 40 µF. The circuit is connected to a variable‑frequency source. At which frequency will the circuit be in resonance?",
+      "options": {
+        "A": "56.3 Hz",
+        "B": "112.5 Hz",
+        "C": "25 Hz",
+        "D": "200 Hz"
+      },
+      "correct_option": "A",
+      "answer": "56.3 Hz",
+      "explanation": "Resonant frequency f₀ = 1/(2π√(LC)). LC = 0.20 × 40×10⁻⁶ = 8×10⁻⁶. √(LC) = 0.002828 s. f₀ = 1/(2π×0.002828) ≈ 56.3 Hz. The other options arise from incorrect arithmetic or omitted √.",
+      "difficulty": "medium"
+    }
+  ]
+}
