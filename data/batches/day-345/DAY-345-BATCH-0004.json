@@ -1,0 +1,150 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0004",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-025",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transmission applications",
+      "question": "A power plant generates electricity at 10 kV. To transmit this power over long distances, a step‑up transformer raises the voltage to 110 kV before the transmission line. Which of the following best explains why stepping up the voltage is advantageous for transmission?",
+      "options": {
+        "A": "It increases the transmitted power without increasing current.",
+        "B": "It reduces the current for a given power, thereby decreasing I²R losses in the line.",
+        "C": "It improves the power factor of the transmission system.",
+        "D": "It allows the use of thinner transmission cables without any loss."
+      },
+      "correct_option": "B",
+      "answer": "It reduces the current for a given power, thereby decreasing I²R losses in the line.",
+      "explanation": "For a given power P = VI, raising the voltage V reduces the current I. Line losses are proportional to I²R, so a lower current dramatically reduces these losses. Option A is wrong because power remains the same; Option C is unrelated to voltage stepping; Option D ignores the fact that loss still depends on current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-026",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transformer principle",
+      "question": "An ideal transformer has a primary winding of 500 turns connected to a 230 V, 50 Hz AC source. The secondary winding has 1000 turns. What is the rms voltage across the secondary?",
+      "options": {
+        "A": "115 V",
+        "B": "230 V",
+        "C": "460 V",
+        "D": "0 V"
+      },
+      "correct_option": "C",
+      "answer": "460 V",
+      "explanation": "For an ideal transformer, Vs/Vp = Ns/Np. Here Ns/Np = 1000/500 = 2, so Vs = 2 × 230 V = 460 V. The other options do not satisfy the turns ratio relationship.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-027",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Derive turns-ratio relation",
+      "question": "Which of the following statements about an ideal transformer is incorrect?",
+      "options": {
+        "A": "The ratio of primary to secondary voltages equals the ratio of primary to secondary turns (Vp/Vs = Np/Ns).",
+        "B": "The primary current is directly proportional to the number of turns in the secondary winding.",
+        "C": "In an ideal transformer, input power equals output power (Vp·Ip = Vs·Is).",
+        "D": "A step‑up transformer has more turns on the secondary than on the primary."
+      },
+      "correct_option": "B",
+      "answer": "The primary current is directly proportional to the number of turns in the secondary winding.",
+      "explanation": "In an ideal transformer, currents are inversely proportional to the turns: Ip/Is = Ns/Np. Therefore statement B is false. Statements A, C, and D correctly describe transformer behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-028",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Distinguish step-up and step-down transformers",
+      "question": "A transformer has 200 turns on the primary winding and 800 turns on the secondary winding. Which type of transformer is it?",
+      "options": {
+        "A": "Step‑up transformer, because the secondary voltage is higher than the primary.",
+        "B": "Step‑down transformer, because the secondary voltage is lower than the primary.",
+        "C": "Autotransformer, because the windings share a common core.",
+        "D": "Isolation transformer, because the number of turns are equal."
+      },
+      "correct_option": "A",
+      "answer": "Step‑up transformer, because the secondary voltage is higher than the primary.",
+      "explanation": "More turns on the secondary (800 > 200) means the secondary voltage is greater than the primary voltage, which defines a step‑up transformer. Options B, C, and D describe different situations that do not match the given turn counts.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-029",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand energy losses",
+      "question": "In a practical transformer, two major sources of loss are core (iron) loss and copper loss. Which of the following statements correctly compares them?",
+      "options": {
+        "A": "Core loss is independent of the load current, whereas copper loss varies with the square of the load current.",
+        "B": "Copper loss is independent of the load current, whereas core loss varies with the square of the load current.",
+        "C": "Both core loss and copper loss increase linearly with load current.",
+        "D": "Both core loss and copper loss are independent of the load current."
+      },
+      "correct_option": "A",
+      "answer": "Core loss is independent of the load current, whereas copper loss varies with the square of the load current.",
+      "explanation": "Core loss (hysteresis + eddy current) depends mainly on voltage and frequency and does not change with load current. Copper loss equals I²R, so it grows with the square of the current. Options B, C, and D misrepresent these dependencies.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-030",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transmission applications",
+      "question": "A 500 kW power plant supplies electricity at 11 kV to a transmission line of resistance 0.5 Ω. To minimize transmission loss, a transformer steps up the voltage to 132 kV before the line. Assuming an ideal transformer, what is the approximate percentage reduction in I²R loss compared to transmitting directly at 11 kV?",
+      "options": {
+        "A": "Approximately 99 %",
+        "B": "Approximately 90 %",
+        "C": "Approximately 75 %",
+        "D": "Approximately 50 %"
+      },
+      "correct_option": "A",
+      "answer": "Approximately 99 %",
+      "explanation": "Direct transmission: I = P/V = 500 kW / 11 kV ≈ 45.45 A; loss = I²R ≈ (45.45)² × 0.5 ≈ 1032 W. With step‑up to 132 kV: I = 500 kW / 132 kV ≈ 3.79 A; loss ≈ (3.79)² × 0.5 ≈ 7 W. Reduction = (1032 – 7)/1032 ≈ 99 %. Hence option A is correct. The other percentages are far off.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-031",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Understand transformer principle",
+      "question": "What is the basic principle on which a transformer operates?",
+      "options": {
+        "A": "Mutual induction between two coils wound on a common core.",
+        "B": "Electrostatic induction between charged plates.",
+        "C": "Direct conduction of electrons through a semiconductor.",
+        "D": "Magnetic repulsion between permanent magnets."
+      },
+      "correct_option": "A",
+      "answer": "Mutual induction between two coils wound on a common core.",
+      "explanation": "A transformer works by mutual induction: an alternating current in the primary creates a changing magnetic flux in the core, which induces an emf in the secondary. The other options describe unrelated phenomena.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-032",
+      "learning_unit_id": "LU-01485",
+      "learning_point": "Derive turns-ratio relation",
+      "question": "For an ideal transformer, the relationship between the number of turns and the rms voltages is given by which formula?",
+      "options": {
+        "A": "Vs / Vp = Ns / Np",
+        "B": "Vs / Vp = Np / Ns",
+        "C": "Vs × Vp = Ns × Np",
+        "D": "Vs = Vp"
+      },
+      "correct_option": "A",
+      "answer": "Vs / Vp = Ns / Np",
+      "explanation": "In an ideal transformer, the voltage ratio equals the turns ratio: Vs/Vp = Ns/Np. Option B inverts the ratio, C mixes multiplication incorrectly, and D would only be true for a 1:1 transformer.",
+      "difficulty": "easy"
+    }
+  ]
+}
