@@ -1,0 +1,150 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0024",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01486-81",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "According to Maxwell's correction, how does a time‑varying electric field affect the magnetic field in a region where no conduction current exists?",
+      "options": {
+        "A": "It produces a magnetic field whose curl is proportional to the rate of change of the electric flux",
+        "B": "It creates an electric field but no magnetic field",
+        "C": "It reduces any existing magnetic field",
+        "D": "It only affects electric fields, not magnetic fields"
+      },
+      "correct_option": "A",
+      "answer": "It produces a magnetic field whose curl is proportional to the rate of change of the electric flux",
+      "explanation": "Maxwell added the displacement‑current term to Ampère's law, showing that a changing electric field (dE/dt) generates a magnetic field just as a conduction current does. Hence the curl of B is proportional to the time‑rate of change of electric displacement, not to zero. Options B, C and D ignore this fundamental relation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01486-82",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "In the context of Maxwell’s equations, the term 'displacement current' refers to:",
+      "options": {
+        "A": "The actual flow of electrons through a dielectric",
+        "B": "The rate of change of electric displacement field D, expressed as ε₀ dE/dt",
+        "C": "The magnetic field produced by a moving charge",
+        "D": "The static electric field inside a conductor"
+      },
+      "correct_option": "B",
+      "answer": "The rate of change of electric displacement field D, expressed as ε₀ dE/dt",
+      "explanation": "Displacement current is not a flow of charges; it is defined as ε₀ ∂E/∂t (or ∂D/∂t) and appears in Ampère‑Maxwell law to account for changing electric fields. Option A confuses it with conduction current, C describes magnetic effects, and D is unrelated.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01486-83",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "How does the displacement current differ from the conduction current in the Ampère‑Maxwell law?",
+      "options": {
+        "A": "Displacement current exists only in vacuum, while conduction current requires a material medium",
+        "B": "Displacement current is associated with a changing electric field, whereas conduction current is due to the motion of charge carriers",
+        "C": "Both are identical; the terms are interchangeable",
+        "D": "Displacement current produces electric fields, while conduction current produces magnetic fields"
+      },
+      "correct_option": "B",
+      "answer": "Displacement current is associated with a changing electric field, whereas conduction current is due to the motion of charge carriers",
+      "explanation": "The key distinction is that displacement current arises from ∂E/∂t and can exist in empty space, whereas conduction current is the flow of real charges. Option A is false because displacement current can exist in any medium, C is wrong, and D misstates the roles.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "LU-01486-84",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "A parallel‑plate capacitor of area 2.0×10⁻³ m² is being charged by a steady current of 5 µA. What is the magnitude of the magnetic field at a point midway between the plates, 1 cm from the axis?",
+      "options": {
+        "A": "1×10⁻⁸ T",
+        "B": "1×10⁻⁹ T",
+        "C": "1×10⁻¹⁰ T",
+        "D": "1×10⁻¹¹ T"
+      },
+      "correct_option": "C",
+      "answer": "1×10⁻¹⁰ T",
+      "explanation": "The displacement current equals the conduction current (5 µA). Using Ampère‑Maxwell law for a circular path of radius r=0.01 m: B·2πr = μ₀ I_d ⇒ B = μ₀ I_d/(2πr) = (4π×10⁻⁷ × 5×10⁻⁶)/(2π×0.01) = 1×10⁻¹⁰ T. Options A, B, D are off by factors of 10.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "LU-01486-85",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "During the charging of a capacitor, the electric field between the plates increases at a rate of 3×10⁶ V m⁻¹ s⁻¹. What is the magnitude of the displacement current density J_d in the dielectric (ε₀ = 8.85×10⁻¹² F m⁻¹)?",
+      "options": {
+        "A": "2.7×10⁻⁵ A m⁻²",
+        "B": "2.7×10⁻⁶ A m⁻²",
+        "C": "2.7×10⁻⁴ A m⁻²",
+        "D": "2.7×10⁻⁷ A m⁻²"
+      },
+      "correct_option": "A",
+      "answer": "2.7×10⁻⁵ A m⁻²",
+      "explanation": "J_d = ε₀ ∂E/∂t = 8.85×10⁻¹² × 3×10⁶ = 2.655×10⁻⁵ A m⁻², which rounds to 2.7×10⁻⁵ A m⁻². The other options differ by powers of ten.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01486-86",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "A circular loop of radius 5 cm encloses one half of a parallel‑plate capacitor that is being charged by a current of 2 mA. Which term must be included in Ampère’s law to correctly calculate the magnetic field at the loop?",
+      "options": {
+        "A": "Conduction current only",
+        "B": "Displacement current only",
+        "C": "Both conduction and displacement currents",
+        "D": "No current term is needed"
+      },
+      "correct_option": "B",
+      "answer": "Displacement current only",
+      "explanation": "Inside the capacitor gap there is no conduction current; the magnetic field there is produced by the displacement current, which equals the charging current (2 mA). Hence the displacement‑current term is essential, while the conduction term contributes zero in that region. Options A and C are incorrect for the region considered, D ignores the need for a source term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01486-87",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "Which of the following statements is a common misconception about Maxwell’s displacement current?",
+      "options": {
+        "A": "It is a real flow of charges across the capacitor gap",
+        "B": "It arises from a time‑varying electric field",
+        "C": "It ensures continuity of magnetic field lines",
+        "D": "It has the same units as ordinary current"
+      },
+      "correct_option": "A",
+      "answer": "It is a real flow of charges across the capacitor gap",
+      "explanation": "The displacement current is not a physical movement of charges; it is a term representing the effect of a changing electric field. Options B, C, and D are correct statements about the displacement current, so only A reflects the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01486-88",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "Why is the displacement current term essential in the Ampère‑Maxwell law for a charging capacitor?",
+      "options": {
+        "A": "To account for the magnetic field in the region between the plates where no conduction current flows",
+        "B": "To increase the capacitance value",
+        "C": "To cancel the electric field inside the dielectric",
+        "D": "To generate an electrostatic force on the plates"
+      },
+      "correct_option": "A",
+      "answer": "To account for the magnetic field in the region between the plates where no conduction current flows",
+      "explanation": "When a capacitor charges, the magnetic field exists between the plates even though no charges cross the gap. The displacement‑current term (ε₀ ∂E/∂t) provides the necessary source in Ampère’s law. Options B, C, D describe unrelated effects.",
+      "difficulty": "medium"
+    }
+  ]
+}
