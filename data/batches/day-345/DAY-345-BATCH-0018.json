@@ -1,0 +1,150 @@
+{
+  "day": 345,
+  "batch_id": "DAY-345-BATCH-0018",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "Which statement correctly defines the relationship between a changing electric field and the magnetic field it produces, as introduced by Maxwell's displacement current?",
+      "options": {
+        "A": "A static electric field produces a magnetic field",
+        "B": "A changing electric field produces a magnetic field in the same way as a conduction current",
+        "C": "A magnetic field induces a changing electric field only inside conductors",
+        "D": "A changing electric field has no effect on magnetic fields"
+      },
+      "correct_option": "B",
+      "answer": "A changing electric field produces a magnetic field in the same way as a conduction current",
+      "explanation": "Maxwell showed that a time‑varying electric field generates a magnetic field just like a real current does; this is expressed by the displacement current term ε0 dE/dt in Ampere‑Maxwell law. Option B captures this; the other options either describe static fields, limit the effect to conductors, or deny the effect, all of which are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "When a parallel‑plate capacitor is being charged, which expression correctly represents the displacement current between the plates?",
+      "options": {
+        "A": "ε₀ (dE/dt)",
+        "B": "the conduction current I flowing in the wires",
+        "C": "μ₀ (dB/dt)",
+        "D": "σ E"
+      },
+      "correct_option": "A",
+      "answer": "ε₀ (dE/dt)",
+      "explanation": "The displacement current density is defined as J_d = ε₀ ∂E/∂t. Integrating over the plate area gives the displacement current I_d = ε₀ dΦ_E/dt = ε₀ (dE/dt)·A, matching option A. The other options describe unrelated quantities.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "A long straight wire carries a steady current I. An Amperian circular loop of radius r encloses the wire, and the surface bounded by the loop also contains a time‑varying electric flux Φ_E(t). Which additional term must be added to Ampere’s law for this situation?",
+      "options": {
+        "A": "Only the conduction current term I",
+        "B": "The displacement current term ε₀ (dΦ_E/dt)",
+        "C": "A magnetic monopole term",
+        "D": "No additional term is required"
+      },
+      "correct_option": "B",
+      "answer": "The displacement current term ε₀ (dΦ_E/dt)",
+      "explanation": "Ampere‑Maxwell law states ∮B·dl = μ₀(I + ε₀ dΦ_E/dt). When the surface includes a changing electric flux, the displacement current term ε₀ dΦ_E/dt must be added. Option B is correct; the other options ignore this essential term.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "A solenoid carries a current that increases linearly with time, producing a magnetic field that also increases with time inside the solenoid. According to Maxwell’s equations, what electric field behavior is expected in the region outside the solenoid?",
+      "options": {
+        "A": "No electric field is produced outside the solenoid",
+        "B": "A static electric field appears and remains constant",
+        "C": "A time‑varying electric field is induced that circulates around the magnetic field lines",
+        "D": "Electric field lines become purely radial from the solenoid axis"
+      },
+      "correct_option": "C",
+      "answer": "A time‑varying electric field is induced that circulates around the magnetic field lines",
+      "explanation": "A changing magnetic field induces a circulating electric field (Faraday’s law). Conversely, a changing electric field (displacement current) produces a magnetic field. Here the increasing magnetic field leads to an induced electric field that forms closed loops around the solenoid, matching option C. Options A, B, and D contradict Maxwell’s induction law.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "Which of the following statements reflects a common misconception about the displacement current in a charging capacitor?",
+      "options": {
+        "A": "It represents the actual flow of charge across the gap between the capacitor plates",
+        "B": "It is required to make Ampere’s law consistent with the continuity equation",
+        "C": "It has the same units as ordinary current",
+        "D": "It contributes to the magnetic field in the region between the plates"
+      },
+      "correct_option": "A",
+      "answer": "It represents the actual flow of charge across the gap between the capacitor plates",
+      "explanation": "The displacement current is not a physical movement of charges across the dielectric; it is a term ε₀ ∂E/∂t that accounts for the changing electric field. Therefore, option A is the misconception. Options B, C, and D are true statements about displacement current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand its role in Ampere-Maxwell law",
+      "question": "Why does adding the displacement current term ε₀ (dE/dt) to Ampere’s law ensure the law holds for both steady and time‑varying situations?",
+      "options": {
+        "A": "Because it cancels the magnetic field produced by conduction currents",
+        "B": "Because it accounts for changing electric flux in regions where no conduction current exists",
+        "C": "Because it introduces magnetic monopoles into Maxwell’s equations",
+        "D": "Because it changes the definition of electric charge"
+      },
+      "correct_option": "B",
+      "answer": "Because it accounts for changing electric flux in regions where no conduction current exists",
+      "explanation": "In situations like the interior of a charging capacitor, there is no conduction current, yet a magnetic field is observed. The term ε₀ dΦ_E/dt (displacement current) accounts for the changing electric flux, preserving the validity of Ampere’s law. Options A, C, and D are incorrect interpretations.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Relate changing electric and magnetic fields",
+      "question": "How does the magnetic effect produced by a changing electric field (displacement current) differ from that produced by a conduction current?",
+      "options": {
+        "A": "Both generate magnetic fields, but displacement current does not involve actual charge flow",
+        "B": "Only conduction current generates a magnetic field; displacement current does not",
+        "C": "Displacement current generates an electric field, not a magnetic field",
+        "D": "Conduction current is always time‑independent while displacement current is always constant"
+      },
+      "correct_option": "A",
+      "answer": "Both generate magnetic fields, but displacement current does not involve actual charge flow",
+      "explanation": "Maxwell’s addition shows that a time‑varying electric field (displacement current) creates a magnetic field just like a real current, but without physical charge movement. Hence option A is correct. Options B and C deny the magnetic effect of displacement current, and D misstates the nature of the currents.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01486",
+      "learning_point": "Understand displacement current",
+      "question": "In a region where the electric field varies with time as E(t)=E₀ sin(ωt) ẑ, what is the magnitude of the displacement current density J_d?",
+      "options": {
+        "A": "ε₀ ω E₀ cos(ωt) ẑ",
+        "B": "ε₀ ω E₀ sin(ωt) ẑ",
+        "C": "ε₀ E₀ sin(ωt) ẑ",
+        "D": "μ₀ ω E₀ cos(ωt) ẑ"
+      },
+      "correct_option": "A",
+      "answer": "ε₀ ω E₀ cos(ωt) ẑ",
+      "explanation": "Displacement current density J_d = ε₀ ∂E/∂t. Differentiating E₀ sin(ωt) gives ε₀ E₀ ω cos(ωt) in the ẑ direction, which matches option A. Options B and C miss the derivative factor, and D uses μ₀ incorrectly.",
+      "difficulty": "hard"
+    }
+  ]
+}
