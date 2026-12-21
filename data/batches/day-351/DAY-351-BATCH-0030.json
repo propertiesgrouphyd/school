@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-25",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "A silicon diode is forward biased and a current of 10 mA flows through it. What is the approximate voltage drop across the diode?",
+      "options": {
+        "A": "0.2 V",
+        "B": "0.7 V",
+        "C": "1.0 V",
+        "D": "1.5 V"
+      },
+      "correct_option": "B",
+      "answer": "0.7 V",
+      "explanation": "In forward bias a silicon diode typically shows a voltage drop of about 0.6 to 0.7 V for currents in the milliampere range. Hence 0.7 V is the correct value. The other values are either too low for silicon (0.2 V) or too high for normal forward conduction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-26",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "A diode is connected in reverse bias with a voltage of 5 V applied across it. Which statement best describes the current through the diode?",
+      "options": {
+        "A": "A large forward current flows",
+        "B": "A small leakage (reverse saturation) current flows",
+        "C": "The diode breaks down and conducts heavily",
+        "D": "No current flows at all"
+      },
+      "correct_option": "B",
+      "answer": "A small leakage (reverse saturation) current flows",
+      "explanation": "In reverse bias a diode blocks the applied voltage, allowing only a tiny reverse saturation current (leakage). Large current or breakdown occurs only when the reverse voltage exceeds the breakdown voltage, which is not the case here. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-27",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which of the following statements about the I‑V characteristic of a pn‑junction diode is FALSE?",
+      "options": {
+        "A": "In forward bias, the current increases exponentially after the threshold voltage.",
+        "B": "In reverse bias, the current remains essentially zero until breakdown occurs.",
+        "C": "The diode conducts equally well in the reverse direction as in the forward direction.",
+        "D": "For silicon, the knee (cut‑in) voltage is approximately 0.7 V."
+      },
+      "correct_option": "C",
+      "answer": "The diode conducts equally well in the reverse direction as in the forward direction.",
+      "explanation": "A diode conducts readily only in forward bias; in reverse bias it blocks current except for a tiny leakage. Therefore statement C is false. The other statements correctly describe the exponential forward rise, near‑zero reverse current, and the typical silicon knee voltage.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-28",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "Why does a half‑wave rectifier using a single diode convert an AC input into a pulsating DC output?",
+      "options": {
+        "A": "The diode amplifies the positive half‑cycle of the AC signal.",
+        "B": "The diode blocks the negative half‑cycle and allows the positive half‑cycle to pass.",
+        "C": "The diode stores charge during the negative half‑cycle and releases it during the positive half‑cycle.",
+        "D": "The diode inverts the polarity of the negative half‑cycle."
+      },
+      "correct_option": "B",
+      "answer": "The diode blocks the negative half‑cycle and allows the positive half‑cycle to pass.",
+      "explanation": "In a half‑wave rectifier, the diode is forward biased only during the positive half of the AC waveform, so it conducts then and blocks during the negative half, producing a series of positive pulses (pulsating DC). The other options describe mechanisms that do not occur in a simple diode rectifier.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-29",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "Which of the following is NOT an advantage of a full‑wave rectifier over a half‑wave rectifier?",
+      "options": {
+        "A": "Higher average output voltage",
+        "B": "Lower ripple frequency",
+        "C": "Utilisation of both halves of the AC input",
+        "D": "Simpler circuit requiring only a single diode"
+      },
+      "correct_option": "D",
+      "answer": "Simpler circuit requiring only a single diode",
+      "explanation": "Full‑wave rectifiers provide higher average voltage, lower ripple, and use both halves of the AC cycle, but they require more components (e.g., a bridge of four diodes or a centre‑tapped transformer with two diodes). Hence the statement that they need only a single diode is false, making option D the correct answer.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-30",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A full‑wave bridge rectifier is connected to a transformer secondary that provides 12 V RMS. What is the approximate peak inverse voltage (PIV) that each diode must withstand?",
+      "options": {
+        "A": "8.5 V",
+        "B": "12 V",
+        "C": "17 V",
+        "D": "24 V"
+      },
+      "correct_option": "C",
+      "answer": "17 V",
+      "explanation": "The peak voltage of a 12 V RMS AC source is V_peak = V_RMS × √2 ≈ 12 × 1.414 = 16.97 V ≈ 17 V. In a bridge configuration each diode experiences this peak voltage in reverse when it is off, so the required PIV is about 17 V. The other options underestimate or overestimate the needed rating.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-31",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "In a forward‑biased pn‑junction diode, the p‑type side is connected to:",
+      "options": {
+        "A": "The positive terminal of the battery",
+        "B": "The negative terminal of the battery",
+        "C": "Ground",
+        "D": "An open circuit"
+      },
+      "correct_option": "A",
+      "answer": "The positive terminal of the battery",
+      "explanation": "Forward bias is achieved by connecting the p‑type side to a higher potential (positive terminal) and the n‑type side to a lower potential (negative terminal). This reduces the barrier and allows current flow. Options B, C, and D do not create forward bias.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-32",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "When a diode is reverse biased, the depletion region:",
+      "options": {
+        "A": "Widens",
+        "B": "Narrows",
+        "C": "Disappears",
+        "D": "Becomes conductive"
+      },
+      "correct_option": "A",
+      "answer": "Widens",
+      "explanation": "Applying a reverse voltage increases the electric field across the junction, pulling carriers away from the junction and expanding the depletion region. This reduces carrier flow, making the diode non‑conductive. The other options describe opposite or incorrect effects.",
+      "difficulty": "easy"
+    }
+  ]
+}

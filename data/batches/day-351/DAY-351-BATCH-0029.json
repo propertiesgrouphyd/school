@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0029",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-351-17",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "In a half‑wave rectifier using a silicon diode, which statement correctly describes the output waveform?",
+      "options": {
+        "A": "The output contains both positive and negative half‑cycles, but the negative half‑cycles are inverted.",
+        "B": "Only the positive half‑cycles appear in the output; the negative half‑cycles are blocked.",
+        "C": "Both half‑cycles appear unchanged in the output.",
+        "D": "The output is a constant DC voltage equal to the peak of the input."
+      },
+      "correct_option": "B",
+      "answer": "Only the positive half‑cycles appear in the output; the negative half‑cycles are blocked.",
+      "explanation": "During the positive half‑cycle the diode is forward biased and conducts, allowing current to pass. During the negative half‑cycle the diode is reverse biased and blocks current, so no output appears for that half. Hence only the positive half‑cycles are present. Options A, C and D describe behaviours that do not occur in a simple half‑wave rectifier.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-351-18",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "Why does a bridge rectifier produce a pulsating DC whose frequency is twice that of the input AC?",
+      "options": {
+        "A": "Because the bridge uses four diodes, it conducts during both half‑cycles, giving an output of twice the input frequency.",
+        "B": "The bridge rectifier stores charge during the positive half‑cycle and releases it during the negative half‑cycle.",
+        "C": "The bridge rectifier uses a transformer to double the frequency.",
+        "D": "The bridge rectifier only conducts during the positive half‑cycle, but the output frequency is doubled by a filter."
+      },
+      "correct_option": "A",
+      "answer": "Because the bridge uses four diodes, it conducts during both half‑cycles, giving an output of twice the input frequency.",
+      "explanation": "In a bridge rectifier, during each half‑cycle two diodes become forward biased and conduct, delivering current to the load with the same polarity. Thus the load sees a voltage pulse during both the positive and negative half‑cycles, effectively doubling the frequency of the output compared to the input. Options B, C and D describe mechanisms that are not part of bridge rectification.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-351-19",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "Which statement correctly compares the behavior of a pn‑junction diode under forward bias and reverse bias?",
+      "options": {
+        "A": "In forward bias the depletion region widens and current is negligible; in reverse bias it narrows and large current flows.",
+        "B": "Forward bias reduces the barrier, allowing large current; reverse bias widens the barrier, allowing only a tiny leakage current.",
+        "C": "Both forward and reverse bias allow equal current flow but in opposite directions.",
+        "D": "Forward bias causes breakdown, while reverse bias allows normal conduction."
+      },
+      "correct_option": "B",
+      "answer": "Forward bias reduces the barrier, allowing large current; reverse bias widens the barrier, allowing only a tiny leakage current.",
+      "explanation": "When a diode is forward biased, the external voltage lowers the built‑in potential, the depletion region becomes narrow, and carriers flow freely, producing a large forward current. Under reverse bias the external voltage increases the barrier, the depletion region widens, and only a very small saturation (leakage) current flows. Options A, C and D incorrectly describe the effects of biasing on the depletion region and current.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-351-20",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "A silicon diode is reverse biased with 50 V. Its reverse saturation current is 10 µA. What is the magnitude of the reverse current flowing through the diode (ignoring breakdown)?",
+      "options": {
+        "A": "10 µA",
+        "B": "0.5 mA",
+        "C": "5 mA",
+        "D": "50 µA"
+      },
+      "correct_option": "A",
+      "answer": "10 µA",
+      "explanation": "In reverse bias, the diode current is essentially the reverse saturation (leakage) current, which remains almost constant with applied reverse voltage until breakdown occurs. Hence the reverse current is 10 µA. Options B, C and D assume a dependence on the applied voltage, which is not correct for the normal reverse‑bias region.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-351-21",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "In the I‑V characteristic curve of a silicon diode, the region where a small increase in forward voltage causes a large increase in current is called:",
+      "options": {
+        "A": "Forward active region",
+        "B": "Reverse saturation region",
+        "C": "Breakdown region",
+        "D": "Ohmic region"
+      },
+      "correct_option": "A",
+      "answer": "Forward active region",
+      "explanation": "The steep part of the forward‑bias curve after the knee point is the forward active (or conduction) region, where the diode conducts exponentially with voltage. The reverse saturation region corresponds to reverse bias, the breakdown region to high reverse voltage, and the ohmic region to very low forward voltage where the diode behaves like a resistor.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-351-22",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "The primary purpose of a rectifier circuit is to:",
+      "options": {
+        "A": "Convert alternating current (AC) into direct current (DC)",
+        "B": "Increase the amplitude of the input voltage",
+        "C": "Store electrical energy in a magnetic field",
+        "D": "Filter out high‑frequency noise from a signal"
+      },
+      "correct_option": "A",
+      "answer": "Convert alternating current (AC) into direct current (DC)",
+      "explanation": "A rectifier uses semiconductor diodes to allow current to flow in only one direction, thereby converting the bidirectional AC input into a unidirectional (pulsating) DC output. The other options describe functions of transformers, inductors, or filters, not rectifiers.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-351-23",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "Which statement correctly defines half‑wave rectification and distinguishes it from full‑wave rectification?",
+      "options": {
+        "A": "Half‑wave rectification allows current during both positive and negative half‑cycles, whereas full‑wave allows only during the positive half‑cycle.",
+        "B": "Half‑wave rectification passes only one polarity of the input (e.g., positive half‑cycles) producing output during that half, while full‑wave rectification passes both polarities, producing output during both half‑cycles.",
+        "C": "Half‑wave rectification uses a bridge of four diodes, while full‑wave uses a single diode.",
+        "D": "Half‑wave rectification results in a constant DC voltage, whereas full‑wave results in a pulsating DC."
+      },
+      "correct_option": "B",
+      "answer": "Half‑wave rectification passes only one polarity of the input (e.g., positive half‑cycles) producing output during that half, while full‑wave rectification passes both polarities, producing output during both half‑cycles.",
+      "explanation": "In half‑wave rectification a single diode conducts only during one half of the AC cycle, so the output exists only for that half‑cycle. Full‑wave rectification (using either a centre‑tapped transformer with two diodes or a bridge of four diodes) conducts during both halves, giving output pulses in each half‑cycle. Options A, C and D contain incorrect definitions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-351-24",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A 12 V rms AC source is connected to a bridge rectifier followed by a filter capacitor (ignore diode voltage drops). What is the approximate peak voltage across the load?",
+      "options": {
+        "A": "Approximately 8.5 V",
+        "B": "Approximately 12 V",
+        "C": "Approximately 17 V",
+        "D": "Approximately 24 V"
+      },
+      "correct_option": "C",
+      "answer": "Approximately 17 V",
+      "explanation": "The peak value of a sinusoidal voltage is V_peak = V_rms × √2. For 12 V rms, V_peak ≈ 12 × 1.414 ≈ 16.97 V, which rounds to about 17 V. Since diode drops are ignored, this is the voltage across the capacitor and load. Options A, B and D are inconsistent with the rms‑to‑peak conversion.",
+      "difficulty": "easy"
+    }
+  ]
+}

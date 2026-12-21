@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0027",
+  "mcqs": [
+    {
+      "job_number": 1,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01511-MCQ-001",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "When a p‑n diode is forward biased, what happens to the potential barrier and the current flow?",
+      "options": {
+        "A": "The potential barrier increases and the current is negligible",
+        "B": "The potential barrier decreases and a large forward current flows",
+        "C": "The potential barrier remains unchanged and a small current flows",
+        "D": "The potential barrier becomes infinite and no current flows"
+      },
+      "correct_option": "B",
+      "answer": "The potential barrier decreases and a large forward current flows",
+      "explanation": "Forward bias reduces the built‑in potential barrier, allowing charge carriers to cross the junction easily, resulting in a large forward current. Option A describes reverse bias, C is incorrect because the barrier does not stay the same, and D is physically impossible.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 2,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01511-MCQ-002",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "In reverse bias, which statement correctly describes the behavior of a p‑n diode?",
+      "options": {
+        "A": "The depletion region narrows and a large current flows",
+        "B": "The depletion region widens and only a very small leakage current flows",
+        "C": "The depletion region remains unchanged and a moderate current flows",
+        "D": "The diode conducts equally well in both directions"
+      },
+      "correct_option": "B",
+      "answer": "The depletion region widens and only a very small leakage current flows",
+      "explanation": "Applying reverse voltage widens the depletion region, creating a high barrier that permits only a tiny leakage (reverse saturation) current. Option A is opposite, C is false, and D contradicts diode rectifying nature.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 3,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "LU-01511-MCQ-003",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "On the I‑V characteristic curve of a silicon diode, the region where the current rises sharply with a small increase in forward voltage is called:",
+      "options": {
+        "A": "Reverse‑saturation region",
+        "B": "Forward active region",
+        "C": "Breakdown region",
+        "D": "Cut‑in (knee) region"
+      },
+      "correct_option": "D",
+      "answer": "Cut‑in (knee) region",
+      "explanation": "The cut‑in or knee region marks the turn‑on point where the diode starts conducting appreciably; a small rise in forward voltage leads to a large increase in current. The reverse‑saturation region is for reverse bias, the forward active region follows the knee, and breakdown occurs under high reverse voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 4,
+      "question_type": "application",
+      "mcq_id": "LU-01511-MCQ-004",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "In a simple half‑wave rectifier circuit, which component primarily ensures that current flows only during the positive half‑cycle of the AC input?",
+      "options": {
+        "A": "Transformer",
+        "B": "Resistor",
+        "C": "Diode",
+        "D": "Capacitor"
+      },
+      "correct_option": "C",
+      "answer": "Diode",
+      "explanation": "A diode allows current in one direction; in a half‑wave rectifier it conducts only when the input polarity makes the diode forward‑biased (positive half‑cycle). The transformer steps voltage, the resistor limits current, and the capacitor is used for filtering, not rectification.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 5,
+      "question_type": "example_based",
+      "mcq_id": "LU-01511-MCQ-005",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "A sinusoidal AC source of peak voltage 10 V is applied to a half‑wave rectifier (ideal diode, ignore drop). What is the peak value of the voltage across the load resistor?",
+      "options": {
+        "A": "0 V",
+        "B": "5 V",
+        "C": "10 V",
+        "D": "-10 V"
+      },
+      "correct_option": "C",
+      "answer": "10 V",
+      "explanation": "During the positive half‑cycle the diode conducts and the load sees the full peak voltage (10 V). During the negative half‑cycle the diode blocks, giving 0 V, but the peak positive value remains 10 V. Options A and B underestimate, D is negative which never appears across the load in half‑wave rectification.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 6,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01511-MCQ-006",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A bridge rectifier is used to convert a 50 Hz AC supply into DC. What is the frequency of the ripple voltage present at the rectifier output (before filtering)?",
+      "options": {
+        "A": "25 Hz",
+        "B": "50 Hz",
+        "C": "100 Hz",
+        "D": "200 Hz"
+      },
+      "correct_option": "C",
+      "answer": "100 Hz",
+      "explanation": "A full‑wave (bridge) rectifier inverts every negative half‑cycle, producing two pulses per input cycle. Hence the ripple frequency is twice the line frequency: 2 × 50 Hz = 100 Hz. Option A is half, B is the line frequency, D would require quadrupling, which does not occur here.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 7,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01511-MCQ-007",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "A common misconception is that a forward‑biased silicon diode behaves like a short circuit with zero voltage drop. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The diode indeed has zero voltage drop when forward biased",
+        "B": "The diode exhibits a small, approximately constant forward voltage drop of about 0.7 V",
+        "C": "The diode develops a large voltage drop that increases with current",
+        "D": "The diode blocks current completely in forward bias"
+      },
+      "correct_option": "B",
+      "answer": "The diode exhibits a small, approximately constant forward voltage drop of about 0.7 V",
+      "explanation": "In forward bias a silicon diode conducts after the applied voltage exceeds its built‑in barrier, typically around 0.6–0.7 V, after which the voltage remains nearly constant. It is not a perfect short (A), nor does it develop a large increasing drop (C), and it certainly does not block current (D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 8,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01511-MCQ-008",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "Why does a reverse‑biased diode allow only a very small leakage (reverse‑saturation) current?",
+      "options": {
+        "A": "Because the depletion region provides a low‑resistance path for electrons",
+        "B": "Because the electric field widens the depletion region, creating a high barrier that prevents carrier flow",
+        "C": "Because the junction temperature drops dramatically, freezing carrier motion",
+        "D": "Because the diode becomes superconducting under reverse bias"
+      },
+      "correct_option": "B",
+      "answer": "Because the electric field widens the depletion region, creating a high barrier that prevents carrier flow",
+      "explanation": "Reverse bias increases the width of the depletion region, strengthening the barrier and limiting carrier movement to a tiny thermally generated leakage current. Option A is opposite, C is unrelated to bias, and D is physically impossible.",
+      "difficulty": "medium"
+    }
+  ]
+}
