@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0003",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-352-17",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "When a BJT is used as a switch in the saturation region, which of the following statements is correct?",
+      "options": {
+        "A": "The collector‑emitter voltage is zero, and the collector current is independent of the base current.",
+        "B": "The collector‑emitter voltage is very small (≈0.2 V) and the collector current is controlled by the base current.",
+        "C": "The collector‑emitter voltage is large (≈VCC) and the transistor behaves like an open circuit.",
+        "D": "The base current is zero because the transistor is fully ON."
+      },
+      "correct_option": "B",
+      "answer": "The collector‑emitter voltage is very small (≈0.2 V) and the collector current is controlled by the base current.",
+      "explanation": "In the saturation region a BJT acts as a closed switch: VCE drops to a small value (≈0.1–0.3 V) and the collector current is still proportional to the base current (IC = β·IB, though β is reduced). Option A is a misconception because IC still depends on IB. Option C describes the cutoff region, and option D is incorrect because a base current is required to keep the device in saturation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-352-18",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "An NPN transistor has a current gain (β) of 100. If the base current is increased from 20 µA to 30 µA while the transistor remains in the active region, what is the approximate change in collector current?",
+      "options": {
+        "A": "Increase of 1 mA",
+        "B": "Increase of 10 mA",
+        "C": "Increase of 100 µA",
+        "D": "No change in collector current"
+      },
+      "correct_option": "A",
+      "answer": "Increase of 1 mA",
+      "explanation": "In the active region, IC = β·IB. Initial IC = 100 × 20 µA = 2 mA. Final IC = 100 × 30 µA = 3 mA. The increase is 1 mA. Option B overestimates by a factor of ten, C confuses current units, and D ignores the dependence of IC on IB.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-352-19",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "Which of the following correctly compares the physical structure of an NPN transistor with that of a PNP transistor?",
+      "options": {
+        "A": "Both have the same order of layers (emitter‑base‑collector), but the doping types of the outer layers are opposite.",
+        "B": "An NPN transistor has a p‑type base sandwiched between two n‑type layers, whereas a PNP transistor has an n‑type base between two p‑type layers.",
+        "C": "In an NPN transistor the collector is p‑type and the emitter is n‑type; in a PNP transistor both collector and emitter are n‑type.",
+        "D": "The NPN transistor uses holes as majority carriers throughout, while the PNP uses electrons as majority carriers throughout."
+      },
+      "correct_option": "B",
+      "answer": "An NPN transistor has a p‑type base sandwiched between two n‑type layers, whereas a PNP transistor has an n‑type base between two p‑type layers.",
+      "explanation": "The defining structural difference is the doping of the three regions: NPN = n‑type emitter, p‑type base, n‑type collector; PNP = p‑type emitter, n‑type base, p‑type collector. Option A is partially true but does not specify the doping of each region. Option C incorrectly swaps collector doping. Option D reverses the carrier types; NPN uses electrons as majority carriers, PNP uses holes.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-352-20",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In the schematic symbol of an NPN transistor, which terminal is connected to the arrow, and what does the arrow indicate?",
+      "options": {
+        "A": "Collector; direction of electron flow from collector to emitter.",
+        "B": "Base; direction of conventional current entering the transistor.",
+        "C": "Emitter; direction of conventional current flowing out of the emitter.",
+        "D": "Emitter; direction of electron flow entering the emitter."
+      },
+      "correct_option": "C",
+      "answer": "Emitter; direction of conventional current flowing out of the emitter.",
+      "explanation": "The arrow is drawn on the emitter leg of the NPN symbol and points outward, indicating the direction of conventional current (positive charge) leaving the emitter. Option A misidentifies the collector. Option B misplaces the arrow on the base. Option D describes electron flow, which is opposite to conventional current.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-352-21",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "For an NPN transistor operating in the active region, which condition must be satisfied?",
+      "options": {
+        "A": "Base‑emitter junction is reverse‑biased and collector‑base junction is forward‑biased.",
+        "B": "Both base‑emitter and collector‑base junctions are forward‑biased.",
+        "C": "Base‑emitter junction is forward‑biased and collector‑base junction is reverse‑biased.",
+        "D": "Both base‑emitter and collector‑base junctions are reverse‑biased."
+      },
+      "correct_option": "C",
+      "answer": "Base‑emitter junction is forward‑biased and collector‑base junction is reverse‑biased.",
+      "explanation": "Active region operation requires the base‑emitter junction to be forward‑biased (≈0.7 V for silicon) allowing carriers to inject, while the collector‑base junction must be reverse‑biased to collect carriers. Options A, B, and D describe other regions (cutoff, saturation, or non‑operating conditions).",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-352-22",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "In an NPN transistor working in the active region, which of the following relationships is always true?",
+      "options": {
+        "A": "IE = IC – IB",
+        "B": "IC = β·IE",
+        "C": "IB = IC/β",
+        "D": "IE = IC + IB"
+      },
+      "correct_option": "D",
+      "answer": "IE = IC + IB",
+      "explanation": "Kirchhoff’s current law at the transistor terminal gives IE = IC + IB (emitter current is the sum of collector and base currents). Option A incorrectly subtracts. Option B mixes gain with emitter current. Option C is correct numerically (IB = IC/β) but the question asks for a relationship that is always true regardless of β; D is universally valid.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-352-23",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "Which statement correctly distinguishes a transistor used as a switch from one used as an amplifier?",
+      "options": {
+        "A": "In switching mode the transistor operates only in the cutoff and saturation regions, whereas in amplification it operates in the active region.",
+        "B": "In switching mode the collector current is independent of base current, while in amplification it is directly proportional.",
+        "C": "A switch requires a PNP transistor, while an amplifier requires an NPN transistor.",
+        "D": "Switching applications need a higher β value than amplification applications."
+      },
+      "correct_option": "A",
+      "answer": "In switching mode the transistor operates only in the cutoff and saturation regions, whereas in amplification it operates in the active region.",
+      "explanation": "A transistor as a switch toggles between cutoff (OFF) and saturation (ON). As an amplifier, it stays in the active region to provide linear gain. Option B is false because even in switching the collector current depends on base current to reach saturation. Option C is incorrect; both NPN and PNP can be used in either role. Option D is not a defining distinction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-352-24",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "A small AC signal of 10 mV peak is applied to the base of an NPN transistor with β = 150, biased in the active region. If the collector load resistor is 2 kΩ, what is the approximate peak voltage swing at the collector (ignore loading effects)?",
+      "options": {
+        "A": "≈3 V",
+        "B": "≈30 V",
+        "C": "≈0.3 V",
+        "D": "≈300 mV"
+      },
+      "correct_option": "A",
+      "answer": "≈3 V",
+      "explanation": "Base current variation ΔIB = 10 mV / (input resistance ≈ negligible for this estimate). Collector current variation ΔIC = β·ΔIB. Assuming ΔIB ≈ 10 µA (typical for small‑signal bias), ΔIC ≈ 150 × 10 µA = 1.5 mA. Voltage swing ΔVC = ΔIC × RC = 1.5 mA × 2 kΩ = 3 V. Hence option A is closest. Options B and C are orders of magnitude off, and D is too small.",
+      "difficulty": "easy"
+    }
+  ]
+}

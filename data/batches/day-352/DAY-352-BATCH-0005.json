@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0005",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "Which statement best defines the action of a bipolar junction transistor (BJT) and distinguishes it from a simple resistor?",
+      "options": {
+        "A": "A BJT uses a small base current to control a larger collector current, whereas a resistor obeys Ohm's law with current proportional to voltage.",
+        "B": "A BJT stores charge like a capacitor, while a resistor dissipates power as heat.",
+        "C": "A BJT operates only at a fixed voltage, whereas a resistor can operate at any voltage.",
+        "D": "A BJT converts alternating current to direct current, while a resistor does not change the type of current."
+      },
+      "correct_option": "A",
+      "answer": "A BJT uses a small base current to control a larger collector current, whereas a resistor obeys Ohm's law with current proportional to voltage.",
+      "explanation": "In a BJT, a small base current controls a much larger collector current (current amplification), which is the fundamental action of the transistor. A resistor follows Ohm's law (I = V/R) with no amplification. Options B, C and D describe unrelated behaviors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "An N‑PN transistor in active mode has a current gain (β) of 100. If the base current is 20 µA, what is the collector current?",
+      "options": {
+        "A": "2 mA",
+        "B": "200 µA",
+        "C": "20 mA",
+        "D": "0.2 mA"
+      },
+      "correct_option": "A",
+      "answer": "2 mA",
+      "explanation": "Collector current Ic = β × Ib = 100 × 20 µA = 2000 µA = 2 mA. The other options result from incorrect multiplication or unit conversion.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "When a BJT is used as a switch to turn on an LED, which condition must be satisfied for the transistor to be in saturation?",
+      "options": {
+        "A": "Base‑emitter voltage ≈0.7 V and collector‑emitter voltage ≈0.2 V",
+        "B": "Base current must be zero",
+        "C": "Collector current must be less than base current",
+        "D": "Emitter must be at a higher potential than collector by more than 5 V"
+      },
+      "correct_option": "A",
+      "answer": "Base‑emitter voltage ≈0.7 V and collector‑emitter voltage ≈0.2 V",
+      "explanation": "In saturation, the BJT’s VBE is about 0.7 V (forward‑biased) and VCE drops to a low value (~0.1–0.3 V). This allows maximum current through the LED. Options B, C, and D describe non‑saturating or impossible conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "In a common‑emitter amplifier, an increase in the input signal causes the base current to increase. What happens to the collector voltage?",
+      "options": {
+        "A": "It increases",
+        "B": "It decreases",
+        "C": "It remains unchanged",
+        "D": "It oscillates"
+      },
+      "correct_option": "B",
+      "answer": "It decreases",
+      "explanation": "Increasing base current raises collector current. The larger collector current flows through the collector load resistor, producing a larger voltage drop, so the collector voltage (measured relative to the supply) falls. Option A is opposite, C ignores the effect, D is unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "Which of the following statements about the physical structure of an NPN transistor is correct?",
+      "options": {
+        "A": "The emitter region is lightly doped compared to the base",
+        "B": "The base region is heavily doped compared to the emitter",
+        "C": "The collector region is the most lightly doped region",
+        "D": "The base and collector have equal doping concentrations"
+      },
+      "correct_option": "C",
+      "answer": "The collector region is the most lightly doped region",
+      "explanation": "In an NPN transistor, the emitter is heavily doped to inject carriers, the base is thin and lightly doped, and the collector is the most lightly doped to support high voltage. Hence option C is correct; the other statements invert the actual doping hierarchy.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In a typical NPN switching circuit, the terminal that is connected to the resistor tied to the positive supply is most likely the:",
+      "options": {
+        "A": "Emitter",
+        "B": "Base",
+        "C": "Collector",
+        "D": "None of these"
+      },
+      "correct_option": "C",
+      "answer": "Collector",
+      "explanation": "In a switching configuration, the collector is usually connected to the load resistor which is then connected to the positive supply, allowing the collector current to flow through the load when the transistor conducts. The emitter is tied to ground, and the base receives the control signal. Hence option C is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "Which of the following correctly compares the control mechanism of a BJT with that of an enhancement‑mode MOSFET?",
+      "options": {
+        "A": "A BJT is controlled by voltage, while a MOSFET is controlled by current",
+        "B": "A BJT is controlled by base current, whereas a MOSFET is controlled by gate voltage",
+        "C": "Both devices are controlled by gate voltage",
+        "D": "Both devices are controlled by base current"
+      },
+      "correct_option": "B",
+      "answer": "A BJT is controlled by base current, whereas a MOSFET is controlled by gate voltage",
+      "explanation": "A BJT’s collector current is governed by the base current (current‑controlled device). An enhancement‑mode MOSFET’s channel conductivity is governed by the voltage applied to the gate (voltage‑controlled device). Options A, C, and D misstate the control principles.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "A PNP transistor operates in the active region with an emitter current of 5 mA and a current gain β of 50. What is the base current?",
+      "options": {
+        "A": "0.1 mA",
+        "B": "0.05 mA",
+        "C": "0.2 mA",
+        "D": "0.01 mA"
+      },
+      "correct_option": "A",
+      "answer": "0.1 mA",
+      "explanation": "For a BJT, Ic = β·Ib and Ie = Ic + Ib = (β+1)·Ib. Thus Ib = Ie/(β+1) = 5 mA / 51 ≈ 0.098 mA, which rounds to 0.1 mA. Option A matches this value; the others result from incorrect use of β or omission of the +1 term.",
+      "difficulty": "hard"
+    }
+  ]
+}

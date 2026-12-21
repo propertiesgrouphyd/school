@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0002",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-352-09",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "Which of the following statements correctly compares the operation of a BJT transistor in active mode with its operation in saturation mode?",
+      "options": {
+        "A": "In active mode, both the emitter‑base and collector‑base junctions are forward biased; in saturation both are reverse biased.",
+        "B": "In active mode, the collector‑base junction is reverse biased and the collector current is β times the base current; in saturation both junctions are forward biased and the collector current is limited only by the external circuit.",
+        "C": "In active mode, the emitter‑base junction is reverse biased; in saturation it is forward biased.",
+        "D": "In active mode, the collector current is independent of base current; in saturation it is proportional to base current."
+      },
+      "correct_option": "B",
+      "answer": "In active mode, the collector‑base junction is reverse biased and the collector current is β times the base current; in saturation both junctions are forward biased and the collector current is limited only by the external circuit.",
+      "explanation": "In active (or forward‑active) mode the emitter‑base junction is forward biased while the collector‑base junction is reverse biased, allowing the collector current to be β·IB. In saturation both junctions are forward biased, the transistor behaves like a closed switch and the collector current is determined by the external load, not by β. Options A, C and D describe incorrect biasing conditions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-352-10",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "In a common‑emitter NPN transistor, the base current is 20 µA and the current gain β is 100. What is the collector current (IC)?",
+      "options": {
+        "A": "2 mA",
+        "B": "20 µA",
+        "C": "200 µA",
+        "D": "0.2 mA"
+      },
+      "correct_option": "A",
+      "answer": "2 mA",
+      "explanation": "Collector current in active mode is given by IC = β·IB. Here β = 100 and IB = 20 µA, so IC = 100 × 20 µA = 2000 µA = 2 mA. The other options are either the base current itself or incorrect multiples.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-352-11",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "When a BJT is used as a switch, which condition represents the \"ON\" state?",
+      "options": {
+        "A": "Base‑emitter junction forward biased and collector‑base junction reverse biased.",
+        "B": "Base‑emitter junction reverse biased.",
+        "C": "Both base‑emitter and collector‑base junctions forward biased.",
+        "D": "Both junctions reverse biased."
+      },
+      "correct_option": "C",
+      "answer": "Both base‑emitter and collector‑base junctions forward biased.",
+      "explanation": "A transistor acts as a closed switch when it is in saturation; this requires both the emitter‑base and collector‑base junctions to be forward biased. Option A describes the active region (partially on), while B and D describe the cut‑off (off) condition.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-352-12",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "For a BJT to function as a voltage amplifier, it must be operated in which mode, and why?",
+      "options": {
+        "A": "Cut‑off mode, because no current flows.",
+        "B": "Saturation mode, because the collector current is maximum.",
+        "C": "Active mode, because the collector current varies linearly with base current while the collector‑base junction remains reverse biased.",
+        "D": "Reverse‑active mode, because the emitter behaves as collector."
+      },
+      "correct_option": "C",
+      "answer": "Active mode, because the collector current varies linearly with base current while the collector‑base junction remains reverse biased.",
+      "explanation": "In the active (forward‑active) region the transistor provides a linear relationship between base and collector currents, allowing small variations in base current to produce proportional variations in collector current – the basis of amplification. Cut‑off and saturation do not allow linear control, and reverse‑active is rarely used.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-352-13",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "Which statement correctly defines a bipolar junction transistor (BJT) and distinguishes between its NPN and PNP types?",
+      "options": {
+        "A": "A BJT is a three‑layer semiconductor device; in NPN the majority carriers are electrons, while in PNP they are holes.",
+        "B": "A BJT is a two‑terminal device; NPN and PNP differ only in physical size.",
+        "C": "A BJT operates only as a diode; NPN and PNP are just different packaging.",
+        "D": "A BJT is a magnetic device; NPN has north polarity, PNP south."
+      },
+      "correct_option": "A",
+      "answer": "A BJT is a three‑layer semiconductor device; in NPN the majority carriers are electrons, while in PNP they are holes.",
+      "explanation": "A BJT consists of three doped semiconductor regions (emitter, base, collector). In an NPN transistor, the outer layers are n‑type and the middle base is p‑type, so electrons are the majority carriers. In a PNP, the outer layers are p‑type and holes dominate. Options B, C, and D are factually incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-352-14",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In a circuit, the terminal that is connected to the positive supply through a 1 kΩ resistor is the ______, the terminal that is directly connected to ground is the ______, and the remaining terminal is the ______.",
+      "options": {
+        "A": "collector, emitter, base",
+        "B": "emitter, collector, base",
+        "C": "base, collector, emitter",
+        "D": "collector, base, emitter"
+      },
+      "correct_option": "A",
+      "answer": "collector, emitter, base",
+      "explanation": "In a typical NPN common‑emitter configuration, the collector is tied to the positive supply through a load resistor, the emitter is tied to ground (often through a small resistor), and the base is the intermediate terminal receiving the input signal. Hence option A correctly identifies the three terminals.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-352-15",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "A BJT transistor has a base current of 10 µA and a collector current of 1 mA. What is the current gain β of the transistor?",
+      "options": {
+        "A": "10",
+        "B": "100",
+        "C": "0.01",
+        "D": "1000"
+      },
+      "correct_option": "B",
+      "answer": "100",
+      "explanation": "Current gain β = IC / IB. Here IC = 1 mA = 1000 µA and IB = 10 µA, so β = 1000 µA / 10 µA = 100. The other options are either the inverse or unrelated values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-352-16",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "In a BJT circuit, the measured emitter current is 5 mA and the base current is 50 µA. Assuming negligible leakage, what is the collector current?",
+      "options": {
+        "A": "4.95 mA",
+        "B": "5.05 mA",
+        "C": "5 mA",
+        "D": "0.05 mA"
+      },
+      "correct_option": "A",
+      "answer": "4.95 mA",
+      "explanation": "Kirchhoff's current law for a BJT gives IE = IB + IC. Converting units, IB = 0.05 mA. Therefore IC = IE – IB = 5 mA – 0.05 mA = 4.95 mA. Options B and C ignore the subtraction, and D is far too small.",
+      "difficulty": "medium"
+    }
+  ]
+}
