@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0036",
+  "mcqs": [
+    {
+      "job_number": 73,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-73",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "In a semiconductor diode, which description correctly defines the forward‑bias condition?",
+      "options": {
+        "A": "The applied external voltage reduces the potential barrier, allowing a large current to flow.",
+        "B": "The applied external voltage increases the potential barrier, preventing current flow.",
+        "C": "No external voltage is applied, so the diode remains unbiased.",
+        "D": "The voltage is applied opposite to the forward direction, causing breakdown."
+      },
+      "correct_option": "A",
+      "answer": "The applied external voltage reduces the potential barrier, allowing a large current to flow.",
+      "explanation": "Forward bias means the anode is made positive relative to the cathode. This lowers the built‑in potential barrier of the p‑n junction, permitting charge carriers to cross the junction and produce a large forward current. Options B, C and D describe reverse bias, no bias, or breakdown, which are incorrect for forward bias.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 74,
+      "question_type": "application",
+      "mcq_id": "MCQ-74",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "A silicon diode is connected to a 10 V battery with its cathode attached to the positive terminal and its anode to the negative terminal. What current will flow through the diode?",
+      "options": {
+        "A": "A very small leakage (reverse‑saturation) current.",
+        "B": "A large forward current comparable to that in forward bias.",
+        "C": "Zero current, because an ideal diode blocks reverse flow completely.",
+        "D": "A large reverse current leading to breakdown."
+      },
+      "correct_option": "A",
+      "answer": "A very small leakage (reverse‑saturation) current.",
+      "explanation": "Connecting the cathode to the positive terminal places the diode in reverse bias. In reverse bias a real diode conducts only a minute leakage (reverse‑saturation) current until breakdown voltage is reached, which is far higher than 10 V. Hence option A is correct; B describes forward bias, C is true only for an ideal diode, and D would require a much higher reverse voltage.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 75,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-75",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "The I‑V characteristic of a silicon diode shows a sharp rise in current after the voltage reaches about 0.6 V. Which part of the curve corresponds to this region?",
+      "options": {
+        "A": "Reverse‑saturation region",
+        "B": "Breakdown region",
+        "C": "Forward active (conduction) region",
+        "D": "Zero‑bias region"
+      },
+      "correct_option": "C",
+      "answer": "Forward active (conduction) region",
+      "explanation": "When the applied forward voltage exceeds the built‑in potential (~0.6 V for silicon), the diode enters the forward active region where current increases exponentially with voltage. The reverse‑saturation region occurs at negative voltages, the breakdown region at high reverse voltages, and the zero‑bias region around 0 V where current is negligible.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 76,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-76",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "An AC source of peak voltage 10 V is applied to a single diode in series with a load resistor. Which statement best describes the voltage across the load?",
+      "options": {
+        "A": "A full‑wave rectified sinusoid appears across the load.",
+        "B": "A pulsating DC voltage containing only the positive half‑cycles appears across the load.",
+        "C": "A constant DC voltage equal to the peak value appears across the load.",
+        "D": "No voltage appears across the load because the diode blocks both halves of the AC cycle."
+      },
+      "correct_option": "B",
+      "answer": "A pulsating DC voltage containing only the positive half‑cycles appears across the load.",
+      "explanation": "A single diode conducts only during the positive half‑cycle of the AC input, allowing current (and thus voltage) to appear across the load only during that half. This produces a pulsating DC waveform. Option A describes a bridge (full‑wave) rectifier, C would require a smoothing circuit, and D is incorrect because the diode does conduct during one half‑cycle.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 77,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-77",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "A half‑wave rectifier is connected to a 50 Hz AC supply. What is the frequency of the ripple voltage observed across the load?",
+      "options": {
+        "A": "50 Hz",
+        "B": "100 Hz",
+        "C": "25 Hz",
+        "D": "0 Hz (no ripple)"
+      },
+      "correct_option": "A",
+      "answer": "50 Hz",
+      "explanation": "In a half‑wave rectifier the diode conducts only during one half of each AC cycle, so the output repeats once every input cycle. Therefore the ripple frequency is the same as the supply frequency, 50 Hz. The 100 Hz ripple is characteristic of full‑wave rectification. Options C and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 78,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-78",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "Why does a full‑wave bridge rectifier produce a lower ripple voltage than a half‑wave rectifier for the same load resistance and input frequency?",
+      "options": {
+        "A": "Because it conducts during both the positive and negative half‑cycles of the AC input.",
+        "B": "Because it uses diodes with a higher forward voltage drop.",
+        "C": "Because it blocks reverse current during the entire cycle.",
+        "D": "Because it has a larger internal resistance that smooths the output."
+      },
+      "correct_option": "A",
+      "answer": "Because it conducts during both the positive and negative half‑cycles of the AC input.",
+      "explanation": "A bridge rectifier allows current to flow through the load during every half‑cycle, effectively doubling the frequency of the output pulses and reducing the time between successive peaks. This results in a smaller ripple amplitude compared to a half‑wave rectifier, which conducts only once per cycle. Options B, C, and D do not explain the reduction in ripple.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 79,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-79",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "Which statement correctly compares the forward‑bias condition of a regular silicon diode with the operation of a Zener diode when it is in its breakdown region?",
+      "options": {
+        "A": "Both devices allow a large forward current at approximately the same forward voltage.",
+        "B": "A regular diode conducts in forward bias, whereas a Zener diode conducts in reverse bias when the reverse voltage reaches its Zener voltage.",
+        "C": "Both devices block current when forward biased.",
+        "D": "The Zener diode has a higher forward voltage than the regular diode, preventing conduction."
+      },
+      "correct_option": "B",
+      "answer": "A regular diode conducts in forward bias, whereas a Zener diode conducts in reverse bias when the reverse voltage reaches its Zener voltage.",
+      "explanation": "In forward bias, a normal silicon diode conducts readily after about 0.6 V. A Zener diode is designed to allow controlled breakdown in reverse bias at a specified Zener voltage, providing voltage regulation. Thus, option B correctly captures the distinction. Options A, C, and D misrepresent the behavior of one or both devices.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 80,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-80",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "In a silicon diode under reverse bias, the reverse saturation current I_s approximately doubles for every 10 °C rise in temperature. If I_s = 1 µA at 30 °C, what is I_s at 50 °C?",
+      "options": {
+        "A": "2 µA",
+        "B": "4 µA",
+        "C": "8 µA",
+        "D": "16 µA"
+      },
+      "correct_option": "B",
+      "answer": "4 µA",
+      "explanation": "The temperature increase from 30 °C to 50 °C is 20 °C, which corresponds to two successive 10 °C intervals. Since I_s doubles each interval: 1 µA → 2 µA (at 40 °C) → 4 µA (at 50 °C). Therefore the correct value is 4 µA (option B). The other options represent incorrect numbers of doublings.",
+      "difficulty": "hard"
+    }
+  ]
+}

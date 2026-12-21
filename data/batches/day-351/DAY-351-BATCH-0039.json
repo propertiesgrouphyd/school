@@ -1,0 +1,78 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0039",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-097",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "Which statement correctly describes the condition of a forward‑biased semiconductor diode?",
+      "options": {
+        "A": "The external voltage applied opposes the built‑in potential, preventing current flow.",
+        "B": "The external voltage is applied in the same direction as the built‑in potential, increasing the barrier.",
+        "C": "The external voltage reduces the built‑in potential, allowing charge carriers to cross the junction and current to flow.",
+        "D": "No external voltage is required; the diode conducts spontaneously."
+      },
+      "correct_option": "C",
+      "answer": "The external voltage reduces the built‑in potential, allowing charge carriers to cross the junction and current to flow.",
+      "explanation": "In forward bias the applied voltage is oriented so that it opposes (reduces) the internal junction potential. This narrowing of the depletion region lets electrons and holes recombine across the junction, producing a substantial forward current. Option A describes reverse bias, B is opposite of the actual effect, and D ignores the need for an external forward voltage.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-098",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "When a diode is reverse biased, what happens to the depletion region and the resulting current?",
+      "options": {
+        "A": "The depletion width decreases and a large forward current flows.",
+        "B": "The depletion width increases and only a very small leakage current flows.",
+        "C": "The depletion width remains unchanged and a moderate current flows.",
+        "D": "The depletion width increases, causing immediate breakdown at low voltage."
+      },
+      "correct_option": "B",
+      "answer": "The depletion width increases and only a very small leakage current flows.",
+      "explanation": "Applying a reverse voltage widens the depletion region, strengthening the barrier to carrier flow. Consequently, only a tiny reverse saturation (leakage) current flows until the breakdown voltage is reached. Option A describes forward bias, C is incorrect about unchanged width, and D misstates that breakdown occurs at low voltage for a normal diode.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-099",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which description correctly interprets the I‑V characteristic curve of a typical silicon diode?",
+      "options": {
+        "A": "In forward bias the current rises exponentially after a threshold voltage, while in reverse bias the current stays near zero until breakdown occurs.",
+        "B": "In forward bias the current remains zero until breakdown, whereas in reverse bias the current increases linearly with voltage.",
+        "C": "Both forward and reverse regions show a linear relationship between current and voltage.",
+        "D": "The curve is symmetric about the origin, showing equal magnitude of current for positive and negative voltages."
+      },
+      "correct_option": "A",
+      "answer": "In forward bias the current rises exponentially after a threshold voltage, while in reverse bias the current stays near zero until breakdown occurs.",
+      "explanation": "The diode’s forward region exhibits an exponential increase of current once the applied voltage exceeds the cut‑in (≈0.6‑0.7 V for silicon). In reverse bias, the current is essentially the tiny saturation current until the breakdown voltage is reached, after which it rises sharply. Options B, C, and D misrepresent the asymmetrical nature of the diode curve.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "A half‑wave rectifier uses a single silicon diode and is fed by an AC source having a peak voltage of 12 V. What is the maximum voltage that appears across the load resistor?",
+      "options": {
+        "A": "0 V",
+        "B": "12 V",
+        "C": "6 V",
+        "D": "24 V"
+      },
+      "correct_option": "B",
+      "answer": "12 V",
+      "explanation": "In a half‑wave rectifier the diode conducts only during the positive half‑cycle, allowing the peak of the AC waveform (12 V) to appear across the load (minus a small diode forward drop, which is ignored in NCERT level questions). Hence the maximum output voltage equals the source peak. Option A would be true if the diode never conducted, C is half the peak, and D would require a step‑up arrangement, not present in a simple half‑wave rectifier.",
+      "difficulty": "hard"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0038",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "Which of the following statements correctly compares the output voltage waveform of a half‑wave rectifier with that of a full‑wave rectifier?",
+      "options": {
+        "A": "A half‑wave rectifier produces both positive and negative half‑cycles, while a full‑wave rectifier produces only positive half‑cycles.",
+        "B": "A half‑wave rectifier conducts only during the positive half‑cycle of the AC input, whereas a full‑wave rectifier conducts during both positive and negative half‑cycles.",
+        "C": "The average DC voltage obtained from a half‑wave rectifier is higher than that obtained from a full‑wave rectifier for the same AC source.",
+        "D": "A half‑wave rectifier requires two diodes, while a full‑wave rectifier requires only one diode."
+      },
+      "correct_option": "B",
+      "answer": "A half‑wave rectifier conducts only during the positive half‑cycle of the AC input, whereas a full‑wave rectifier conducts during both positive and negative half‑cycles.",
+      "explanation": "In a half‑wave rectifier the diode is forward‑biased only during one polarity of the AC source, so current flows only during that half‑cycle. A full‑wave rectifier (bridge or centre‑tapped) allows current to flow during both half‑cycles, producing a waveform with no gaps. Options A, C and D contain incorrect statements about the polarity, voltage levels and diode count.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "In a full‑wave bridge rectifier using silicon diodes, the peak inverse voltage (PIV) across each diode is equal to:",
+      "options": {
+        "A": "Vmax",
+        "B": "2 Vmax",
+        "C": "Vmax / 2",
+        "D": "√2 Vmax"
+      },
+      "correct_option": "B",
+      "answer": "2 Vmax",
+      "explanation": "During the negative half‑cycle, the diode that is reverse‑biased sees the full peak voltage of the transformer secondary plus the voltage across the load, which equals 2 Vmax. Therefore each diode must be rated for at least twice the peak secondary voltage. Options A, C and D underestimate the required PIV.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "When a p‑n junction diode is forward biased, which of the following correctly describes the condition?",
+      "options": {
+        "A": "The depletion region widens, preventing current flow.",
+        "B": "The built‑in barrier potential increases, blocking carriers.",
+        "C": "Majority carriers are pushed toward the junction, allowing a large current to flow.",
+        "D": "No current flows because the external voltage opposes the built‑in field."
+      },
+      "correct_option": "C",
+      "answer": "Majority carriers are pushed toward the junction, allowing a large current to flow.",
+      "explanation": "Forward bias reduces the barrier potential, narrows the depletion region, and drives electrons and holes toward the junction, resulting in significant current. Options A and B describe reverse‑bias effects, while D is incorrect because forward bias aids carrier movement.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "In reverse bias, the p‑n junction diode exhibits which of the following behaviors?",
+      "options": {
+        "A": "A large forward current flows through the diode.",
+        "B": "The depletion region narrows, allowing easy carrier flow.",
+        "C": "Only a very small leakage (reverse‑saturation) current flows.",
+        "D": "The diode conducts equally well in both directions."
+      },
+      "correct_option": "C",
+      "answer": "Only a very small leakage (reverse‑saturation) current flows.",
+      "explanation": "Reverse bias widens the depletion region, increasing the barrier and allowing only a tiny leakage current (reverse‑saturation current). Options A and B describe forward bias, while D is false because the diode blocks reverse current except for the small leakage.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "On the I‑V characteristic curve of a silicon diode, the region where the current increases rapidly with a small increase in voltage is called:",
+      "options": {
+        "A": "Cut‑in region",
+        "B": "Reverse‑breakdown region",
+        "C": "Forward‑bias active region",
+        "D": "Saturation region"
+      },
+      "correct_option": "C",
+      "answer": "Forward‑bias active region",
+      "explanation": "In the forward‑bias active region (also called the exponential region), a slight rise in forward voltage causes an exponential rise in current. The cut‑in region is a colloquial term for the onset of conduction, but the standard name is forward‑bias active region. Reverse‑breakdown and saturation refer to opposite behaviors.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "A diode is used in a circuit to convert a 50 Hz sinusoidal AC supply into a pulsating DC output. Which statement best describes the role of the diode?",
+      "options": {
+        "A": "It stores charge to smooth the output waveform.",
+        "B": "It allows current to pass only during one polarity of the AC cycle.",
+        "C": "It amplifies the input voltage to a higher level.",
+        "D": "It changes the frequency of the input signal."
+      },
+      "correct_option": "B",
+      "answer": "It allows current to pass only during one polarity of the AC cycle.",
+      "explanation": "The diode conducts only when it is forward biased, i.e., during one half‑cycle of the AC input, thereby blocking the opposite half‑cycle and producing a pulsating DC. It does not store charge (that is a capacitor’s role), nor does it amplify or alter frequency.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "A half‑wave rectifier is connected to a sinusoidal source whose peak voltage is 10 V. Ignoring the diode’s forward voltage drop, what is the maximum value of the DC output voltage obtained across the load?",
+      "options": {
+        "A": "10 V",
+        "B": "5 V",
+        "C": "7.07 V",
+        "D": "0 V"
+      },
+      "correct_option": "A",
+      "answer": "10 V",
+      "explanation": "In a half‑wave rectifier the load sees the positive half‑cycle of the input unchanged (apart from the diode drop). Therefore the peak of the output equals the peak of the source, 10 V. The average (DC) value would be lower, but the question asks for the maximum value, which is the peak.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "In a full‑wave bridge rectifier supplying a resistive load, the measured ripple factor is 0.48. If a capacitor filter is added across the load, which of the following changes is expected?",
+      "options": {
+        "A": "The ripple factor will increase.",
+        "B": "The ripple factor will remain the same.",
+        "C": "The ripple factor will decrease.",
+        "D": "The output voltage will become zero."
+      },
+      "correct_option": "C",
+      "answer": "The ripple factor will decrease.",
+      "explanation": "A capacitor filter stores charge during the peaks of the rectified waveform and releases it during the valleys, smoothing the output and reducing the ripple factor. Therefore the ripple factor decreases. It cannot increase or stay unchanged when a proper filter is added, and the output certainly does not become zero.",
+      "difficulty": "medium"
+    }
+  ]
+}

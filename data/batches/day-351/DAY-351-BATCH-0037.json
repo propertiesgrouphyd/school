@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0037",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which statement correctly describes the forward region of the diode characteristic curve?",
+      "options": {
+        "A": "Current increases rapidly after a threshold (approximately 0.6‑0.7 V for silicon) and rises approximately linearly with voltage.",
+        "B": "Current flows in the reverse direction even at low reverse voltages.",
+        "C": "No current flows until the diode reaches breakdown voltage.",
+        "D": "Current remains constant irrespective of the applied forward voltage."
+      },
+      "correct_option": "A",
+      "answer": "Current increases rapidly after a threshold (approximately 0.6‑0.7 V for silicon) and rises approximately linearly with voltage.",
+      "explanation": "In the forward bias region, once the applied voltage exceeds the built‑in potential (~0.6‑0.7 V for silicon), the diode conducts and the current rises sharply with voltage. Options B and C describe reverse‑bias behavior, while D is incorrect because forward current is not constant.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "What is the primary purpose of a diode used in a rectifier circuit?",
+      "options": {
+        "A": "To convert alternating current (AC) into pulsating direct current (DC).",
+        "B": "To increase the amplitude of the input voltage.",
+        "C": "To store electrical energy for later use.",
+        "D": "To filter out high‑frequency noise from the signal."
+      },
+      "correct_option": "A",
+      "answer": "To convert alternating current (AC) into pulsating direct current (DC).",
+      "explanation": "A rectifier exploits the diode’s unidirectional conduction to allow only one polarity of the AC waveform to pass, producing a pulsating DC output. The other options describe different circuit functions not performed by a simple diode rectifier.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "In a half‑wave rectifier, which portion of the input AC waveform appears across the load resistor?",
+      "options": {
+        "A": "Only the positive half‑cycles of the input AC.",
+        "B": "Only the negative half‑cycles of the input AC.",
+        "C": "Both half‑cycles, but each inverted in polarity.",
+        "D": "Both half‑cycles unchanged, producing a full‑wave output."
+      },
+      "correct_option": "A",
+      "answer": "Only the positive half‑cycles of the input AC.",
+      "explanation": "A half‑wave rectifier conducts only when the diode is forward‑biased, which occurs during the positive half‑cycle (assuming the diode is oriented accordingly). The negative half‑cycle is blocked, giving zero voltage across the load during that interval. Options B, C, and D describe other rectifier types.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A bridge rectifier uses four identical diodes. How does the output voltage across the load compare with the input AC voltage?",
+      "options": {
+        "A": "Both the positive and negative halves of the input appear as positive pulses at the load.",
+        "B": "Only the positive half‑cycles appear, while the negative half‑cycles are blocked.",
+        "C": "Only the negative half‑cycles appear, inverted to positive polarity.",
+        "D": "The output is a smooth DC voltage with no ripple."
+      },
+      "correct_option": "A",
+      "answer": "Both the positive and negative halves of the input appear as positive pulses at the load.",
+      "explanation": "In a bridge rectifier, during each half‑cycle a pair of diodes conducts, directing current through the load in the same direction regardless of the input polarity. Hence both halves become positive pulses. Option D would require additional filtering, which a bridge alone does not provide.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "A silicon diode is connected with its anode at +0.7 V relative to its cathode. Which of the following best describes its behavior?",
+      "options": {
+        "A": "The diode conducts a substantial forward current.",
+        "B": "The diode remains non‑conducting because the voltage is below the threshold.",
+        "C": "The diode undergoes breakdown and conducts in reverse.",
+        "D": "Only a negligible leakage current flows."
+      },
+      "correct_option": "A",
+      "answer": "The diode conducts a substantial forward current.",
+      "explanation": "For silicon, the forward‑bias threshold is about 0.6‑0.7 V. At +0.7 V the diode is well into its conducting region, allowing a noticeable forward current. Option B would be true for a lower voltage, while C and D describe reverse‑bias conditions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "A diode is connected with its cathode at +5 V relative to its anode (i.e., reverse‑biased). What is the expected current through the diode?",
+      "options": {
+        "A": "A very small reverse‑bias leakage current flows.",
+        "B": "A large forward current flows because the voltage is high.",
+        "C": "The diode conducts normally as in forward bias.",
+        "D": "The diode immediately breaks down and conducts heavily."
+      },
+      "correct_option": "A",
+      "answer": "A very small reverse‑bias leakage current flows.",
+      "explanation": "In reverse bias, the diode blocks current except for a tiny leakage (reverse saturation) current, typically in the microampere range. Breakdown occurs only when the reverse voltage exceeds the breakdown voltage, which is much higher than 5 V for a typical silicon diode. Hence options B, C, and D are incorrect.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which of the following statements reflects a common misconception about the diode I‑V characteristic?",
+      "options": {
+        "A": "A diode conducts in reverse bias as soon as any reverse voltage is applied.",
+        "B": "A diode has a forward‑bias threshold voltage around 0.6‑0.7 V for silicon.",
+        "C": "After the threshold, the forward current rises sharply with increasing voltage.",
+        "D": "The reverse‑bias leakage current is typically very small."
+      },
+      "correct_option": "A",
+      "answer": "A diode conducts in reverse bias as soon as any reverse voltage is applied.",
+      "explanation": "The misconception is that a diode allows reverse current like a resistor; in reality, it blocks reverse current except for a tiny leakage until breakdown. Options B, C, and D correctly describe the diode’s forward and reverse behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "Why does a diode in a rectifier circuit allow current during the positive half‑cycle of an AC source but block it during the negative half‑cycle?",
+      "options": {
+        "A": "Because the diode is forward‑biased only when the anode is positive relative to the cathode.",
+        "B": "Because the diode’s resistance becomes zero during the positive half‑cycle.",
+        "C": "Because the AC frequency doubles during rectification.",
+        "D": "Because the magnetic field around the diode reverses direction."
+      },
+      "correct_option": "A",
+      "answer": "Because the diode is forward‑biased only when the anode is positive relative to the cathode.",
+      "explanation": "A diode conducts when it is forward‑biased, i.e., anode at higher potential than cathode. During the positive half‑cycle of the AC source, this condition is met, allowing current. During the negative half‑cycle, the diode is reverse‑biased and blocks current. Options B, C, and D are unrelated to diode operation.",
+      "difficulty": "medium"
+    }
+  ]
+}
