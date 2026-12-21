@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0050",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "What is the primary mechanism responsible for Zener breakdown in a Zener diode?",
+      "options": {
+        "A": "Avalanche multiplication",
+        "B": "Quantum tunneling",
+        "C": "Thermionic emission",
+        "D": "Photoelectric effect"
+      },
+      "correct_option": "B",
+      "answer": "Quantum tunneling",
+      "explanation": "Zener breakdown in heavily doped diodes occurs when the strong electric field enables electrons to tunnel directly from the valence band to the conduction band. This quantum tunneling is distinct from avalanche breakdown, which dominates in lightly doped diodes at higher voltages. Hence option B is correct; the other mechanisms are unrelated to Zener breakdown.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse‑bias region of a Zener diode, the V‑I characteristic shows a sharp increase in current at a particular reverse voltage. This voltage is known as:",
+      "options": {
+        "A": "Forward voltage",
+        "B": "Breakdown voltage",
+        "C": "Cut‑in voltage",
+        "D": "Saturation voltage"
+      },
+      "correct_option": "B",
+      "answer": "Breakdown voltage",
+      "explanation": "The voltage at which a Zener diode begins to conduct heavily in reverse bias is called the breakdown (or Zener) voltage. It is the point where the V‑I curve becomes steep. The other terms refer to forward‑bias behavior or unrelated concepts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Which statement best distinguishes a Zener‑diode voltage regulator from a simple series‑resistor voltage drop?",
+      "options": {
+        "A": "A Zener maintains a constant voltage over a range of load currents, while a resistor’s voltage drop varies linearly with current.",
+        "B": "A resistor provides a constant voltage irrespective of current, whereas a Zener does not.",
+        "C": "Both devices behave identically in regulating voltage.",
+        "D": "A Zener works only in forward bias, while a resistor works in both directions."
+      },
+      "correct_option": "A",
+      "answer": "A Zener maintains a constant voltage over a range of load currents, while a resistor’s voltage drop varies linearly with current.",
+      "explanation": "A Zener diode, when reverse‑biased beyond its breakdown voltage, clamps the voltage to nearly its Zener value, independent of moderate changes in load current. A simple resistor follows Ohm’s law (V = IR), so its voltage drop changes with current. Options B, C, and D are incorrect descriptions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz = 5 V is connected in reverse bias across a 12 V supply through a 1 kΩ series resistor. If the load draws 2 mA, what is the Zener current?",
+      "options": {
+        "A": "5 mA",
+        "B": "7 mA",
+        "C": "2 mA",
+        "D": "0 mA"
+      },
+      "correct_option": "A",
+      "answer": "5 mA",
+      "explanation": "Total current from the source: I_total = (Vs − Vz)/R = (12 V − 5 V)/1 kΩ = 7 mA. The load consumes 2 mA, so the remaining current flows through the Zener: I_Z = 7 mA − 2 mA = 5 mA. Hence option A is correct; the other values do not satisfy Kirchhoff’s current law.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "A Zener diode rated at 6.2 V breakdown is placed in a circuit where the reverse voltage is increased gradually. At approximately what reverse voltage will the diode start conducting significantly?",
+      "options": {
+        "A": "3.1 V",
+        "B": "6.2 V",
+        "C": "12.4 V",
+        "D": "0 V"
+      },
+      "correct_option": "B",
+      "answer": "6.2 V",
+      "explanation": "The diode begins its Zener breakdown when the reverse voltage reaches its specified Zener voltage, here 6.2 V. Below this value the reverse current is negligible. Therefore option B is correct; the other voltages are unrelated to the breakdown point.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In a reverse‑bias V‑I graph of a Zener diode, the curve is almost flat up to a current of 5 mA and then rises sharply. What does the flat region indicate?",
+      "options": {
+        "A": "The Zener voltage is being maintained despite current changes.",
+        "B": "The diode is forward‑biased.",
+        "C": "No breakdown is occurring.",
+        "D": "The temperature of the diode is high."
+      },
+      "correct_option": "A",
+      "answer": "The Zener voltage is being maintained despite current changes.",
+      "explanation": "A flat portion of the reverse‑bias characteristic shows that the voltage across the diode remains essentially constant (the Zener voltage) while the current varies, which is the essence of voltage regulation. Options B, C, and D do not describe this behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Which of the following is a common misconception about Zener‑diode voltage regulators?",
+      "options": {
+        "A": "They can regulate voltage only when operating in forward bias.",
+        "B": "They maintain a nearly constant voltage over a range of load currents.",
+        "C": "A series resistor is required to limit current.",
+        "D": "Regulation improves when the Zener current is increased within safe limits."
+      },
+      "correct_option": "A",
+      "answer": "They can regulate voltage only when operating in forward bias.",
+      "explanation": "Zener diodes regulate voltage in reverse breakdown, not in forward bias. Options B, C, and D are true statements about Zener regulation, making option A the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "If the series resistor in a Zener regulator is increased while the supply voltage and load remain unchanged, what happens to the Zener current?",
+      "options": {
+        "A": "It increases.",
+        "B": "It decreases.",
+        "C": "It remains the same.",
+        "D": "It becomes zero."
+      },
+      "correct_option": "B",
+      "answer": "It decreases.",
+      "explanation": "Increasing the series resistance reduces the total current supplied by the source (I = (Vs − Vz)/R). With the same load current, the remaining current available for the Zener falls, so the Zener current decreases. Option B reflects this; the other options contradict Ohm’s law.",
+      "difficulty": "medium"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0047",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which of the following statements about Zener breakdown in a Zener diode is FALSE?",
+      "options": {
+        "A": "Zener breakdown occurs when a strong reverse electric field causes tunneling of electrons across a narrow depletion region.",
+        "B": "Zener breakdown is dominant in diodes having breakdown voltage less than about 5 V.",
+        "C": "Zener breakdown occurs due to impact ionization (avalanche) in the depletion region.",
+        "D": "In Zener breakdown the diode conducts in reverse bias and maintains a nearly constant voltage."
+      },
+      "correct_option": "C",
+      "answer": "Zener breakdown occurs due to impact ionization (avalanche) in the depletion region.",
+      "explanation": "Zener breakdown, especially for low breakdown voltages (<5 V), is caused by quantum mechanical tunnelling of electrons across a very thin depletion region under a strong reverse electric field. Impact ionisation leading to avalanche breakdown is a different mechanism that dominates at higher breakdown voltages. Therefore option C is the false statement. Options A, B and D correctly describe Zener breakdown behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse I‑V characteristic of a Zener diode, the knee region appears at approximately 5.6 V. Which statement best explains this behavior?",
+      "options": {
+        "A": "The diode has entered forward conduction, and voltage rises linearly with current.",
+        "B": "The depletion region has widened, reducing the electric field.",
+        "C": "The reverse bias has reached the Zener breakdown voltage, causing a rapid increase in current with little change in voltage.",
+        "D": "The temperature has decreased, shifting the characteristic to higher voltage."
+      },
+      "correct_option": "C",
+      "answer": "The reverse bias has reached the Zener breakdown voltage, causing a rapid increase in current with little change in voltage.",
+      "explanation": "At the knee (or Zener) voltage, the reverse electric field becomes strong enough for Zener tunnelling. Consequently, a small increase in voltage produces a large increase in reverse current while the voltage across the diode stays almost constant. This is the hallmark of Zener breakdown. Options A and B describe unrelated phenomena, and D refers to temperature effects, not the fundamental reason for the knee.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Compared to a simple series‑resistor voltage divider, a Zener diode voltage regulator provides which of the following advantages?",
+      "options": {
+        "A": "Higher output voltage than the input voltage.",
+        "B": "Improved load regulation, keeping output voltage nearly constant despite load changes.",
+        "C": "Elimination of any power dissipation in the circuit.",
+        "D": "Ability to produce a variable output voltage without changing components."
+      },
+      "correct_option": "B",
+      "answer": "Improved load regulation, keeping output voltage nearly constant despite load changes.",
+      "explanation": "A Zener diode in reverse breakdown maintains a nearly fixed voltage across a wide range of load currents, giving good load regulation. A simple resistor divider’s output voltage varies directly with load resistance, offering poor regulation. Options A and C are incorrect because the regulator cannot exceed the input voltage and does dissipate power in the series resistor and Zener. Option D describes a different type of regulator (e.g., adjustable), not a basic Zener regulator.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz = 6 V is used as a voltage regulator. The supply voltage is 15 V and a series resistor of 500 Ω is connected between the supply and the diode. If the load connected across the Zener draws 5 mA, what is the Zener current?",
+      "options": {
+        "A": "2 mA",
+        "B": "4 mA",
+        "C": "6 mA",
+        "D": "8 mA"
+      },
+      "correct_option": "B",
+      "answer": "4 mA",
+      "explanation": "Total current through the series resistor: I_total = (Vin – Vz)/R = (15 V – 6 V)/500 Ω = 9 mA. The load consumes 5 mA, so the remaining current flows through the Zener: I_z = I_total – I_load = 9 mA – 5 mA = 4 mA. Hence option B is correct. The other options correspond to incorrect subtraction or mis‑calculation of the total current.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Zener breakdown in a diode occurs primarily due to which physical mechanism?",
+      "options": {
+        "A": "Quantum mechanical tunnelling of electrons across a narrow depletion region.",
+        "B": "Impact ionisation (avalanche) of carriers.",
+        "C": "Minority carrier diffusion across the junction.",
+        "D": "Thermal generation of carriers."
+      },
+      "correct_option": "A",
+      "answer": "Quantum mechanical tunnelling of electrons across a narrow depletion region.",
+      "explanation": "For Zener diodes with low breakdown voltages (typically <5 V), the strong reverse electric field makes the depletion region very thin, allowing electrons to tunnel directly from the valence to the conduction band – this is Zener breakdown. Avalanche breakdown (option B) dominates at higher voltages. Options C and D describe unrelated processes.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse‑bias region of a Zener diode's I‑V curve, the voltage remains almost constant after the knee point. This behavior indicates that the diode is operating in:",
+      "options": {
+        "A": "Forward conduction",
+        "B": "Zener breakdown",
+        "C": "Reverse saturation",
+        "D": "Avalanche breakdown (high‑voltage region)"
+      },
+      "correct_option": "B",
+      "answer": "Zener breakdown",
+      "explanation": "After the knee (Zener) voltage, the reverse current increases sharply while the voltage across the diode changes very little – the hallmark of Zener breakdown. Forward conduction (A) occurs at positive bias, reverse saturation (C) is the tiny leakage before breakdown, and avalanche breakdown (D) occurs at higher voltages (>5‑6 V) and follows a different mechanism.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Voltage regulation in a Zener diode circuit is best described as:",
+      "options": {
+        "A": "The ability of the circuit to keep output voltage constant despite variations in load current.",
+        "B": "The increase in output voltage when the load current increases.",
+        "C": "The reduction of input voltage fluctuations by a series resistor alone.",
+        "D": "The conversion of alternating current (AC) to direct current (DC)."
+      },
+      "correct_option": "A",
+      "answer": "The ability of the circuit to keep output voltage constant despite variations in load current.",
+      "explanation": "Voltage regulation refers to maintaining a steady output voltage even when the load draws different currents. The Zener diode, operating in its breakdown region, clamps the voltage, providing this regulation. Option B describes the opposite effect, C ignores the Zener action, and D is unrelated to regulation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A 12 V supply is to be regulated to 5.6 V using a Zener diode. The load draws 10 mA and the Zener diode requires a minimum current of 2 mA to stay in regulation. What value of series resistor should be used (nearest standard value)?",
+      "options": {
+        "A": "470 Ω",
+        "B": "530 Ω",
+        "C": "560 Ω",
+        "D": "620 Ω"
+      },
+      "correct_option": "B",
+      "answer": "530 Ω",
+      "explanation": "Total current needed = I_load + I_z(min) = 10 mA + 2 mA = 12 mA. Voltage drop across the resistor = Vin – Vz = 12 V – 5.6 V = 6.4 V. Required resistance R = 6.4 V / 12 mA = 533 Ω, which is closest to the standard 530 Ω. Hence option B is correct. Options A, C, and D would give either insufficient or excessive Zener current, risking loss of regulation or unnecessary power dissipation.",
+      "difficulty": "easy"
+    }
+  ]
+}
