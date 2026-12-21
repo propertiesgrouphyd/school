@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0034",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which of the following correctly describes the forward‑bias region of a semiconductor diode’s I‑V characteristic curve?",
+      "options": {
+        "A": "The current increases linearly with voltage starting from the origin",
+        "B": "The current remains negligible until a threshold (≈0.7 V for Si) and then rises exponentially with voltage",
+        "C": "The diode conducts a constant current regardless of the applied voltage",
+        "D": "The diode shows negative resistance in the forward region"
+      },
+      "correct_option": "B",
+      "answer": "The current remains negligible until a threshold (≈0.7 V for Si) and then rises exponentially with voltage",
+      "explanation": "In forward bias a silicon diode does not conduct appreciable current until the applied voltage reaches about 0.6‑0.7 V (the barrier potential). Beyond this ‘knee’, the current increases exponentially with voltage, as shown by the characteristic curve. Option A is wrong because the curve is not linear near the origin; C is wrong because current is not constant; D describes a region not present in an ideal diode.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "Why does a diode placed in a half‑wave rectifier allow current to flow only during the positive half‑cycle of an AC input?",
+      "options": {
+        "A": "During the positive half‑cycle the diode is forward biased, while during the negative half‑cycle it is reverse biased and blocks current",
+        "B": "The diode breaks down during the negative half‑cycle, preventing current flow",
+        "C": "Capacitive coupling in the diode only permits positive voltage transients",
+        "D": "Inductive reactance of the diode opposes current in the negative half‑cycle"
+      },
+      "correct_option": "A",
+      "answer": "During the positive half‑cycle the diode is forward biased, while during the negative half‑cycle it is reverse biased and blocks current",
+      "explanation": "A diode conducts when it is forward biased (anode more positive than cathode). In a half‑wave rectifier the AC source’s positive half makes the diode forward biased, allowing current. In the negative half the diode is reverse biased, so it blocks current. Options B, C and D describe phenomena that do not govern diode conduction in a rectifier.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "For a sinusoidal input of peak voltage Vp, which statement correctly compares the average DC output voltage of a half‑wave rectifier with that of an ideal full‑wave bridge rectifier (ideal diodes, no filter)?",
+      "options": {
+        "A": "Half‑wave: Vp/π ; Full‑wave: 2Vp/π (twice the half‑wave average)",
+        "B": "Half‑wave: 2Vp/π ; Full‑wave: Vp/π",
+        "C": "Both rectifiers give the same average output voltage Vp/π",
+        "D": "Full‑wave rectifier produces zero average voltage"
+      },
+      "correct_option": "A",
+      "answer": "Half‑wave: Vp/π ; Full‑wave: 2Vp/π (twice the half‑wave average)",
+      "explanation": "The average (mean) DC value of a half‑wave rectified sine is Vp/π. A full‑wave rectifier flips the negative half‑cycle positive, giving an average of 2Vp/π, which is exactly twice the half‑wave value. Options B and C invert or equalize the values incorrectly, and D is false because a full‑wave rectifier certainly produces a DC component.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A full‑wave bridge rectifier is fed by a 12 V (rms) sinusoidal transformer secondary. Assuming ideal diodes and a sufficiently large filter capacitor so that ripple is negligible, what is the approximate DC voltage across a 1 kΩ load?",
+      "options": {
+        "A": "12 V",
+        "B": "≈16.8 V",
+        "C": "24 V",
+        "D": "34 V"
+      },
+      "correct_option": "B",
+      "answer": "≈16.8 V",
+      "explanation": "The peak of a 12 V rms sine is Vp = 12 × √2 ≈ 16.97 V. With a large filter capacitor the output follows the peak minus the forward drops of two diodes (≈0.7 V each), giving roughly 16.8 V. Option A ignores the peak‑to‑rms conversion, C and D are far too high.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "When a diode is forward biased, which statement is true?",
+      "options": {
+        "A": "The depletion region widens",
+        "B": "The barrier potential increases",
+        "C": "A substantial current flows through the diode",
+        "D": "The diode conducts in the reverse direction"
+      },
+      "correct_option": "C",
+      "answer": "A substantial current flows through the diode",
+      "explanation": "Forward bias reduces the barrier potential, narrows the depletion region, and allows charge carriers to cross the junction, resulting in a large forward current. Options A and B describe reverse‑bias effects, and D is incorrect because reverse conduction is negligible in forward bias.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "In reverse bias, the depletion region of a pn‑junction diode:",
+      "options": {
+        "A": "Narrows",
+        "B": "Widens",
+        "C": "Allows a large forward current",
+        "D": "Becomes conductive for electrons only"
+      },
+      "correct_option": "B",
+      "answer": "Widens",
+      "explanation": "Applying a reverse voltage pulls the majority carriers away from the junction, increasing the width of the depletion region and preventing current flow (except a tiny leakage). Options A and C describe forward bias, while D is not accurate for a reverse‑biased diode.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which part of the diode I‑V characteristic curve is referred to as the ‘knee’ region?",
+      "options": {
+        "A": "The region near zero voltage where the current starts rising sharply",
+        "B": "The linear region at high forward voltage where current increases proportionally",
+        "C": "The reverse‑breakdown region where current increases rapidly in reverse bias",
+        "D": "The flat region where current remains zero for all voltages"
+      },
+      "correct_option": "A",
+      "answer": "The region near zero voltage where the current starts rising sharply",
+      "explanation": "The ‘knee’ (or turn‑on) point is where the forward voltage reaches the barrier potential (~0.6‑0.7 V for Si) and the current begins to increase rapidly. Option B describes the high‑forward region, C is reverse breakdown, and D is the idealized zero‑current region before the knee.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "A half‑wave rectifier is used to power a DC lamp from a 50 Hz AC source. How will the lamp’s illumination appear compared with a direct DC supply?",
+      "options": {
+        "A": "Steady brightness identical to DC",
+        "B": "Visible flicker at 50 Hz",
+        "C": "Visible flicker at 100 Hz",
+        "D": "The lamp will not light at all"
+      },
+      "correct_option": "B",
+      "answer": "Visible flicker at 50 Hz",
+      "explanation": "A half‑wave rectifier passes only one half of each AC cycle, producing pulses at the same frequency as the source (50 Hz). The lamp therefore brightens and dims 50 times per second, perceived as flicker. A full‑wave rectifier would give 100 Hz flicker. Options A and D are incorrect because the output is pulsed, not continuous, and the lamp does light during the positive pulses.",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0035",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-351-65",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "In a half‑wave rectifier circuit consisting of a silicon diode (forward voltage drop ≈ 0.7 V) and a resistor R connected to an AC source of peak voltage 10 V, what is the peak value of the voltage across the resistor during the positive half‑cycle?",
+      "options": {
+        "A": "10 V",
+        "B": "0.7 V",
+        "C": "9.3 V",
+        "D": "0 V"
+      },
+      "correct_option": "C",
+      "answer": "9.3 V",
+      "explanation": "During the positive half‑cycle the diode conducts and its forward drop (~0.7 V) subtracts from the source peak. Hence the resistor sees 10 V – 0.7 V = 9.3 V. In the negative half‑cycle the diode is reverse‑biased and no voltage appears across the resistor.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-351-66",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A bridge full‑wave rectifier is connected to a sinusoidal AC supply of frequency 50 Hz. What is the frequency of the pulsating DC (ripple) at the rectifier output?",
+      "options": {
+        "A": "25 Hz",
+        "B": "50 Hz",
+        "C": "100 Hz",
+        "D": "200 Hz"
+      },
+      "correct_option": "C",
+      "answer": "100 Hz",
+      "explanation": "A full‑wave bridge rectifier inverts every negative half‑cycle, producing two output pulses for each input cycle. Therefore the output ripple frequency is twice the input frequency: 2 × 50 Hz = 100 Hz.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-351-67",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "A student claims that in a forward‑biased diode the conventional current flows from the n‑type side to the p‑type side. Is this statement correct?",
+      "options": {
+        "A": "Yes, it is correct.",
+        "B": "No, conventional current flows from p‑type to n‑type.",
+        "C": "It depends on the semiconductor material.",
+        "D": "Cannot be determined without the circuit diagram."
+      },
+      "correct_option": "B",
+      "answer": "No, conventional current flows from p‑type to n‑type.",
+      "explanation": "In forward bias the p‑type side is at higher potential, so conventional current (positive charge flow) moves from p to n. Electron flow is opposite, from n to p, which often causes the misconception.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-351-68",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "When a diode is reverse‑biased, which statement best explains why only a very small leakage current flows until the breakdown voltage is reached?",
+      "options": {
+        "A": "The depletion region widens, increasing the barrier potential and preventing carrier flow.",
+        "B": "Majority carriers are accelerated and cause an avalanche breakdown immediately.",
+        "C": "Minority carriers dominate conduction, producing a large current.",
+        "D": "The diode becomes a perfect insulator, allowing no current at all."
+      },
+      "correct_option": "A",
+      "answer": "The depletion region widens, increasing the barrier potential and preventing carrier flow.",
+      "explanation": "Reverse bias expands the depletion layer, raising the potential barrier. Only a tiny number of thermally generated minority carriers can cross, giving a minute leakage current. Breakdown occurs only when the reverse voltage is high enough to cause avalanche or Zener effects.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-351-69",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Consider the I‑V characteristic of a silicon diode. Which pair correctly describes the behavior in the forward‑bias region and the reverse‑bias region respectively?",
+      "options": {
+        "A": "Exponential increase of current with voltage; negligible current until breakdown.",
+        "B": "Linear increase of current with voltage; constant current in reverse bias.",
+        "C": "Constant current in forward bias; exponential increase in reverse bias.",
+        "D": "No current in forward bias; exponential increase in reverse bias."
+      },
+      "correct_option": "A",
+      "answer": "Exponential increase of current with voltage; negligible current until breakdown.",
+      "explanation": "In forward bias, the diode current follows the Shockley equation, rising exponentially after the turn‑on voltage (~0.7 V for silicon). In reverse bias, the current remains very small (reverse saturation) until the breakdown voltage is reached, after which it rises sharply.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-351-70",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "For a full‑wave bridge rectifier with a capacitive filter, the ripple factor r is approximated by r ≈ 1/(2√3 f R C). If the load resistance R = 1 kΩ, the filter capacitance C = 1000 µF, and the supply frequency f = 50 Hz, what is the approximate ripple factor?",
+      "options": {
+        "A": "0.005",
+        "B": "0.01",
+        "C": "0.02",
+        "D": "0.04"
+      },
+      "correct_option": "A",
+      "answer": "0.005",
+      "explanation": "Substituting the values: r ≈ 1 / (2 × √3 × 50 × 1000 Ω × 0.001 F) = 1 / (2 × 1.732 × 50) ≈ 1 / 173.2 ≈ 0.0058, which rounds to 0.005. A lower ripple factor indicates smoother DC output.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-351-71",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "In a half‑wave rectifier, which part of the input AC waveform is allowed to pass through the diode to the load?",
+      "options": {
+        "A": "Positive half‑cycle",
+        "B": "Negative half‑cycle",
+        "C": "Both half‑cycles",
+        "D": "Neither half‑cycle"
+      },
+      "correct_option": "A",
+      "answer": "Positive half‑cycle",
+      "explanation": "A diode conducts only when it is forward‑biased. In a typical half‑wave rectifier the diode is oriented so that it conducts during the positive half‑cycle of the AC source, blocking the negative half‑cycle.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-351-72",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A full‑wave rectifier that uses a centre‑tapped transformer requires how many diodes?",
+      "options": {
+        "A": "1",
+        "B": "2",
+        "C": "3",
+        "D": "4"
+      },
+      "correct_option": "B",
+      "answer": "2",
+      "explanation": "In a centre‑tapped full‑wave rectifier, two diodes are used: each diode conducts during one half of the AC cycle, with the centre tap acting as a common reference point.",
+      "difficulty": "easy"
+    }
+  ]
+}

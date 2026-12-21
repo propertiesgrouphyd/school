@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0031",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Which of the following best describes the diode characteristic curve and correctly distinguishes its forward‑bias and reverse‑bias regions?",
+      "options": {
+        "A": "In forward bias, the curve shows a rapid increase in current after a threshold voltage; in reverse bias, the current remains nearly zero until breakdown.",
+        "B": "In forward bias, the current is zero; in reverse bias, the current increases linearly with voltage.",
+        "C": "The curve is symmetric about the origin, showing equal current for positive and negative voltages.",
+        "D": "In reverse bias, the current is large and positive; in forward bias, the current is negative."
+      },
+      "correct_option": "A",
+      "answer": "In forward bias, the curve shows a rapid increase in current after a threshold voltage; in reverse bias, the current remains nearly zero until breakdown.",
+      "explanation": "The diode I‑V characteristic shows a very small current in reverse bias (practically zero) until the breakdown voltage is reached. In forward bias, once the applied voltage exceeds the built‑in potential (≈0.7 V for silicon), the current rises sharply. Options B, C, and D misrepresent the actual behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "When a sinusoidal AC voltage is applied to a single diode in series with a load resistor, which statement correctly describes the rectifier action?",
+      "options": {
+        "A": "Only the positive half‑cycles appear across the load, producing a pulsating DC.",
+        "B": "Both positive and negative half‑cycles appear unchanged across the load.",
+        "C": "The diode inverts the negative half‑cycles, resulting in a full‑wave rectified output.",
+        "D": "The diode blocks all current, so no voltage appears across the load."
+      },
+      "correct_option": "A",
+      "answer": "Only the positive half‑cycles appear across the load, producing a pulsating DC.",
+      "explanation": "A single diode conducts only when it is forward‑biased, i.e., during the positive half‑cycle of the AC source. Hence the load sees voltage only during those half‑cycles, giving a pulsating DC. Options B and C describe situations that do not occur with a single diode, and D is false because the diode does conduct in forward bias.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "A 10 V peak sinusoidal source is connected to a half‑wave rectifier with a load resistor of 1 kΩ. Ignoring the diode’s forward drop, what is the maximum voltage across the load?",
+      "options": {
+        "A": "9.3 V",
+        "B": "5 V",
+        "C": "10 V",
+        "D": "0 V"
+      },
+      "correct_option": "C",
+      "answer": "10 V",
+      "explanation": "In an ideal half‑wave rectifier (no forward‑drop considered), the peak voltage that appears across the load during the conducting half‑cycle equals the source’s peak voltage, which is 10 V. Option A would be correct if a typical silicon forward drop of 0.7 V were subtracted, but the question explicitly says to ignore the drop. Options B and D are unrelated.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "A bridge rectifier is used to convert a 120 V rms AC supply to DC for a circuit. Ignoring diode voltage drops, what is the approximate peak voltage across the load after rectification?",
+      "options": {
+        "A": "170 V",
+        "B": "120 V",
+        "C": "85 V",
+        "D": "240 V"
+      },
+      "correct_option": "A",
+      "answer": "170 V",
+      "explanation": "The peak value of an AC waveform is V_peak = V_rms × √2. For 120 V rms, V_peak ≈ 120 × 1.414 ≈ 169.7 V, which rounds to 170 V. In a bridge rectifier the output follows the peak of the input (minus two diode drops, which are ignored here). Options B, C, and D do not correspond to the correct conversion.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "Which of the following statements about a diode under forward bias is a common misconception?",
+      "options": {
+        "A": "In forward bias, the diode conducts current after the applied voltage exceeds the built‑in potential.",
+        "B": "A forward‑biased diode conducts current equally well in both directions.",
+        "C": "The forward current increases exponentially with the applied voltage.",
+        "D": "The diode’s resistance is very low in forward bias."
+      },
+      "correct_option": "B",
+      "answer": "A forward‑biased diode conducts current equally well in both directions.",
+      "explanation": "A diode is inherently unidirectional. In forward bias it conducts readily, but it does **not** conduct equally in the reverse direction—that is a misconception. Options A, C, and D correctly describe forward‑bias behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "Why does a diode in reverse bias allow only a negligible current until breakdown occurs?",
+      "options": {
+        "A": "The depletion region widens, creating a large barrier that prevents carrier flow, allowing only a tiny leakage current.",
+        "B": "The applied voltage reduces the barrier, allowing many carriers to cross the junction.",
+        "C": "Reverse bias creates a high concentration of holes in the n‑region, facilitating conduction.",
+        "D": "The diode becomes a perfect conductor in reverse bias."
+      },
+      "correct_option": "A",
+      "answer": "The depletion region widens, creating a large barrier that prevents carrier flow, allowing only a tiny leakage current.",
+      "explanation": "Applying a reverse voltage expands the depletion region, increasing the potential barrier. This blocks the majority of charge carriers, so only a minute leakage (reverse‑saturation) current flows. Breakdown occurs only when the field becomes strong enough to cause carrier multiplication. Options B, C, and D contradict the physics of reverse bias.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "Compare the diode characteristic curves for a silicon diode and a germanium diode. Which statement correctly reflects the differences?",
+      "options": {
+        "A": "Germanium diode has a lower forward‑bias knee voltage (~0.3 V) than silicon (~0.7 V), while both have similar reverse‑breakdown behavior.",
+        "B": "Silicon diode conducts at lower forward voltage than germanium.",
+        "C": "Germanium diode shows a higher reverse‑breakdown voltage than silicon.",
+        "D": "Both diodes have identical forward‑bias thresholds."
+      },
+      "correct_option": "A",
+      "answer": "Germanium diode has a lower forward‑bias knee voltage (~0.3 V) than silicon (~0.7 V), while both have similar reverse‑breakdown behavior.",
+      "explanation": "Germanium’s smaller band gap gives it a lower turn‑on (knee) voltage, about 0.3 V, whereas silicon’s is about 0.7 V. Their reverse‑breakdown voltages are determined by doping and geometry and are not inherently higher for one material. Hence option A is correct; B, C, and D are false.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "For an ideal full‑wave bridge rectifier (no filtering capacitor), the ripple factor is closest to:",
+      "options": {
+        "A": "0.48",
+        "B": "0.22",
+        "C": "0.71",
+        "D": "1.00"
+      },
+      "correct_option": "A",
+      "answer": "0.48",
+      "explanation": "The ripple factor (r) for an ideal full‑wave rectifier without a filter is r = 0.48 (or 48 %). This value is derived from the ratio of the rms value of the AC component to the dc component of the output. Options B, C, and D correspond to ripple factors of other configurations or are incorrect.",
+      "difficulty": "hard"
+    }
+  ]
+}

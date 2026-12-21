@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0032",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "What does a half‑wave rectifier do to an alternating voltage?",
+      "options": {
+        "A": "It allows both the positive and negative halves of the AC waveform to pass unchanged.",
+        "B": "It allows only the positive half‑cycles to pass, blocking the negative half‑cycles.",
+        "C": "It allows only the negative half‑cycles to pass, blocking the positive half‑cycles.",
+        "D": "It blocks the entire AC signal, producing zero output."
+      },
+      "correct_option": "B",
+      "answer": "It allows only the positive half‑cycles to pass, blocking the negative half‑cycles.",
+      "explanation": "In half‑wave rectification the diode conducts only when it is forward‑biased, which occurs during one polarity (typically the positive half‑cycle). The opposite half is blocked, so the output consists of isolated positive pulses. Option B correctly describes this behavior; the other options describe either no rectification or the opposite polarity.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "In a full‑wave rectifier, how many output pulses are obtained for each complete cycle of the input AC source?",
+      "options": {
+        "A": "One pulse per cycle",
+        "B": "Two pulses per cycle",
+        "C": "Three pulses per cycle",
+        "D": "No pulses; the output is zero"
+      },
+      "correct_option": "B",
+      "answer": "Two pulses per cycle",
+      "explanation": "A full‑wave rectifier conducts during both the positive and negative half‑cycles of the AC input, producing two output pulses for each full cycle. Hence option B is correct; the other options underestimate or misstate the operation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand forward bias",
+      "question": "Which statement correctly describes a forward‑biased diode?",
+      "options": {
+        "A": "The diode conducts when the anode is at a higher potential than the cathode.",
+        "B": "The diode conducts when the cathode is at a higher potential than the anode.",
+        "C": "The diode blocks current in both directions regardless of applied voltage.",
+        "D": "The diode conducts equally well in forward and reverse directions."
+      },
+      "correct_option": "A",
+      "answer": "The diode conducts when the anode is at a higher potential than the cathode.",
+      "explanation": "Forward bias means the anode is positive relative to the cathode, reducing the depletion region and allowing significant current flow. Option A states this correctly; options B, C, and D describe reverse bias or an idealized non‑directional conductor, which are incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand reverse bias",
+      "question": "When a diode is reverse‑biased, what is the primary effect on the current through the diode?",
+      "options": {
+        "A": "A large forward current flows.",
+        "B": "Only a very small leakage (reverse saturation) current flows.",
+        "C": "The diode conducts equally in both directions.",
+        "D": "The voltage across the diode becomes zero."
+      },
+      "correct_option": "B",
+      "answer": "Only a very small leakage (reverse saturation) current flows.",
+      "explanation": "In reverse bias the depletion region widens, preventing significant charge carrier flow. Only a tiny leakage current, called reverse saturation current, remains. Therefore option B is correct; the other options describe forward conduction or unrealistic behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Interpret diode characteristic curve",
+      "question": "A diode I‑V characteristic shows negligible current until the voltage reaches about 0.7 V, after which the current rises sharply. Which region of the curve does the sharp rise represent?",
+      "options": {
+        "A": "Reverse‑saturation region",
+        "B": "Forward‑active (conducting) region",
+        "C": "Breakdown region",
+        "D": "Cut‑off region"
+      },
+      "correct_option": "B",
+      "answer": "Forward‑active (conducting) region",
+      "explanation": "The sharp increase in current after the turn‑on voltage (~0.7 V for silicon) marks the forward‑active region where the diode conducts. The reverse‑saturation region occurs at negative voltages, the breakdown region at high reverse voltages, and the cut‑off region is before the turn‑on voltage. Hence option B is correct.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand rectifier action",
+      "question": "A 12 V rms AC source is connected to a half‑wave rectifier feeding a resistive load. What is the approximate peak voltage that appears across the load during the conducting half‑cycle (ignore diode drop)?",
+      "options": {
+        "A": "8.5 V",
+        "B": "12 V",
+        "C": "17 V",
+        "D": "24 V"
+      },
+      "correct_option": "C",
+      "answer": "17 V",
+      "explanation": "The peak value Vₚ of a sinusoidal source is Vₚ = V₍rms₎·√2. For 12 V rms, Vₚ ≈ 12 × 1.414 ≈ 16.97 V, which rounds to about 17 V. This is the voltage across the load when the diode conducts. Options A and B underestimate, and D is far too high.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand half-wave rectification",
+      "question": "A common misconception is that a half‑wave rectifier converts AC into pure DC. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The output of a half‑wave rectifier is a constant voltage with no ripple.",
+        "B": "The output still contains gaps and ripple because only one half of the AC waveform is present.",
+        "C": "The half‑wave rectifier doubles the frequency of the input AC, producing a smooth DC output.",
+        "D": "The rectifier stores charge in a capacitor, eliminating all variations in the output."
+      },
+      "correct_option": "B",
+      "answer": "The output still contains gaps and ripple because only one half of the AC waveform is present.",
+      "explanation": "A half‑wave rectifier passes only one polarity of the AC input, resulting in a pulsating DC that has gaps (zero voltage) during the blocked half‑cycles, producing ripple. Option B states this accurately; the other options incorrectly claim a smooth or stored‑charge output.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01511",
+      "learning_point": "Understand full-wave rectification",
+      "question": "Why does a full‑wave bridge rectifier provide a higher average output voltage than a half‑wave rectifier when both are fed the same AC source?",
+      "options": {
+        "A": "Because it uses two diodes in series during each half‑cycle, increasing voltage.",
+        "B": "Because it conducts during both the positive and negative half‑cycles of the AC input.",
+        "C": "Because it has a lower forward voltage drop per diode compared to a half‑wave rectifier.",
+        "D": "Because it incorporates a capacitor that stores charge and raises the average voltage."
+      },
+      "correct_option": "B",
+      "answer": "Because it conducts during both the positive and negative half‑cycles of the AC input.",
+      "explanation": "A bridge rectifier arranges four diodes so that during each half‑cycle, current flows through two diodes, delivering a positive voltage to the load for both halves of the AC waveform. This doubles the number of conducting intervals, raising the average output voltage. Option B captures this; the other options misattribute the effect to series voltage addition, diode drop, or external storage, which are not the primary reasons.",
+      "difficulty": "medium"
+    }
+  ]
+}
