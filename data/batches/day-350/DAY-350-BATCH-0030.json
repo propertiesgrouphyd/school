@@ -1,0 +1,150 @@
+{
+  "day": 350,
+  "batch_id": "DAY-350-BATCH-0030",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "LU-01507-25",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Write radioactive decay equations",
+      "question": "Which of the following correctly represents the alpha decay of a ^226Ra nucleus?",
+      "options": {
+        "A": "^226Ra \\rightarrow ^222Rn + ^4He",
+        "B": "^226Ra \\rightarrow ^222Rn + ^2He",
+        "C": "^226Ra \\rightarrow ^225Fr + ^1n",
+        "D": "^226Ra \\rightarrow ^226Ac + e^-"
+      },
+      "correct_option": "A",
+      "answer": "^226Ra \\rightarrow ^222Rn + ^4He",
+      "explanation": "In alpha decay the parent nucleus emits a helium nucleus (alpha particle) which has mass number 4 and charge +2. Hence the mass number decreases by 4 and the atomic number by 2: ^226Ra (Z=88) becomes ^222Rn (Z=86) plus ^4He. Option A follows this rule. Option B uses ^2He which does not exist. Option C shows neutron emission, not alpha decay. Option D shows beta decay, not alpha decay.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01507-26",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Understand decay law",
+      "question": "A sample contains 1.0 \\times 10^6 radioactive nuclei. After 10 s, only 2.5 \\times 10^5 nuclei remain. Which expression correctly gives the number of undecayed nuclei N after a time t (in seconds)?",
+      "options": {
+        "A": "N = N_0 e^{-0.1386 t}",
+        "B": "N = N_0 (1/2)^{t/5}",
+        "C": "N = N_0 (1/2)^{t/10}",
+        "D": "N = N_0 e^{-0.693 t/5}"
+      },
+      "correct_option": "B",
+      "answer": "N = N_0 (1/2)^{t/5}",
+      "explanation": "From the data, the fraction remaining after 10 s is 0.25 = (1/2)^2, indicating that two half‑lives have passed in 10 s; therefore the half‑life T_{1/2} = 5 s. The decay law in terms of half‑life is N = N_0 (1/2)^{t/T_{1/2}} = N_0 (1/2)^{t/5}, which is option B. Option A uses the exponential form but with the correct λ = ln2/T_{1/2} = 0.1386 s^{-1}; it is mathematically equivalent to B, but the question asks for the expression in half‑life form. Option C assumes a half‑life of 10 s, which is wrong. Option D mixes the exponential and half‑life constants incorrectly.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01507-27",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Calculate half-life",
+      "question": "A student says, “The half‑life of a radioactive isotope is the time required for the total mass of the sample to become half of its original mass.” Is this statement correct?",
+      "options": {
+        "A": "Yes, because half‑life always refers to mass.",
+        "B": "No, half‑life is the time for the number of undecayed nuclei to reduce to half of the initial number.",
+        "C": "Yes, because each decay reduces the mass by half.",
+        "D": "No, half‑life is the time for the activity to drop to zero."
+      },
+      "correct_option": "B",
+      "answer": "No, half‑life is the time for the number of undecayed nuclei to reduce to half of the initial number.",
+      "explanation": "Half‑life is defined as the time required for the *number* of radioactive nuclei (or equivalently the activity) to fall to one‑half of its initial value. Mass is proportional to the number of nuclei only if the decay products leave the sample, but the definition does not involve mass directly. Therefore option B is correct. Options A and C misinterpret the definition, and option D confuses half‑life with the time to reach zero activity, which never occurs for a purely exponential decay.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01507-28",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Calculate mean life",
+      "question": "The mean life (τ) of a radioactive isotope is related to its half‑life (T_{1/2}) by which of the following formulas?",
+      "options": {
+        "A": "τ = T_{1/2} / \\ln 2",
+        "B": "τ = T_{1/2} \\times \\ln 2",
+        "C": "τ = T_{1/2} / 2",
+        "D": "τ = 2 \\times T_{1/2}"
+      },
+      "correct_option": "A",
+      "answer": "τ = T_{1/2} / \\ln 2",
+      "explanation": "The decay constant λ = \\ln 2 / T_{1/2}. Mean life τ is defined as 1/λ, therefore τ = 1/λ = T_{1/2} / \\ln 2. Option A expresses this relationship correctly. Option B incorrectly multiplies by \\ln 2, while C and D are unrelated to the correct formula.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "LU-01507-29",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Understand alpha decay",
+      "question": "Which statement correctly distinguishes alpha decay from beta and gamma decays?",
+      "options": {
+        "A": "Alpha particles are neutral, while beta particles are positively charged.",
+        "B": "Alpha decay reduces the atomic number by 2 and the mass number by 4; beta decay changes the atomic number by ±1 without changing the mass number; gamma decay does not change either number.",
+        "C": "Alpha decay emits neutrinos, whereas beta decay emits helium nuclei.",
+        "D": "Alpha decay increases both the atomic and mass numbers of the daughter nucleus."
+      },
+      "correct_option": "B",
+      "answer": "Alpha decay reduces the atomic number by 2 and the mass number by 4; beta decay changes the atomic number by ±1 without changing the mass number; gamma decay does not change either number.",
+      "explanation": "In alpha decay a helium nucleus (He‑4) is emitted, so A decreases by 4 and Z by 2. In beta‑minus decay a neutron converts to a proton, emitting an electron; Z increases by 1, A unchanged. In beta‑plus decay Z decreases by 1, A unchanged. Gamma decay involves only photon emission, leaving both A and Z unchanged. Option B captures these facts. Options A, C, and D contain incorrect statements about charge, particles emitted, or changes in nucleon numbers.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01507-30",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Understand beta decay",
+      "question": "During a \\(\\beta^{-}\\) decay of a neutron‑rich nucleus, which of the following changes occur in the daughter nucleus?",
+      "options": {
+        "A": "Atomic number increases by 1, mass number remains the same.",
+        "B": "Atomic number decreases by 1, mass number remains the same.",
+        "C": "Both atomic and mass numbers increase by 1.",
+        "D": "Both atomic and mass numbers decrease by 1."
+      },
+      "correct_option": "A",
+      "answer": "Atomic number increases by 1, mass number remains the same.",
+      "explanation": "In \\(\\beta^{-}\\) decay a neutron transforms into a proton, emitting an electron and an antineutrino. The proton adds to the nucleus, raising the atomic number Z by 1, while the total number of nucleons (mass number A) stays unchanged. Hence option A is correct. Option B describes \\(\\beta^{+}\\) decay, while C and D do not correspond to any standard radioactive decay mode.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01507-31",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Understand gamma decay",
+      "question": "Gamma decay is characterized by which of the following?",
+      "options": {
+        "A": "Emission of a helium nucleus.",
+        "B": "Emission of an electron.",
+        "C": "Emission of high‑energy photons without change in atomic number or mass number.",
+        "D": "Emission of a neutrino."
+      },
+      "correct_option": "C",
+      "answer": "Emission of high‑energy photons without change in atomic number or mass number.",
+      "explanation": "Gamma decay involves the release of excess nuclear binding energy as high‑energy electromagnetic radiation (gamma photons). The daughter nucleus is left in a lower energy state but retains the same Z and A as the parent. Therefore option C is correct. Options A and B describe alpha and beta decays respectively, while D refers to neutrino emission that accompanies beta decay, not gamma decay.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01507-32",
+      "learning_unit_id": "LU-01507",
+      "learning_point": "Write radioactive decay equations",
+      "question": "Which equation correctly represents the \\(\\beta^{+}\\) (positron) decay of a \\(^{11}\\text{C}\\) nucleus?",
+      "options": {
+        "A": "^11C \\rightarrow ^11B + e^{+} + \\nu_e",
+        "B": "^11C \\rightarrow ^11N + e^{-} + \\bar{\\nu}_e",
+        "C": "^11C \\rightarrow ^7Be + ^4He",
+        "D": "^11C \\rightarrow ^11B + \\gamma"
+      },
+      "correct_option": "A",
+      "answer": "^11C \\rightarrow ^11B + e^{+} + \\nu_e",
+      "explanation": "In \\(\\beta^{+}\\) decay a proton in the nucleus converts into a neutron, emitting a positron (e^{+}) and a neutrino (\\nu_e). The atomic number decreases by 1 while the mass number stays the same, so ^{11}C (Z=6) becomes ^{11}B (Z=5) plus a positron and a neutrino. Option A correctly shows this. Option B depicts \\(\\beta^{-}\\) decay of a different nucleus. Option C is an alpha‑particle emission, and option D is a gamma transition, neither of which represent \\(\\beta^{+}\\) decay.",
+      "difficulty": "easy"
+    }
+  ]
+}
