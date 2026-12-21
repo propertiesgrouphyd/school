@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0051",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which of the following statements correctly compares Zener breakdown with avalanche breakdown in a reverse‑biased diode?",
+      "options": {
+        "A": "Zener breakdown occurs at high reverse voltages (>6 V) due to impact ionization, while avalanche occurs at low voltages due to tunneling.",
+        "B": "Zener breakdown is dominant at low breakdown voltages (<5 V) and is caused by quantum mechanical tunneling, whereas avalanche breakdown dominates at higher voltages and is caused by carrier multiplication through impact ionization.",
+        "C": "Both breakdown mechanisms are identical and differ only in the material used.",
+        "D": "Zener breakdown only occurs in forward bias, while avalanche occurs in reverse bias."
+      },
+      "correct_option": "B",
+      "answer": "Zener breakdown is dominant at low breakdown voltages (<5 V) and is caused by quantum mechanical tunneling, whereas avalanche breakdown dominates at higher voltages and is caused by carrier multiplication through impact ionization.",
+      "explanation": "Zener breakdown occurs at low reverse voltages (typically <5 V) and results from quantum‑mechanical tunneling of electrons across a narrow depletion region. Avalanche breakdown requires higher reverse voltages and is caused by impact ionization leading to carrier multiplication. Option B states this correctly; the other options either reverse the conditions or describe unrelated phenomena.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the V‑I characteristic of a Zener diode, the knee (breakdown) region is most useful for voltage regulation because:",
+      "options": {
+        "A": "The current varies widely while the voltage remains nearly constant.",
+        "B": "The voltage remains nearly constant over a wide range of reverse current.",
+        "C": "The diode conducts in the forward direction only in this region.",
+        "D": "The breakdown voltage increases significantly with temperature."
+      },
+      "correct_option": "B",
+      "answer": "The voltage remains nearly constant over a wide range of reverse current.",
+      "explanation": "In the breakdown (knee) region a Zener diode exhibits a sharp increase in reverse current with only a minimal change in voltage, providing a stable reference voltage. Option B captures this behavior; A is opposite, C is unrelated to reverse breakdown, and D is incorrect because Zener voltage has a known temperature coefficient but does not increase dramatically in the regulation region.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "What is the primary function of a Zener diode when it is used as a voltage regulator?",
+      "options": {
+        "A": "To limit forward current in a circuit.",
+        "B": "To maintain a nearly constant reverse voltage across its terminals over a specified range of current.",
+        "C": "To amplify small alternating signals.",
+        "D": "To store electrical energy for later use."
+      },
+      "correct_option": "B",
+      "answer": "To maintain a nearly constant reverse voltage across its terminals over a specified range of current.",
+      "explanation": "When reverse‑biased beyond its Zener voltage, the diode conducts and clamps the voltage across it to approximately the Zener value, regardless of variations in load current within its operating range. This is the essence of voltage regulation. Options A, C, and D describe unrelated functions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz = 5.6 V is connected in reverse bias across a load. It is supplied through a 1.2 kΩ series resistor from a 12 V source. If the load draws 2 mA, what is the current through the Zener diode?",
+      "options": {
+        "A": "1.2 mA",
+        "B": "3.33 mA",
+        "C": "5.33 mA",
+        "D": "0.8 mA"
+      },
+      "correct_option": "B",
+      "answer": "3.33 mA",
+      "explanation": "Total current from the source = (12 V − 5.6 V)/1.2 kΩ = 6.4 V/1200 Ω = 5.33 mA. Subtract the load current (2 mA) to obtain the Zener current: 5.33 mA − 2 mA ≈ 3.33 mA. Option B matches this value; the other options are either too low or equal to the total current.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which statement correctly defines Zener breakdown and distinguishes it from forward breakdown in a diode?",
+      "options": {
+        "A": "Zener breakdown occurs in reverse bias at low voltages due to tunneling, while forward breakdown occurs in forward bias when the diode conducts heavily.",
+        "B": "Zener breakdown and forward breakdown are the same phenomenon occurring at the same polarity.",
+        "C": "Zener breakdown happens only in silicon diodes, while forward breakdown occurs only in germanium diodes.",
+        "D": "Zener breakdown requires heating the diode to high temperature, whereas forward breakdown does not."
+      },
+      "correct_option": "A",
+      "answer": "Zener breakdown occurs in reverse bias at low voltages due to tunneling, while forward breakdown occurs in forward bias when the diode conducts heavily.",
+      "explanation": "Zener breakdown is a reverse‑bias phenomenon that appears at low breakdown voltages (typically <5 V) and is caused by quantum tunneling. Forward breakdown, on the other hand, is the excessive forward current that can damage a diode when forward voltage is too high. Option A states this contrast correctly; the other options are factually incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "A 9 V battery is to be regulated to 5 V using a Zener diode (Vz = 5 V) that requires a minimum Zener current of 2 mA for regulation. If the maximum load current is 10 mA, what is the minimum value of the series resistor?",
+      "options": {
+        "A": "220 Ω",
+        "B": "330 Ω",
+        "C": "470 Ω",
+        "D": "1 kΩ"
+      },
+      "correct_option": "B",
+      "answer": "330 Ω",
+      "explanation": "Maximum total current = I_Z(min) + I_load(max) = 2 mA + 10 mA = 12 mA. Voltage across the resistor = 9 V − 5 V = 4 V. Required resistance R = 4 V / 12 mA ≈ 333 Ω, so the nearest standard value is 330 Ω. Option B is correct; the other values would either limit the load current too much or fail to maintain the Zener current.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "In a Zener regulator circuit, if the input voltage rises from 12 V to 14 V while the load draws a constant 5 mA, how does the Zener diode help keep the output voltage nearly constant?",
+      "options": {
+        "A": "The Zener voltage increases proportionally with the input, so the output follows the input.",
+        "B": "The excess voltage appears across the series resistor, increasing Zener current, thereby maintaining the Zener voltage at its rated value.",
+        "C": "The Zener diode disconnects the load when the input exceeds a threshold.",
+        "D": "The series resistor limits current to zero, preventing any change in output voltage."
+      },
+      "correct_option": "B",
+      "answer": "The excess voltage appears across the series resistor, increasing Zener current, thereby maintaining the Zener voltage at its rated value.",
+      "explanation": "When the input rises, the voltage drop across the series resistor increases, causing more current to flow through the Zener. The Zener clamps its reverse voltage to its breakdown value, so the output remains close to the Zener voltage. Option B describes this mechanism; the other options misrepresent the behavior of the regulator.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener regulator uses a 6 V Zener diode with a series resistor of 1 kΩ. The input voltage can vary between 10 V and 15 V. The Zener diode needs at least 1 mA to stay in regulation. What is the maximum load current that can be drawn while still keeping the Zener in regulation at the lowest input voltage?",
+      "options": {
+        "A": "1 mA",
+        "B": "2 mA",
+        "C": "3 mA",
+        "D": "4 mA"
+      },
+      "correct_option": "C",
+      "answer": "3 mA",
+      "explanation": "At the lowest input (10 V), voltage across the resistor = 10 V − 6 V = 4 V, giving a total current of 4 V/1 kΩ = 4 mA. To keep the Zener in regulation, at least 1 mA must flow through it, leaving a maximum load current of 4 mA − 1 mA = 3 mA. Option C is correct; the other options either exceed the allowable load or are too low.",
+      "difficulty": "medium"
+    }
+  ]
+}

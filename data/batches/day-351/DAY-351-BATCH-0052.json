@@ -1,0 +1,78 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0052",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-97",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which of the following statements about Zener breakdown in a Zener diode is correct?",
+      "options": {
+        "A": "It occurs only at high forward bias.",
+        "B": "It is caused by tunneling of electrons across a narrow depletion region at a specified reverse voltage.",
+        "C": "It is the same as avalanche breakdown and occurs at any reverse voltage.",
+        "D": "It does not depend on the doping concentration of the semiconductor."
+      },
+      "correct_option": "B",
+      "answer": "It is caused by tunneling of electrons across a narrow depletion region at a specified reverse voltage.",
+      "explanation": "Zener breakdown occurs in heavily doped diodes when a strong electric field enables quantum‑mechanical tunneling of electrons across a very narrow depletion region. This happens at a well‑defined reverse voltage (typically low, <5 V). It is distinct from avalanche breakdown, which relies on impact ionisation and occurs at higher reverse voltages. Therefore option B correctly describes the mechanism, while the other options are misconceptions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-98",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse‑bias region of a Zener diode’s I‑V characteristic, the voltage remains nearly constant over a wide range of current. What does this indicate about the diode’s operation?",
+      "options": {
+        "A": "The diode is in forward conduction region.",
+        "B": "The diode is undergoing Zener breakdown, providing voltage regulation.",
+        "C": "The diode is non‑conducting, acting as an open circuit.",
+        "D": "The diode’s resistance is increasing with current."
+      },
+      "correct_option": "B",
+      "answer": "The diode is undergoing Zener breakdown, providing voltage regulation.",
+      "explanation": "When a Zener diode is reverse‑biased beyond its breakdown voltage, it enters the Zener breakdown region. In this region the voltage across the diode stays almost constant (the Zener voltage) while the current can vary widely, which is the principle used for voltage regulation. Options A and C describe other states, and D is opposite to the observed constant‑voltage behaviour.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-99",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Which of the following best explains why a Zener diode voltage regulator provides a more stable output voltage than a simple resistive voltage divider under varying load currents?",
+      "options": {
+        "A": "The Zener diode’s reverse‑breakdown voltage changes with temperature, compensating load variations.",
+        "B": "The Zener diode maintains a constant voltage across its terminals by entering breakdown, while the resistor divider voltage varies with load current.",
+        "C": "The resistor divider uses a higher resistance value, which inherently stabilizes voltage better than a Zener diode.",
+        "D": "The Zener diode reduces the supply voltage, making the load voltage independent of the source."
+      },
+      "correct_option": "B",
+      "answer": "The Zener diode maintains a constant voltage across its terminals by entering breakdown, while the resistor divider voltage varies with load current.",
+      "explanation": "In a Zener regulator, once the reverse voltage reaches the Zener voltage, the diode conducts enough current to keep its voltage nearly fixed, regardless of changes in load current (within design limits). A simple resistor divider, however, supplies a voltage that is proportional to the current through the divider; any change in load draws additional current, altering the divider voltage. Hence option B correctly captures the regulation advantage. Options A, C, and D describe incorrect or irrelevant effects.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-100",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz =5.6 V is used to regulate a 12 V supply. The load resistance is 1 kΩ. To ensure the Zener diode operates in its breakdown region with a minimum Zener current of 5 mA, what should be the value of the series resistor Rs (in ohms)?",
+      "options": {
+        "A": "400 Ω",
+        "B": "600 Ω",
+        "C": "800 Ω",
+        "D": "1000 Ω"
+      },
+      "correct_option": "B",
+      "answer": "600 Ω",
+      "explanation": "The load draws IL = Vz / RL = 5.6 V / 1 kΩ = 5.6 mA. The Zener must have at least Iz(min)=5 mA, so total current through Rs = IL + Iz(min) = 5.6 mA + 5 mA = 10.6 mA. Voltage across Rs = Vs – Vz = 12 V – 5.6 V = 6.4 V. Hence Rs = 6.4 V / 10.6 mA ≈ 603 Ω, which is closest to 600 Ω. Option B is therefore correct; the other values would either starve the Zener of current or waste excessive power.",
+      "difficulty": "hard"
+    }
+  ]
+}
