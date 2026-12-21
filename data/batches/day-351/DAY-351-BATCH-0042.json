@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0042",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-351-17",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which of the following statements about Zener breakdown in a Zener diode is a common misconception?",
+      "options": {
+        "A": "Zener breakdown occurs only in diodes with breakdown voltage above 5 V.",
+        "B": "Zener breakdown is caused by avalanche multiplication of carriers.",
+        "C": "Zener breakdown happens due to a strong electric field causing tunneling of electrons across a narrow depletion region.",
+        "D": "Zener breakdown allows the diode to conduct in reverse bias once the applied voltage reaches the Zener voltage."
+      },
+      "correct_option": "B",
+      "answer": "Zener breakdown is caused by avalanche multiplication of carriers.",
+      "explanation": "The misconception is that Zener breakdown is due to avalanche multiplication. In reality, Zener breakdown (for voltages typically below 5-6 V) occurs because a very strong electric field forces electrons to tunnel across a narrow depletion region. Avalanche breakdown dominates at higher reverse voltages. Options A, C and D correctly describe aspects of Zener breakdown, while B incorrectly attributes the mechanism.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-351-18",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the V‑I characteristic curve of a Zener diode, which region corresponds to the Zener breakdown region?",
+      "options": {
+        "A": "The forward‑bias region where the diode conducts after about 0.7 V.",
+        "B": "The reverse‑bias region before any noticeable current flows.",
+        "C": "The reverse‑bias region where the voltage remains nearly constant while the current increases sharply.",
+        "D": "The reverse‑bias region where the current is zero for all applied voltages."
+      },
+      "correct_option": "C",
+      "answer": "The reverse‑bias region where the voltage remains nearly constant while the current increases sharply.",
+      "explanation": "The Zener breakdown region appears in the reverse‑bias part of the curve after the Zener voltage is reached. In this region, a small increase in reverse current causes only a tiny increase in voltage, giving an almost horizontal line. Option C correctly describes this. Options A and B refer to forward bias or pre‑breakdown reverse bias, while D is incorrect because current does flow after breakdown.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-351-19",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "How does a Zener diode voltage regulator differ from a series (transistor) voltage regulator?",
+      "options": {
+        "A": "The Zener regulator provides a constant voltage independent of load current, while the series regulator voltage varies with load.",
+        "B": "The Zener regulator uses a Zener diode to set a reference voltage and requires a series resistor, whereas the series regulator employs a pass transistor to drop excess voltage and can handle higher power.",
+        "C": "The Zener regulator can supply unlimited current, while the series regulator cannot.",
+        "D": "The Zener regulator needs no external resistor, whereas the series regulator always needs one."
+      },
+      "correct_option": "B",
+      "answer": "The Zener regulator uses a Zener diode to set a reference voltage and requires a series resistor, whereas the series regulator employs a pass transistor to drop excess voltage and can handle higher power.",
+      "explanation": "A Zener regulator is a simple circuit: a series resistor limits current and the Zener diode clamps the voltage. It is suitable for low‑power applications. A series (or emitter‑follower) regulator uses a transistor as a pass element, allowing higher current handling and better regulation, but requires biasing circuitry. Option B captures these differences. Option A is wrong because a simple Zener regulator’s output does change with load if the load draws too much current. Option C is false; Zener regulators are limited by the series resistor and Zener power rating. Option D is incorrect because the Zener regulator always needs a series resistor.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-351-20",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "In a Zener regulator, the supply voltage is 12 V, the Zener voltage is 5.6 V, the series resistor is 1 kΩ and the load resistance is 2 kΩ. What is the voltage across the load?",
+      "options": {
+        "A": "5.6 V",
+        "B": "4.8 V",
+        "C": "3.2 V",
+        "D": "2.8 V"
+      },
+      "correct_option": "A",
+      "answer": "5.6 V",
+      "explanation": "First find the total current through the series resistor: I_total = (12 V – 5.6 V) / 1 kΩ = 6.4 mA. The load draws I_load = V_load / 2 kΩ. If the Zener maintains 5.6 V, then I_load = 5.6 V / 2 kΩ = 2.8 mA, which is less than I_total, so the Zener remains in regulation. Hence the load voltage equals the Zener voltage, 5.6 V. Option A is correct; the other values would arise only if the Zener left regulation.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-351-21",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "What is the primary physical mechanism responsible for Zener breakdown in a Zener diode?",
+      "options": {
+        "A": "Avalanche multiplication of carriers at high reverse voltage.",
+        "B": "Quantum‑mechanical tunneling of electrons across a narrow depletion region under a strong electric field.",
+        "C": "Forward‑bias conduction once the voltage exceeds 0.7 V.",
+        "D": "Thermal runaway that permanently damages the diode."
+      },
+      "correct_option": "B",
+      "answer": "Quantum‑mechanical tunneling of electrons across a narrow depletion region under a strong electric field.",
+      "explanation": "Zener breakdown (dominant for Zener voltages typically ≤5–6 V) occurs when the reverse‑bias electric field becomes so strong that electrons tunnel directly from the valence band to the conduction band across the depletion region. Avalanche breakdown (option A) dominates at higher voltages. Options C and D describe unrelated phenomena.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-351-22",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "Which portion of the Zener diode V‑I characteristic makes it suitable for voltage regulation?",
+      "options": {
+        "A": "A steep rise of current with a small increase in voltage in forward bias.",
+        "B": "A nearly horizontal line in reverse bias after the Zener voltage is reached.",
+        "C": "Zero current flow in reverse bias for all applied voltages.",
+        "D": "A linear increase of voltage with current in forward bias."
+      },
+      "correct_option": "B",
+      "answer": "A nearly horizontal line in reverse bias after the Zener voltage is reached.",
+      "explanation": "In the reverse‑bias region beyond the Zener voltage, the diode voltage changes very little while the current can vary widely, giving an almost flat (horizontal) characteristic. This constant‑voltage behavior is the basis for regulation. Options A and D describe forward‑bias behavior, and C is incorrect because current does flow after breakdown.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-351-23",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Voltage regulation of a power supply is best defined as:",
+      "options": {
+        "A": "The ability of a supply to maintain a constant output voltage despite variations in load current.",
+        "B": "The ratio of output voltage to input voltage.",
+        "C": "The maximum voltage the supply can deliver.",
+        "D": "The difference between peak and RMS voltage."
+      },
+      "correct_option": "A",
+      "answer": "The ability of a supply to maintain a constant output voltage despite variations in load current.",
+      "explanation": "Voltage regulation measures how well a supply keeps its output voltage steady when the load changes. Option A captures this definition. Option B describes efficiency, C is voltage rating, and D relates to waveform characteristics, none of which define regulation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-351-24",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz = 6 V is used in a regulator circuit with a series resistor Rs = 500 Ω. The supply voltage is 12 V and the load draws 5 mA. What is the minimum current that must flow through the Zener diode to keep the regulator in regulation?",
+      "options": {
+        "A": "2 mA",
+        "B": "5 mA",
+        "C": "7 mA",
+        "D": "10 mA"
+      },
+      "correct_option": "C",
+      "answer": "7 mA",
+      "explanation": "Total current from the source: I_total = (12 V – 6 V) / 500 Ω = 12 mA. The load requires 5 mA, so the remaining current must flow through the Zener: I_Z = I_total – I_load = 12 mA – 5 mA = 7 mA. Therefore the Zener must conduct at least 7 mA to stay in its breakdown region. Options A and B are too low; D is higher than necessary.",
+      "difficulty": "easy"
+    }
+  ]
+}

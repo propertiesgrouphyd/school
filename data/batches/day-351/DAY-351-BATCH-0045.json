@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0045",
+  "mcqs": [
+    {
+      "job_number": 41,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-41",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "What is the primary mechanism responsible for Zener breakdown in a Zener diode?",
+      "options": {
+        "A": "Avalanche multiplication of carriers",
+        "B": "Quantum mechanical tunneling of electrons",
+        "C": "Thermal runaway of the junction",
+        "D": "Minority carrier diffusion across the depletion region"
+      },
+      "correct_option": "B",
+      "answer": "Quantum mechanical tunneling of electrons",
+      "explanation": "Zener breakdown occurs in heavily doped p‑n junctions when a strong electric field enables electrons to tunnel directly from the valence band of the p‑side to the conduction band of the n‑side. This quantum tunneling is distinct from avalanche breakdown, which dominates in lightly doped diodes at higher breakdown voltages. Therefore option B correctly identifies the mechanism.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 42,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-42",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse I‑V characteristic of a Zener diode, the knee region corresponds to:",
+      "options": {
+        "A": "The onset of forward conduction",
+        "B": "The voltage at which Zener breakdown begins and the voltage stays nearly constant",
+        "C": "Only the reverse leakage current before breakdown",
+        "D": "The saturation current of the diode"
+      },
+      "correct_option": "B",
+      "answer": "The voltage at which Zener breakdown begins and the voltage stays nearly constant",
+      "explanation": "The knee (or Zener) region of the reverse characteristic is where the applied reverse voltage reaches the Zener voltage. Beyond this point the diode conducts heavily and the voltage across it remains almost unchanged despite increases in current, which is the essence of voltage regulation. Options A, C, and D describe other parts of the diode behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 43,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-43",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Which statement best distinguishes a Zener diode voltage regulator from a simple series‑resistor voltage drop arrangement?",
+      "options": {
+        "A": "The Zener diode maintains a nearly constant output voltage over a wide range of load currents, while a resistor’s voltage drop varies with load current.",
+        "B": "A resistor can keep the voltage constant regardless of load, whereas a Zener diode cannot.",
+        "C": "The Zener diode works only in forward bias, while the resistor works in both directions.",
+        "D": "Both the Zener diode and the resistor provide identical regulation characteristics."
+      },
+      "correct_option": "A",
+      "answer": "The Zener diode maintains a nearly constant output voltage over a wide range of load currents, while a resistor’s voltage drop varies with load current.",
+      "explanation": "In a Zener regulator, once the diode is in breakdown, the voltage across it stays close to the Zener voltage even if the load draws different currents (within limits). A simple series resistor cannot do this because the voltage drop across it is I·R, which changes as the load current changes. Hence option A correctly captures the distinction.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 44,
+      "question_type": "application",
+      "mcq_id": "MCQ-44",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A Zener diode with Vz = 5.6 V is connected to a 12 V supply through a 560 Ω series resistor. The load connected across the Zener draws 10 mA. What is the voltage across the load?",
+      "options": {
+        "A": "5.6 V",
+        "B": "5.0 V",
+        "C": "6.2 V",
+        "D": "4.8 V"
+      },
+      "correct_option": "A",
+      "answer": "5.6 V",
+      "explanation": "Total current through the series resistor is (12 V – 5.6 V)/560 Ω = 11.43 mA. The load requires 10 mA, leaving about 1.43 mA for the Zener, which is sufficient to keep it in breakdown. Hence the Zener clamps the voltage at its Zener voltage, 5.6 V, across the load. Options B‑D are incorrect because they do not reflect the clamping action of the Zener.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 45,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-45",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "A Zener diode rated at 3.3 V is used with a 9 V supply and a 1.2 kΩ series resistor. If the diode requires a minimum Zener current of 0.5 mA to stay in breakdown, what is the maximum load current that can be drawn while the diode continues to regulate?",
+      "options": {
+        "A": "4.25 mA",
+        "B": "5.70 mA",
+        "C": "3.30 mA",
+        "D": "2.00 mA"
+      },
+      "correct_option": "A",
+      "answer": "4.25 mA",
+      "explanation": "Total current supplied by the resistor is (9 V – 3.3 V)/1.2 kΩ = 4.75 mA. To keep the Zener in breakdown, at least 0.5 mA must flow through it. Therefore the largest current that can be diverted to the load is 4.75 mA – 0.5 mA = 4.25 mA. Options B, C, and D either ignore the Zener’s minimum current or miscalculate the total current.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 46,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-46",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "When a reverse bias voltage is slowly increased on a Zener diode, the voltage across the diode stays nearly constant after a certain point. Which portion of the I‑V curve does this behavior represent?",
+      "options": {
+        "A": "Forward conduction region",
+        "B": "Reverse leakage region before breakdown",
+        "C": "Zener breakdown knee region",
+        "D": "Saturation region of forward bias"
+      },
+      "correct_option": "C",
+      "answer": "Zener breakdown knee region",
+      "explanation": "The region where the reverse voltage reaches the Zener voltage and the diode begins to conduct heavily, keeping the voltage across it almost unchanged, is called the Zener (or breakdown) knee. This is distinct from the small reverse leakage before breakdown (option B) and from any forward‑bias behavior (options A and D).",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 47,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-47",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "A student claims that a Zener diode can regulate voltage even when the supply voltage is lower than the Zener voltage. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The diode will still maintain its Zener voltage across the load.",
+        "B": "Regulation fails because the diode never reaches its breakdown voltage.",
+        "C": "The diode will operate in forward bias and act like a normal diode.",
+        "D": "The diode will become an open circuit and no current will flow."
+      },
+      "correct_option": "B",
+      "answer": "Regulation fails because the diode never reaches its breakdown voltage.",
+      "explanation": "For a Zener diode to regulate, the applied reverse voltage must be at least equal to its Zener voltage so that breakdown can occur. If the supply is lower, the diode stays in the reverse‑leakage region and cannot clamp the voltage, so regulation does not happen. Options A, C, and D describe incorrect behaviors.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 48,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-48",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "In a Zener regulator, the supply voltage is 15 V, the Zener voltage is 6 V, and the series resistor is 1 kΩ. If the load draws 5 mA, what is the current flowing through the Zener diode?",
+      "options": {
+        "A": "4 mA",
+        "B": "5 mA",
+        "C": "9 mA",
+        "D": "1 mA"
+      },
+      "correct_option": "A",
+      "answer": "4 mA",
+      "explanation": "Total current through the series resistor is (15 V – 6 V)/1 kΩ = 9 mA. The load consumes 5 mA, so the remaining current, 9 mA – 5 mA = 4 mA, flows through the Zener diode. This current must be positive to keep the diode in breakdown. Options B, C, and D result from incorrect subtraction or misinterpretation of the circuit.",
+      "difficulty": "medium"
+    }
+  ]
+}

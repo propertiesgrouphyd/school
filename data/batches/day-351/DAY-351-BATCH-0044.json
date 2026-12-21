@@ -1,0 +1,150 @@
+{
+  "day": 351,
+  "batch_id": "DAY-351-BATCH-0044",
+  "mcqs": [
+    {
+      "job_number": 33,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-33",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "What is Zener breakdown and how does it differ from the normal reverse‑breakdown (avalanche) mechanism in a diode?",
+      "options": {
+        "A": "Occurs in forward bias at low voltage",
+        "B": "Occurs in reverse bias due to avalanche multiplication of carriers",
+        "C": "Occurs in reverse bias when a very high electric field causes quantum‑tunnelling of electrons across a narrow depletion region",
+        "D": "Occurs in forward bias because of minority‑carrier injection"
+      },
+      "correct_option": "C",
+      "answer": "Occurs in reverse bias when a very high electric field causes quantum‑tunnelling of electrons across a narrow depletion region",
+      "explanation": "Zener breakdown happens in heavily doped diodes at relatively low reverse voltages (typically <5 V). The strong electric field across the narrow depletion region enables electrons to tunnel directly, producing a sharp increase in reverse current. This is different from avalanche breakdown, which relies on impact ionisation and occurs at higher reverse voltages. Options A and D describe forward‑bias behaviour, and option B describes avalanche breakdown, not Zener breakdown.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 34,
+      "question_type": "application",
+      "mcq_id": "MCQ-34",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "In the reverse‑bias V‑I characteristic of a Zener diode, which portion of the curve is used for voltage regulation?",
+      "options": {
+        "A": "The forward‑conduction region where the voltage rises sharply",
+        "B": "The reverse‑breakdown region where the voltage remains almost constant over a wide range of current",
+        "C": "The reverse‑leakage region just before breakdown where current is negligible",
+        "D": "The saturation region where current is limited by external circuitry"
+      },
+      "correct_option": "B",
+      "answer": "The reverse‑breakdown region where the voltage remains almost constant over a wide range of current",
+      "explanation": "When a Zener diode is operated in its reverse‑breakdown region, the voltage across it stays nearly constant (the Zener voltage) even as the reverse current varies. This flat portion of the characteristic is what provides voltage regulation. The forward region (A) is for normal diode conduction, C is before breakdown, and D is not a defined region for a diode.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 35,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-35",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "A 5.6 V Zener diode is connected in parallel with a load that draws 2 mA. The series resistor is 1 kΩ and the supply voltage is 12 V. Assuming the Zener remains in its regulation region, what is the voltage across the load?",
+      "options": {
+        "A": "5.6 V",
+        "B": "4.6 V",
+        "C": "6.6 V",
+        "D": "3.6 V"
+      },
+      "correct_option": "A",
+      "answer": "5.6 V",
+      "explanation": "In the regulation region the Zener maintains its specified Zener voltage across itself and any parallel load. Hence the load voltage equals the Zener voltage, 5.6 V, independent of the series resistor value as long as enough current flows to keep the Zener in breakdown. Options B‑D are incorrect because they imply a change in the regulated voltage.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 36,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-36",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A 12 V supply is connected to a series resistor R, a 6 V Zener diode, and a load that draws 5 mA. The Zener’s minimum knee current is 1 mA. What is the minimum value of R required to keep the Zener in regulation?",
+      "options": {
+        "A": "500 Ω",
+        "B": "1 kΩ",
+        "C": "2 kΩ",
+        "D": "1.5 kΩ"
+      },
+      "correct_option": "B",
+      "answer": "1 kΩ",
+      "explanation": "To keep the Zener in regulation, the total current through R must be at least I_Z(min)+I_load = 1 mA + 5 mA = 6 mA. The voltage across R is 12 V – 6 V = 6 V. Hence R = 6 V / 6 mA = 1 kΩ. Any smaller resistance would allow insufficient current, while larger values would also work but are not the minimum. Options A, C, and D give incorrect resistance values.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 37,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-37",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Understand Zener breakdown",
+      "question": "Which of the following statements about Zener breakdown is FALSE?",
+      "options": {
+        "A": "It occurs at relatively low reverse voltages in heavily doped diodes",
+        "B": "It is caused by avalanche multiplication of carriers",
+        "C": "It allows the diode to conduct in the reverse direction once the breakdown voltage is reached",
+        "D": "The Zener voltage shows relatively little variation with temperature compared to forward‑bias voltage"
+      },
+      "correct_option": "B",
+      "answer": "It is caused by avalanche multiplication of carriers",
+      "explanation": "Zener breakdown is due to quantum‑tunnelling in a strong electric field, not avalanche multiplication. Avalanche breakdown is a different mechanism that dominates at higher reverse voltages and in lightly doped diodes. Options A, C, and D correctly describe Zener behaviour, making B the false statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 38,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-38",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Interpret Zener characteristic",
+      "question": "If the reverse‑bias V‑I curve of a Zener diode shows only a slight increase in voltage when the reverse current is increased, what does this indicate about its dynamic (Zener) resistance?",
+      "options": {
+        "A": "The diode has a high dynamic resistance",
+        "B": "The diode has a low dynamic resistance",
+        "C": "The diode has zero resistance in the breakdown region",
+        "D": "The diode exhibits negative resistance"
+      },
+      "correct_option": "B",
+      "answer": "The diode has a low dynamic resistance",
+      "explanation": "A small change in voltage for a large change in current means the slope (ΔV/ΔI) is small, i.e., the dynamic resistance is low. This is why Zener diodes can maintain a nearly constant voltage over a range of currents. High resistance would cause a larger voltage change, and zero or negative resistance does not occur in the Zener breakdown region.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 39,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-39",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Explain voltage regulation",
+      "question": "Compared with a simple series‑transistor (emitter‑follower) voltage regulator, a Zener‑diode regulator has which primary advantage?",
+      "options": {
+        "A": "Higher load regulation",
+        "B": "Simpler circuit with fewer components",
+        "C": "Higher efficiency for large load currents",
+        "D": "Adjustable output voltage without changing any component"
+      },
+      "correct_option": "B",
+      "answer": "Simpler circuit with fewer components",
+      "explanation": "A Zener regulator consists essentially of a Zener diode and a series resistor, making it very simple and inexpensive. A series‑transistor regulator requires additional biasing components and a transistor, increasing circuit complexity. While transistor regulators can offer better load regulation and efficiency, the key advantage of the Zener regulator is its simplicity. Options A, C, and D describe benefits of transistor regulators, not Zener‑only designs.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 40,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-40",
+      "learning_unit_id": "LU-01512",
+      "learning_point": "Solve basic regulator problems",
+      "question": "A 4.7 V Zener diode is used to regulate a 15 V supply. The series resistor is chosen so that when the load draws 10 mA, the Zener current is 5 mA. What should be the value of the series resistor (rounded to the nearest standard value)?",
+      "options": {
+        "A": "680 Ω",
+        "B": "1 kΩ",
+        "C": "470 Ω",
+        "D": "820 Ω"
+      },
+      "correct_option": "A",
+      "answer": "680 Ω",
+      "explanation": "Total current through the resistor = I_load + I_Z = 10 mA + 5 mA = 15 mA. Voltage across the resistor = 15 V – 4.7 V = 10.3 V. Hence R = 10.3 V / 15 mA ≈ 686.7 Ω, which rounds to the standard value 680 Ω. Options B, C, and D give incorrect resistance values.",
+      "difficulty": "hard"
+    }
+  ]
+}
