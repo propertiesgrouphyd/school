@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0022",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "An AND gate has two binary inputs A and B. If A=1 and B=0, what is the output of the gate?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Depends on voltage"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "For an AND gate the output is 1 only when both inputs are 1. Here A=1 and B=0, so the output is 0. Options B, C and D are incorrect because the output is defined and does not depend on voltage.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "A safety alarm is designed to sound if either sensor S1 or sensor S2 detects fire. If S1=0 (no fire) and S2=1 (fire detected), what will the OR gate controlling the alarm output?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "2",
+        "D": "No output"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "An OR gate outputs 1 when at least one input is 1. Since S2=1, the output is 1, causing the alarm to sound. Option A would be the output only if both inputs were 0. Options C and D are not valid binary outputs for a logic gate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "Which of the following statements about a NOT (inverter) gate is FALSE?",
+      "options": {
+        "A": "It outputs 1 when the input is 0.",
+        "B": "It outputs 0 when the input is 1.",
+        "C": "It can have two inputs.",
+        "D": "It is also called an inverter."
+      },
+      "correct_option": "C",
+      "answer": "It can have two inputs.",
+      "explanation": "A NOT gate has exactly one input and produces the complement of that input. Therefore statement C is false. Statements A, B and D correctly describe the NOT gate's behavior.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "Which Boolean expression correctly represents the operation of a two‑input NAND gate?",
+      "options": {
+        "A": "AB",
+        "B": "A+B",
+        "C": "(AB)'",
+        "D": "A' + B'"
+      },
+      "correct_option": "C",
+      "answer": "(AB)'",
+      "explanation": "A NAND gate gives the complement of the AND operation, which is expressed as (AB)'. Option A is just AND, B is OR, and D is the expression for a NOR gate, not NAND.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "Which statement correctly distinguishes a NOR gate from an OR gate?",
+      "options": {
+        "A": "NOR outputs 1 only when both inputs are 0, while OR outputs 1 when any input is 1.",
+        "B": "NOR outputs 0 only when both inputs are 0, while OR outputs 0 when any input is 1.",
+        "C": "NOR and OR have identical truth tables.",
+        "D": "NOR is the complement of AND."
+      },
+      "correct_option": "A",
+      "answer": "NOR outputs 1 only when both inputs are 0, while OR outputs 1 when any input is 1.",
+      "explanation": "A NOR gate is the NOT of an OR gate, so it yields 1 only for the 00 input combination. Option B reverses the logic, C is wrong because their truth tables differ, and D confuses NOR with NAND.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "For a two‑input XOR gate, the output is 1 for which of the following input combinations?",
+      "options": {
+        "A": "00 and 11",
+        "B": "01 and 10",
+        "C": "00 only",
+        "D": "11 only"
+      },
+      "correct_option": "B",
+      "answer": "01 and 10",
+      "explanation": "An XOR (exclusive OR) gate outputs 1 only when the inputs are different. Hence the combinations 01 and 10 give output 1. Options A, C and D correspond to cases where inputs are the same, giving output 0.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "How many rows are required in the truth table of a three‑input logic gate?",
+      "options": {
+        "A": "4",
+        "B": "6",
+        "C": "8",
+        "D": "9"
+      },
+      "correct_option": "C",
+      "answer": "8",
+      "explanation": "A truth table lists all possible combinations of inputs. With three binary inputs there are 2³ = 8 possible combinations, so 8 rows are needed. The other numbers correspond to fewer or non‑binary input counts.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "Which gate is classified as a universal gate because any Boolean function can be implemented using only this gate?",
+      "options": {
+        "A": "AND",
+        "B": "OR",
+        "C": "NAND",
+        "D": "XOR"
+      },
+      "correct_option": "C",
+      "answer": "NAND",
+      "explanation": "Both NAND and NOR are universal gates, but among the options only NAND is listed. Using only NAND gates, any Boolean expression can be realized. AND, OR, and XOR alone are not universal.",
+      "difficulty": "easy"
+    }
+  ]
+}

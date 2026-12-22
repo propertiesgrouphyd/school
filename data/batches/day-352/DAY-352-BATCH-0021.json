@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0021",
+  "mcqs": [
+    {
+      "job_number": 57,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-57",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "Which of the following statements about a two‑input AND gate is incorrect?",
+      "options": {
+        "A": "The output is 1 only when both inputs are 1.",
+        "B": "The output is 0 when any one of the inputs is 0.",
+        "C": "It performs logical multiplication of the two inputs.",
+        "D": "The output is 1 when at least one input is 1."
+      },
+      "correct_option": "D",
+      "answer": "The output is 1 when at least one input is 1.",
+      "explanation": "An AND gate gives a high (1) output only when *both* inputs are high. Options A, B and C correctly describe this behavior. Option D describes an OR gate, not an AND gate, making it the incorrect statement.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 58,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-58",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "Which Boolean expression correctly represents the output of a two‑input OR gate?",
+      "options": {
+        "A": "A·B",
+        "B": "A + B",
+        "C": "A ⊕ B",
+        "D": "¬(A·B)"
+      },
+      "correct_option": "B",
+      "answer": "A + B",
+      "explanation": "The OR operation is denoted by the plus sign (+) in Boolean algebra, meaning the output is 1 if either A or B or both are 1. Option A is AND, C is XOR, and D is NAND, none of which represent a simple OR gate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 59,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-59",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "How does the operation of a NOT gate differ from that of a buffer (identity) gate?",
+      "options": {
+        "A": "A NOT gate inverts the input, while a buffer passes the input unchanged.",
+        "B": "Both a NOT gate and a buffer invert the input.",
+        "C": "A NOT gate passes the input unchanged, whereas a buffer inverts it.",
+        "D": "Both a NOT gate and a buffer produce a constant high output regardless of input."
+      },
+      "correct_option": "A",
+      "answer": "A NOT gate inverts the input, while a buffer passes the input unchanged.",
+      "explanation": "The NOT (inverter) changes 0 to 1 and 1 to 0. A buffer (or identity gate) simply reproduces the input at its output. Options B, C and D describe incorrect behaviours.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 60,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-60",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "What is the minimum number of two‑input NAND gates required to implement a two‑input XOR gate?",
+      "options": {
+        "A": "2",
+        "B": "3",
+        "C": "4",
+        "D": "5"
+      },
+      "correct_option": "C",
+      "answer": "4",
+      "explanation": "An XOR function can be realized using four NAND gates: two to generate the complements of the inputs, one to form the AND of the original inputs, and one to combine the intermediate results. Fewer than four NAND gates cannot produce the exclusive‑OR truth table, making 4 the minimum.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 61,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-61",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "Which statement correctly describes a two‑input NOR gate?",
+      "options": {
+        "A": "Its output is 1 only when both inputs are 0.",
+        "B": "Its output is 0 only when both inputs are 0.",
+        "C": "Its output is 1 when any input is 1.",
+        "D": "Its output is 0 when any input is 1."
+      },
+      "correct_option": "A",
+      "answer": "Its output is 1 only when both inputs are 0.",
+      "explanation": "A NOR gate is the complement of an OR gate. It yields a high output (1) exclusively when all inputs are low (0). Option B incorrectly reverses the condition, C describes an OR gate, and D is a partial truth but not a complete definition; the precise definition is given in A.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 62,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-62",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "For a two‑input XOR gate, the output is 1 when:",
+      "options": {
+        "A": "Both inputs are the same.",
+        "B": "The inputs are different.",
+        "C": "Both inputs are 0.",
+        "D": "Both inputs are 1."
+      },
+      "correct_option": "B",
+      "answer": "The inputs are different.",
+      "explanation": "The exclusive‑OR (XOR) gate produces a high output only when the inputs differ (01 or 10). When the inputs are identical (00 or 11) the output is 0. Hence option B is correct; the others describe conditions for AND, NOR, or incorrect statements.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 63,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-63",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "What does a truth table for a logic gate represent?",
+      "options": {
+        "A": "The physical layout of the gate on a chip.",
+        "B": "The relationship between every possible input combination and the corresponding output value.",
+        "C": "The power consumption of the gate at different frequencies.",
+        "D": "The manufacturing cost of the gate."
+      },
+      "correct_option": "B",
+      "answer": "The relationship between every possible input combination and the corresponding output value.",
+      "explanation": "A truth table lists all possible input states (e.g., 00, 01, 10, 11 for two inputs) and shows the resulting output for each state, thereby fully describing the logical behavior of the gate. Options A, C, and D are unrelated to the purpose of a truth table.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 64,
+      "question_type": "application",
+      "mcq_id": "MCQ-64",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "Which statement about universal gates is true?",
+      "options": {
+        "A": "Only NAND gates can be used to implement any Boolean function.",
+        "B": "Only NOR gates can be used to implement any Boolean function.",
+        "C": "Both NAND and NOR gates can be used to implement any Boolean function.",
+        "D": "Neither NAND nor NOR gates can be used to implement all Boolean functions."
+      },
+      "correct_option": "C",
+      "answer": "Both NAND and NOR gates can be used to implement any Boolean function.",
+      "explanation": "NAND and NOR are each universal because any other basic gate (AND, OR, NOT, XOR, etc.) can be constructed using only NAND gates or only NOR gates. Therefore, statement C is correct; A and B are too restrictive, and D is false.",
+      "difficulty": "easy"
+    }
+  ]
+}
