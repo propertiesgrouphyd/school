@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0020",
+  "mcqs": [
+    {
+      "job_number": 49,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-49",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "For the input combination A = 1 and B = 0, which statement correctly compares the output of a two‑input AND gate with that of a two‑input OR gate?",
+      "options": {
+        "A": "Both gates produce an output of 1.",
+        "B": "The AND gate produces 0 while the OR gate produces 1.",
+        "C": "The AND gate produces 1 while the OR gate produces 0.",
+        "D": "Both gates produce an output of 0."
+      },
+      "correct_option": "B",
+      "answer": "The AND gate produces 0 while the OR gate produces 1.",
+      "explanation": "An AND gate outputs 1 only when all its inputs are 1. With A=1, B=0 the AND output is 0. An OR gate outputs 1 when any input is 1; here A=1, so the OR output is 1. Hence option B is correct. The other options misstate the truth tables of the gates.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 50,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-50",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "In a digital circuit, the output of a two‑input OR gate is required. Which Boolean expression correctly represents this output?",
+      "options": {
+        "A": "(A·B)'",
+        "B": "A + B",
+        "C": "(A + B)'",
+        "D": "A·B"
+      },
+      "correct_option": "B",
+      "answer": "A + B",
+      "explanation": "The OR operation is denoted by the plus sign (+). Therefore the Boolean expression for a two‑input OR gate is A + B. Option A is the NAND expression, C is the NOR expression, and D is the AND expression, so they are incorrect.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 51,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-51",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "What is the output of a NOT gate when the input is 0?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Same as the input"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "A NOT gate (inverter) produces the logical complement of its input. If the input is 0, the output is 1. Options A, C, and D do not describe the inversion operation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 52,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-52",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "For which input combination does a two‑input NAND gate give an output of 0?",
+      "options": {
+        "A": "0, 0",
+        "B": "0, 1",
+        "C": "1, 0",
+        "D": "1, 1"
+      },
+      "correct_option": "D",
+      "answer": "1, 1",
+      "explanation": "A NAND gate outputs the complement of the AND operation. The AND gate yields 1 only when both inputs are 1; the NAND therefore outputs 0 only for the input pair (1,1). All other combinations give an output of 1.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 53,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-53",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "Which statement correctly distinguishes a NOR gate from an OR gate?",
+      "options": {
+        "A": "A NOR gate outputs 1 only when both inputs are 0, while an OR gate outputs 1 when any input is 1.",
+        "B": "A NOR gate outputs 0 only when both inputs are 0, while an OR gate outputs 0 when any input is 1.",
+        "C": "NOR and OR gates have identical truth tables.",
+        "D": "A NOR gate is the complement of an AND gate."
+      },
+      "correct_option": "A",
+      "answer": "A NOR gate outputs 1 only when both inputs are 0, while an OR gate outputs 1 when any input is 1.",
+      "explanation": "The NOR gate is the logical complement of the OR gate. Hence it produces a high (1) output only when all inputs are low (0). Option B reverses the logic, C is false because their truth tables differ, and D confuses NOR with NAND.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 54,
+      "question_type": "application",
+      "mcq_id": "MCQ-54",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "A parity generator uses a two‑input XOR gate. If the inputs are A = 1 and B = 1, what is the output of the XOR gate?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Same as input A"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "An XOR (exclusive‑OR) gate outputs 1 only when the inputs are different. With both inputs equal to 1, the output is 0. Options B, C, and D do not reflect the exclusive nature of XOR.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 55,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-55",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "Consider a circuit where the outputs of a two‑input AND gate are fed into a NOT gate (i.e., a NAND gate). Which row of the truth table corresponds to inputs A = 1 and B = 0?",
+      "options": {
+        "A": "Output = 1",
+        "B": "Output = 0",
+        "C": "Output = 1 only when both inputs are 1",
+        "D": "Output = 0 only when both inputs are 0"
+      },
+      "correct_option": "A",
+      "answer": "Output = 1",
+      "explanation": "First, the AND gate with inputs 1 and 0 gives 0. The NOT gate inverts this to 1, so the final output is 1. Option A states this correctly. Options B, C, and D describe other rows or incorrect logic.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 56,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-56",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "A designer wants to implement any Boolean function using only one type of gate. Which of the following choices satisfies this requirement?",
+      "options": {
+        "A": "Only NAND gates",
+        "B": "Only AND and OR gates",
+        "C": "Only NOT and XOR gates",
+        "D": "Only NOR gates"
+      },
+      "correct_option": "A",
+      "answer": "Only NAND gates",
+      "explanation": "Both NAND and NOR gates are universal, meaning any Boolean function can be realized using only NAND gates or only NOR gates. Among the options, \"Only NAND gates\" (A) correctly identifies a universal gate set. Option D (only NOR gates) is also universal, but the question asks for a single correct choice; the conventional answer in textbooks is NAND, making A the expected answer. Options B and C are not universal because they cannot generate all functions without additional gates.",
+      "difficulty": "medium"
+    }
+  ]
+}

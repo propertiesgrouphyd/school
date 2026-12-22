@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0016",
+  "mcqs": [
+    {
+      "job_number": 17,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-17",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "Which of the following statements about a two‑input AND gate is correct?",
+      "options": {
+        "A": "The output is 1 only when both inputs are 1.",
+        "B": "The output is 1 when at least one input is 1.",
+        "C": "The output is 0 only when both inputs are 0.",
+        "D": "The output is always the same as the first input."
+      },
+      "correct_option": "A",
+      "answer": "The output is 1 only when both inputs are 1.",
+      "explanation": "An AND gate implements the logical conjunction: it yields a high (1) output only if every input is high. Options B, C and D describe OR, a mistaken rule, and a buffer respectively, which are incorrect for an AND gate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 18,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-18",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "A three‑input OR gate receives inputs A=0, B=1, C=0. What is the output of the gate?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Depends on the type of OR gate"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "An OR gate outputs 1 if any one or more of its inputs are 1. Since input B is 1, the overall output is 1. Options A and C are false, and D is irrelevant because the standard OR gate behavior is fixed.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 19,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-19",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "Which statement best compares the operation of a NOT gate with that of a buffer (identity) gate?",
+      "options": {
+        "A": "Both gates invert the input signal.",
+        "B": "A NOT gate inverts the input, whereas a buffer outputs the same logic level as the input.",
+        "C": "Both gates always output 0 regardless of the input.",
+        "D": "A NOT gate outputs the same level as the input, while a buffer inverts it."
+      },
+      "correct_option": "B",
+      "answer": "A NOT gate inverts the input, whereas a buffer outputs the same logic level as the input.",
+      "explanation": "The NOT gate (inverter) produces the complement of its input (0→1, 1→0). A buffer simply reproduces the input without change. Options A and D reverse the definitions, and C is incorrect for both devices.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 20,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-20",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "Why is the NAND gate considered a universal gate in digital logic?",
+      "options": {
+        "A": "Any Boolean function can be realized using only NAND gates.",
+        "B": "The NAND gate has the same truth table as an AND gate.",
+        "C": "A NAND gate always requires fewer transistors than any other gate.",
+        "D": "The NAND gate outputs 1 only when all its inputs are 0."
+      },
+      "correct_option": "A",
+      "answer": "Any Boolean function can be realized using only NAND gates.",
+      "explanation": "A universal gate can be combined to reproduce any other basic gate (AND, OR, NOT) and thus any Boolean expression. NAND satisfies this property. Option B is false (NAND is the complement of AND), C is not a defining reason, and D describes a NOR gate, not NAND.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 21,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-21",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "What is the output of a two‑input NOR gate when both inputs are 0?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Depends on the supply voltage"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "A NOR gate outputs 1 only when all its inputs are 0; otherwise it outputs 0. Hence with inputs 0,0 the output is 1. Options A, C and D are incorrect for the standard NOR truth table.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 22,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-22",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "The XOR (exclusive OR) gate produces a logic 1 output when:",
+      "options": {
+        "A": "Both inputs are 1",
+        "B": "Both inputs are 0",
+        "C": "Exactly one input is 1",
+        "D": "At least one input is 1"
+      },
+      "correct_option": "C",
+      "answer": "Exactly one input is 1",
+      "explanation": "XOR is true only for unequal inputs: 0⊕1 = 1 and 1⊕0 = 1. When inputs are equal (00 or 11) the output is 0. Option D describes a regular OR gate, while A and B are opposite cases.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 23,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-23",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "Which statement correctly describes how to construct a truth table for a logic gate?",
+      "options": {
+        "A": "List all possible input combinations and write the corresponding outputs based on the gate’s Boolean expression.",
+        "B": "Write only the output for the case when all inputs are 1.",
+        "C": "Assign outputs randomly to each input combination.",
+        "D": "Determine the output solely from the gate’s symbol without considering inputs."
+      },
+      "correct_option": "A",
+      "answer": "List all possible input combinations and write the corresponding outputs based on the gate’s Boolean expression.",
+      "explanation": "A truth table enumerates every possible combination of input values and records the resulting output as dictated by the gate’s logical operation. Options B, C, and D ignore the systematic method required.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 24,
+      "question_type": "application",
+      "mcq_id": "MCQ-24",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "Which pair of gates can be used to implement any Boolean function, making them universal gates?",
+      "options": {
+        "A": "AND and OR",
+        "B": "NAND and NOR",
+        "C": "XOR and XNOR",
+        "D": "NOT and BUFFER"
+      },
+      "correct_option": "B",
+      "answer": "NAND and NOR",
+      "explanation": "Both NAND and NOR gates are functionally complete; any Boolean expression can be built using only NAND gates or only NOR gates. The other pairs lack this universality (e.g., AND and OR need NOT to become complete).",
+      "difficulty": "easy"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0017",
+  "mcqs": [
+    {
+      "job_number": 25,
+      "question_type": "example_based",
+      "mcq_id": "LU-01514-025",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "An AND gate has two binary inputs A and B. If A = 1 and B = 0, what is the output of the gate?",
+      "options": {
+        "A": "1",
+        "B": "0",
+        "C": "Undefined",
+        "D": "Both 0 and 1"
+      },
+      "correct_option": "B",
+      "answer": "0",
+      "explanation": "An AND gate produces a high (1) output only when **both** inputs are high. Here A=1 and B=0, so the condition is not satisfied and the output is 0. Options A and D are incorrect because they ignore the AND rule, and option C is irrelevant because the output is well‑defined.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 26,
+      "question_type": "scenario_based",
+      "mcq_id": "LU-01514-026",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "In a room, a lamp is connected to two switches such that the lamp turns on if either switch is closed. Which Boolean expression correctly represents the lamp's state (L) in terms of the switches S1 and S2?",
+      "options": {
+        "A": "L = S1 • S2",
+        "B": "L = S1 + S2",
+        "C": "L = \\overline{S1 + S2}",
+        "D": "L = \\overline{S1} • \\overline{S2}"
+      },
+      "correct_option": "B",
+      "answer": "L = S1 + S2",
+      "explanation": "The lamp turns on when **any** one of the switches is closed, which is the definition of the logical OR operation, denoted by '+'. Option A is the AND operation, C is the NOR, and D is the NAND of the complements, none of which match the described behaviour.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 27,
+      "question_type": "misconception_check",
+      "mcq_id": "LU-01514-027",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "A student claims that a NOT gate can have two inputs and will output the complement of the **AND** of the inputs. Which statement correctly addresses this misconception?",
+      "options": {
+        "A": "The statement is true; a NOT gate with two inputs works as a NAND gate.",
+        "B": "The statement is false; a NOT gate has only one input and simply inverts it.",
+        "C": "The statement is true; the NOT gate can be configured to invert any Boolean expression.",
+        "D": "The statement is false; a NOT gate with two inputs outputs the complement of the OR of the inputs."
+      },
+      "correct_option": "B",
+      "answer": "The statement is false; a NOT gate has only one input and simply inverts it.",
+      "explanation": "A NOT (inverter) gate is a unary operator—it accepts a single binary input and produces its complement. If you need the complement of an AND operation, you use a NAND gate, not a NOT gate with two inputs. Options A, C, and D misinterpret the definition of a NOT gate.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 28,
+      "question_type": "reasoning",
+      "mcq_id": "LU-01514-028",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "Which of the following statements correctly explains why the NAND gate is considered a universal gate?",
+      "options": {
+        "A": "Any Boolean function can be implemented using only NAND gates because NAND can be combined to produce NOT, AND, and OR operations.",
+        "B": "NAND gates are faster than all other gates, making them suitable for any circuit.",
+        "C": "A single NAND gate can directly realize any Boolean expression without additional gates.",
+        "D": "NAND gates consume less power than any other gate, which is why they are universal."
+      },
+      "correct_option": "A",
+      "answer": "Any Boolean function can be implemented using only NAND gates because NAND can be combined to produce NOT, AND, and OR operations.",
+      "explanation": "Universality means a gate can be used to construct any other basic gate. NAND can be wired to act as NOT (by tying its inputs together), as AND (by NAND followed by NOT), and as OR (by De Morgan's law). Hence any Boolean function can be built from NANDs alone. Options B, C, and D describe performance or power aspects, not the logical universality.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 29,
+      "question_type": "comparison",
+      "mcq_id": "LU-01514-029",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "Compare the truth tables of NAND and NOR gates. Which of the following statements is correct?",
+      "options": {
+        "A": "Both NAND and NOR give output 1 only when all inputs are 0.",
+        "B": "NAND gives output 0 only when all inputs are 1, whereas NOR gives output 1 only when all inputs are 0.",
+        "C": "NAND and NOR have identical truth tables for two inputs.",
+        "D": "NOR gives output 0 only when all inputs are 1, whereas NAND gives output 1 only when all inputs are 0."
+      },
+      "correct_option": "B",
+      "answer": "NAND gives output 0 only when all inputs are 1, whereas NOR gives output 1 only when all inputs are 0.",
+      "explanation": "For two‑input gates: NAND = NOT(AND) → output is 0 only for (1,1). NOR = NOT(OR) → output is 1 only for (0,0). Option A confuses the conditions, C is false because the tables differ, and D swaps the definitions.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 30,
+      "question_type": "competitive_exam",
+      "mcq_id": "LU-01514-030",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "In a digital circuit, an XOR gate is used to detect parity. If three input bits X, Y, Z are fed into a cascade of two XOR gates (first X⊕Y, then result⊕Z), what will be the output when the inputs are X=1, Y=1, Z=0?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Depends on gate propagation delay"
+      },
+      "correct_option": "A",
+      "answer": "0",
+      "explanation": "X⊕Y = 1⊕1 = 0 (XOR is true only for different inputs). Then 0⊕Z = 0⊕0 = 0. Hence the final output is 0, indicating an even number of 1's. Option B would be the result for an odd number of 1's, while C and D are irrelevant for ideal logic gates.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 31,
+      "question_type": "direct_concept",
+      "mcq_id": "LU-01514-031",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "Which of the following is the correct truth table for the Boolean expression F = (A + B) • \\overline{C} ?",
+      "options": {
+        "A": "A B C | F\n0 0 0 | 0\n0 0 1 | 0\n0 1 0 | 1\n0 1 1 | 0\n1 0 0 | 1\n1 0 1 | 0\n1 1 0 | 1\n1 1 1 | 0",
+        "B": "A B C | F\n0 0 0 | 1\n0 0 1 | 0\n0 1 0 | 1\n0 1 1 | 0\n1 0 0 | 1\n1 0 1 | 0\n1 1 0 | 1\n1 1 1 | 0",
+        "C": "A B C | F\n0 0 0 | 0\n0 0 1 | 1\n0 1 0 | 0\n0 1 1 | 1\n1 0 0 | 0\n1 0 1 | 1\n1 1 0 | 0\n1 1 1 | 1",
+        "D": "A B C | F\n0 0 0 | 0\n0 0 1 | 0\n0 1 0 | 0\n0 1 1 | 0\n1 0 0 | 0\n1 0 1 | 0\n1 1 0 | 0\n1 1 1 | 0"
+      },
+      "correct_option": "B",
+      "answer": "A B C | F\n0 0 0 | 1\n0 0 1 | 0\n0 1 0 | 1\n0 1 1 | 0\n1 0 0 | 1\n1 0 1 | 0\n1 1 0 | 1\n1 1 1 | 0",
+      "explanation": "F = (A + B) • \\overline{C}. The term (A + B) is 1 when either A or B is 1. \\overline{C} is 1 only when C = 0. Therefore F is 1 exactly for rows where C = 0 **and** (A = 1 or B = 1). Option B matches this condition; the other options either miss the complement of C or incorrectly set F for C = 1.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 32,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "LU-01514-032",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "Which of the following statements is true about universal gates in digital logic?",
+      "options": {
+        "A": "Only the NAND gate is universal; the NOR gate cannot be used to implement all Boolean functions.",
+        "B": "Both NAND and NOR gates are universal because each can be used to construct NOT, AND, and OR gates.",
+        "C": "The XOR gate is universal because it can generate any Boolean function by appropriate wiring.",
+        "D": "Universal gates are those that have more than two inputs."
+      },
+      "correct_option": "B",
+      "answer": "Both NAND and NOR gates are universal because each can be used to construct NOT, AND, and OR gates.",
+      "explanation": "A universal gate can alone implement the three basic operations (NOT, AND, OR). Both NAND and NOR satisfy this: NAND can be wired to act as NOT, AND, OR; similarly for NOR. XOR is not universal, and the number of inputs does not define universality. Hence option B is correct.",
+      "difficulty": "easy"
+    }
+  ]
+}
