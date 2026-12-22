@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0009",
+  "mcqs": [
+    {
+      "job_number": 65,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-65",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "In a common‑emitter NPN transistor used as a switch, the base is driven by a 5 V pulse through a 10 kΩ resistor while the collector is connected to a 12 V supply through a load resistor. What happens to the collector current when the base pulse is applied?",
+      "options": {
+        "A": "The collector current rises sharply and the transistor enters saturation, allowing maximum current through the load.",
+        "B": "The collector current decreases because the base current opposes it.",
+        "C": "The collector current remains zero as the transistor stays in cut‑off.",
+        "D": "The collector current reverses direction, flowing from collector to emitter."
+      },
+      "correct_option": "A",
+      "answer": "The collector current rises sharply and the transistor enters saturation, allowing maximum current through the load.",
+      "explanation": "When a sufficient base current is supplied, an NPN transistor moves from cut‑off to saturation. In saturation both the base‑emitter and base‑collector junctions are forward biased, so the collector‑emitter voltage becomes very small and the transistor conducts the maximum possible current limited only by the external load. Option A describes this correctly; the other options describe impossible or opposite behaviours.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 66,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-66",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "A BJT amplifier is biased in the active region with a collector current of 2 mA. An input AC signal of peak amplitude 10 mV is superimposed on the base. Assuming the transistor’s current gain β is 100, what is the approximate peak amplitude of the collector‑current variation?",
+      "options": {
+        "A": "10 µA",
+        "B": "1 mA",
+        "C": "2 mA",
+        "D": "200 µA"
+      },
+      "correct_option": "B",
+      "answer": "1 mA",
+      "explanation": "A small change in base voltage produces a proportional change in base current. For a 10 mV input, the base‑current change is roughly 10 µA (ΔIb ≈ ΔVbe / 1 kΩ, assuming a typical small‑signal resistance). The collector‑current change is ΔIc = β·ΔIb = 100 × 10 µA = 1 mA. Hence option B is correct. Options A, D are too small and C equals the bias current, which is not a variation.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 67,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-67",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "In a bipolar junction transistor (BJT), which region is intentionally doped most heavily?",
+      "options": {
+        "A": "Emitter",
+        "B": "Base",
+        "C": "Collector",
+        "D": "Substrate"
+      },
+      "correct_option": "A",
+      "answer": "Emitter",
+      "explanation": "The emitter is heavily doped to supply a large number of charge carriers (electrons for NPN, holes for PNP). The base is lightly doped and thin to allow most carriers to diffuse across it, while the collector is moderately doped. Choosing the emitter as the heavily doped region eliminates the common misconception that the base is the most heavily doped.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 68,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-68",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In the schematic symbol of an NPN transistor, the arrow drawn on one of the terminals points outward. Which terminal does this arrow represent?",
+      "options": {
+        "A": "Emitter",
+        "B": "Base",
+        "C": "Collector",
+        "D": "None of the above"
+      },
+      "correct_option": "A",
+      "answer": "Emitter",
+      "explanation": "The arrow on the transistor symbol indicates the direction of conventional current flow for the emitter. In an NPN transistor the arrow points away from the emitter, signifying that electrons leave the emitter. Therefore the arrow corresponds to the emitter terminal. The other terminals have no arrows.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 69,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-69",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "Which statement correctly compares the operation of a BJT in active mode with its operation in saturation mode?",
+      "options": {
+        "A": "In active mode, collector current is β times base current; in saturation, collector current is limited by the external circuit.",
+        "B": "In active mode, both junctions are forward biased; in saturation, both are reverse biased.",
+        "C": "In active mode, emitter current equals base current; in saturation, collector current equals base current.",
+        "D": "In active mode, voltage drop across collector‑emitter is zero; in saturation, it is large."
+      },
+      "correct_option": "A",
+      "answer": "In active mode, collector current is β times base current; in saturation, collector current is limited by the external circuit.",
+      "explanation": "In the active region the base‑emitter junction is forward biased and the base‑collector junction is reverse biased, giving Ic ≈ β·Ib. When the transistor is driven into saturation, both junctions become forward biased and the collector‑emitter voltage drops to a low value; the collector current can no longer increase proportionally with base current and is instead limited by the load resistance. Options B, C, and D describe incorrect relationships.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 70,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-70",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "For a common‑emitter NPN transistor, the collector current is given by Ic = β·Ib + (1+β)·I_CBO, where I_CBO is the collector‑base leakage current with the emitter open. If β = 150, I_CBO = 2 µA and the base current Ib = 10 µA, what is the value of Ic?",
+      "options": {
+        "A": "1.5 mA",
+        "B": "1.8 mA",
+        "C": "2.0 mA",
+        "D": "2.5 mA"
+      },
+      "correct_option": "B",
+      "answer": "1.8 mA",
+      "explanation": "Calculate each term: β·Ib = 150 × 10 µA = 1500 µA = 1.5 mA. (1+β)·I_CBO = 151 × 2 µA = 302 µA = 0.302 mA. Adding them gives Ic = 1.5 mA + 0.302 mA ≈ 1.802 mA, which rounds to 1.8 mA. Option B matches this result; the other options are off by a noticeable amount.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 71,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-71",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "When a BJT is employed as a switch and is in the \"ON\" state, in which region of operation does it operate?",
+      "options": {
+        "A": "Cut‑off",
+        "B": "Active",
+        "C": "Saturation",
+        "D": "Reverse‑active"
+      },
+      "correct_option": "C",
+      "answer": "Saturation",
+      "explanation": "A transistor used as a switch is \"ON\" when it conducts heavily, which corresponds to the saturation region where both the base‑emitter and base‑collector junctions are forward biased and the collector‑emitter voltage is minimal. Cut‑off represents the OFF state, while active and reverse‑active are linear amplification regions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 72,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-72",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "In a common‑emitter BJT amplifier, which component primarily determines the small‑signal voltage gain?",
+      "options": {
+        "A": "Collector resistor",
+        "B": "Emitter resistor (unbypassed)",
+        "C": "Base resistor",
+        "D": "Power‑supply voltage"
+      },
+      "correct_option": "A",
+      "answer": "Collector resistor",
+      "explanation": "The voltage gain of a common‑emitter amplifier is roughly –(RC / re), where RC is the collector resistor and re is the intrinsic emitter resistance. Thus the collector resistor sets the magnitude of the gain. An unbypassed emitter resistor reduces gain, the base resistor mainly affects bias, and the supply voltage provides the operating point but does not directly set gain.",
+      "difficulty": "easy"
+    }
+  ]
+}
