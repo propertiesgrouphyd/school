@@ -1,0 +1,78 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0026",
+  "mcqs": [
+    {
+      "job_number": 97,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-352-097",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "Which of the following statements about a two‑input AND gate is correct?",
+      "options": {
+        "A": "It outputs 1 only when both inputs are 0.",
+        "B": "It outputs 1 when at least one input is 1.",
+        "C": "It outputs 1 only when both inputs are 1.",
+        "D": "It always outputs 0 regardless of the inputs."
+      },
+      "correct_option": "C",
+      "answer": "It outputs 1 only when both inputs are 1.",
+      "explanation": "An AND gate follows the Boolean rule A·B. The output is high (1) only when both A and B are high. Option C states this rule correctly. Option A describes a NOR gate, Option B describes an OR gate, and Option D is false because the gate does produce a 1 for the (1,1) input combination.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 98,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-352-098",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "For which input combination does a two‑input OR gate produce an output of 0?",
+      "options": {
+        "A": "A = 0, B = 0",
+        "B": "A = 0, B = 1",
+        "C": "A = 1, B = 0",
+        "D": "A = 1, B = 1"
+      },
+      "correct_option": "A",
+      "answer": "A = 0, B = 0",
+      "explanation": "An OR gate follows the Boolean rule A + B. The output is 0 only when both inputs are 0; any 1 in either input makes the output 1. Therefore only the combination (0,0) yields 0, which is option A. All other options contain at least one 1, giving an output of 1.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 99,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-352-099",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "How does the output of a NOT gate differ from that of a buffer (identity) gate when the same binary input is applied?",
+      "options": {
+        "A": "The NOT gate inverts the input, while the buffer passes the input unchanged.",
+        "B": "The NOT gate passes the input unchanged, while the buffer inverts the input.",
+        "C": "Both the NOT gate and the buffer invert the input.",
+        "D": "Both the NOT gate and the buffer pass the input unchanged."
+      },
+      "correct_option": "A",
+      "answer": "The NOT gate inverts the input, while the buffer passes the input unchanged.",
+      "explanation": "A NOT gate (inverter) implements the Boolean complement: output = ¬A. A buffer simply reproduces the input (output = A). Hence option A correctly describes the difference. Options B, C, and D misstate the behavior of one or both devices.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 100,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-352-100",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "Which statement about a two‑input NAND gate is true?",
+      "options": {
+        "A": "It can be used alone to implement any Boolean function.",
+        "B": "Its output is 0 only when both inputs are 0.",
+        "C": "It is equivalent to an AND gate followed by a NOT gate.",
+        "D": "Both A and C are correct."
+      },
+      "correct_option": "D",
+      "answer": "Both A and C are correct.",
+      "explanation": "A NAND gate is the complement of an AND gate, so its output is the NOT of A·B, which makes statement C true. Moreover, NAND is a universal gate; any Boolean function can be realized using only NAND gates, confirming statement A. Therefore option D, which combines both correct statements, is the only fully correct choice. Option B is incorrect because the NAND output is 0 only when both inputs are 1, not 0.",
+      "difficulty": "hard"
+    }
+  ]
+}
