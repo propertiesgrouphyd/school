@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0015",
+  "mcqs": [
+    {
+      "job_number": 9,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-352-9",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand AND gate",
+      "question": "Which of the following statements correctly compares the output behavior of an AND gate and a NAND gate for all possible binary input combinations?",
+      "options": {
+        "A": "The AND gate and NAND gate produce identical outputs for all input combinations.",
+        "B": "The NAND gate outputs 0 only when both inputs are 1, while the AND gate outputs 1 only when both inputs are 1.",
+        "C": "The AND gate outputs 0 when both inputs are 0, whereas the NAND gate outputs 1 when both inputs are 0.",
+        "D": "Both gates output 1 when at least one input is 1."
+      },
+      "correct_option": "B",
+      "answer": "The NAND gate outputs 0 only when both inputs are 1, while the AND gate outputs 1 only when both inputs are 1.",
+      "explanation": "An AND gate gives a high (1) output only when both inputs are 1; otherwise it outputs 0. A NAND gate is the complement of AND, so it gives a low (0) output only when both inputs are 1 and high (1) for all other combinations. Option B captures this exact relationship. Options A, C, and D describe incorrect or incomplete comparisons.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 10,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-352-10",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand OR gate",
+      "question": "In a digital circuit, the output must be high (1) for any input combination except when both inputs are low (0). Which gate satisfies this requirement and what is its Boolean expression?",
+      "options": {
+        "A": "AND gate, expressed as A·B",
+        "B": "OR gate, expressed as A + B",
+        "C": "NAND gate, expressed as ¬(A·B)",
+        "D": "NOR gate, expressed as ¬(A + B)"
+      },
+      "correct_option": "B",
+      "answer": "OR gate, expressed as A + B",
+      "explanation": "An OR gate outputs 1 when any one or both of its inputs are 1, and outputs 0 only when all inputs are 0. This matches the required behavior. Its Boolean expression is A + B. The AND gate requires both inputs to be 1, NAND gives the opposite of AND, and NOR gives the opposite of OR, so they do not meet the condition.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 11,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-352-11",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOT gate",
+      "question": "What is the function of a NOT gate (inverter) in digital logic?",
+      "options": {
+        "A": "It outputs 1 only when both inputs are 1.",
+        "B": "It outputs the complement of its single input.",
+        "C": "It outputs 0 only when both inputs are 0.",
+        "D": "It outputs 1 when any one of the inputs is 1."
+      },
+      "correct_option": "B",
+      "answer": "It outputs the complement of its single input.",
+      "explanation": "A NOT gate has one input and one output; the output is the logical opposite (complement) of the input. If the input is 0, the output is 1, and vice‑versa. Options A, C, and D describe other gates (AND, NOR, OR) and are therefore incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 12,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-352-12",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NAND gate",
+      "question": "Why is the NAND gate considered a universal gate in digital electronics?",
+      "options": {
+        "A": "Because it can be used alone to implement any Boolean function, including AND, OR, and NOT.",
+        "B": "Because it requires only two inputs to operate.",
+        "C": "Because it always produces a high output.",
+        "D": "Because it is the same as an AND gate."
+      },
+      "correct_option": "A",
+      "answer": "Because it can be used alone to implement any Boolean function, including AND, OR, and NOT.",
+      "explanation": "A universal gate can be combined in various configurations to realize any Boolean expression. NAND gates can be arranged to form NOT, AND, OR, and any other logic function, making them universal. The other statements are either false or irrelevant to universality.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 13,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-352-13",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand NOR gate",
+      "question": "Which statement correctly distinguishes a NOR gate from an OR gate?",
+      "options": {
+        "A": "A NOR gate outputs 1 only when both inputs are 0, whereas an OR gate outputs 1 when any input is 1.",
+        "B": "A NOR gate outputs 0 only when both inputs are 0, whereas an OR gate outputs 0 when any input is 1.",
+        "C": "Both NOR and OR gates have identical truth tables.",
+        "D": "A NOR gate requires three inputs while an OR gate requires two."
+      },
+      "correct_option": "A",
+      "answer": "A NOR gate outputs 1 only when both inputs are 0, whereas an OR gate outputs 1 when any input is 1.",
+      "explanation": "The NOR gate is the complement of the OR gate. It gives a high output only when all inputs are low (0). The OR gate gives a high output when at least one input is high (1). Options B, C, and D are factually incorrect.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 14,
+      "question_type": "application",
+      "mcq_id": "MCQ-352-14",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand XOR gate",
+      "question": "An XOR gate is used in a parity‑checking circuit. If the two input bits are 1 and 0, what will be the output of the XOR gate?",
+      "options": {
+        "A": "0",
+        "B": "1",
+        "C": "Undefined",
+        "D": "Same as the first input"
+      },
+      "correct_option": "B",
+      "answer": "1",
+      "explanation": "The XOR (exclusive OR) gate outputs 1 only when the number of high inputs is odd. With inputs 1 and 0, there is exactly one high input, so the output is 1. Option A would be the output for equal inputs (0,0 or 1,1). Options C and D are not correct descriptions of XOR behavior.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 15,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-352-15",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Construct truth tables",
+      "question": "Construct the truth table for a circuit where the outputs of an AND gate are fed into a NOT gate (i.e., a NAND operation). Which of the following tables is correct?",
+      "options": {
+        "A": "A B | Output\n0 0 | 1\n0 1 | 1\n1 0 | 1\n1 1 | 0",
+        "B": "A B | Output\n0 0 | 0\n0 1 | 0\n1 0 | 0\n1 1 | 1",
+        "C": "A B | Output\n0 0 | 0\n0 1 | 1\n1 0 | 1\n1 1 | 0",
+        "D": "A B | Output\n0 0 | 1\n0 1 | 0\n1 0 | 0\n1 1 | 1"
+      },
+      "correct_option": "A",
+      "answer": "A B | Output\n0 0 | 1\n0 1 | 1\n1 0 | 1\n1 1 | 0",
+      "explanation": "An AND gate gives 1 only for input (1,1); all other combinations give 0. The NOT gate inverts this result, so the final output is 0 only when both inputs are 1, and 1 otherwise. Option A matches this NAND truth table. The other options correspond to different logic functions.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 16,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-352-16",
+      "learning_unit_id": "LU-01514",
+      "learning_point": "Understand universal gates",
+      "question": "In a scenario where only NAND gates are available, which configuration correctly implements the OR function?",
+      "options": {
+        "A": "Connect the two inputs directly to a NAND gate, then feed its output to another NAND gate with both inputs tied together.",
+        "B": "First invert each input using separate NAND gates (by tying the two inputs of each NAND gate together), then feed the two inverted signals into a third NAND gate.",
+        "C": "Use a single NAND gate with the original inputs applied directly.",
+        "D": "Connect the inputs to a NAND gate and then to a NOR gate."
+      },
+      "correct_option": "B",
+      "answer": "First invert each input using separate NAND gates (by tying the two inputs of each NAND gate together), then feed the two inverted signals into a third NAND gate.",
+      "explanation": "Using De Morgan’s law, A OR B = ¬(¬A · ¬B). With NAND gates, an inverter is made by tying both inputs of a NAND gate together, producing ¬A and ¬B. Feeding these into a third NAND gate yields ¬(¬A·¬B) = A OR B. Option B describes exactly this construction. Option A yields an AND function, Option C is just NAND, and Option D introduces a gate not allowed in the scenario.",
+      "difficulty": "medium"
+    }
+  ]
+}

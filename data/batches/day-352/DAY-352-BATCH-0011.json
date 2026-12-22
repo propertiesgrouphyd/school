@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0011",
+  "mcqs": [
+    {
+      "job_number": 81,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-81",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "What is the basic action of a bipolar junction transistor (BJT) when it is used as an amplifier?",
+      "options": {
+        "A": "It allows a large collector current to flow, controlled by a small base current.",
+        "B": "It blocks all current regardless of the base signal.",
+        "C": "It converts alternating current to direct current.",
+        "D": "It stores charge like a capacitor."
+      },
+      "correct_option": "A",
+      "answer": "It allows a large collector current to flow, controlled by a small base current.",
+      "explanation": "In the active region, a BJT conducts a collector current that is proportional to the base current (I_C ≈ β·I_B). This current control is the fundamental action that enables amplification. Options B, C and D describe unrelated behaviours.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 82,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-82",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "In an NPN transistor operating in the active region, which relation correctly connects the emitter (I_E), base (I_B) and collector (I_C) currents?",
+      "options": {
+        "A": "I_E = I_B + I_C",
+        "B": "I_E = I_C - I_B",
+        "C": "I_B = I_E + I_C",
+        "D": "I_C = I_E + I_B"
+      },
+      "correct_option": "A",
+      "answer": "I_E = I_B + I_C",
+      "explanation": "The emitter current is the sum of the base and collector currents because charge that enters the emitter leaves through both the base and collector. The other options violate charge conservation.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 83,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-83",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "When a BJT is used as a switch, which condition corresponds to the \"ON\" (saturation) state?",
+      "options": {
+        "A": "Base‑emitter junction forward biased and collector‑base junction forward biased.",
+        "B": "Base‑emitter junction forward biased and collector‑base junction reverse biased.",
+        "C": "Both junctions reverse biased.",
+        "D": "Base‑emitter junction reverse biased."
+      },
+      "correct_option": "B",
+      "answer": "Base‑emitter junction forward biased and collector‑base junction reverse biased.",
+      "explanation": "In saturation (ON state) the base‑emitter junction is forward biased, allowing base current, while the collector‑base junction is also forward biased, but the transistor is said to be in saturation when V_CE is very small. The most common textbook description for the switching ON condition is forward‑biased BE and reverse‑biased BC, which allows maximum collector current. Option A describes deep saturation (both forward), which is not the standard switching definition. Options C and D describe the OFF state.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 84,
+      "question_type": "application",
+      "mcq_id": "MCQ-84",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "A small AC signal is applied to the base of a BJT that is biased in the active region. Which transistor parameter primarily determines the magnitude of the amplified output signal at the collector?",
+      "options": {
+        "A": "Current gain (β)",
+        "B": "Base resistance",
+        "C": "Collector capacitance",
+        "D": "Emitter temperature"
+      },
+      "correct_option": "A",
+      "answer": "Current gain (β)",
+      "explanation": "The amplified collector current is approximately β times the base current; therefore β directly sets the voltage gain of a common‑emitter amplifier. Base resistance, collector capacitance, and temperature affect frequency response or bias stability but not the basic gain magnitude.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 85,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-85",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "Consider a BJT fabricated from silicon with a thin, lightly doped p‑type region sandwiched between two heavily doped n‑type regions. Which type of transistor does this structure represent?",
+      "options": {
+        "A": "NPN transistor",
+        "B": "PNP transistor",
+        "C": "MOSFET",
+        "D": "Schottky diode"
+      },
+      "correct_option": "A",
+      "answer": "NPN transistor",
+      "explanation": "An NPN transistor consists of an n‑type emitter, a p‑type base, and an n‑type collector (n‑p‑n). The description matches this configuration. A PNP would have p‑n‑p layers, a MOSFET has a gate oxide, and a Schottky diode is a metal‑semiconductor junction.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 86,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-86",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In a circuit, terminal X is connected to the positive supply through a resistor and also to ground through a load. Terminal Y receives a small input signal from a signal generator. Terminal Z is the remaining terminal. Which terminal corresponds to the emitter of an NPN transistor in a common‑emitter configuration?",
+      "options": {
+        "A": "X",
+        "B": "Y",
+        "C": "Z",
+        "D": "Cannot be determined from the description"
+      },
+      "correct_option": "C",
+      "answer": "Z",
+      "explanation": "In a common‑emitter NPN circuit, the emitter is usually tied to ground (or a low‑potential node) and does not have a resistor to the supply. The collector (X) is connected to V_CC through a resistor and the load, while the base (Y) receives the input signal. Hence Z is the emitter. Option D is incorrect because the description provides enough information.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 87,
+      "question_type": "misconception_check",
+      "mcq_id": "MCQ-87",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "A common misconception is that a BJT can amplify voltage without any base current. Which statement correctly refutes this misconception?",
+      "options": {
+        "A": "Amplification requires a base current; without it, the transistor cannot control collector current.",
+        "B": "Base current is irrelevant; only the voltage applied to the base matters.",
+        "C": "The transistor amplifies by storing charge, not by base current.",
+        "D": "A BJT can amplify with zero base current if the temperature is sufficiently high."
+      },
+      "correct_option": "A",
+      "answer": "Amplification requires a base current; without it, the transistor cannot control collector current.",
+      "explanation": "A BJT is a current‑controlled device: the collector current is β times the base current. No base current means no control, so no amplification. Options B, C, and D describe incorrect mechanisms.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 88,
+      "question_type": "reasoning",
+      "mcq_id": "MCQ-88",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "A BJT has a current gain (β) of 100. If the measured base current is 20 µA, what is the expected collector current?",
+      "options": {
+        "A": "2 mA",
+        "B": "200 µA",
+        "C": "20 mA",
+        "D": "0.2 mA"
+      },
+      "correct_option": "A",
+      "answer": "2 mA",
+      "explanation": "Collector current I_C = β × I_B = 100 × 20 µA = 2000 µA = 2 mA. The other options result from incorrect multiplication or unit conversion.",
+      "difficulty": "medium"
+    }
+  ]
+}

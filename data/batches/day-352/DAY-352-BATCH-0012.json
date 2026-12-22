@@ -1,0 +1,150 @@
+{
+  "day": 352,
+  "batch_id": "DAY-352-BATCH-0012",
+  "mcqs": [
+    {
+      "job_number": 89,
+      "question_type": "comparison",
+      "mcq_id": "MCQ-89",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "Which of the following statements best compares the operation of an NPN transistor used as a switch with that of a diode in forward bias?",
+      "options": {
+        "A": "In both cases, current flows only when the base‑emitter junction is forward biased, and the collector‑emitter path behaves like a diode.",
+        "B": "A transistor as a switch requires both base‑emitter and base‑collector junctions to be forward biased, whereas a diode conducts when its single junction is forward biased.",
+        "C": "In the cutoff region the transistor blocks current like a reverse‑biased diode, while in saturation it allows a large collector current with a small VCE, unlike a diode which always has a fixed voltage drop.",
+        "D": "The transistor as a switch can conduct in either direction of collector current, similar to a diode that conducts in both forward and reverse bias."
+      },
+      "correct_option": "C",
+      "answer": "In the cutoff region the transistor blocks current like a reverse‑biased diode, while in saturation it allows a large collector current with a small VCE, unlike a diode which always has a fixed voltage drop.",
+      "explanation": "When a BJT is used as a switch, it operates in two extreme states: cutoff (both junctions reverse biased) where it behaves like an open circuit, and saturation (both junctions forward biased) where the collector‑emitter voltage is very small, allowing a large current to flow. A diode, however, conducts only when its single p‑n junction is forward biased and always exhibits a roughly constant forward voltage drop. Option C correctly captures this comparison. The other options misstate the biasing conditions or the directionality of current flow.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 90,
+      "question_type": "competitive_exam",
+      "mcq_id": "MCQ-90",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "Which statement correctly describes the biasing condition required for a BJT to function as a linear amplifier in the active region?",
+      "options": {
+        "A": "The base‑emitter junction must be forward biased (≈0.7 V) while the base‑collector junction is reverse biased.",
+        "B": "Both the base‑emitter and base‑collector junctions must be forward biased.",
+        "C": "The base‑emitter junction must be reverse biased and the base‑collector junction forward biased.",
+        "D": "Both the base‑emitter and base‑collector junctions must be reverse biased."
+      },
+      "correct_option": "A",
+      "answer": "The base‑emitter junction must be forward biased (≈0.7 V) while the base‑collector junction is reverse biased.",
+      "explanation": "In the active (or forward‑active) mode, which is required for linear amplification, the emitter‑base junction is forward biased to inject carriers, and the collector‑base junction is reverse biased to collect them efficiently, providing current control. This condition yields a proportional relationship between base current and collector current, enabling amplification. Options B, C, and D describe biasing that puts the transistor in saturation, reverse‑active, or cutoff, none of which allow linear amplification.",
+      "difficulty": "hard"
+    },
+    {
+      "job_number": 91,
+      "question_type": "direct_concept",
+      "mcq_id": "MCQ-91",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor structure",
+      "question": "What is the correct order of semiconductor layers in an NPN transistor from the emitter side to the collector side?",
+      "options": {
+        "A": "Emitter (N) – Base (P) – Collector (N)",
+        "B": "Emitter (P) – Base (N) – Collector (P)",
+        "C": "Emitter (N) – Base (N) – Collector (P)",
+        "D": "Emitter (P) – Base (P) – Collector (N)"
+      },
+      "correct_option": "A",
+      "answer": "Emitter (N) – Base (P) – Collector (N)",
+      "explanation": "An NPN transistor consists of a thin p‑type base sandwiched between two heavily doped n‑type regions: the emitter and the collector. Hence the layer sequence is N (emitter) – P (base) – N (collector). The other options mix up the doping types and do not represent an NPN structure.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 92,
+      "question_type": "conceptual_understanding",
+      "mcq_id": "MCQ-92",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Identify emitter, base and collector",
+      "question": "In the schematic symbol of an NPN transistor, which terminal corresponds to the emitter?",
+      "options": {
+        "A": "The leftmost terminal",
+        "B": "The middle terminal",
+        "C": "The rightmost terminal",
+        "D": "The terminal with the arrow pointing outward"
+      },
+      "correct_option": "D",
+      "answer": "The terminal with the arrow pointing outward",
+      "explanation": "The arrow in the transistor symbol indicates the direction of conventional current flow for the emitter. In an NPN transistor the arrow points outward from the emitter, identifying that terminal. The other positions (left, middle, right) are ambiguous without reference to the arrow.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 93,
+      "question_type": "definition_and_distinction",
+      "mcq_id": "MCQ-93",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor action",
+      "question": "Which definition correctly distinguishes the active mode from the saturation mode of an NPN transistor?",
+      "options": {
+        "A": "In active mode, both junctions are forward biased; in saturation, only the base‑emitter junction is forward biased.",
+        "B": "In active mode, the base‑emitter junction is forward biased and the base‑collector junction is reverse biased; in saturation, both junctions are forward biased.",
+        "C": "In active mode, both junctions are reverse biased; in saturation, the base‑emitter junction is forward biased.",
+        "D": "In active mode, the base‑collector junction is forward biased and the base‑emitter junction is reverse biased; in saturation, both are reverse biased."
+      },
+      "correct_option": "B",
+      "answer": "In active mode, the base‑emitter junction is forward biased and the base‑collector junction is reverse biased; in saturation, both junctions are forward biased.",
+      "explanation": "Active (or forward‑active) mode requires a forward‑biased emitter‑base junction to inject carriers and a reverse‑biased collector‑base junction to collect them, enabling controlled amplification. In saturation, both junctions become forward biased, reducing VCE to a low value and allowing the transistor to act as a closed switch. Options A, C, and D describe incorrect biasing conditions.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 94,
+      "question_type": "application",
+      "mcq_id": "MCQ-94",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand current relations",
+      "question": "A BJT has a current gain β = 150. If the base current is 20 µA, what is the collector current?",
+      "options": {
+        "A": "0.3 mA",
+        "B": "3 mA",
+        "C": "30 mA",
+        "D": "0.03 mA"
+      },
+      "correct_option": "B",
+      "answer": "3 mA",
+      "explanation": "Collector current Ic = β × Ib. Here Ic = 150 × 20 µA = 3000 µA = 3 mA. The other options result from misplaced decimal placement.",
+      "difficulty": "easy"
+    },
+    {
+      "job_number": 95,
+      "question_type": "example_based",
+      "mcq_id": "MCQ-95",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as switch",
+      "question": "A digital circuit uses an NPN transistor as a switch to turn on an LED that requires 10 mA forward current. If the transistor’s β is 100, what is the minimum base current needed to guarantee the LED turns on reliably?",
+      "options": {
+        "A": "1 µA",
+        "B": "10 µA",
+        "C": "100 µA",
+        "D": "1 mA"
+      },
+      "correct_option": "C",
+      "answer": "100 µA",
+      "explanation": "To saturate the transistor, the base current should be at least Ic/β. Ic = 10 mA, β = 100, so Ib ≥ 10 mA / 100 = 0.1 mA = 100 µA. Choosing a slightly higher base current ensures reliable saturation. Options A and B are too small; D is unnecessarily large.",
+      "difficulty": "medium"
+    },
+    {
+      "job_number": 96,
+      "question_type": "scenario_based",
+      "mcq_id": "MCQ-96",
+      "learning_unit_id": "LU-01513",
+      "learning_point": "Understand transistor as amplifier",
+      "question": "In a small‑signal audio amplifier, an NPN transistor is biased at a collector current of 2 mA. If the small‑signal emitter resistance re is approximately 25 Ω, what is the approximate voltage gain (Av) of the common‑emitter stage with a collector resistor of 2 kΩ, assuming the load resistance is much larger than RC?",
+      "options": {
+        "A": "-8",
+        "B": "-80",
+        "C": "-0.8",
+        "D": "-800"
+      },
+      "correct_option": "B",
+      "answer": "-80",
+      "explanation": "For a common‑emitter stage, Av ≈ -RC / re (when the load is much larger than RC). Here RC = 2 kΩ = 2000 Ω, re ≈ 25 Ω, so Av ≈ -2000 / 25 = -80. The negative sign indicates a 180° phase inversion. Options A, C, and D are off by factors of 10.",
+      "difficulty": "medium"
+    }
+  ]
+}
